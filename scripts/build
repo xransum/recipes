@@ -1,37 +1,31 @@
 import os
 import json
-from glob import glob
 import re
+import unicodedata
+from glob import glob
 from urllib.parse import urlparse
+from html import escape as html_escape
+import time
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-data_dir = os.path.join(root, 'recipes')
-recipe_files = glob(os.path.join(data_dir, 'individual', '*.json'))
-recipes_full_file = os.path.join(data_dir, 'full-list.json')
+recipes_dir = os.path.join(root, "recipes")
+input_dir = os.path.join(recipes_dir, "individual")
 
-# Create a file named recipes.json in the data directory, which will contain the names the filepath name
-recipes_full = []
-recipe_data_struct = {
-    "title": "",
-    "directions": [],
-    "ingredients": [],
-    "lang": "",
-    "tags" : [],
-    "source": "",
-    "sourceUrl": "",
-}
+recipe_files = glob(os.path.join(input_dir, "*.json"))
 
-def get_domain_from_url(url):
-    """
-    Extracts the network location (netloc) from a given URL.
-    This typically includes the domain and potentially the port.
-    """
-    parsed_url = urlparse(url)
-    return parsed_url.netloc
+index_json_path = os.path.join(recipes_dir, "index.json")
 
-def remove_unwanted_chars(s):
-    """Remove unwanted characters from a string."""
-    return re.sub("\u00AE", "", s)
+REBUILD = os.getenv("REBUILD", "").strip().lower() in {"1", "true", "yes", "y", "on"}
+
+
+def get_domain_from_url(url: str) -> str:
+    parsed = urlparse(url or "")
+    return parsed.netloc
+
+
+def remove_unwanted_chars(s: str) -> str:
+    return re.sub("\u00AE", "", s or "")
+
 
 source_names = {
     "allrecipes.com": "All Recipes",
@@ -40,48 +34,368 @@ source_names = {
     "www.foodnetwork.com": "Food Network",
 }
 
-for recipe_file in recipe_files:
-    recipe_contents = json.load(open(recipe_file, 'r', encoding='utf-8'))
-    # recipe = {}
-    
-    title = recipe_contents.get('title', '')
-    directions = recipe_contents.get('directions', [])
-    ingredients = recipe_contents.get('ingredients', [])
-    lang = recipe_contents.get('lang', 'en')
-    tags = recipe_contents.get('tags', [])
-    source_url = recipe_contents.get('sourceUrl', '')
-    source = source_names.get(get_domain_from_url(source_url), 'Unknown')
-    
+
+def title_first_letter(title: str) -> str:
+    t = (title or "").strip()
+    if not t:
+        return "0"
+    t_norm = unicodedata.normalize("NFKD", t)
+    for ch in t_norm:
+        if ch.isalpha():
+            return ch.upper()
+        if ch.isdigit():
+            return "0"
+    return "0"
+
+
+def slugify(s: str) -> str:
+    s = (s or "").strip()
+    s = unicodedata.normalize("NFKD", s)
+    s = s.encode("ascii", "ignore").decode("ascii")
+    s = s.lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    s = re.sub(r"-{2,}", "-", s).strip("-")
+    return s or "recipe"
+
+
+BOOTSTRAP_RECIPE_TEMPLATE = """<!doctype html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title_plain}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="/">Recipes</a>
+    <div class="ms-auto">
+      <a class="btn btn-sm btn-outline-secondary" href="/recipes/{letter}/">Browse {letter}</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-4">
+  <h1 class="mb-4">{title_html}</h1>
+
+  <div class="card mb-4">
+    <div class="card-header">Ingredients</div>
+    <div class="card-body py-0">
+      {ingredients_rows}
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">Directions</div>
+    <div class="card-body">
+      {directions_ol}
+    </div>
+  </div>
+</main>
+
+<footer class="border-top mt-4">
+  <div class="container py-3 small text-muted">
+    <div><strong>Source:</strong> {source}</div>
+    {source_url_line}
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+"""
+
+
+BOOTSTRAP_LETTER_INDEX_TEMPLATE = """<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipes - {letter}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="/">Recipes</a>
+    <div class="ms-auto">
+      <a class="btn btn-sm btn-outline-secondary" href="/">Search</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-4">
+  <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-3">
+    <h1 class="m-0">Browse: {letter}</h1>
+    <div class="flex-grow-1" style="max-width: 520px;">
+      <label class="form-label" for="q">Filter within “{letter}”</label>
+      <input id="q" class="form-control" placeholder="Type to filter..." autocomplete="off">
+      <div id="status" class="form-text"></div>
+    </div>
+  </div>
+
+  <div class="list-group" id="list">
+    {items}
+  </div>
+</main>
+
+<script>
+  const q = document.getElementById('q');
+  const statusEl = document.getElementById('status');
+  const list = document.getElementById('list');
+  const items = Array.from(list.querySelectorAll('a[data-title]'));
+
+  function norm(s) {{
+    return (s || "").toLowerCase().normalize("NFKD");
+  }}
+
+  function update() {{
+    const term = norm(q.value.trim());
+    let shown = 0;
+
+    for (const a of items) {{
+      const hit = !term || norm(a.dataset.title).includes(term);
+      a.classList.toggle('d-none', !hit);
+      if (hit) shown++;
+    }}
+
+    statusEl.textContent = term
+      ? `${{shown.toLocaleString()}} match(es).`
+      : `${{items.length.toLocaleString()}} recipe(s).`;
+  }}
+
+  q.addEventListener('input', update);
+  update();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+"""
+
+
+def html_list_items(items):
+    out = []
+    for title, url in items:
+        out.append(
+            f'<a class="list-group-item list-group-item-action" '
+            f'href="{html_escape(url)}" data-title="{html_escape(title)}">{html_escape(title)}</a>'
+        )
+    return "\n".join(out)
+
+
+def ensure_dir(p: str) -> None:
+    os.makedirs(p, exist_ok=True)
+
+
+def write_text_if_needed(path: str, content: str) -> bool:
+    if not REBUILD and os.path.exists(path):
+        return False
+    ensure_dir(os.path.dirname(path))
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(content)
+    return True
+
+
+def write_json_if_needed(path: str, obj) -> bool:
+    if not REBUILD and os.path.exists(path):
+        return False
+    ensure_dir(os.path.dirname(path))
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(obj, fh, indent=2, ensure_ascii=False)
+    return True
+
+
+def strip_leading_step_number(s: str) -> str:
+    s = (s or "").strip()
+    s = re.sub(r"^(?:step|steps)\s*\d+\s*[:.\-)\]]\s*", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"^[#(]?\s*\d+\s*[).:\-]\s*", "", s)
+    s = re.sub(r"^\d+\s+", "", s)
+    return s.strip()
+
+
+def render_ingredients_checkboxes(ingredients):
+    if not ingredients:
+        return '<div class="text-muted">No ingredients listed.</div>'
+
+    rows = []
+    for idx, ing in enumerate(ingredients, start=1):
+        ing_txt = html_escape(str(ing))
+        cid = f"ing-{idx}"
+        rows.append(
+            f"""
+<div class="row align-items-center py-2 border-bottom">
+  <div class="col-auto">
+    <input class="form-check-input" type="checkbox" id="{cid}">
+  </div>
+  <div class="col">
+    <label class="form-check-label" for="{cid}">{ing_txt}</label>
+  </div>
+</div>
+""".strip()
+        )
+    return "\n".join(rows)
+
+
+def render_directions_ol(directions):
+    if not directions:
+        return '<div class="text-muted">No directions listed.</div>'
+
+    lis = []
+    for d in directions:
+        step = strip_leading_step_number(str(d))
+        if not step:
+            continue
+        lis.append(f"<li>{html_escape(step)}</li>")
+
+    if not lis:
+        return '<div class="text-muted">No directions listed.</div>'
+
+    return '<ol class="mb-0">\n' + "\n".join(lis) + "\n</ol>"
+
+
+def render_recipe_html(recipe: dict, letter: str) -> str:
+    title_plain = (recipe.get("title") or "").strip()
+    title_html = html_escape(title_plain)
+    lang = html_escape(recipe.get("lang", "en"))
+    source = html_escape(recipe.get("source", "Unknown"))
+    source_url = recipe.get("sourceUrl", "") or ""
+
+    ingredients = recipe.get("ingredients", []) or []
+    directions = recipe.get("directions", []) or []
+
+    ingredients_rows = render_ingredients_checkboxes(ingredients)
+    directions_ol = render_directions_ol(directions)
+
+    source_url_line = ""
+    if source_url:
+        u = html_escape(source_url)
+        source_url_line = (
+            f'<div><strong>Source URL:</strong> '
+            f'<a href="{u}" rel="noopener noreferrer">{u}</a></div>'
+        )
+
+    return BOOTSTRAP_RECIPE_TEMPLATE.format(
+        lang=lang,
+        title_plain=html_escape(title_plain),
+        title_html=title_html,
+        letter=html_escape(letter),
+        ingredients_rows=ingredients_rows,
+        directions_ol=directions_ol,
+        source=source,
+        source_url_line=source_url_line,
+    )
+
+
+def sort_key_title(t: str) -> str:
+    return "-".join(re.findall(r"\w+", (t or "").lower()))
+
+
+# Track collisions if multiple recipes slugify to same filename within a letter dir
+seen_paths = set()
+
+# index.json rows: [letter, title, htmlPath]
+index_rows = []
+
+# For generating per-letter index pages
+per_letter_items = {}  # letter -> list[(title, url)]
+
+total = len(recipe_files)
+start = time.time()
+
+print(f"Generating docs for {total} recipes. REBUILD={REBUILD}")
+
+for r, recipe_file in enumerate(recipe_files, start=1):
+    if r % 500 == 0 or r == total:
+        elapsed = time.time() - start
+        rate = elapsed / r
+        remaining = rate * (total - r)
+        print(
+            f"[{r}/{total}] "
+            f"{(r/total)*100:.1f}% | "
+            f"elapsed: {elapsed:.1f}s | "
+            f"ETA: {remaining:.1f}s"
+        )
+
+    with open(recipe_file, "r", encoding="utf-8") as fh:
+        recipe_contents = json.load(fh)
+
+    title_raw = recipe_contents.get("title", "")
+    title = remove_unwanted_chars(title_raw)
+    directions = [
+        remove_unwanted_chars(d) for d in (recipe_contents.get("directions", []) or [])
+    ]
+    ingredients = [
+        remove_unwanted_chars(i)
+        for i in (recipe_contents.get("ingredients", []) or [])
+    ]
+    lang = recipe_contents.get("lang", "en")
+    tags = recipe_contents.get("tags", []) or []
+    source_url = recipe_contents.get("sourceUrl", "") or ""
+    source = source_names.get(get_domain_from_url(source_url), "Unknown")
+
     recipe = {
-        "title": remove_unwanted_chars(title),
-        "directions": [remove_unwanted_chars(d) for d in directions],
-        "ingredients": [remove_unwanted_chars(i) for i in ingredients],
+        "title": title,
+        "directions": directions,
+        "ingredients": ingredients,
         "lang": lang,
         "tags": tags,
         "source": source,
         "sourceUrl": source_url,
     }
-    
+
+    letter = title_first_letter(title)
+    out_dir = os.path.join(recipes_dir, letter)
+    ensure_dir(out_dir)
+
+    base_slug = slugify(title)
+    slug = base_slug
+    n = 2
+    while True:
+        rel_html = f"/recipes/{letter}/{slug}.html"
+        if rel_html not in seen_paths:
+            seen_paths.add(rel_html)
+            break
+        slug = f"{base_slug}-{n}"
+        n += 1
+
+    out_html_path = os.path.join(out_dir, f"{slug}.html")
+    html = render_recipe_html(recipe, letter)
+
+    # Only create missing files unless REBUILD=true
+    write_text_if_needed(out_html_path, html)
+
+    # Only write cleaned JSON if missing unless REBUILD=true
     file_name = os.path.basename(recipe_file)
-    file_name_no_ext = os.path.splitext(file_name)[0]
-    
-    recipes_full.append({
-        "title": recipe_contents['title'],
-        "url": f"/recipes/individual/{file_name_no_ext}",
-        "source": source,
-        "sourceUrl": source_url,
-    })
-    
-    with open(os.path.join(data_dir, 'individual', file_name), 'w', encoding='utf-8') as f:
-        json.dump(recipe, f, indent=2, ensure_ascii=False)
-    
+    json_out_path = os.path.join(input_dir, file_name)
+    write_json_if_needed(json_out_path, recipe)
 
-# Sort the recipes by title
-recipes_full = sorted(recipes_full, key=lambda x: "-".join(re.findall(r'\w+', x['title'].lower())))
+    index_rows.append([letter, title, rel_html])
+    per_letter_items.setdefault(letter, []).append((title, rel_html))
 
-# Write the full list of recipes to a JSON file
-with open(recipes_full_file, 'w', encoding='utf-8') as f:
-    json.dump(recipes_full, f, indent=2, ensure_ascii=False)
+index_rows.sort(key=lambda row: (row[0], sort_key_title(row[1])))
 
-print(f"Created {len(recipes_full)} recipes in {recipes_full_file}")
+print(f"Wrote/checked {len(index_rows)} recipe pages.")
+print("Generating index.json for recipes.")
 
+# Always refresh index.json (recommended). If you want "only if missing", use write_json_if_needed.
+with open(index_json_path, "w", encoding="utf-8") as fh:
+    json.dump(index_rows, fh, ensure_ascii=False)
+
+# Generate per-letter index pages (always refresh; change to write_text_if_needed to only create missing)
+for letter, items in per_letter_items.items():
+    items.sort(key=lambda x: sort_key_title(x[0]))
+    letter_dir = os.path.join(recipes_dir, letter)
+    ensure_dir(letter_dir)
+    letter_index_path = os.path.join(letter_dir, "index.html")
+
+    letter_html = BOOTSTRAP_LETTER_INDEX_TEMPLATE.format(
+        letter=html_escape(letter),
+        items=html_list_items(items),
+    )
+    with open(letter_index_path, "w", encoding="utf-8") as fh:
+        fh.write(letter_html)
+
+print(f"Wrote index JSON: {index_json_path}")
+print(f"Wrote letter index pages: {len(per_letter_items)}")

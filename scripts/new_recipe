@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""
+add_recipe
+
+Interactive helper to create a new recipe JSON in recipes/individual/.
+
+Writes a JSON shaped like your pipeline expects:
+{
+  "title": "...",
+  "directions": [...],
+  "ingredients": [...],
+  "lang": "en",
+  "tags": [...],
+  "sourceUrl": "https://..."
+}
+
+Usage:
+  python scripts/add_recipe
+"""
+
+import json
+import os
+import re
+import sys
+import unicodedata
+from datetime import datetime
+from pathlib import Path
+
+
+def project_root_from_this_file() -> Path:
+    # scripts/add_recipe -> repo-root
+    return Path(__file__).resolve().parents[1]
+
+
+def slugify(s: str) -> str:
+    s = (s or "").strip()
+    s = unicodedata.normalize("NFKD", s)
+    s = s.encode("ascii", "ignore").decode("ascii")
+    s = s.lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    s = re.sub(r"-{2,}", "-", s).strip("-")
+    return s or "recipe"
+
+
+def prompt(msg: str, default: str | None = None) -> str:
+    if default is None:
+        v = input(f"{msg}: ").strip()
+    else:
+        v = input(f"{msg} [{default}]: ").strip()
+        if v == "":
+            v = default
+    return v
+
+
+def prompt_multiline(msg: str) -> list[str]:
+    print(f"{msg} (enter one per line; blank line to finish)")
+    out: list[str] = []
+    while True:
+        line = input("> ").strip()
+        if not line:
+            break
+        out.append(line)
+    return out
+
+
+def prompt_csv(msg: str) -> list[str]:
+    raw = input(f"{msg} (comma-separated, blank for none): ").strip()
+    if not raw:
+        return []
+    return [x.strip() for x in raw.split(",") if x.strip()]
+
+
+def ensure_unique_path(dir_path: Path, base_name: str) -> Path:
+    p = dir_path / f"{base_name}.json"
+    if not p.exists():
+        return p
+    n = 2
+    while True:
+        p2 = dir_path / f"{base_name}-{n}.json"
+        if not p2.exists():
+            return p2
+        n += 1
+
+
+def main() -> int:
+    root = project_root_from_this_file()
+    out_dir = root / "recipes" / "individual"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    print("Add a recipe\n")
+
+    title = prompt("Title")
+    if not title:
+        print("Title is required.", file=sys.stderr)
+        return 2
+
+    lang = prompt("Language", default="en")
+    tags = prompt_csv("Tags")
+    source_url = prompt("Source URL (optional)", default="").strip()
+
+    print()
+    ingredients = prompt_multiline("Ingredients")
+    print()
+    directions = prompt_multiline("Directions")
+
+    recipe = {
+        "title": title,
+        "directions": directions,
+        "ingredients": ingredients,
+        "lang": lang,
+        "tags": tags,
+        "sourceUrl": source_url,
+    }
+
+    # Filename: <slug>-<yyyymmddhhmmss>.json (avoid collisions, stable-ish)
+    stamp = datetime.now().strftime("%Y%m%d%H%M%S")
+    base = f"{slugify(title)}-{stamp}"
+    out_path = ensure_unique_path(out_dir, base)
+
+    with out_path.open("w", encoding="utf-8") as f:
+        json.dump(recipe, f, indent=2, ensure_ascii=False)
+
+    print(f"\nWrote: {out_path.relative_to(root)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
