@@ -1,0 +1,47 @@
+{
+  "handle": "pernil-puerto-rican-roast-pork",
+  "title": "Pernil (Puerto Rican Roast Pork)",
+  "description": "Marinate 24-48 hours before roasting.",
+  "source_url": "https://gypsyplate.com/pernil/",
+  "source": "gypsyplate.com",
+  "servings": null,
+  "prep_time_min": 20,
+  "cook_time_min": 300,
+  "ingredients": [
+    "8 lb pork shoulder, skin on",
+    "12-13 garlic cloves, slivered",
+    "8-9 tbsp sofrito",
+    "3 tbsp adobo",
+    "2 sazon packets",
+    "1 tsp cumin",
+    "1 tbsp oregano",
+    "1/4 cup olive oil",
+    "1 cup orange juice"
+  ],
+  "directions": [
+    "Mix sofrito, adobo, sazon, cumin, oregano, and olive oil into a marinade.",
+    "Cut the skin away from the meat, leaving it attached at one end, keeping the fat with the skin.",
+    "Place roast bottom side up. Poke deep holes, fill with garlic slivers and marinade, and spread a third of the marinade over the bottom.",
+    "Flip. With the skin pulled back, repeat holes, garlic, and marinade on top, reserving about a quarter of the marinade for the skin.",
+    "Replace the skin, score deep criss-cross cuts without cutting through, and rub in the remaining marinade.",
+    "Cover tightly with foil and refrigerate 24-48 hours.",
+    "Take out 1 hour before cooking. Preheat oven to 350F.",
+    "Add orange juice to the pan, cover, and roast 4 hours.",
+    "Raise oven to 450F, remove foil, and roast 1 more hour until internal temp reads 180-190F.",
+    "Rest 30 minutes. Remove the skin and serve it on the side.",
+    "Pour off most juices, shred the meat with two forks, and toss with juices to taste."
+  ],
+  "tags": [
+    "puerto-rican",
+    "caribbean",
+    "pork",
+    "roast",
+    "dinner",
+    "main",
+    "holiday",
+    "meal-prep"
+  ],
+  "favorite": false,
+  "created_at": "2026-11-29T02:09:41.597292+00:00",
+  "updated_at": "2026-11-29T02:09:41.597292+00:00"
+}
