@@ -1,0 +1,52 @@
+{
+  "handle": "carne-guisada-puerto-rican-beef-stew",
+  "title": "Carne Guisada (Puerto Rican Beef Stew)",
+  "description": null,
+  "source_url": "https://gypsyplate.com/puerto-rican-carne-guisada/",
+  "source": "gypsyplate.com",
+  "servings": "5-6 servings",
+  "prep_time_min": 10,
+  "cook_time_min": 100,
+  "ingredients": [
+    "2-2.5 lb chuck roast, cut into bite-sized chunks",
+    "2 tsp cumin (for beef)",
+    "2 tsp oregano (for beef)",
+    "1.5 tsp adobo (for beef)",
+    "2 tbsp flour",
+    "2-3 tbsp oil",
+    "6 tbsp sofrito",
+    "2-3 garlic cloves, finely chopped",
+    "1/4 cup cilantro, chopped",
+    "1 cup tomato sauce",
+    "1 packet sazon (culantro y achiote)",
+    "1 tsp oregano",
+    "1/2 tsp cumin",
+    "2 carrots, peeled and diced",
+    "1/2 cup olives",
+    "2 bay leaves",
+    "7-8 baby potatoes, halved (or 1 large potato, chunked)",
+    "3-4 cups water",
+    "Salt or adobo to taste"
+  ],
+  "directions": [
+    "Season the beef with cumin, oregano, adobo, and flour.",
+    "Heat oil and sear the beef on all sides in batches. Set aside.",
+    "In the same pan, saute the sofrito a couple minutes. Add garlic and cilantro and cook 2-3 minutes more.",
+    "Stir in tomato sauce, sazon, cumin, and oregano.",
+    "Return the beef with the bay leaves and 3-4 cups water. Boil, then reduce to medium-low, cover, and cook 10 minutes.",
+    "Add carrots and olives. Simmer covered an hour or more, stirring occasionally, until the beef is very tender.",
+    "Add potatoes for the last 20-25 minutes. Cook uncovered near the end for a thicker stew. Season to taste."
+  ],
+  "tags": [
+    "puerto-rican",
+    "caribbean",
+    "beef",
+    "stew",
+    "dinner",
+    "main",
+    "one-pot"
+  ],
+  "favorite": false,
+  "created_at": "2026-11-29T02:09:32.475304+00:00",
+  "updated_at": "2026-11-29T02:09:32.475304+00:00"
+}
