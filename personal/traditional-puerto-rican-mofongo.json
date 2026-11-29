@@ -1,0 +1,37 @@
+{
+  "handle": "traditional-puerto-rican-mofongo",
+  "title": "Traditional Puerto Rican Mofongo",
+  "description": null,
+  "source_url": "https://salimaskitchen.com/mofongo/",
+  "source": "salimaskitchen.com",
+  "servings": "2 servings",
+  "prep_time_min": 15,
+  "cook_time_min": 10,
+  "ingredients": [
+    "2 cups vegetable oil (for frying)",
+    "3 green plantains",
+    "1 tbsp olive oil",
+    "4-5 garlic cloves",
+    "1 cup chicharron (crispy pork skin)",
+    "1 tbsp butter, softened",
+    "Salt to taste"
+  ],
+  "directions": [
+    "Heat the vegetable oil to 350F in a heavy pot. Meanwhile peel the plantains and slice into 1-inch pieces.",
+    "Fry the plantain slices on both sides until golden brown and cooked through, about 10 minutes. Drain on a paper towel-lined plate.",
+    "In a large bowl or mortar, mash the olive oil and garlic. Add the fried plantains, chicharrones, and butter and mash until evenly combined. Season with salt.",
+    "Press into a small bowl, then flip onto a plate to form a dome. Serve with warm broth or a saucy dish."
+  ],
+  "tags": [
+    "puerto-rican",
+    "caribbean",
+    "plantain",
+    "pork",
+    "side",
+    "main",
+    "quick"
+  ],
+  "favorite": false,
+  "created_at": "2026-11-29T02:08:25.167270+00:00",
+  "updated_at": "2026-11-29T02:08:25.167270+00:00"
+}
