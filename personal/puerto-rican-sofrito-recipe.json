@@ -1,0 +1,35 @@
+{
+  "handle": "puerto-rican-sofrito-recipe",
+  "title": "Puerto Rican Sofrito Recipe",
+  "description": "Puerto Rican Sofrito is the base for so many dishes, like stews, roast pork, bistec, and beans, made with fresh cilantro, garlic, onions, bell peppers, and other ingredients.",
+  "source_url": "https://www.skinnytaste.com/puerto-rican-sofrito",
+  "source": "skinnytaste.com",
+  "servings": "14 servings",
+  "prep_time_min": 25,
+  "cook_time_min": null,
+  "ingredients": [
+    "1 medium yellow onion (cut into large chunks)",
+    "1 large red bell pepper (seeded and roughly chopped)",
+    "2 large cubanelle peppers (seeded and roughly chopped*)",
+    "10 garlic cloves (peeled and roughly chopped)",
+    "1 large bunch cilantro (stems and leaves, roughly chopped (about 1 1/2 packed cups))",
+    "1 tablespoon extra virgin olive oil",
+    "1 bunch culantro (optional if you can find it)"
+  ],
+  "directions": [
+    "Roughly chop all ingredients and combine in a large bowl.",
+    "Pulse in the blender or food processor in about 4 to 5 batches until finely chopped and semi-smooth but still chunky, but don’t over-blend it into a puree. You may have to stop and use a spoon to mix things around to get it to blend evenly. If you must, you can add a few teaspoons of water to each batch to help it blend.",
+    "Transfer the sofrito into ice cube trays to freeze for later use.",
+    "Can be frozen up to 6 months. Refrigerate up to 7 days."
+  ],
+  "tags": [
+    "sauce",
+    "puerto-rican",
+    "vegetarian",
+    "caribbean",
+    "staple"
+  ],
+  "favorite": false,
+  "created_at": "2026-11-29T02:05:29.507711+00:00",
+  "updated_at": "2026-11-29T02:05:29.507711+00:00"
+}
