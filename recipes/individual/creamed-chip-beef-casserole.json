@@ -22,7 +22,12 @@
     "1 cup evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238900/creamed-chip-beef-casserole/"
 }

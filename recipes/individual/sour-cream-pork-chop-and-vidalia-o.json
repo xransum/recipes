@@ -16,7 +16,11 @@
     "1 (8 ounce) carton sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234506/sour-cream-pork-chop-and-vidalia-o/"
 }

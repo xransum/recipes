@@ -21,7 +21,10 @@
     "2 teaspoons salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51255/jewish-chicken-soup/"
 }

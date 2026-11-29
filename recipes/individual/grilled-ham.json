@@ -12,7 +12,11 @@
     "9 pounds fully-cooked, bone-in ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237896/grilled-ham/"
 }

@@ -10,7 +10,12 @@
     "1 avocado - peeled, pitted, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "seafood",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236638/pico-de-gallo-with-avocado-and-shrimp/"
 }

@@ -22,7 +22,11 @@
     "2 drops any color food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25065/delilahs-frosted-cut-out-sugar-cooki/"
 }

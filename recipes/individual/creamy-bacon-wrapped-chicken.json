@@ -13,7 +13,10 @@
     "2 (16 ounce) packages sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230572/creamy-bacon-wrapped-chicken/"
 }

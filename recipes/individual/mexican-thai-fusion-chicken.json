@@ -14,7 +14,11 @@
     "1 pound chicken breast, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244197/mexican-thai-fusion-chicken/"
 }

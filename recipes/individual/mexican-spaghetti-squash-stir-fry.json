@@ -26,7 +26,15 @@
     "1/2 teaspoon red pepper flakes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mexican",
+    "pasta",
+    "pumpkin",
+    "stir-fry",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232309/mexican-spaghetti-squash-stir-fry/"
 }

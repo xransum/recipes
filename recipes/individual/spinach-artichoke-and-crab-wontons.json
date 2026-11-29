@@ -19,7 +19,10 @@
     "1/2 cup diced green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/207836/spinach-artichoke-and-crab-wontons/"
 }

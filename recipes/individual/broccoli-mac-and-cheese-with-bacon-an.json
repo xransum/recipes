@@ -22,7 +22,12 @@
     "20 frozen bite-size potato nuggets (such as Tater Tots)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204146/broccoli-mac-and-cheese-with-bacon-an/"
 }

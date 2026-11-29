@@ -19,7 +19,11 @@
     "1 tablespoon Asian chile paste with garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231381/beef-lo-mein/"
 }

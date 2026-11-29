@@ -20,7 +20,12 @@
     "1 large egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/113130/moussaka-cottage-pie/"
 }

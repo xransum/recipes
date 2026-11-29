@@ -16,7 +16,11 @@
     "1 cup shredded, processed American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24397/hearty-hot-dog-soup/"
 }

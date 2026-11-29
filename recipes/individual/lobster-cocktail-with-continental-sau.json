@@ -18,7 +18,11 @@
     "1 tablespoon brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37021/lobster-cocktail-with-continental-sau/"
 }

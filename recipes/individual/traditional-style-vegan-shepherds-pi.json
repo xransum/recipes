@@ -31,7 +31,13 @@
     "1/2 cup shredded Cheddar-style soy cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "dessert",
+    "potato",
+    "vegan"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180735/traditional-style-vegan-shepherds-pi/"
 }

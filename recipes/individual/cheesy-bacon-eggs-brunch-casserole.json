@@ -20,7 +20,13 @@
     "1 teaspoon McCormick Black Pepper, Ground"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246586/cheesy-bacon-eggs-brunch-casserole/"
 }

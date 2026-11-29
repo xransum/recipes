@@ -24,7 +24,12 @@
     "1/2 cup shredded Monterey Jack cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206587/shrimp-and-grits-for-the-displaced-so/"
 }

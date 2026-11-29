@@ -23,7 +23,11 @@
     "1 lime, zested and juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238595/blackened-corn-and-jicama-pico-de-gal/"
 }

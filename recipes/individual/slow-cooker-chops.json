@@ -13,7 +13,11 @@
     "4 potatoes, peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14764/slow-cooker-chops/"
 }

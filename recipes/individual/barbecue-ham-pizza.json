@@ -27,7 +27,14 @@
     "1/2 cup shredded Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "italian",
+    "pizza",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23437/barbecue-ham-pizza/"
 }

@@ -30,7 +30,11 @@
     "1 cup freshly grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139104/cannelloni-tre-sapori/"
 }

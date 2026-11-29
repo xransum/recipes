@@ -14,7 +14,10 @@
     "2 (9 inch)  unbaked pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12086/rhubarb-custard-pie-i/"
 }

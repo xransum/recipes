@@ -13,7 +13,11 @@
     "1/4 cup hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239957/easy-turnip-greens/"
 }

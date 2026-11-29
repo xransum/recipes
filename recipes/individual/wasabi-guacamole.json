@@ -20,7 +20,11 @@
     "chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/192448/wasabi-guacamole/"
 }

@@ -26,7 +26,12 @@
     "1 (15.25 ounce) can whole kernel corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229431/zippy-and-tangy-turkey-rice-soup/"
 }

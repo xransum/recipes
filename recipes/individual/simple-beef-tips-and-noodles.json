@@ -22,7 +22,11 @@
     "1/2 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220865/simple-beef-tips-and-noodles/"
 }

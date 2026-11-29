@@ -20,7 +20,12 @@
     "1/2 cup coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21459/indian-dahl-with-spinach/"
 }

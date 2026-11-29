@@ -13,7 +13,13 @@
     "4 red licorice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18356/easy-bunny-cake/"
 }

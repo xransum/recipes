@@ -17,7 +17,14 @@
     "Salt and freshly ground pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232018/tomato-basil-pasta-salad/"
 }

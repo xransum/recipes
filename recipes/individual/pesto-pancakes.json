@@ -12,7 +12,11 @@
     "5 teaspoons prepared pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221313/pesto-pancakes/"
 }

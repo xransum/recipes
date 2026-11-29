@@ -18,7 +18,15 @@
     "1 (8 ounce) package shredded 4-cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "italian",
+    "mushroom",
+    "pizza",
+    "quick",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244370/quick-and-easy-bbq-pizza/"
 }

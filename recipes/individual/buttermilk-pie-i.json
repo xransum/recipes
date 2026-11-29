@@ -14,7 +14,10 @@
     "1/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12293/buttermilk-pie-i/"
 }

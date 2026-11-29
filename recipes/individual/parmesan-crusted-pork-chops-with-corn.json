@@ -24,7 +24,12 @@
     "2 tablespoons shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247067/parmesan-crusted-pork-chops-with-corn/"
 }

@@ -23,7 +23,11 @@
     "1 cup packed brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7468/rhubarb-cake-i/"
 }

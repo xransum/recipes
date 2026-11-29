@@ -15,7 +15,11 @@
     "1/4 cup blue cheese salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234426/artichoke-and-blue-cheese-bisque/"
 }

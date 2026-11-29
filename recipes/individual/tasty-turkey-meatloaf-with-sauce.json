@@ -26,7 +26,11 @@
     "1 teaspoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231378/tasty-turkey-meatloaf-with-sauce/"
 }

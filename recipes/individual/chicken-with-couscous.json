@@ -22,7 +22,11 @@
     "1 teaspoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8624/chicken-with-couscous/"
 }

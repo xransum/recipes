@@ -28,7 +28,13 @@
     "1 tablespoon chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245359/pork-chili-verde-green-pork-chili/"
 }

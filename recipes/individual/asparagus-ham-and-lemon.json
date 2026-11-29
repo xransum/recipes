@@ -18,7 +18,10 @@
     "1 juice of 1/2 a lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220251/asparagus-ham-and-lemon/"
 }

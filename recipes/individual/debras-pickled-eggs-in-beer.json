@@ -12,7 +12,10 @@
     "1 tablespoon parsley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40021/debras-pickled-eggs-in-beer/"
 }

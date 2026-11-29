@@ -16,7 +16,10 @@
     "3 cups fresh broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219546/lemon-chicken-with-broccoli/"
 }

@@ -16,7 +16,11 @@
     "1 slice ham, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220921/avocado-and-ham-salad/"
 }

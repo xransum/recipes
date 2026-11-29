@@ -19,7 +19,12 @@
     "4 garlic cloves, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255641/vegetable-loaded-potato-stew/"
 }

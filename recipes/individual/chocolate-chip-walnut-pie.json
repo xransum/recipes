@@ -22,7 +22,12 @@
     "1 pinch ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12486/chocolate-chip-walnut-pie/"
 }

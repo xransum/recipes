@@ -20,7 +20,10 @@
     "1/2 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14294/santa-fe-chicken-salad/"
 }

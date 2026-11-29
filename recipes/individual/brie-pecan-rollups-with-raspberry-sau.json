@@ -22,7 +22,13 @@
     "1/2 cup olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit",
+    "nuts",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22618/brie-pecan-rollups-with-raspberry-sau/"
 }

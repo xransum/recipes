@@ -24,7 +24,11 @@
     "1 egg white"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14669/beef-pot-pie-i/"
 }

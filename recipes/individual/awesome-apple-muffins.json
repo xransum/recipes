@@ -20,7 +20,11 @@
     "1/4 cup cranberry juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68998/awesome-apple-muffins/"
 }

@@ -26,7 +26,12 @@
     "1 cup chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230276/roasted-garden-tomato-basil-soup/"
 }

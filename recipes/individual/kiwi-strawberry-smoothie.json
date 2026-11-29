@@ -11,7 +11,11 @@
     "3/4 cup pineapple and orange juice blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77035/kiwi-strawberry-smoothie/"
 }

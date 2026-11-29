@@ -14,7 +14,11 @@
     "25 Ritz 30% Less Fat Crackers, finely crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239580/saucy-spinach-bake/"
 }

@@ -12,7 +12,10 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/196764/cilantro-mint-raita/"
 }

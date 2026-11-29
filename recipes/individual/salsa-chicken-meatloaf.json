@@ -24,7 +24,14 @@
     "2 tablespoons brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mexican",
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217911/salsa-chicken-meatloaf/"
 }

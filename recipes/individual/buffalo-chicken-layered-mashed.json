@@ -33,7 +33,12 @@
     "7 ounces crumbled bleu cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234783/buffalo-chicken-layered-mashed/"
 }

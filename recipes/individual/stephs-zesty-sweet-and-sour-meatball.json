@@ -23,7 +23,9 @@
     "1 green bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204424/stephs-zesty-sweet-and-sour-meatball/"
 }

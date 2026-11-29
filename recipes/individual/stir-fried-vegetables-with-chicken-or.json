@@ -24,7 +24,11 @@
     "1 tablespoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32057/stir-fried-vegetables-with-chicken-or/"
 }

@@ -16,7 +16,11 @@
     "1 (14.5 ounce) can diced tomatoes with green chilies (such as RO*TEL), undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206841/marks-quick-beef-spanish-rice/"
 }

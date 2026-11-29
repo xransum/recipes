@@ -16,7 +16,10 @@
     "fat free Italian-style dressing, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22905/eddies-special-burgers/"
 }

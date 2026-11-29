@@ -13,7 +13,11 @@
     "1 cup thick coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212939/champorado/"
 }

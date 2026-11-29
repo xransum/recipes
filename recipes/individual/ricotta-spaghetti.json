@@ -13,7 +13,11 @@
     "2 tablespoons grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189535/ricotta-spaghetti/"
 }

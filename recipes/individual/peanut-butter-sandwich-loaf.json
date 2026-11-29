@@ -15,7 +15,13 @@
     "1 egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6965/peanut-butter-sandwich-loaf/"
 }

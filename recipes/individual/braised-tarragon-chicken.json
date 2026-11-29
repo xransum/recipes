@@ -22,7 +22,10 @@
     "Mashed potatoes for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/braised-tarragon-chicken.html"
 }

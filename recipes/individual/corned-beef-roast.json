@@ -13,7 +13,11 @@
     "1 medium onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83646/corned-beef-roast/"
 }

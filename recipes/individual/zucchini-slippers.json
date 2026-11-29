@@ -19,7 +19,9 @@
     "6 sprigs fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244253/zucchini-slippers/"
 }

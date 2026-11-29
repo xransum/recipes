@@ -11,7 +11,10 @@
     "1 apple, cored and cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219063/cinnamon-apple-delight/"
 }

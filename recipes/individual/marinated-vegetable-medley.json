@@ -20,7 +20,11 @@
     "1 cup sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24836/marinated-vegetable-medley/"
 }

@@ -13,7 +13,12 @@
     "1 (9 inch) pie shell, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23144/no-bake-pumpkin-pie-ii/"
 }

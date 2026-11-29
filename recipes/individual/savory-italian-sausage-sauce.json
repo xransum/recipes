@@ -22,7 +22,12 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26247/savory-italian-sausage-sauce/"
 }

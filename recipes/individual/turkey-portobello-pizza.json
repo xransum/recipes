@@ -26,7 +26,13 @@
     "2 ounces grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pizza",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220595/turkey-portobello-pizza/"
 }

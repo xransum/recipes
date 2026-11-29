@@ -18,7 +18,11 @@
     "1/2 cup chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236410/coconut-chocolate-chip-waffles/"
 }

@@ -20,7 +20,11 @@
     "1 tablespoon slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239301/california-vegetable-spaghetti/"
 }

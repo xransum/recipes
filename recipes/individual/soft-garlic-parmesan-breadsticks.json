@@ -21,7 +21,12 @@
     "1/2 cup grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20176/soft-garlic-parmesan-breadsticks/"
 }

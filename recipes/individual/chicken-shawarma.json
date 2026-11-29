@@ -27,7 +27,10 @@
     "8 pita bread rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52407/chicken-shawarma/"
 }

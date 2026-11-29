@@ -13,7 +13,9 @@
     "4 slices toasted white bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21666/creamed-chipped-beef/"
 }

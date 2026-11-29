@@ -28,7 +28,11 @@
     "1 tablespoon minced cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131866/crillo-de-pollo/"
 }

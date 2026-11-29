@@ -18,7 +18,12 @@
     "36 chocolate mint wafer candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10477/chocolate-mint-cookies-i/"
 }

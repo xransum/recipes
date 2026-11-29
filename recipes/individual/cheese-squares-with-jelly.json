@@ -17,7 +17,10 @@
     "4 tablespoons any flavor fruit jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20713/cheese-squares-with-jelly/"
 }

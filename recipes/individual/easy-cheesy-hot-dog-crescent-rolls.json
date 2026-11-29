@@ -11,7 +11,12 @@
     "8 hot dogs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "quick",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241944/easy-cheesy-hot-dog-crescent-rolls/"
 }

@@ -15,7 +15,14 @@
     "1 avocado - peeled, pitted, and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "grilled",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236531/alexas-gourmet-grilled-cheese/"
 }

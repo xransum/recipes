@@ -27,7 +27,12 @@
     "1 bunch chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86162/authentic-south-indian-biryani/"
 }

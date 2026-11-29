@@ -15,7 +15,13 @@
     "1/2 cup all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186428/ancient-roman-cheesecake-savillum/"
 }

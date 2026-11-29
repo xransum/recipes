@@ -20,7 +20,10 @@
     "1/2 yellow onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63911/bulgogi-korean-barbecued-beef/"
 }

@@ -25,7 +25,15 @@
     "Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "garlic",
+    "italian",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245233/garlic-soup-with-crispy-prosciutto/"
 }

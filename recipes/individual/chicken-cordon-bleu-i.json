@@ -15,7 +15,10 @@
     "1/2 cup seasoned bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8495/chicken-cordon-bleu-i/"
 }

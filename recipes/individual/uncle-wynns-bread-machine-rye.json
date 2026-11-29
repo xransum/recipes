@@ -16,7 +16,10 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6807/uncle-wynns-bread-machine-rye/"
 }

@@ -20,7 +20,10 @@
     "1 zucchini, trimmed and chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257183/oh-so-good-chicken-vegetable-soup/"
 }

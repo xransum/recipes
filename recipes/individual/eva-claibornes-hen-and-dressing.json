@@ -23,7 +23,10 @@
     "9 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33763/eva-claibornes-hen-and-dressing/"
 }

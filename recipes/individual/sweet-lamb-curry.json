@@ -18,7 +18,12 @@
     "1 tablespoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174437/sweet-lamb-curry/"
 }

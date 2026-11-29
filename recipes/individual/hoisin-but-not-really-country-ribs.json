@@ -14,7 +14,10 @@
     "3 shiitake mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216736/hoisin-but-not-really-country-ribs/"
 }

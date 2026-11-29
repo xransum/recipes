@@ -19,7 +19,11 @@
     "1/2 cup grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247470/savory-oat-risotto/"
 }

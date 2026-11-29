@@ -14,7 +14,11 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26444/moms-italian-beef-barley-soup/"
 }

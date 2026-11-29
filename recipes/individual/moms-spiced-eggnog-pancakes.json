@@ -18,7 +18,9 @@
     "cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245290/moms-spiced-eggnog-pancakes/"
 }

@@ -26,7 +26,11 @@
     "1 lime, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246141/pad-thai-with-tofu/"
 }

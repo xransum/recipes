@@ -17,7 +17,10 @@
     "12 boneless country-style pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/191199/asian-style-country-ribs/"
 }

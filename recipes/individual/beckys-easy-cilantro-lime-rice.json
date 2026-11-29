@@ -17,7 +17,12 @@
     "3 cups uncooked instant rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204350/beckys-easy-cilantro-lime-rice/"
 }

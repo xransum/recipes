@@ -18,7 +18,12 @@
     "1 lime, cut into 8 wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232329/cheesy-tortilla-soup/"
 }

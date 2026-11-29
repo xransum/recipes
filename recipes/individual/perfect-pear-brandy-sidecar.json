@@ -10,7 +10,11 @@
     "1 fluid ounce pear nectar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162396/perfect-pear-brandy-sidecar/"
 }

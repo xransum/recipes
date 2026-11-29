@@ -16,7 +16,11 @@
     "1/2 cup grated Asiago or Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57617/dilly-cheese-wheat-bread/"
 }

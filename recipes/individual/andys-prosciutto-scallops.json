@@ -18,7 +18,10 @@
     "12 slices prosciutto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234434/andys-prosciutto-scallops/"
 }

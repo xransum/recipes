@@ -20,7 +20,11 @@
     "2 slices Havarti cheese, cut into halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "coconut"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240634/chicken-stuffed-peppers/"
 }

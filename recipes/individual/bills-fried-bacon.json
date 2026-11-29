@@ -10,7 +10,10 @@
     "1 pound sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75681/bills-fried-bacon/"
 }

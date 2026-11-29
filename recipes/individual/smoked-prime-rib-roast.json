@@ -22,7 +22,12 @@
     "1/2 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240305/smoked-prime-rib-roast/"
 }

@@ -14,7 +14,13 @@
     "1/4 cup minced fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mexican",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87868/macaroni-and-cheese-with-ground-beef/"
 }

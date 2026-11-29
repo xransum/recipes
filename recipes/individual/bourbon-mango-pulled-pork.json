@@ -20,7 +20,10 @@
     "2 (12 ounce) bottles barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163001/bourbon-mango-pulled-pork/"
 }

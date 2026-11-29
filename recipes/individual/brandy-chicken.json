@@ -18,7 +18,9 @@
     "2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188213/brandy-chicken/"
 }

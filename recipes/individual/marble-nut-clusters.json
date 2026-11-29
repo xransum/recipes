@@ -11,7 +11,11 @@
     "1 ounce white chocolate, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15453/marble-nut-clusters/"
 }

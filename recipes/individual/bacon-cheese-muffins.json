@@ -19,7 +19,10 @@
     "1/2 cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229996/bacon-cheese-muffins/"
 }

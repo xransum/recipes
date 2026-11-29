@@ -28,7 +28,13 @@
     "fresh ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "mushroom",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68640/foreign-devil-fried-rice/"
 }

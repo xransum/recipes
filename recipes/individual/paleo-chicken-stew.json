@@ -18,7 +18,11 @@
     "1/2 cup chicken broth, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237287/paleo-chicken-stew/"
 }

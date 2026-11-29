@@ -19,7 +19,11 @@
     "1/4 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77125/pork-chops-with-scalloped-potatoes/"
 }

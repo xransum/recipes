@@ -22,7 +22,11 @@
     "1 tablespoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150627/rosemary-chicken-with-blueberry-sauce/"
 }

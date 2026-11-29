@@ -20,7 +20,12 @@
     "1/2 cup crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161026/flat-iron-steak-and-spinach-salad/"
 }

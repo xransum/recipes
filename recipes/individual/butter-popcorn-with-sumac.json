@@ -15,7 +15,9 @@
     "3/4 cup unpopped popcorn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254239/butter-popcorn-with-sumac/"
 }

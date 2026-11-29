@@ -14,7 +14,13 @@
     "3 pints cherry tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "roasted",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254876/roasted-cherry-tomatoes/"
 }

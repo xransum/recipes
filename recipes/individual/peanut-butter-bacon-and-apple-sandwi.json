@@ -10,7 +10,11 @@
     "1/2 apple, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159580/peanut-butter-bacon-and-apple-sandwi/"
 }

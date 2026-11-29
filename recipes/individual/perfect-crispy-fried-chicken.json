@@ -26,7 +26,10 @@
     "vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230854/perfect-crispy-fried-chicken/"
 }

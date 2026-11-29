@@ -12,7 +12,9 @@
     "15 pimento-stuffed green olives, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14839/cucumber-and-olive-appetizers/"
 }

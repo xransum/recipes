@@ -30,7 +30,12 @@
     "1 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "citrus",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245898/savory-lemon-dill-parmesan-scones/"
 }

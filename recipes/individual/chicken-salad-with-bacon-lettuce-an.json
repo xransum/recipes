@@ -21,7 +21,13 @@
     "1 large avocado, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "pork",
+    "salad",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16466/chicken-salad-with-bacon-lettuce-an/"
 }

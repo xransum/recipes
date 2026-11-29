@@ -9,7 +9,9 @@
     "4 fluid ounces milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20633/psycho-vico/"
 }

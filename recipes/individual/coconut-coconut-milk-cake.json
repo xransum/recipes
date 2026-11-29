@@ -18,7 +18,12 @@
     "1 (14 ounce) can coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237023/coconut-coconut-milk-cake/"
 }

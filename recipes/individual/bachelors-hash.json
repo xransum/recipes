@@ -17,7 +17,11 @@
     "8 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218026/bachelors-hash/"
 }

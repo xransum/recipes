@@ -23,7 +23,10 @@
     "1 teaspoon vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59124/apple-turnovers/"
 }

@@ -10,7 +10,11 @@
     "1 teaspoon vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244539/sugar-free-cream-cheese-frosting/"
 }

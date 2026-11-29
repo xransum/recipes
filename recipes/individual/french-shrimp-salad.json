@@ -18,7 +18,11 @@
     "6 sprigs fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14337/french-shrimp-salad/"
 }

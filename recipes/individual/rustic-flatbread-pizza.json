@@ -28,7 +28,14 @@
     "1/2 cup shredded Asiago cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "italian",
+    "mushroom",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220264/rustic-flatbread-pizza/"
 }

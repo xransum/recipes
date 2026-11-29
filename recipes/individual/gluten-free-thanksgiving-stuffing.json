@@ -20,7 +20,11 @@
     "2 large eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230117/gluten-free-thanksgiving-stuffing/"
 }

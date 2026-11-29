@@ -21,7 +21,11 @@
     "4 oz. fresh goat cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "salad",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/shaved-rhubarb-salad-with-almonds-and-cheese.html"
 }

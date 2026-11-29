@@ -26,7 +26,12 @@
     "1/2 teaspoon vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22265/apple-sheet-cake/"
 }

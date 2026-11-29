@@ -27,7 +27,11 @@
     "1/2 lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223152/lighter-spaghetti-alfredo-with-caulif/"
 }

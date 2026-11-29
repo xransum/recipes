@@ -9,7 +9,9 @@
     "4 fluid ounces root beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/135366/rickyrootbeer/"
 }

@@ -18,7 +18,10 @@
     "1 large clove garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256870/honey-garlic-glazed-salmon/"
 }

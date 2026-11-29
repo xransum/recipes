@@ -12,7 +12,11 @@
     "1 (10 ounce) can enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25918/jamies-black-beans-and-rice/"
 }

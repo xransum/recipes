@@ -23,7 +23,13 @@
     "1 avocado - peeled, pitted, and cut into thin strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "avocado",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221927/brown-rice-and-quinoa-sushi-rolls/"
 }

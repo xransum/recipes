@@ -20,7 +20,10 @@
     "1/2 teaspoon vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72344/friendship-cocoa-muffins/"
 }

@@ -14,7 +14,11 @@
     "salt and ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214461/southern-apple-tuna-salad/"
 }

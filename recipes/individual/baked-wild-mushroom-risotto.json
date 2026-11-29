@@ -24,7 +24,13 @@
     "Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245456/baked-wild-mushroom-risotto/"
 }

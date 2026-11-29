@@ -14,7 +14,11 @@
     "1 (16 ounce) package frozen cauliflower with broccoli and red pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70163/easy-baked-tilapia/"
 }

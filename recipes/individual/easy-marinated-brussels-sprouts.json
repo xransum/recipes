@@ -10,7 +10,11 @@
     "3 dashes hot sauce, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229811/easy-marinated-brussels-sprouts/"
 }

@@ -23,7 +23,10 @@
     "1 (10.5 ounce) can chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62352/chicken-and-herbs-in-white-wine/"
 }

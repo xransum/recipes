@@ -20,7 +20,10 @@
     "5 pounds skinless chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202463/shoyu-chicken/"
 }

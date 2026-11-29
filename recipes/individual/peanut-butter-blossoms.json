@@ -22,7 +22,10 @@
     "2 (12 ounce) bags milk chocolate candy kisses (such as Hershey's Kisses), unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235946/peanut-butter-blossoms/"
 }

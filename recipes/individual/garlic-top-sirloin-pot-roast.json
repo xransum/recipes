@@ -21,7 +21,12 @@
     "2 large green bell peppers, cut into 2 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22681/garlic-top-sirloin-pot-roast/"
 }

@@ -25,7 +25,12 @@
     "2 cups shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200257/new-mexico-green-chile-breakfast-burr/"
 }

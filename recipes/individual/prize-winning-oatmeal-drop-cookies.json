@@ -21,7 +21,12 @@
     "1 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10867/prize-winning-oatmeal-drop-cookies/"
 }

@@ -17,7 +17,10 @@
     "6 raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256734/oats-porridge/"
 }

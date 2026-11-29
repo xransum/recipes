@@ -19,7 +19,12 @@
     "Old Bay Seasoning TM to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25506/spicy-maryland-crab-dip/"
 }

@@ -22,7 +22,10 @@
     "12  skinless, boneless chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237161/char-siu-chicken/"
 }

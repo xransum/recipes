@@ -16,7 +16,11 @@
     "5 slices mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218087/amazing-pizza-pork-chops/"
 }

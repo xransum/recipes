@@ -22,7 +22,10 @@
     "1/8 teaspoon dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99915/crab-stuffed-manicotti/"
 }

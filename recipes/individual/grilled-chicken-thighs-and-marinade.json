@@ -15,7 +15,12 @@
     "4 chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256527/grilled-chicken-thighs-and-marinade/"
 }

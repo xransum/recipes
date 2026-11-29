@@ -15,7 +15,11 @@
     "1  egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247369/baked-turkey-croquettes/"
 }

@@ -15,7 +15,10 @@
     "6  fresh peaches - peeled, pitted, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20116/peach-clouds/"
 }

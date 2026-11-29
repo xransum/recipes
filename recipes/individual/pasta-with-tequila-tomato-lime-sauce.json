@@ -17,7 +17,14 @@
     "1 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "italian",
+    "pasta",
+    "sauce",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87126/pasta-with-tequila-tomato-lime-sauce/"
 }

@@ -19,7 +19,10 @@
     "1/2 jalapeno pepper, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47008/jalapeno-chicken/"
 }

@@ -31,7 +31,11 @@
     "4 lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236742/african-chicken-in-spicy-red-sauce/"
 }

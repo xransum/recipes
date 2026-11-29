@@ -12,7 +12,12 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53194/grated-potato-dumplings/"
 }

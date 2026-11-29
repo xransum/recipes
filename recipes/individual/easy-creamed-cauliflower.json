@@ -11,7 +11,10 @@
     "1 tablespoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200656/easy-creamed-cauliflower/"
 }

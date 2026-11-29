@@ -26,7 +26,11 @@
     "1 (6 ounce) container fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218358/patriotic-fruit-pizza/"
 }

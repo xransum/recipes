@@ -12,7 +12,9 @@
     "4 skinless, boneless chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8867/sour-cream-chicken/"
 }

@@ -18,7 +18,9 @@
     "6 (3/4 inch) thick pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15089/broiled-pork-chops/"
 }

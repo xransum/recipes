@@ -14,7 +14,10 @@
     "Salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218677/turkey-a-la-maille/"
 }

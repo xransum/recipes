@@ -23,7 +23,10 @@
     "½ cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106438/miniature-apple-muffins/"
 }

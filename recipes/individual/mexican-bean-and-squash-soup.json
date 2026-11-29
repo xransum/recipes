@@ -25,7 +25,12 @@
     "1 (8 ounce) package shredded Mexican blend cheese, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150958/mexican-bean-and-squash-soup/"
 }

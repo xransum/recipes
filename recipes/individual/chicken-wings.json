@@ -13,7 +13,9 @@
     "20  chicken wings, tips discarded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8661/chicken-wings/"
 }

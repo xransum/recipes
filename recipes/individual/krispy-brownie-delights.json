@@ -17,7 +17,11 @@
     "3 cups crispy rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228299/krispy-brownie-delights/"
 }

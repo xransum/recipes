@@ -18,7 +18,11 @@
     "1/4 cup whole wheat flake cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19554/potato-casserole-iii/"
 }

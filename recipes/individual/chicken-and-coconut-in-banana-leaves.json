@@ -19,7 +19,13 @@
     "1 fresh, unsplit banana leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "fruit",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149743/chicken-and-coconut-in-banana-leaves/"
 }

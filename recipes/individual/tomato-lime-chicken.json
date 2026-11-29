@@ -20,7 +20,11 @@
     "4 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235990/tomato-lime-chicken/"
 }

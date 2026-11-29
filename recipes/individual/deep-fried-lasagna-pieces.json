@@ -24,7 +24,13 @@
     "2 cups bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254329/deep-fried-lasagna-pieces/"
 }

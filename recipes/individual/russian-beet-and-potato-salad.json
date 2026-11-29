@@ -15,7 +15,12 @@
     "3 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213106/russian-beet-and-potato-salad/"
 }

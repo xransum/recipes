@@ -23,7 +23,11 @@
     "1 1/2 cups beer, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160481/crawfish-stuffed-jalapenos/"
 }

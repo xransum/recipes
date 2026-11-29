@@ -19,7 +19,13 @@
     "fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246726/milk-chocolate-cheesecake/"
 }

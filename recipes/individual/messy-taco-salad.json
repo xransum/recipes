@@ -15,7 +15,12 @@
     "14 1/2 ounces tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18299/messy-taco-salad/"
 }

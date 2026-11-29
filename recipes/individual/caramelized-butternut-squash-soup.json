@@ -21,7 +21,11 @@
     "ground white pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228638/caramelized-butternut-squash-soup/"
 }

@@ -21,7 +21,9 @@
     "24 (12 fluid ounce) cans Mexican beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220261/delicious-spicy-micheladas/"
 }

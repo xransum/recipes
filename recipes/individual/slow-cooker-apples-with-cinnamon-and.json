@@ -16,7 +16,10 @@
     "2/3 cup apple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238502/slow-cooker-apples-with-cinnamon-and/"
 }

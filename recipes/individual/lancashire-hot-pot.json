@@ -16,7 +16,12 @@
     "2 cups chicken or lamb stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24805/lancashire-hot-pot/"
 }

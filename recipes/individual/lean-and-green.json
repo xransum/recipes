@@ -14,7 +14,10 @@
     "1 teaspoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244694/lean-and-green/"
 }

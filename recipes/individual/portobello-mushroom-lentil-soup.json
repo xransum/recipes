@@ -19,7 +19,11 @@
     "grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59079/portobello-mushroom-lentil-soup/"
 }

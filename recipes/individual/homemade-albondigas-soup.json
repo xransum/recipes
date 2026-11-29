@@ -19,7 +19,12 @@
     "3 potatoes, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/191329/homemade-albondigas-soup/"
 }

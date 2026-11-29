@@ -30,7 +30,11 @@
     "1 cup frozen corn kernels, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143310/three-pepper-rice-and-chicken-pot/"
 }

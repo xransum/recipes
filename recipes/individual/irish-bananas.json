@@ -10,7 +10,9 @@
     "4 large bananas, peeled and halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50951/irish-bananas/"
 }

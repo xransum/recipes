@@ -16,7 +16,12 @@
     "12 large mushroom caps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141110/bacon-mustard-pork-roast-with-stuffed/"
 }

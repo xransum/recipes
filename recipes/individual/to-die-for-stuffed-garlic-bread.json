@@ -19,7 +19,12 @@
     "4 garlic cloves, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242307/to-die-for-stuffed-garlic-bread/"
 }

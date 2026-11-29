@@ -19,7 +19,12 @@
     "1 lemon wedge (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "potato",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236327/paleo-chicken-with-sweet-potato-and-c/"
 }

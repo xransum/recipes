@@ -13,7 +13,11 @@
     "1 (10 ounce) package frozen chopped broccoli"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13245/broccoli-cheese-soup-iv/"
 }

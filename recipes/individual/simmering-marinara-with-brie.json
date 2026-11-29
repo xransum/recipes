@@ -12,7 +12,11 @@
     "8 ounces Brie cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19860/simmering-marinara-with-brie/"
 }

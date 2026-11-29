@@ -14,7 +14,11 @@
     "2 (2 liter) bottles chilled lemon-lime soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229104/melted-wicked-witch-punch/"
 }

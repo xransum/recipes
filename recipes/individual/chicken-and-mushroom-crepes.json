@@ -31,7 +31,10 @@
     "¼ teaspoon baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257096/chicken-and-mushroom-crepes/"
 }

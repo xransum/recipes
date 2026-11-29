@@ -41,7 +41,10 @@
     "1 tomato - peeled, seeded, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220784/seafood-enchiladas-con-queso/"
 }

@@ -18,7 +18,10 @@
     "1 (10.75 ounce) can condensed tomato soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164957/melissas-turkey-meatloaf/"
 }

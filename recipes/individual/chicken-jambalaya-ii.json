@@ -19,7 +19,9 @@
     "2 cups uncooked instant rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22524/chicken-jambalaya-ii/"
 }

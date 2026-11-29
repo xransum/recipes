@@ -22,7 +22,11 @@
     "6 green onions, chopped, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213255/curried-pork-chops-and-cauliflower-wi/"
 }

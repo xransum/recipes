@@ -16,7 +16,12 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49296/nat-and-darcys-amazing-eggplant-lasa/"
 }

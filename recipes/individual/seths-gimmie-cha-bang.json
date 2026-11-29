@@ -33,7 +33,10 @@
     "6 ounces bean sprouts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255317/seths-gimmie-cha-bang/"
 }

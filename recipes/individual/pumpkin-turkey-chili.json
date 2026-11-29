@@ -19,7 +19,11 @@
     "1/2 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77797/pumpkin-turkey-chili/"
 }

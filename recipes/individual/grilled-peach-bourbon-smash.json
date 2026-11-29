@@ -16,7 +16,13 @@
     "4 fluid ounces ginger ale, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254446/grilled-peach-bourbon-smash/"
 }

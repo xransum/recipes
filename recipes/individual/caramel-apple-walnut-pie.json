@@ -18,7 +18,12 @@
     "1/2 cup chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232892/caramel-apple-walnut-pie/"
 }

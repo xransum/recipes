@@ -10,7 +10,11 @@
     "8 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162828/easy-orange-cream-slush/"
 }

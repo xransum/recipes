@@ -17,7 +17,11 @@
     "1 (10 ounce) package frozen chopped spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15344/chicken-vegetable-soup/"
 }

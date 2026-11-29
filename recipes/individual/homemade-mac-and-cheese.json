@@ -18,7 +18,11 @@
     "1 pinch paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11679/homemade-mac-and-cheese/"
 }

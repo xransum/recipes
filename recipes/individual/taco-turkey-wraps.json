@@ -13,7 +13,11 @@
     "1/2 pound thinly sliced deli turkey breast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232686/taco-turkey-wraps/"
 }

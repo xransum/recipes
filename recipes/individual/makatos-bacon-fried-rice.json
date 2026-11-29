@@ -11,7 +11,12 @@
     "2 cups steamed white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245991/makatos-bacon-fried-rice/"
 }

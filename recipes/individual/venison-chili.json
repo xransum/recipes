@@ -25,7 +25,11 @@
     "2 cups black beans, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18802/venison-chili/"
 }

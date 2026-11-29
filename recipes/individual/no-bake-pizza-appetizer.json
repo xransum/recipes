@@ -12,7 +12,12 @@
     "1 tomato, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19660/no-bake-pizza-appetizer/"
 }

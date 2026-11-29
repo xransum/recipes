@@ -21,7 +21,9 @@
     "8 ounces deli-sliced Margherita pepperoni, sliced thin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235139/eggplant-parmigiana-with-margheritar/"
 }

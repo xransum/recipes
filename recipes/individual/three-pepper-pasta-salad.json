@@ -21,7 +21,13 @@
     "8 ounces mozzarella cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76423/three-pepper-pasta-salad/"
 }

@@ -28,7 +28,14 @@
     "1/2 teaspoon grated lemon peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "frosting",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179673/carrot-cake-with-philly-cream-cheese/"
 }

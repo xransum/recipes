@@ -15,7 +15,11 @@
     "16 ounces processed cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30616/cheesy-goulash/"
 }

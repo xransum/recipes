@@ -19,7 +19,11 @@
     "3 tablespoons minced garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140991/red-snapper-with-fennel-and-garlic/"
 }

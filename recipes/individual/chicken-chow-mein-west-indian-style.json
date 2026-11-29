@@ -24,7 +24,11 @@
     "4 green onions, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222803/chicken-chow-mein-west-indian-style/"
 }

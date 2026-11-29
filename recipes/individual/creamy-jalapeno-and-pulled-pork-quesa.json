@@ -13,7 +13,12 @@
     "1/2 cup tomatillo salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230948/creamy-jalapeno-and-pulled-pork-quesa/"
 }

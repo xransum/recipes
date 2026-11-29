@@ -14,7 +14,11 @@
     "1 tablespoon orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216446/ohio-tomato-pudding/"
 }

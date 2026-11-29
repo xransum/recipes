@@ -19,7 +19,10 @@
     "1/4 cup chocolate syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234228/banana-split-delight/"
 }

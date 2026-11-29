@@ -15,7 +15,11 @@
     "1 small tomato, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151780/english-quiche-lorraine/"
 }

@@ -21,7 +21,12 @@
     "8 green onions, halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pasta",
+    "stir-fry",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213227/sesame-asian-tofu-stir-fry/"
 }

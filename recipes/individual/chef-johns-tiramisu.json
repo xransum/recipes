@@ -23,7 +23,12 @@
     "1/2 ounce dark chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236604/chef-johns-tiramisu/"
 }

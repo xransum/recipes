@@ -14,7 +14,11 @@
     "1 lemon wedge"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222511/tom-collins-cocktail/"
 }

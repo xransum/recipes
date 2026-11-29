@@ -16,7 +16,9 @@
     "2 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143120/healthier-bran-muffins/"
 }

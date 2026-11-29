@@ -28,7 +28,10 @@
     "Vanilla ice cream for serving (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/rhubarb-ginger-crumble.html"
 }

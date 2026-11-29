@@ -10,7 +10,12 @@
     "1 (18 ounce) bottle barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "slow-cooker",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230794/slow-cooker-bbq-beef-brisket/"
 }

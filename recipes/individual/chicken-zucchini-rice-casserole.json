@@ -23,7 +23,11 @@
     "1 (3 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232580/chicken-zucchini-rice-casserole/"
 }

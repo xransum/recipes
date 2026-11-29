@@ -14,7 +14,11 @@
     "2 (1.4 ounce) bars milk chocolate English toffee candy, chopped, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/194773/fudge-bottom-candy-crunch-pie/"
 }

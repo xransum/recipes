@@ -15,7 +15,9 @@
     "2 (12 ounce) bottles porter beer, room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53546/amazing-ribs/"
 }

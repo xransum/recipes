@@ -22,7 +22,11 @@
     "1/2 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17897/hungarian-mushroom-soup/"
 }

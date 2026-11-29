@@ -12,7 +12,11 @@
     "3/4 cup Greek-style yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83609/chive-and-onion-yogurt-and-cream-chee/"
 }

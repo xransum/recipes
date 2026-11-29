@@ -10,7 +10,11 @@
     "1/2 cup salty toppings, such as chopped toasted** nuts (pecans, walnuts, hazelnuts, or almonds)***"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234919/make-it-yours-sweet-and-salty-bark/"
 }

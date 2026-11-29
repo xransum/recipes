@@ -22,7 +22,11 @@
     "1 cup green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12840/paella-ii/"
 }

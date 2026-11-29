@@ -15,7 +15,11 @@
     "1 13-ounce jar with lid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228523/black-mission-fig-preserves/"
 }

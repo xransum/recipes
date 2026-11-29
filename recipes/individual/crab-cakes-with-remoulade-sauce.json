@@ -37,7 +37,10 @@
     "Trimmings to include lettuce, tomato and onion, as desired, plus lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256908/crab-cakes-with-remoulade-sauce/"
 }

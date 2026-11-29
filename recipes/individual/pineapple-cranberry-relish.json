@@ -10,7 +10,12 @@
     "1 (16 ounce) package frozen strawberries, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24192/pineapple-cranberry-relish/"
 }

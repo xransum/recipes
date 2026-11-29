@@ -15,7 +15,9 @@
     "4 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14706/tangy-sliced-pork-sandwiches/"
 }

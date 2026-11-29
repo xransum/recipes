@@ -17,7 +17,10 @@
     "1 loaf white bread, crusts removed and cut into 1-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245250/aunt-louises-cheese-squares/"
 }

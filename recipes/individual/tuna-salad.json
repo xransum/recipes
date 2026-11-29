@@ -13,7 +13,10 @@
     "1/2 cup French dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21406/tuna-salad/"
 }

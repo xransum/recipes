@@ -11,7 +11,11 @@
     "8 slices white bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48352/french-toast-and-spam-sandwiches/"
 }

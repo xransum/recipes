@@ -27,7 +27,12 @@
     "2/3 cup cooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14080/better-vegetable-stew/"
 }

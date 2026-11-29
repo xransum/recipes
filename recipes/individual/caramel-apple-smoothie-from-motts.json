@@ -10,7 +10,11 @@
     "4 cups ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241044/caramel-apple-smoothie-from-motts/"
 }

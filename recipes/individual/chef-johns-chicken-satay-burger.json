@@ -32,7 +32,15 @@
     "4 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "chicken",
+    "coconut",
+    "sandwich",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236032/chef-johns-chicken-satay-burger/"
 }

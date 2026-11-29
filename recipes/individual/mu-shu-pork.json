@@ -35,7 +35,11 @@
     "16 frozen Chinese moo shu pancakes, thawed and warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175631/mu-shu-pork/"
 }

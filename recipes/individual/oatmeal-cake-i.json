@@ -27,7 +27,12 @@
     "1/4 cup cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7781/oatmeal-cake-i/"
 }

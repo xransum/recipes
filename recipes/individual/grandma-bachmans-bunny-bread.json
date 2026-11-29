@@ -18,7 +18,10 @@
     "1 (3.4 ounce) package instant butterscotch pudding mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220931/grandma-bachmans-bunny-bread/"
 }

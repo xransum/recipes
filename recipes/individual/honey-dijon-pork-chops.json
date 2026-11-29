@@ -13,7 +13,10 @@
     "4 boneless pork loin chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228811/honey-dijon-pork-chops/"
 }

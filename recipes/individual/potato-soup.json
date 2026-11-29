@@ -11,7 +11,11 @@
     "1/2 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20987/potato-soup/"
 }

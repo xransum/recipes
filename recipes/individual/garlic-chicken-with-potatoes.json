@@ -13,7 +13,11 @@
     "4 cloves garlic, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46185/garlic-chicken-with-potatoes/"
 }

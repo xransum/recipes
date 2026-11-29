@@ -21,7 +21,12 @@
     "6 small mushrooms, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17840/ham-and-mushroom-baked-eggs/"
 }

@@ -28,7 +28,13 @@
     "2 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23832/grandmas-homemade-italian-sauce-and/"
 }

@@ -18,7 +18,12 @@
     "1 (8 ounce) loaf French bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214506/shrimp-and-mango-bruschetta/"
 }

@@ -15,7 +15,11 @@
     "12 ounces chopped, sliced pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82888/marcs-race-day-dip/"
 }

@@ -19,7 +19,10 @@
     "1 cup chopped fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35757/strawberry-oat-muffins/"
 }

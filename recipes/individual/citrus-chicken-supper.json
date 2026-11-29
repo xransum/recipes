@@ -14,7 +14,10 @@
     "2 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216734/citrus-chicken-supper/"
 }

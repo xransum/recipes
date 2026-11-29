@@ -12,7 +12,11 @@
     "1/2 cup cold milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45221/drews-world-famous-triple-rush-hot-c/"
 }

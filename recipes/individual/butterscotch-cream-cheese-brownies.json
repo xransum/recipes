@@ -22,7 +22,12 @@
     "1 (11 ounce) package butterscotch chips (Nestle Toll House)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240540/butterscotch-cream-cheese-brownies/"
 }

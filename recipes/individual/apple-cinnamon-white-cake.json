@@ -20,7 +20,12 @@
     "1 apple, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232922/apple-cinnamon-white-cake/"
 }

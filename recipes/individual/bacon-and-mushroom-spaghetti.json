@@ -12,7 +12,11 @@
     "2 (15 ounce) cans tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215790/bacon-and-mushroom-spaghetti/"
 }

@@ -19,7 +19,11 @@
     "1 pound Italian sausage (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11802/spaghetti-sauce-ii/"
 }

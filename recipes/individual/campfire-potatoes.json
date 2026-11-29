@@ -18,7 +18,10 @@
     "1/3 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25456/campfire-potatoes/"
 }

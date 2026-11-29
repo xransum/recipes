@@ -26,7 +26,11 @@
     "3 tablespoons molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20016/deluxe-garlic-ribs/"
 }

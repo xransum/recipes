@@ -26,7 +26,14 @@
     "6 (6 inch) corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "sandwich",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240212/steak-taco/"
 }

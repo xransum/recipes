@@ -19,7 +19,9 @@
     "1/2 cup golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68651/bran-muffins-a-la-brian/"
 }

@@ -24,7 +24,11 @@
     "1 teaspoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240393/leftover-turkey-pot-pie/"
 }

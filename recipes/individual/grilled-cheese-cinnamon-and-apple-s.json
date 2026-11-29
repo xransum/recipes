@@ -11,7 +11,14 @@
     "1 slice American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "grilled",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186511/grilled-cheese-cinnamon-and-apple-s/"
 }

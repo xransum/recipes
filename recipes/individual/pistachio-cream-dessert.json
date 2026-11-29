@@ -14,7 +14,11 @@
     "10 chocolate-covered almond buttercrunch candies, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22232/pistachio-cream-dessert/"
 }

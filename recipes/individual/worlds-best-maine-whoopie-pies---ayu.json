@@ -29,7 +29,10 @@
     "2 (7 ounce) jars marshmallow creme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219630/worlds-best-maine-whoopie-pies---ayu/"
 }

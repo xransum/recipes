@@ -19,7 +19,11 @@
     "1 (1 pound) loaf French bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13308/lances-french-onion-soup/"
 }

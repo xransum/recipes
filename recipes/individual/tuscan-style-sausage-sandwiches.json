@@ -12,7 +12,10 @@
     "1 (16-inch) loaf Italian bread or French bread, cut into 4 pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241776/tuscan-style-sausage-sandwiches/"
 }

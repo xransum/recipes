@@ -26,7 +26,11 @@
     "1 tablespoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254993/quinoa-butternut-squash-and-kale-sa/"
 }

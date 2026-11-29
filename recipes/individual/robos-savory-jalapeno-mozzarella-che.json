@@ -13,7 +13,14 @@
     "coarse kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "cookies",
+    "dessert",
+    "pizza",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241864/robos-savory-jalapeno-mozzarella-che/"
 }

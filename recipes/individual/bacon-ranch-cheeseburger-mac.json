@@ -21,7 +21,11 @@
     "Optional toppings: chopped green onions, crumbled bacon, chopped tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241902/bacon-ranch-cheeseburger-mac/"
 }

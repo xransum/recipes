@@ -16,7 +16,12 @@
     "2 cups salted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10485/salted-peanut-cookies/"
 }

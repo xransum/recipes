@@ -18,7 +18,12 @@
     "2 hard-cooked eggs, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239399/bacon-and-chipotle-potato-salad/"
 }

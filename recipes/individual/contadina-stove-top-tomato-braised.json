@@ -23,7 +23,11 @@
     "Cooked polenta, pasta or mashed potatoes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235003/contadina-stove-top-tomato-braised/"
 }

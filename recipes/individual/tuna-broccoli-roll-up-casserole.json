@@ -17,7 +17,11 @@
     "1 medium tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84327/tuna-broccoli-roll-up-casserole/"
 }

@@ -28,7 +28,12 @@
     "3 tablespoons all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256401/cream-cheese-banana-bread/"
 }

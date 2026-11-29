@@ -19,7 +19,12 @@
     "1 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10542/moms-raisin-oatmeal-cookies/"
 }

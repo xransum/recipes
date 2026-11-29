@@ -31,7 +31,12 @@
     "1/2 pound block sharp Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219939/big-game-spicy-beer-cheese-soup/"
 }

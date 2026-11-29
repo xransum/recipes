@@ -16,7 +16,11 @@
     "1 packet artificial sweetener"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18868/portable-chinese-chicken-salad/"
 }

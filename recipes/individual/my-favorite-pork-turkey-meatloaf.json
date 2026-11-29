@@ -27,7 +27,11 @@
     "1 tablespoon ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160241/my-favorite-pork-turkey-meatloaf/"
 }

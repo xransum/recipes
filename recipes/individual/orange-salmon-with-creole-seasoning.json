@@ -11,7 +11,10 @@
     "1 orange, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81579/orange-salmon-with-creole-seasoning/"
 }

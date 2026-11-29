@@ -18,7 +18,10 @@
     "1 teaspoon vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12569/amish-bob-and-andy-pie/"
 }

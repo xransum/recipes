@@ -10,7 +10,9 @@
     "1 1/2 teaspoons za'atar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235542/funky-popcorn/"
 }

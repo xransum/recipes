@@ -21,7 +21,14 @@
     "lemon pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87497/salmon-with-pineapple-tomato-salsa/"
 }

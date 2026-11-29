@@ -20,7 +20,10 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24856/lamb-and-squash/"
 }

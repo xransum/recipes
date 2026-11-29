@@ -11,7 +11,9 @@
     "1 (5.5 ounce) package seasoned croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20778/chicken-slop/"
 }

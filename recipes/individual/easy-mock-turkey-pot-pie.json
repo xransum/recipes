@@ -16,7 +16,12 @@
     "1 (16 ounce) can refrigerated jumbo biscuits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "quick",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215455/easy-mock-turkey-pot-pie/"
 }

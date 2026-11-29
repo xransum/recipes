@@ -11,7 +11,11 @@
     "4 cups ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247319/frozen-derby-mint-juleps/"
 }

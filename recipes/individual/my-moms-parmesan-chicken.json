@@ -19,7 +19,11 @@
     "1/2 cup dry white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8529/my-moms-parmesan-chicken/"
 }

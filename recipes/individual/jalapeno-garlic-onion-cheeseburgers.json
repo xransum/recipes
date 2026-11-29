@@ -14,7 +14,11 @@
     "4 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36763/jalapeno-garlic-onion-cheeseburgers/"
 }

@@ -20,7 +20,12 @@
     "2 ounces goat cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228378/farro-sausage-and-spinach-dinner/"
 }

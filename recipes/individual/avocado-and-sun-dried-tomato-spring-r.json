@@ -26,7 +26,12 @@
     "8 spring roll wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "mushroom",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24911/avocado-and-sun-dried-tomato-spring-r/"
 }

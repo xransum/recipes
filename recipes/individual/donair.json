@@ -25,7 +25,9 @@
     "1 large onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55855/donair/"
 }

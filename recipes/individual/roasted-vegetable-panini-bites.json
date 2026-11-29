@@ -14,7 +14,12 @@
     "2 ounces prosciutto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "roasted",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256881/roasted-vegetable-panini-bites/"
 }

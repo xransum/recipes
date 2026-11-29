@@ -17,7 +17,14 @@
     "1 avocado - peeled, pitted, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236198/chicken-club-pasta-salad/"
 }

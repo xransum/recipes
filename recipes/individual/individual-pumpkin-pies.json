@@ -18,7 +18,10 @@
     "18 vanilla wafers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228888/individual-pumpkin-pies/"
 }

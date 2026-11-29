@@ -21,7 +21,11 @@
     "1 tablespoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256949/stromboli-utica-style/"
 }

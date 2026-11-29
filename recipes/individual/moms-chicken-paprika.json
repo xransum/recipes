@@ -20,7 +20,9 @@
     "1/2 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16990/moms-chicken-paprika/"
 }

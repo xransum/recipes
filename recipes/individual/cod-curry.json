@@ -22,7 +22,12 @@
     "1 pound cod fillets, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85644/cod-curry/"
 }

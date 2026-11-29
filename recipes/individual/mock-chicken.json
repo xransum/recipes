@@ -8,7 +8,9 @@
     "1 (12 ounce) package firm tofu"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18062/mock-chicken/"
 }

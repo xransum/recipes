@@ -19,7 +19,11 @@
     "1 tablespoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239608/creamy-butternut-squash-soup-with-fre/"
 }

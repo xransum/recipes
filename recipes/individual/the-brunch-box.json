@@ -9,7 +9,11 @@
     "5 fluid ounces lager beer, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256028/the-brunch-box/"
 }

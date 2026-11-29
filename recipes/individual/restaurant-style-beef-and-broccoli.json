@@ -19,7 +19,10 @@
     "1 pound broccoli, cut into florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/191156/restaurant-style-beef-and-broccoli/"
 }

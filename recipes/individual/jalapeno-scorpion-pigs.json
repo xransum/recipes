@@ -15,7 +15,12 @@
     "1 pound peppered bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215384/jalapeno-scorpion-pigs/"
 }

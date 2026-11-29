@@ -16,7 +16,12 @@
     "4 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21245/pork-chop-and-cabbage-casserole/"
 }

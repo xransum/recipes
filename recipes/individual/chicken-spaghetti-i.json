@@ -20,7 +20,11 @@
     "1/2 pound processed cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8518/chicken-spaghetti-i/"
 }

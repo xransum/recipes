@@ -28,7 +28,12 @@
     "2 tablespoons butter, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mushroom",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12545/beccas-custom-turkey-shepherds-pie/"
 }

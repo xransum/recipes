@@ -24,7 +24,13 @@
     "1/2 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "frosting",
+    "fruit",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217889/bone-in-pork-roast-with-apple-rhubarb/"
 }

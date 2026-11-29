@@ -15,7 +15,10 @@
     "1 1/2 pounds pork tenderloin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51997/maple-garlic-marinated-pork-tenderloi/"
 }

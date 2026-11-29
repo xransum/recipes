@@ -16,7 +16,11 @@
     "1 whole serrano chile pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229279/marias-mexican-rice/"
 }

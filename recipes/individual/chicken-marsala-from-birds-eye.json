@@ -15,7 +15,11 @@
     "1/2 teaspoon dried thyme (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233018/chicken-marsala-from-birds-eye/"
 }

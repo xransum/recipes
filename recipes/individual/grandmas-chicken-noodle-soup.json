@@ -18,7 +18,11 @@
     "3 cups diced, cooked chicken meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13206/grandmas-chicken-noodle-soup/"
 }

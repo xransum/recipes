@@ -22,7 +22,13 @@
     "1 lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245104/asian-kabocha-soup/"
 }

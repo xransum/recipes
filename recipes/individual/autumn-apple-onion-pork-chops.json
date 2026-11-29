@@ -22,7 +22,10 @@
     "1 tablespoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231667/autumn-apple-onion-pork-chops/"
 }

@@ -13,7 +13,11 @@
     "1 dash nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/192171/15-year-old-pesto-sauce/"
 }

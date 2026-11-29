@@ -13,7 +13,9 @@
     "5 cups all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11652/my-nancys-pizzelles/"
 }

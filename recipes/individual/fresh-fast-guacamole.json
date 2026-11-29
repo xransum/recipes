@@ -13,7 +13,14 @@
     "4 Avocados from Mexico, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "quick",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240217/fresh-fast-guacamole/"
 }

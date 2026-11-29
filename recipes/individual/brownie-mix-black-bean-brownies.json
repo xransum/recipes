@@ -12,7 +12,12 @@
     "1 cup chocolate chips, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237100/brownie-mix-black-bean-brownies/"
 }

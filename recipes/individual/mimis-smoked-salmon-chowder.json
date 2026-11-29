@@ -27,7 +27,13 @@
     "1 cup half and half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140897/mimis-smoked-salmon-chowder/"
 }

@@ -19,7 +19,9 @@
     "1 teaspoon Spice Islands Pure Vanilla Extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173309/classic-caramel-corn/"
 }

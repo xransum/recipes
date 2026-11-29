@@ -13,7 +13,11 @@
     "1 (16 ounce) package cocktail sausages"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240170/sweet-and-spicy-cocktail-sausages/"
 }

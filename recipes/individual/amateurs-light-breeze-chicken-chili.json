@@ -17,7 +17,12 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "healthy",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26355/amateurs-light-breeze-chicken-chili/"
 }

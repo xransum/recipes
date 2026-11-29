@@ -12,7 +12,12 @@
     "2 (8 ounce) steaks beef tenderloin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "soup",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21037/broth-marinated-bbq-steak/"
 }

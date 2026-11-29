@@ -15,7 +15,11 @@
     "1 teaspoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241924/spinach-sausage-and-egg-casserole/"
 }

@@ -22,7 +22,11 @@
     "1 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86662/worlds-best-potato-salad/"
 }

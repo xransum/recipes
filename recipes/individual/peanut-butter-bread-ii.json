@@ -16,7 +16,11 @@
     "1 cup skim milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17558/peanut-butter-bread-ii/"
 }

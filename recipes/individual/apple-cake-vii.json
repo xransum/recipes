@@ -18,7 +18,12 @@
     "7 apples - peeled, cored and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22378/apple-cake-vii/"
 }

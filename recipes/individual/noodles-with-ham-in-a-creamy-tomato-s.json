@@ -16,7 +16,12 @@
     "1/2 pound shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150200/noodles-with-ham-in-a-creamy-tomato-s/"
 }

@@ -22,7 +22,13 @@
     "3 tablespoons pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233646/pesto-baked-pork-chops/"
 }

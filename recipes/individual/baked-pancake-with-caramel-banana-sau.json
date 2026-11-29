@@ -27,7 +27,13 @@
     "Optional toppings: walnuts, cranberries, chocolate chips, sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228734/baked-pancake-with-caramel-banana-sau/"
 }

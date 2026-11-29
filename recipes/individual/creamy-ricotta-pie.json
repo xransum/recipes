@@ -27,7 +27,11 @@
     "1 pinch white sugar, for sprinkling (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221067/creamy-ricotta-pie/"
 }

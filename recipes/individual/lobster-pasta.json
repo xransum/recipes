@@ -25,7 +25,11 @@
     "1 bunch fresh parsley, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99314/lobster-pasta/"
 }

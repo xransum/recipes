@@ -17,7 +17,12 @@
     "1 3/4 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8051/four-egg-yellow-cake/"
 }

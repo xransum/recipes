@@ -17,7 +17,9 @@
     "3/4 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215507/chard-tacos/"
 }

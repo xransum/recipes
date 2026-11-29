@@ -21,7 +21,13 @@
     "8 ounces cheese tortellini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25670/easy-tortellini-soup/"
 }

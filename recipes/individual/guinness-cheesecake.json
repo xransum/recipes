@@ -20,7 +20,12 @@
     "2/3 cup heavy whipping cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231757/guinness-cheesecake/"
 }

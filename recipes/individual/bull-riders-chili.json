@@ -21,7 +21,12 @@
     "2 (15 ounce) cans black beans, drained and rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231884/bull-riders-chili/"
 }

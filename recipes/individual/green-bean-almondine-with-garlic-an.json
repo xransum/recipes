@@ -22,7 +22,11 @@
     "2 ounces crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230750/green-bean-almondine-with-garlic-an/"
 }

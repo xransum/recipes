@@ -20,7 +20,9 @@
     "1 1/2 cups cooked white beans (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255342/kickin-vegetarian-collard-greens/"
 }

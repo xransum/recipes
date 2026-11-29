@@ -17,7 +17,11 @@
     "4 slices Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32203/rice-mess/"
 }

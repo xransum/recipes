@@ -19,7 +19,10 @@
     "2 pounds pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235371/juicy-pulled-pork/"
 }

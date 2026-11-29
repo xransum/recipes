@@ -14,7 +14,12 @@
     "4 drops red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8205/soda-pop-strawberry-angel-food-cake/"
 }

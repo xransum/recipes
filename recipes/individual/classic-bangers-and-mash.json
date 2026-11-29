@@ -20,7 +20,12 @@
     "2 teaspoons crumbled dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97806/classic-bangers-and-mash/"
 }

@@ -15,7 +15,12 @@
     "1/8 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24010/easy-chicken-marsala/"
 }

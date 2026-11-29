@@ -14,7 +14,11 @@
     "2 tablespoons bourbon whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125863/bourbon-candy-apples/"
 }

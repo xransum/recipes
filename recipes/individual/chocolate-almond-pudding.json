@@ -13,7 +13,12 @@
     "1/8 teaspoon almond extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58168/chocolate-almond-pudding/"
 }

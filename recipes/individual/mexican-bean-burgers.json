@@ -18,7 +18,11 @@
     "1 pinch chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13963/mexican-bean-burgers/"
 }

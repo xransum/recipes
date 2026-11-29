@@ -8,7 +8,10 @@
     "1 cup polenta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14067/polenta/"
 }

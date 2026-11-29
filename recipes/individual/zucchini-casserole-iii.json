@@ -15,7 +15,10 @@
     "1/4 pound shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48761/zucchini-casserole-iii/"
 }

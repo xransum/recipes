@@ -20,7 +20,10 @@
     "1 lemon, cut into 4 wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256025/orange-soy-glazed-salmon/"
 }

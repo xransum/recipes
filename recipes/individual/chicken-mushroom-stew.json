@@ -30,7 +30,11 @@
     "3 tablespoons water (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219125/chicken-mushroom-stew/"
 }

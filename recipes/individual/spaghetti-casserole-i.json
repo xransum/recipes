@@ -19,7 +19,11 @@
     "1 cup shredded reduced-fat Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17247/spaghetti-casserole-i/"
 }

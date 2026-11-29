@@ -13,7 +13,11 @@
     "6 potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231772/sausage-marinara/"
 }

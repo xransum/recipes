@@ -12,7 +12,10 @@
     "1 (14 ounce) can pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23702/pizza-pinwheels/"
 }

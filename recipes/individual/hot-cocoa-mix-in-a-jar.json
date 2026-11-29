@@ -13,7 +13,11 @@
     "1/2 cup unsweetened cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32292/hot-cocoa-mix-in-a-jar/"
 }

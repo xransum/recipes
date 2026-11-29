@@ -16,7 +16,13 @@
     "Chopped fresh chives (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255647/butternut-curry-soup/"
 }

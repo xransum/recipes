@@ -19,7 +19,10 @@
     "3 tablespoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222371/swedish-meatballs-from-a-swede/"
 }

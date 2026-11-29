@@ -18,7 +18,10 @@
     "1 1/4 cups cooked wild rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/191514/wild-rice-pancakes/"
 }

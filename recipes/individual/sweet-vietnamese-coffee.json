@@ -11,7 +11,10 @@
     "boiling water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255550/sweet-vietnamese-coffee/"
 }

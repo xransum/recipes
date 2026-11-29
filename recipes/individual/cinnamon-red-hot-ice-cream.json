@@ -14,7 +14,11 @@
     "1 cup cinnamon red hot candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238018/cinnamon-red-hot-ice-cream/"
 }

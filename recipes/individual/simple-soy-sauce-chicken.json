@@ -16,7 +16,12 @@
     "2 cups hot cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230666/simple-soy-sauce-chicken/"
 }

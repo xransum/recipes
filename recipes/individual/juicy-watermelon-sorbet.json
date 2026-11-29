@@ -11,7 +11,12 @@
     "4 cups cubed seeded watermelon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203136/juicy-watermelon-sorbet/"
 }

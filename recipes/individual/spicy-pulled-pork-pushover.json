@@ -26,7 +26,10 @@
     "3 3/4 pounds pork shoulder roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235377/spicy-pulled-pork-pushover/"
 }

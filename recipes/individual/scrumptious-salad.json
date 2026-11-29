@@ -18,7 +18,12 @@
     "1/4 cup basil pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64641/scrumptious-salad/"
 }

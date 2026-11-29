@@ -12,7 +12,10 @@
     "1 tablespoon minced garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85797/yogurt-cheese/"
 }

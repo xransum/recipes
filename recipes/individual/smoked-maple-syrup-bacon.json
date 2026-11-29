@@ -17,7 +17,10 @@
     "maple, apple, or cherry wood chips for smoking"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/135803/smoked-maple-syrup-bacon/"
 }

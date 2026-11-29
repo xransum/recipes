@@ -16,7 +16,11 @@
     "1 tablespoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mediterranean",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175972/greek-style-baked-salmon/"
 }

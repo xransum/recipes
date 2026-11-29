@@ -14,7 +14,11 @@
     "Black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231890/fiesta-dip-from-idahoan/"
 }

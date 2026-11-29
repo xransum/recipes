@@ -14,7 +14,10 @@
     "18 corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223004/quick-beef-taquitos/"
 }

@@ -15,7 +15,10 @@
     "4 hamburger buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70513/leas-hamburgers/"
 }

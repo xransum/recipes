@@ -18,7 +18,11 @@
     "3 (9 ounce) packages frozen French cut green beans, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242437/delightfully-light-green-bean-cassero/"
 }

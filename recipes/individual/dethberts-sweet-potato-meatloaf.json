@@ -30,7 +30,10 @@
     "1 teaspoon prepared mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233770/dethberts-sweet-potato-meatloaf/"
 }

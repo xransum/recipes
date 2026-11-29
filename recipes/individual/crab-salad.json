@@ -12,7 +12,10 @@
     "1 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21411/crab-salad/"
 }

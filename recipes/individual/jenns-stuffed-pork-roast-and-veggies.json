@@ -27,7 +27,11 @@
     "1 onion, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79281/jenns-stuffed-pork-roast-and-veggies/"
 }

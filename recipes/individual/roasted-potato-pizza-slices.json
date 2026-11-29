@@ -17,7 +17,13 @@
     "1 (16 ounce) package shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pizza",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73990/roasted-potato-pizza-slices/"
 }

@@ -19,7 +19,11 @@
     "1/2 cup pine nuts, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213921/roasted-chicken-thighs-over-braised-e/"
 }

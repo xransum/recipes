@@ -18,7 +18,11 @@
     "2 potatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212969/filipino-menudo-pork-and-liver-stew/"
 }

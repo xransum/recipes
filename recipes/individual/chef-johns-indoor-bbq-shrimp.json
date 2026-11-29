@@ -19,7 +19,11 @@
     "Lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247366/chef-johns-indoor-bbq-shrimp/"
 }

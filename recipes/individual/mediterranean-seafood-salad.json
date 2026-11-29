@@ -16,7 +16,11 @@
     "1 cup cubed Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86148/mediterranean-seafood-salad/"
 }

@@ -11,7 +11,9 @@
     "Fruit slices, cookie pieces, candy sprinkles, chocolate shavings (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233804/creme-curd-cups/"
 }

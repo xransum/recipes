@@ -15,7 +15,10 @@
     "3 pounds baby back pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81956/honey-ribs/"
 }

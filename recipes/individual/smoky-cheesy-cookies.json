@@ -19,7 +19,12 @@
     "1 1/4 cups all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256186/smoky-cheesy-cookies/"
 }

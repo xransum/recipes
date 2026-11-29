@@ -21,7 +21,11 @@
     "1/2 cup shredded Jarlsberg cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56733/potato-dumpling-casserole/"
 }

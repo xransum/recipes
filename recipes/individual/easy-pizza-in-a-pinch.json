@@ -34,7 +34,13 @@
     "Crushed red pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256915/easy-pizza-in-a-pinch/"
 }

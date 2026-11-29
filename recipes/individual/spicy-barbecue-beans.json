@@ -24,7 +24,13 @@
     "3 dashes hot sauce, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235028/spicy-barbecue-beans/"
 }

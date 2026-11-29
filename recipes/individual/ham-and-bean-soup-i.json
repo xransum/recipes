@@ -23,7 +23,11 @@
     "2 cloves crushed garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12927/ham-and-bean-soup-i/"
 }

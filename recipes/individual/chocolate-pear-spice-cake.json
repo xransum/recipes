@@ -20,7 +20,13 @@
     "1 (2.6 ounce) bar milk chocolate, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66708/chocolate-pear-spice-cake/"
 }

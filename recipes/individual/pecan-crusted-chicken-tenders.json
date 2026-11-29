@@ -22,7 +22,10 @@
     "3 pounds skinless, boneless chicken tenders"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255958/pecan-crusted-chicken-tenders/"
 }

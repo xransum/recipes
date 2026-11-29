@@ -8,7 +8,10 @@
     "4 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24678/cherry-pork-chops/"
 }

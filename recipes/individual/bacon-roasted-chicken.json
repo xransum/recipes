@@ -17,7 +17,12 @@
     "2 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86593/bacon-roasted-chicken/"
 }

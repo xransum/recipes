@@ -12,7 +12,11 @@
     "2 cups heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81994/fish-egg-salad/"
 }

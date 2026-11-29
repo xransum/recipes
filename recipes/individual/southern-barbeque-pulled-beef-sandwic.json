@@ -21,7 +21,9 @@
     "8 Kaiser rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240999/southern-barbeque-pulled-beef-sandwic/"
 }

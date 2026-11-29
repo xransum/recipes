@@ -17,7 +17,12 @@
     "1 (26 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15907/pink-sauce-beef-tips/"
 }

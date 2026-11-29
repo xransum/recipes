@@ -19,7 +19,11 @@
     "1 cup chicken stock (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216426/english-honey-roasted-turkey/"
 }

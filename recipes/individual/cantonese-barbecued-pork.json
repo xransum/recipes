@@ -21,7 +21,10 @@
     "1 tablespoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24539/cantonese-barbecued-pork/"
 }

@@ -15,7 +15,10 @@
     "1 (6 ounce) package instant stuffing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17610/baked-chicken-and-stuffing/"
 }

@@ -13,7 +13,11 @@
     "1 (2.1 ounce) package mini phyllo tart shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66969/blue-cheese-and-pear-tartlets/"
 }

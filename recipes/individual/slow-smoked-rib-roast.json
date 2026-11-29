@@ -23,7 +23,11 @@
     "2 to 3 handfuls mesquite chips, soaked if using   charcoal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "roasted"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/slow-smoked-rib-roast.html"
 }

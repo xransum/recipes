@@ -28,7 +28,10 @@
     "1/4 cup sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232425/mums-swedish-meatballs/"
 }

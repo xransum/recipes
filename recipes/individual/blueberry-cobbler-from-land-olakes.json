@@ -30,7 +30,11 @@
     "Sanding sugar (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247000/blueberry-cobbler-from-land-olakes/"
 }

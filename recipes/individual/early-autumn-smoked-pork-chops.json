@@ -23,7 +23,10 @@
     "1 1/2 pounds bone-in pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244250/early-autumn-smoked-pork-chops/"
 }

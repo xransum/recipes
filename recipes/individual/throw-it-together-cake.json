@@ -17,7 +17,11 @@
     "1 (21 ounce) can apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18037/throw-it-together-cake/"
 }

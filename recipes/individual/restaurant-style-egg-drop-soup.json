@@ -14,7 +14,11 @@
     "1 egg yolk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45515/restaurant-style-egg-drop-soup/"
 }

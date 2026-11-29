@@ -16,7 +16,10 @@
     "2  (16 ounce) containers low-fat vanilla yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215125/fruit-salad-with-vanilla-yogurt/"
 }

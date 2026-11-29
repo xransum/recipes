@@ -13,7 +13,11 @@
     "1 stalk celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236522/buffalo-ranch-deviled-eggs/"
 }

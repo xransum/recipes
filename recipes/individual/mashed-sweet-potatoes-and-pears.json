@@ -18,7 +18,10 @@
     "1/2 teaspoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/181340/mashed-sweet-potatoes-and-pears/"
 }

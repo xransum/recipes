@@ -26,7 +26,12 @@
     "1 recipe Orange Cream Frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23109/rainbow-citrus-cake/"
 }

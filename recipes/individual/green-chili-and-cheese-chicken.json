@@ -12,7 +12,11 @@
     "1 tablespoon dry fajita seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84717/green-chili-and-cheese-chicken/"
 }

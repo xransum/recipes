@@ -13,7 +13,11 @@
     "4 cups Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22364/sausage-pasta/"
 }

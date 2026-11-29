@@ -22,7 +22,12 @@
     "2 tablespoons So Delicious Dairy Free Unsweetened Vanilla Cultured Coconut Milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240818/buckwheat-crepes-with-whipped-coconut/"
 }

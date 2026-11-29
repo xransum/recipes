@@ -22,7 +22,14 @@
     "20  grape clusters, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "italian",
+    "pasta",
+    "salad",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11910/ramen-spinach-pasta-salad-supreme/"
 }

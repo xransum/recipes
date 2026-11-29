@@ -36,7 +36,10 @@
     "kitchen twine, cut into 12-inch lengths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223055/cuban-tamales/"
 }

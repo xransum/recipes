@@ -18,7 +18,12 @@
     "1 (16 ounce) jar Alfredo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254711/spaghetti-squash-alfredo-with-sausage/"
 }

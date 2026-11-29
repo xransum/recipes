@@ -16,7 +16,12 @@
     "1 (750 milliliter) bottle dry white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95158/bbq-turkey/"
 }

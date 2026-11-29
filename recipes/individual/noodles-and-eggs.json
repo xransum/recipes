@@ -13,7 +13,11 @@
     "4 large eggs, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239525/noodles-and-eggs/"
 }

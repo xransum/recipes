@@ -16,7 +16,10 @@
     "1 fryer chicken, cut into serving pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239924/brown-diner-fried-chicken/"
 }

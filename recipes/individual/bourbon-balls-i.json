@@ -15,7 +15,10 @@
     "2 1/4 ounces colored candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11150/bourbon-balls-i/"
 }

@@ -13,7 +13,11 @@
     "2 cups canned coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89432/sago-pudding-gula-melaka/"
 }

@@ -9,7 +9,10 @@
     "1/2 fluid ounce Irish whiskey (such as Jameson)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231054/irish-car-bomb-cocktail/"
 }

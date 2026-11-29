@@ -21,7 +21,10 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139739/gourmet-sweet-potato-souffle/"
 }

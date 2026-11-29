@@ -14,7 +14,11 @@
     "1 pound Italian sausage, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26290/restaurant-style-spaghetti-sauce/"
 }

@@ -27,7 +27,13 @@
     "1 ounce shaved Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "holiday",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180977/southern-italian-thanksgiving-stuffin/"
 }

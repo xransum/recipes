@@ -9,7 +9,10 @@
     "1/2 cup honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220954/classic-ham-glaze/"
 }

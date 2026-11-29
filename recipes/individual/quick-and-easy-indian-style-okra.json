@@ -19,7 +19,13 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41267/quick-and-easy-indian-style-okra/"
 }

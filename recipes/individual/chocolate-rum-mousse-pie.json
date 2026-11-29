@@ -21,7 +21,10 @@
     "2 teaspoons rum flavored extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9352/chocolate-rum-mousse-pie/"
 }

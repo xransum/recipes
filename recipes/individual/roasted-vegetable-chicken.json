@@ -15,7 +15,11 @@
     "1 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17676/roasted-vegetable-chicken/"
 }

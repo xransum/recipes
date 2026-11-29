@@ -25,7 +25,13 @@
     "1 cup mashed cooked sweet potato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "holiday",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255049/sweet-potato-holiday-cookies/"
 }

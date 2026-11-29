@@ -24,7 +24,12 @@
     "10 slices fresh mozzarella cheese, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "casserole",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255201/zoodle-vegetable-bake/"
 }

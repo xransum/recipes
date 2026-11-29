@@ -15,7 +15,11 @@
     "1 dash ground paprika (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38226/my-grandmas-anise-potato-salad/"
 }

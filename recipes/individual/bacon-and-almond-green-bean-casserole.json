@@ -17,7 +17,11 @@
     "1/4 (6 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228597/bacon-and-almond-green-bean-casserole/"
 }

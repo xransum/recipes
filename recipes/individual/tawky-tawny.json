@@ -11,7 +11,10 @@
     "2 1/2 fluid ounces tawny port wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241247/tawky-tawny/"
 }

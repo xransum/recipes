@@ -13,7 +13,9 @@
     "5 cups hot, brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150065/coffee-mcavee/"
 }

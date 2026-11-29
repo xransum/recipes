@@ -14,7 +14,12 @@
     "1 (.7 ounce) package Italian dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241287/baked-italian-chicken-dinner/"
 }

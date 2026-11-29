@@ -19,7 +19,12 @@
     "1 pound bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16684/spinach-and-blue-cheese-soup/"
 }

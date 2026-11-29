@@ -22,7 +22,10 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6668/orange-buns/"
 }

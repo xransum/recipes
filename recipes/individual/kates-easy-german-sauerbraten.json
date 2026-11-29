@@ -27,7 +27,10 @@
     "8 gingersnap cookies, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221360/kates-easy-german-sauerbraten/"
 }

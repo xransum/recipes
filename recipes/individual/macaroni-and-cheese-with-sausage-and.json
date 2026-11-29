@@ -25,7 +25,11 @@
     "1/2 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229425/macaroni-and-cheese-with-sausage-and/"
 }

@@ -19,7 +19,11 @@
     "1 dash chipotle-flavored hot sauce, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237247/anything-goes-easy-black-beans/"
 }

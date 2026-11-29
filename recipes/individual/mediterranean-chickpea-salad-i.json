@@ -15,7 +15,11 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30105/mediterranean-chickpea-salad-i/"
 }

@@ -12,7 +12,11 @@
     "1 dash habanero garlic hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73219/tangy-ginger-dip/"
 }

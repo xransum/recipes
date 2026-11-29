@@ -15,7 +15,11 @@
     "1 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134213/tomato-basil-squares/"
 }

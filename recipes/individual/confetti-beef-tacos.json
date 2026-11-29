@@ -15,7 +15,9 @@
     "Shredded Monterey Jack cheese, thinly sliced lettuce, sliced ripe olives, chopped tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254550/confetti-beef-tacos/"
 }

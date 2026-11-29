@@ -23,7 +23,12 @@
     "1 tsp. minced fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/filets-mignons-with-bourguignonne-sauce.html"
 }

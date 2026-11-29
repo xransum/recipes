@@ -21,7 +21,10 @@
     "1 cup shredded peeled beets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218184/whole-wheat-blueberry-beet-muffins/"
 }

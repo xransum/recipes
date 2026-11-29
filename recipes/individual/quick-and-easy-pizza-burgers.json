@@ -15,7 +15,13 @@
     "8 hamburger buns, split, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pizza",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241284/quick-and-easy-pizza-burgers/"
 }

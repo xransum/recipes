@@ -18,7 +18,10 @@
     "1 tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14587/ground-beef-mexican-style/"
 }

@@ -26,7 +26,10 @@
     "Garnish: toasted pine nuts*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77909/creamy-broccoli-with-mustard-soup/"
 }

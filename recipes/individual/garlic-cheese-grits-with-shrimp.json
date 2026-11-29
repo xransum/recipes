@@ -18,7 +18,11 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25235/garlic-cheese-grits-with-shrimp/"
 }

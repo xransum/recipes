@@ -16,7 +16,9 @@
     "8 slices processed American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36932/haviland-glop/"
 }

@@ -19,7 +19,12 @@
     "Snipped fresh basil (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238759/sausage-mushroom-pizza/"
 }

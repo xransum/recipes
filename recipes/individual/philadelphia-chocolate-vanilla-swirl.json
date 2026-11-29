@@ -17,7 +17,13 @@
     "6 squares BAKER'S Semi-Sweet Baking Chocolate, melted, cooled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179688/philadelphia-chocolate-vanilla-swirl/"
 }

@@ -19,7 +19,12 @@
     "1 (16 ounce) package bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "salad",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229005/bacon-lettuce-and-tomato-macaroni-s/"
 }

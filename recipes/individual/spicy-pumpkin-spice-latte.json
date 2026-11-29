@@ -16,7 +16,11 @@
     "1 pinch pumpkin pie spice, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239223/spicy-pumpkin-spice-latte/"
 }

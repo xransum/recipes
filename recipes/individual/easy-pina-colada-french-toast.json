@@ -13,7 +13,12 @@
     "2 bananas, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214538/easy-pina-colada-french-toast/"
 }

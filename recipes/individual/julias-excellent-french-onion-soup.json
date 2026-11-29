@@ -22,7 +22,12 @@
     "4 slices Gruyere cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17773/julias-excellent-french-onion-soup/"
 }

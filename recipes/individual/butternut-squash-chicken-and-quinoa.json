@@ -23,7 +23,11 @@
     "1/2 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245333/butternut-squash-chicken-and-quinoa/"
 }

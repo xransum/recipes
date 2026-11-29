@@ -20,7 +20,9 @@
     "1 cup crema Salvadorena (Salvadoran-style sour cream)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255918/pollo-encebollada-onion-chicken/"
 }

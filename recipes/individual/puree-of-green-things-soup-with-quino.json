@@ -31,7 +31,11 @@
     "ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217047/puree-of-green-things-soup-with-quino/"
 }

@@ -20,7 +20,13 @@
     "3/4 cup Marzetti Old Fashioned Caramel Dip or Sweet & Salty Caramel Dip"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fried",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230179/crispy-pretzel-apple-dessert/"
 }

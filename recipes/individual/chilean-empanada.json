@@ -28,7 +28,9 @@
     "2 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/185584/chilean-empanada/"
 }

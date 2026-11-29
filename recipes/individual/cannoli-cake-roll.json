@@ -38,7 +38,14 @@
     "1 tablespoon mini semi-sweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "cheese",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8182/cannoli-cake-roll/"
 }

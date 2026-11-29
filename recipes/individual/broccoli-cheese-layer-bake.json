@@ -13,7 +13,11 @@
     "2 cups seasoned croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15203/broccoli-cheese-layer-bake/"
 }

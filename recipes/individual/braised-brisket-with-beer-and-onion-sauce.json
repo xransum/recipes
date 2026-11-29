@@ -26,7 +26,11 @@
     "Mashed potatoes for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "sauce"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/braised-brisket-with-beer-and-onion-sauce.html"
 }

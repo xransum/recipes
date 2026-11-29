@@ -16,7 +16,15 @@
     "1 (1 pound) loaf focaccia bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "mediterranean",
+    "mushroom",
+    "sandwich",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22886/grilled-mediterranean-vegetable-sandw/"
 }

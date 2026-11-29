@@ -21,7 +21,11 @@
     "3/4 cup coarsely chopped unsalted pistachios"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216652/tartelettes-de-framboises-au-mascarpo/"
 }

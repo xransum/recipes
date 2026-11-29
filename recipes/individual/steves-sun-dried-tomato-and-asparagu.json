@@ -20,7 +20,12 @@
     "1/4 cup chili sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229092/steves-sun-dried-tomato-and-asparagu/"
 }

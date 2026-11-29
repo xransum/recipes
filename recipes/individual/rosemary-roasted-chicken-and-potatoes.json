@@ -16,7 +16,12 @@
     "2 green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212507/rosemary-roasted-chicken-and-potatoes/"
 }

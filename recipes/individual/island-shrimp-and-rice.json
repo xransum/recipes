@@ -22,7 +22,12 @@
     "1/4 cup chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75790/island-shrimp-and-rice/"
 }

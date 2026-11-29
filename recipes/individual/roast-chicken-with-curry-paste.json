@@ -12,7 +12,12 @@
     "1 small onion, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232408/roast-chicken-with-curry-paste/"
 }

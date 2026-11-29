@@ -21,7 +21,11 @@
     "1/2 teaspoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26382/chicken-enchilada-soup-iii/"
 }

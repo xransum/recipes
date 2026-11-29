@@ -12,7 +12,11 @@
     "1 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74707/mackerel-dip/"
 }

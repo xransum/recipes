@@ -15,7 +15,11 @@
     "1 lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17531/morgans-grilled-fish/"
 }

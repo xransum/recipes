@@ -10,7 +10,11 @@
     "6 peppermint candy canes, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212890/candy-cane-popcorn/"
 }

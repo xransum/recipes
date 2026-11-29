@@ -17,7 +17,10 @@
     "1 (7.2 ounce) package Original Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247420/cucumber-chicken-roll-ups/"
 }

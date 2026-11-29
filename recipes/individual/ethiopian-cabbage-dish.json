@@ -15,7 +15,11 @@
     "5 potatoes, peeled and cut into 1-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152937/ethiopian-cabbage-dish/"
 }

@@ -24,7 +24,13 @@
     "1/2 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17378/easy-chocolate-cake/"
 }

@@ -12,7 +12,11 @@
     "2/3 cup tequila"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174283/rhubarb-margarita/"
 }

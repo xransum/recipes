@@ -30,7 +30,11 @@
     "1 teaspoon ground ancho chile pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223500/bacon-chili-cheeseburger-meatloaf/"
 }

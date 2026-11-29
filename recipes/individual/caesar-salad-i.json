@@ -23,7 +23,10 @@
     "1 (2 ounce) can anchovy filets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14235/caesar-salad-i/"
 }

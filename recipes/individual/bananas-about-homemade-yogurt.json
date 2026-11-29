@@ -11,7 +11,9 @@
     "1 banana, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/157469/bananas-about-homemade-yogurt/"
 }

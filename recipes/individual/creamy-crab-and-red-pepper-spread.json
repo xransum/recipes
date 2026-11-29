@@ -15,7 +15,11 @@
     "RITZ Reduced Fat Crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236067/creamy-crab-and-red-pepper-spread/"
 }

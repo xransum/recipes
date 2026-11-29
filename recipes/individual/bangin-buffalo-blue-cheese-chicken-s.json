@@ -21,7 +21,13 @@
     "1/2 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233082/bangin-buffalo-blue-cheese-chicken-s/"
 }

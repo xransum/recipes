@@ -11,7 +11,11 @@
     "2 tablespoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15325/french-silk-frosting/"
 }

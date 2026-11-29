@@ -12,7 +12,10 @@
     "1/2 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88735/pepperoni-cheese-balls/"
 }

@@ -18,7 +18,10 @@
     "2 cups shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257185/texas-chicken-vegetable-soup/"
 }

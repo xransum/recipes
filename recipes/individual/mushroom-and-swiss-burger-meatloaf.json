@@ -24,7 +24,12 @@
     "1/2 cup bottled sweet chili sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213136/mushroom-and-swiss-burger-meatloaf/"
 }

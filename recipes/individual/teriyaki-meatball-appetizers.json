@@ -11,7 +11,10 @@
     "Kikkoman Teriyaki Baste & Glaze"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216971/teriyaki-meatball-appetizers/"
 }

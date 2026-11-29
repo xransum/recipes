@@ -21,7 +21,12 @@
     "1 (12 ounce) package frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246818/better-than-starbucks-blueberry-po/"
 }

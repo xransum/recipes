@@ -10,7 +10,10 @@
     "1/2 gallon vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18965/adult-punch/"
 }

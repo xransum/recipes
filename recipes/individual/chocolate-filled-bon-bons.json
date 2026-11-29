@@ -21,7 +21,10 @@
     "48 milk chocolate candy kisses, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9876/chocolate-filled-bon-bons/"
 }

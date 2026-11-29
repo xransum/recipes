@@ -17,7 +17,11 @@
     "15 toothpicks, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246210/bacon-wrapped-bourbon-marinated-salmo/"
 }

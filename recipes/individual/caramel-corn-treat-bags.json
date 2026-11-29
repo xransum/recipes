@@ -20,7 +20,9 @@
     "Halloween candies, nuts, dried fruits, etc."
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228884/caramel-corn-treat-bags/"
 }

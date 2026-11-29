@@ -20,7 +20,10 @@
     "cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237032/potato-and-cauliflower-cakes/"
 }

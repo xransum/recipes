@@ -30,7 +30,11 @@
     "1/2 teaspoon ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242000/very-berry-rhubarb-bars/"
 }

@@ -14,7 +14,11 @@
     "4 cups ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254488/apple-cider-turkey-brine/"
 }

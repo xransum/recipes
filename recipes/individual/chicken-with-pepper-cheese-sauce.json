@@ -25,7 +25,12 @@
     "1 (12 ounce) package uncooked linguini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95558/chicken-with-pepper-cheese-sauce/"
 }

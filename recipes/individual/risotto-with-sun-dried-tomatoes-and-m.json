@@ -17,7 +17,13 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "rice",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16649/risotto-with-sun-dried-tomatoes-and-m/"
 }

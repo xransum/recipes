@@ -19,7 +19,11 @@
     "1/2 teaspoon seasoning salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238727/veggie-loaf/"
 }

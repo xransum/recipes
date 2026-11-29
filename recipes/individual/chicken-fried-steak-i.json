@@ -20,7 +20,11 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14590/chicken-fried-steak-i/"
 }

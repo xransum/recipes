@@ -16,7 +16,11 @@
     "1 (9 inch) unbaked pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46570/basic-quiche-by-shelly/"
 }

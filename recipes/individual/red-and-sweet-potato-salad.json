@@ -20,7 +20,11 @@
     "1 pinch paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238265/red-and-sweet-potato-salad/"
 }

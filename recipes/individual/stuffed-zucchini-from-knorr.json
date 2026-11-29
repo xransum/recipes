@@ -13,7 +13,9 @@
     "1 cup shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245959/stuffed-zucchini-from-knorr/"
 }

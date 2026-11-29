@@ -8,7 +8,11 @@
     "1 gallon raspberry sherbet"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20640/yummy-pink-punch/"
 }

@@ -16,7 +16,12 @@
     "2 squares BAKER'S Semi-Sweet Chocolate, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214273/chocolate-and-peanut-butter-ribbon-de/"
 }

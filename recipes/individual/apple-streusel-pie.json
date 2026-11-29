@@ -19,7 +19,11 @@
     "2 recipes unbaked pie shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17263/apple-streusel-pie/"
 }

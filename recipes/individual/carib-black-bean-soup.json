@@ -27,7 +27,10 @@
     "1/4 cup chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13300/carib-black-bean-soup/"
 }

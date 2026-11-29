@@ -22,7 +22,11 @@
     "Salt and pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255677/breakfast-cheesesteaks/"
 }

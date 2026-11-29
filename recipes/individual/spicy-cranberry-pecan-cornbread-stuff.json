@@ -22,7 +22,14 @@
     "1 1/2 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "fruit",
+    "nuts",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128863/spicy-cranberry-pecan-cornbread-stuff/"
 }

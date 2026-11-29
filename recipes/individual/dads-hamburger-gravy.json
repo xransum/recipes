@@ -16,7 +16,11 @@
     "1/2 cup all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86348/dads-hamburger-gravy/"
 }

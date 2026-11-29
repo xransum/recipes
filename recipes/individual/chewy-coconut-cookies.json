@@ -17,7 +17,12 @@
     "1 1/3 cups flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9589/chewy-coconut-cookies/"
 }

@@ -10,7 +10,11 @@
     "2 (10.75 ounce) cans condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22606/hot-chicken-dip/"
 }

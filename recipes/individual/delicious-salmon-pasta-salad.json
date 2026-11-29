@@ -19,7 +19,12 @@
     "10 ounces canned salmon, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158272/delicious-salmon-pasta-salad/"
 }

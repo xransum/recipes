@@ -22,7 +22,11 @@
     "ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238964/tomato-bisque-with-chicken/"
 }

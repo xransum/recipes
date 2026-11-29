@@ -15,7 +15,9 @@
     "1 tablespoon milk (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148048/dutch-boterkoek/"
 }

@@ -22,7 +22,11 @@
     "1 lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15864/irish-whiskey-cake/"
 }

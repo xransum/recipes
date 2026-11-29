@@ -15,7 +15,11 @@
     "16 toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240028/pistachio-stuffed-jalapenos/"
 }

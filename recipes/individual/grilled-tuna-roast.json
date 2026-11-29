@@ -15,7 +15,12 @@
     "2 pounds fresh tuna roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "roasted",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83622/grilled-tuna-roast/"
 }

@@ -20,7 +20,12 @@
     "1 tablespoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fried",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246925/fried-jackfruit-with-chocolate-sauce/"
 }

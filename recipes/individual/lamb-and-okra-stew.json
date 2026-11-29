@@ -26,7 +26,11 @@
     "1 teaspoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76157/lamb-and-okra-stew/"
 }

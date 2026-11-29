@@ -21,7 +21,11 @@
     "1/2 cup lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23428/meatball-lemon-soup/"
 }

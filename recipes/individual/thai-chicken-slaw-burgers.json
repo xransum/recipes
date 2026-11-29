@@ -25,7 +25,11 @@
     "2 cups coleslaw mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238206/thai-chicken-slaw-burgers/"
 }

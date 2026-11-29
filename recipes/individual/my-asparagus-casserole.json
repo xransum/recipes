@@ -26,7 +26,12 @@
     "2 cups shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220245/my-asparagus-casserole/"
 }

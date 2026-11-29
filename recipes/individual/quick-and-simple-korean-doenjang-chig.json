@@ -14,7 +14,14 @@
     "1 jalapeno pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "quick",
+    "soup",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212699/quick-and-simple-korean-doenjang-chig/"
 }

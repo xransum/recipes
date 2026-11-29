@@ -14,7 +14,12 @@
     "1/2 teaspoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15941/apple-pie-iv/"
 }

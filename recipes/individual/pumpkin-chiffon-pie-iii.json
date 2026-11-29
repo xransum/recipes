@@ -24,7 +24,10 @@
     "1/3 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24120/pumpkin-chiffon-pie-iii/"
 }

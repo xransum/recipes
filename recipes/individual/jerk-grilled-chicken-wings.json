@@ -24,7 +24,11 @@
     "12 large chicken wings, tips removed and wings cut apart at joint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215699/jerk-grilled-chicken-wings/"
 }

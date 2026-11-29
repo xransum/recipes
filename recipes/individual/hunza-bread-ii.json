@@ -19,7 +19,10 @@
     "2 egg whites, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18169/hunza-bread-ii/"
 }

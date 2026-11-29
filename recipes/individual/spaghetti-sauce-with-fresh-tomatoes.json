@@ -14,7 +14,13 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254517/spaghetti-sauce-with-fresh-tomatoes/"
 }

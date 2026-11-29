@@ -26,7 +26,11 @@
     "1 tablespoon chopped garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155108/papa-felicos-garlic-sausage-bread/"
 }

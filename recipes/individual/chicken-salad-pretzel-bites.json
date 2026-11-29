@@ -20,7 +20,11 @@
     "4 cherry tomatoes, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255132/chicken-salad-pretzel-bites/"
 }

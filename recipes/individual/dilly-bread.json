@@ -23,7 +23,10 @@
     "1 teaspoon kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6679/dilly-bread/"
 }

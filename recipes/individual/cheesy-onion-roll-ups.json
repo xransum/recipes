@@ -16,7 +16,12 @@
     "1 (16 ounce) jar picante sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24925/cheesy-onion-roll-ups/"
 }

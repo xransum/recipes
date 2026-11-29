@@ -37,7 +37,11 @@
     "4 (10 inch) flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237209/quesadillas-de-los-bajos/"
 }

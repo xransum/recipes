@@ -19,7 +19,13 @@
     "1 cup plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7763/greek-lemon-cake/"
 }

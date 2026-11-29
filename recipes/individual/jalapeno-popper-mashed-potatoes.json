@@ -16,7 +16,11 @@
     "1/2 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244378/jalapeno-popper-mashed-potatoes/"
 }

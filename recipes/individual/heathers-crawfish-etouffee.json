@@ -19,7 +19,9 @@
     "1 pound peeled crawfish tails"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139196/heathers-crawfish-etouffee/"
 }

@@ -15,7 +15,13 @@
     "1 apple, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "slow-cooker",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239733/slow-cooker-cranberry-punch/"
 }

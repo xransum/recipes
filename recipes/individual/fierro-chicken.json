@@ -17,7 +17,11 @@
     "6 skinless, boneless chicken breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109731/fierro-chicken/"
 }

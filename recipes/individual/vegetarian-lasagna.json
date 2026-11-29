@@ -20,7 +20,12 @@
     "1 cup ricotta cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14003/vegetarian-lasagna/"
 }

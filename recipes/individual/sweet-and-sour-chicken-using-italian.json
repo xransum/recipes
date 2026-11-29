@@ -19,7 +19,12 @@
     "1 red bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "italian",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230321/sweet-and-sour-chicken-using-italian/"
 }

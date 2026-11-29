@@ -11,7 +11,11 @@
     "1 (6 ounce) can frozen lemonade concentrate, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20629/kool-ade-punch/"
 }

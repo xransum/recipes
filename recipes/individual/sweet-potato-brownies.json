@@ -22,7 +22,11 @@
     "1 teaspoon milk, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238696/sweet-potato-brownies/"
 }

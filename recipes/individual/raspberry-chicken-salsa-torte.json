@@ -18,7 +18,12 @@
     "sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "mexican",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8803/raspberry-chicken-salsa-torte/"
 }

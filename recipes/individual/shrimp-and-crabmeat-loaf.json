@@ -17,7 +17,11 @@
     "1 (1 pound) loaf French bread, halved horizontally"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25875/shrimp-and-crabmeat-loaf/"
 }

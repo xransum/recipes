@@ -25,7 +25,10 @@
     "Polenta for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/short-ribs-braised-with-barolo.html"
 }

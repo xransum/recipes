@@ -23,7 +23,13 @@
     "2 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18515/mamas-cornbread-and-sausage-turkey-d/"
 }

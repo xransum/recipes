@@ -11,7 +11,11 @@
     "1 tablespoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214701/tofu-dream-pudding-and-pie-filling/"
 }

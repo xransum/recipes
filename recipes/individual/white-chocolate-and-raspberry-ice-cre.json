@@ -19,7 +19,12 @@
     "1 (12 ounce) package frozen raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222319/white-chocolate-and-raspberry-ice-cre/"
 }

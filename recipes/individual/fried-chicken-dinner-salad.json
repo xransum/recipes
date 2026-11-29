@@ -21,7 +21,11 @@
     "6 tablespoons ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257051/fried-chicken-dinner-salad/"
 }

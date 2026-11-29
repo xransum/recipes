@@ -17,7 +17,12 @@
     "1 1/2 cups salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255370/vegan-cheese-sauce/"
 }

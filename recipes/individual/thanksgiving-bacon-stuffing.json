@@ -17,7 +17,10 @@
     "2 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240668/thanksgiving-bacon-stuffing/"
 }

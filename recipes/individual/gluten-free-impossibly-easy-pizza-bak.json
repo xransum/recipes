@@ -15,7 +15,13 @@
     "1 (8 ounce) package shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "gluten-free",
+    "italian",
+    "pizza",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238829/gluten-free-impossibly-easy-pizza-bak/"
 }

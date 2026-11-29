@@ -15,7 +15,10 @@
     "1/4 teaspoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219132/gingered-carrot-soup/"
 }

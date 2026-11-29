@@ -16,7 +16,10 @@
     "1/2 cup orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169983/sharyls-spicy-chicken/"
 }

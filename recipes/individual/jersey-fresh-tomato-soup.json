@@ -20,7 +20,11 @@
     "1/4 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218791/jersey-fresh-tomato-soup/"
 }

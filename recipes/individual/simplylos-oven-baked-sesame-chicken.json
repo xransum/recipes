@@ -23,7 +23,11 @@
     "1 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218940/simplylos-oven-baked-sesame-chicken/"
 }

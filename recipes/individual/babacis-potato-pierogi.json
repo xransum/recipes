@@ -20,7 +20,10 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25341/babacis-potato-pierogi/"
 }

@@ -20,7 +20,11 @@
     "water as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20781/saltimbocca-alla-pollo/"
 }

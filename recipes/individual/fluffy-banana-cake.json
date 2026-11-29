@@ -19,7 +19,12 @@
     "4 cups whipped heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7733/fluffy-banana-cake/"
 }

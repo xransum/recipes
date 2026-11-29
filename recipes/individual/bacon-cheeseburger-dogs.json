@@ -21,7 +21,11 @@
     "2 teaspoons hamburger seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236119/bacon-cheeseburger-dogs/"
 }

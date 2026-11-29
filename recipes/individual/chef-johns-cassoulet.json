@@ -45,7 +45,11 @@
     "1/4 cup cooking liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246668/chef-johns-cassoulet/"
 }

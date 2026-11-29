@@ -14,7 +14,10 @@
     "1 teaspoon onion powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163062/crispy-turnip-fries/"
 }

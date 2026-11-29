@@ -15,7 +15,11 @@
     "1 (10 ounce) package frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234902/tammys-crab-salad/"
 }

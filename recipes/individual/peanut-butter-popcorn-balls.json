@@ -12,7 +12,10 @@
     "20 cups popped popcorn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234943/peanut-butter-popcorn-balls/"
 }

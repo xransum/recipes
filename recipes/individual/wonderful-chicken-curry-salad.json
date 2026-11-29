@@ -15,7 +15,12 @@
     "1/2 cup chopped onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45807/wonderful-chicken-curry-salad/"
 }

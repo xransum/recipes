@@ -24,7 +24,11 @@
     "1 2/3 tablespoons minced garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228844/roast-chicken-and-vegetables/"
 }

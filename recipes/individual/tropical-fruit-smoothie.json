@@ -11,7 +11,11 @@
     "5 cubes  ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16975/tropical-fruit-smoothie/"
 }

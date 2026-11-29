@@ -18,7 +18,12 @@
     "Sour cream, shredded cheese, chopped cilantro, lime wedges, tortilla strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246351/fajita-chili-with-knorr-rice-sides/"
 }

@@ -17,7 +17,10 @@
     "1/2 cup wheat and barley nugget cereal (e.g. Grape-Nuts™)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24842/crunchy-wheat-and-rye/"
 }

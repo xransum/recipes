@@ -20,7 +20,11 @@
     "paprika to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24920/hot-clam-dip-iii/"
 }

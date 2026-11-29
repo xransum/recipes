@@ -25,7 +25,11 @@
     "1 tablespoon multicolored candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22693/king-cake/"
 }

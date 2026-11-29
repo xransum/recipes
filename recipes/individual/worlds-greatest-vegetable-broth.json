@@ -23,7 +23,11 @@
     "1 gallon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14033/worlds-greatest-vegetable-broth/"
 }

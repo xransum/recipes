@@ -16,7 +16,12 @@
     "1 hard-boiled egg, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "nuts",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232259/crunchy-chicken-salad/"
 }

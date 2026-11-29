@@ -12,7 +12,11 @@
     "4 limes, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8935/easy-garlic-ginger-chicken/"
 }

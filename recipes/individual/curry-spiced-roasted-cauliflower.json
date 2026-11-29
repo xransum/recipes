@@ -19,7 +19,13 @@
     "1 Tbs. red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/curry-spiced-roasted-cauliflower.html"
 }

@@ -14,7 +14,11 @@
     "1/2 cup sweet and sour mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32234/a-perfect-margarita/"
 }

@@ -16,7 +16,9 @@
     "1/2 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112747/grandmas-quail/"
 }

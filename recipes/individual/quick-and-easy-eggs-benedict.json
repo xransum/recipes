@@ -20,7 +20,12 @@
     "4 English muffins, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70628/quick-and-easy-eggs-benedict/"
 }

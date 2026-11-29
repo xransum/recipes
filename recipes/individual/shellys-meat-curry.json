@@ -24,7 +24,12 @@
     "4  potatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73479/shellys-meat-curry/"
 }

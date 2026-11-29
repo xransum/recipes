@@ -27,7 +27,11 @@
     "1 teaspoon orange extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255874/orange-flax-power-bites/"
 }

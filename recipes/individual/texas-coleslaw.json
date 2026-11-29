@@ -16,7 +16,11 @@
     "2 radishes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20666/texas-coleslaw/"
 }

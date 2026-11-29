@@ -27,7 +27,13 @@
     "Extra virgin olive oil cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "breakfast",
+    "chicken",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236337/country-style-chicken-sausage-eggs-be/"
 }

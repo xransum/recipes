@@ -11,7 +11,10 @@
     "8 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91597/original-homemade-italian-beef/"
 }

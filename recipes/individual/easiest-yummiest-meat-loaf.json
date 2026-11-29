@@ -12,7 +12,11 @@
     "2 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230177/easiest-yummiest-meat-loaf/"
 }

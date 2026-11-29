@@ -23,7 +23,11 @@
     "1 (9 inch) unbaked pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245078/tuscan-chicken-pot-pie/"
 }

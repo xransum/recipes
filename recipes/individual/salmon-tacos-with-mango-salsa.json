@@ -30,7 +30,13 @@
     "2 limes, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246846/salmon-tacos-with-mango-salsa/"
 }

@@ -16,7 +16,12 @@
     "12 large fresh strawberries (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "healthy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244212/light-and-airy-strawberry-cupcakes/"
 }

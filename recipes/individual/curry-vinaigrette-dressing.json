@@ -13,7 +13,13 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237057/curry-vinaigrette-dressing/"
 }

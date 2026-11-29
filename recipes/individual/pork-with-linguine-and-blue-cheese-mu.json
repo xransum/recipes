@@ -19,7 +19,14 @@
     "1 tablespoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139975/pork-with-linguine-and-blue-cheese-mu/"
 }

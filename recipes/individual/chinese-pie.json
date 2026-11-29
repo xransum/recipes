@@ -15,7 +15,12 @@
     "4 cups mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229343/chinese-pie/"
 }

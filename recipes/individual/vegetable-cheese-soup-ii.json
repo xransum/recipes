@@ -15,7 +15,11 @@
     "32 ounces processed cheese food, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13046/vegetable-cheese-soup-ii/"
 }

@@ -36,7 +36,11 @@
     "1 hot red chile pepper, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220253/my-husbands-pad-thai-noodles/"
 }

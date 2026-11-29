@@ -33,7 +33,10 @@
     "1 tablespoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219987/valentines-day-strawberry-muffins/"
 }

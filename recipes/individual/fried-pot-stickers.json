@@ -20,7 +20,10 @@
     "vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255952/fried-pot-stickers/"
 }

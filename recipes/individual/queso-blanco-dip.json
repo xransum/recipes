@@ -16,7 +16,11 @@
     "1/8 teaspoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256918/queso-blanco-dip/"
 }

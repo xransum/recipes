@@ -25,7 +25,10 @@
     "salt and ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237499/chef-johns-chicken-french/"
 }

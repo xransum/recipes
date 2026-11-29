@@ -19,7 +19,10 @@
     "2 cups shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234529/sandys-frito-pie/"
 }

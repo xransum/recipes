@@ -22,7 +22,12 @@
     "1/2 pound salad shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77572/bubbas-jambalaya/"
 }

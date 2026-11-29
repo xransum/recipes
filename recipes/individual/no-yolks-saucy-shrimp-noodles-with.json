@@ -19,7 +19,10 @@
     "Chopped fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240721/no-yolks-saucy-shrimp-noodles-with/"
 }

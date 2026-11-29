@@ -14,7 +14,11 @@
     "1 cup honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17812/fish-and-things-teriyaki-marinade/"
 }

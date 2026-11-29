@@ -16,7 +16,11 @@
     "3/4 cup instant rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220488/brunzies-baseball-casserole/"
 }

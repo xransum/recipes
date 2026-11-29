@@ -18,7 +18,10 @@
     "8 (6 inch) flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/181149/fiesta-chicken-enchiladas/"
 }

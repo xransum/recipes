@@ -19,7 +19,13 @@
     "1 recipe Chinese Steamed Buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7032/chinese-steamed-buns-with-bbq-pork-fi/"
 }

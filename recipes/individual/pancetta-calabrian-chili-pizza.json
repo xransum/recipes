@@ -22,7 +22,11 @@
     "Olive oil for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pancetta-calabrian-chili-pizza.html"
 }

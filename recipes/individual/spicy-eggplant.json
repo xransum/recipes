@@ -19,7 +19,10 @@
     "1/2 teaspoon Asian (toasted) sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215026/spicy-eggplant/"
 }

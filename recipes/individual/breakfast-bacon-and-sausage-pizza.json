@@ -20,7 +20,12 @@
     "2 cups shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229023/breakfast-bacon-and-sausage-pizza/"
 }

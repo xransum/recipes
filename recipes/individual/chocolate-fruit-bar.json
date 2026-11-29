@@ -19,7 +19,10 @@
     "1 cup chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10055/chocolate-fruit-bar/"
 }

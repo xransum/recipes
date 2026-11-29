@@ -15,7 +15,11 @@
     "1 (21 ounce) can cherry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15139/cherry-cobbler-ii/"
 }

@@ -20,7 +20,12 @@
     "3/4 cup French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233391/creamy-hamburger-potato-casserole/"
 }

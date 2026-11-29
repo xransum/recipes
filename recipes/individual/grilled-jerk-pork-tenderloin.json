@@ -30,7 +30,11 @@
     "2 1/2 pounds pork tenderloin, butterflied and pounded to 3/4 inch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62223/grilled-jerk-pork-tenderloin/"
 }

@@ -20,7 +20,12 @@
     "6 green onions, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235443/beccas-potato-bacon-soup/"
 }

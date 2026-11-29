@@ -21,7 +21,11 @@
     "1 (16 ounce) package spaghetti, broken into 2-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217055/cascadia-fideua/"
 }

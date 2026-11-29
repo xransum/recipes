@@ -29,7 +29,11 @@
     "1/2 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232322/garden-fresh-vegetable-beef-soup/"
 }

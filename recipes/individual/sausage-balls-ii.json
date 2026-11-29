@@ -11,7 +11,9 @@
     "1 pound fresh, ground pork sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17195/sausage-balls-ii/"
 }

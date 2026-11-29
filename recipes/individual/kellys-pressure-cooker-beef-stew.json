@@ -23,7 +23,11 @@
     "2 cups peeled baby carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220861/kellys-pressure-cooker-beef-stew/"
 }

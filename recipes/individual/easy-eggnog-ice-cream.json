@@ -9,7 +9,11 @@
     "1 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131936/easy-eggnog-ice-cream/"
 }

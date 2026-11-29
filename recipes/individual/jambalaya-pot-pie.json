@@ -26,7 +26,12 @@
     "1 beaten egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216886/jambalaya-pot-pie/"
 }

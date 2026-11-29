@@ -18,7 +18,11 @@
     "1 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247040/spam-and-potato-soup/"
 }

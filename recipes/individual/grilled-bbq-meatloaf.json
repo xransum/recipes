@@ -20,7 +20,12 @@
     "1/2 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215787/grilled-bbq-meatloaf/"
 }

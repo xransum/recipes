@@ -12,7 +12,12 @@
     "1/4 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "drinks",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165288/dirty-martini-cheese-spread/"
 }

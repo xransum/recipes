@@ -24,7 +24,11 @@
     "1 teaspoon ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234327/zucchini-plum-bread/"
 }

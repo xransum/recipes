@@ -19,7 +19,12 @@
     "1 cup shredded Colby-Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mexican",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229212/mexican-lasagna---no-lasagna-noodles/"
 }

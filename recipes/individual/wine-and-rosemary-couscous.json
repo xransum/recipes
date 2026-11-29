@@ -12,7 +12,10 @@
     "1 cup couscous, regular or whole wheat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231920/wine-and-rosemary-couscous/"
 }

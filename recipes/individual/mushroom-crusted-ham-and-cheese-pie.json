@@ -22,7 +22,12 @@
     "1 tablespoon chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19464/mushroom-crusted-ham-and-cheese-pie/"
 }

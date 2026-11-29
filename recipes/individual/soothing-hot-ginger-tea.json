@@ -9,7 +9,11 @@
     "1 black tea bag (such as Lipton)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256587/soothing-hot-ginger-tea/"
 }

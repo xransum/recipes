@@ -39,7 +39,12 @@
     "8 ounces provolone cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/135885/beer-cheese-philly-steak-casserole/"
 }

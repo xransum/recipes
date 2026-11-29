@@ -16,7 +16,12 @@
     "1 onion, sliced into rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fried",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218536/flavorful-chicken-fried-steaks-with-g/"
 }

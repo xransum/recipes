@@ -17,7 +17,11 @@
     "1/4 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239011/maple-chicken-curry/"
 }

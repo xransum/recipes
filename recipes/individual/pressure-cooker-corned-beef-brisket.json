@@ -12,7 +12,9 @@
     "1 (12 ounce) bottle beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256749/pressure-cooker-corned-beef-brisket/"
 }

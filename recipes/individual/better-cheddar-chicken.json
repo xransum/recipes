@@ -16,7 +16,10 @@
     "8 skinless, boneless chicken breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52310/better-cheddar-chicken/"
 }

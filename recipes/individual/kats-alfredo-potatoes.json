@@ -19,7 +19,11 @@
     "dried parsley to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87550/kats-alfredo-potatoes/"
 }

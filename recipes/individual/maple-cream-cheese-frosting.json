@@ -10,7 +10,11 @@
     "1/4 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179897/maple-cream-cheese-frosting/"
 }

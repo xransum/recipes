@@ -17,7 +17,10 @@
     "1 cup olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18842/my-own-famous-stuffed-grape-leaves/"
 }

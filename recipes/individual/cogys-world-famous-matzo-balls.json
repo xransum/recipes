@@ -19,7 +19,9 @@
     "2 quarts chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142910/cogys-world-famous-matzo-balls/"
 }

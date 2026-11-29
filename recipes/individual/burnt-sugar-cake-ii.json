@@ -20,7 +20,11 @@
     "2/3 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8216/burnt-sugar-cake-ii/"
 }

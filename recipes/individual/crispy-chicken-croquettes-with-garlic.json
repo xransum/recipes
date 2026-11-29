@@ -33,7 +33,12 @@
     "1/4 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "garlic",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247263/crispy-chicken-croquettes-with-garlic/"
 }

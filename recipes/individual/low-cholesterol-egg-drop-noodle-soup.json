@@ -15,7 +15,13 @@
     "1 teaspoon sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "mushroom",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237872/low-cholesterol-egg-drop-noodle-soup/"
 }

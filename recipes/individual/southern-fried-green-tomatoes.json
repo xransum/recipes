@@ -14,7 +14,11 @@
     "3 green tomatoes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22174/southern-fried-green-tomatoes/"
 }

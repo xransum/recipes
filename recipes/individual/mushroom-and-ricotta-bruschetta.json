@@ -30,7 +30,13 @@
     "salt and freshly ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231006/mushroom-and-ricotta-bruschetta/"
 }

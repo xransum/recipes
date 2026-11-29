@@ -24,7 +24,11 @@
     "1/2 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153927/stuffed-chicken-breasts-with-cornbrea/"
 }

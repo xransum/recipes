@@ -19,7 +19,12 @@
     "7 cups all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6859/sourdough-tomato-bread/"
 }

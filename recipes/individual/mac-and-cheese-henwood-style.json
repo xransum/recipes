@@ -20,7 +20,11 @@
     "1/4 teaspoon dry mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203752/mac-and-cheese-henwood-style/"
 }

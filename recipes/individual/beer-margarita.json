@@ -9,7 +9,11 @@
     "3 (12 fluid ounce) cans or bottles beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20407/beer-margarita/"
 }

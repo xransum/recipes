@@ -26,7 +26,12 @@
     "1/2 cup seasoned croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245081/creamy-spiced-pumpkin-soup/"
 }

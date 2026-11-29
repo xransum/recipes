@@ -13,7 +13,11 @@
     "1/2 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215366/basil-pesto-almonds/"
 }

@@ -13,7 +13,11 @@
     "1 tablespoon prepared yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228283/ham-salad-spread/"
 }

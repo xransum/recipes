@@ -15,7 +15,12 @@
     "1 1/2 cups orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228009/cranberry-orange-iced-tea/"
 }

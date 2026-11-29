@@ -22,7 +22,12 @@
     "1/2 cup shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220068/baked-ziti-with-johnsonville-italian/"
 }

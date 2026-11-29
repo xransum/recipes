@@ -29,7 +29,10 @@
     "1 egg white, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240764/pheasant-pot-pie/"
 }

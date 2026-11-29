@@ -23,7 +23,11 @@
     "2 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222782/pineapple-teriyaki-burgers/"
 }

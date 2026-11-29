@@ -21,7 +21,9 @@
     "1/2 cup red candied cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9730/poinsettia-balls/"
 }

@@ -12,7 +12,11 @@
     "2 bone-in chicken breast, with skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85919/orange-soya-sauce-marinated-chicken/"
 }

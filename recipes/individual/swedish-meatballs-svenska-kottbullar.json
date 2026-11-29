@@ -28,7 +28,11 @@
     "1/2 (8 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216564/swedish-meatballs-svenska-kottbullar/"
 }

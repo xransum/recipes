@@ -33,7 +33,10 @@
     "1/2 cup heavy whipping cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220942/chef-johns-boston-cream-pie/"
 }

@@ -25,7 +25,11 @@
     "4 cups icing sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217814/great-canadian-heinz-ketchup-cake/"
 }

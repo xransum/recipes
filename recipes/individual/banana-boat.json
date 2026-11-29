@@ -11,7 +11,10 @@
     "6 miniature marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237959/banana-boat/"
 }

@@ -18,7 +18,11 @@
     "1 red onion, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142063/warm-sweet-potato-salad/"
 }

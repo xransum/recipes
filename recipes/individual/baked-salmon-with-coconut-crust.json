@@ -15,7 +15,11 @@
     "Cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "coconut",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86708/baked-salmon-with-coconut-crust/"
 }

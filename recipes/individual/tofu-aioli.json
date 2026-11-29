@@ -13,7 +13,11 @@
     "1 squeeze lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246410/tofu-aioli/"
 }

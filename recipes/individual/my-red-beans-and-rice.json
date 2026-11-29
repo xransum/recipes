@@ -26,7 +26,12 @@
     "3 cups cooked rice, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241281/my-red-beans-and-rice/"
 }

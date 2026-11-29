@@ -20,7 +20,11 @@
     "1 (10 ounce) package factory-washed baby spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76968/greek-style-shrimp-salad-on-a-bed-of/"
 }

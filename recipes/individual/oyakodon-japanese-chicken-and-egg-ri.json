@@ -18,7 +18,12 @@
     "4 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "eggs",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128589/oyakodon-japanese-chicken-and-egg-ri/"
 }

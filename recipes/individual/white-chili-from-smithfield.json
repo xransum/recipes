@@ -22,7 +22,12 @@
     "2 tablespoons minced fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244344/white-chili-from-smithfield/"
 }

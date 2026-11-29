@@ -18,7 +18,11 @@
     "1 tablespoon milk, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "cookies",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238192/cream-cheese-shortbread/"
 }

@@ -18,7 +18,11 @@
     "1/2 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241853/my-moms-lemon-meringue-pie/"
 }

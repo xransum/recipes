@@ -21,7 +21,12 @@
     "2 tablespoons vodka"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17764/chocolate-mocha-liqueur-cake-i/"
 }

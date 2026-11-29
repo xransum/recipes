@@ -18,7 +18,10 @@
     "8 slices Swiss cheese, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237358/hawaiian-ham-and-cheese-sliders/"
 }

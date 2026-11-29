@@ -14,7 +14,12 @@
     "1/2 teaspoon Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256719/pull-apart-pretzel-crisps-pizza/"
 }

@@ -20,7 +20,11 @@
     "1 cup uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106515/peruvian-chicken-soup-aguadito-de-po/"
 }

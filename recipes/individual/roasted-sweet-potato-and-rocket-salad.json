@@ -25,7 +25,12 @@
     "1 (2 inch) piece Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "roasted",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/195844/roasted-sweet-potato-and-rocket-salad/"
 }

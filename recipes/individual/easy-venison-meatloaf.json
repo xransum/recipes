@@ -16,7 +16,10 @@
     "1/4 cup barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230684/easy-venison-meatloaf/"
 }

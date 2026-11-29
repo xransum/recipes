@@ -18,7 +18,12 @@
     "1 (16 ounce) package shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76110/tava-or-turkish-stew/"
 }

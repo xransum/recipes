@@ -22,7 +22,10 @@
     "1 tablespoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231380/best-turkey-meatloaf/"
 }

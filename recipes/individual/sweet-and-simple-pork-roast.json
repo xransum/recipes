@@ -14,7 +14,12 @@
     "1 (2 pound) pork roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "quick",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235923/sweet-and-simple-pork-roast/"
 }

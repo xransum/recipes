@@ -12,7 +12,11 @@
     "2 cups chilled club soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221230/margarita-punch/"
 }

@@ -22,7 +22,11 @@
     "8 ounces cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8459/pumpkin-roll-ii/"
 }

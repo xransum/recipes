@@ -17,7 +17,13 @@
     "4 corn or flour tortilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mexican",
+    "pork",
+    "potato",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86422/bacon-potato-and-egg-taco-ole/"
 }

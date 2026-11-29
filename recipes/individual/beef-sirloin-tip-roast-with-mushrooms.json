@@ -16,7 +16,10 @@
     "1/4 cup beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229132/beef-sirloin-tip-roast-with-mushrooms/"
 }

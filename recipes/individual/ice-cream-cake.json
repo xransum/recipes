@@ -13,7 +13,12 @@
     "1/2 pint fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7772/ice-cream-cake/"
 }

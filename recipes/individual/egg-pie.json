@@ -15,7 +15,13 @@
     "1 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "eggs",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213008/egg-pie/"
 }

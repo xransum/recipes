@@ -12,7 +12,9 @@
     "2 (12 fluid ounce) cans beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23619/bone-in-ham-cooked-in-beer/"
 }

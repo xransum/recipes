@@ -15,7 +15,12 @@
     "2 slices bread, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236648/simple-french-toast-in-a-cup/"
 }

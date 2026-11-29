@@ -13,7 +13,10 @@
     "1 (7.2 ounce) package Original or Sesame Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246604/crab-rangoon-dip/"
 }

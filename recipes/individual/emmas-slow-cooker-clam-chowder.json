@@ -19,7 +19,13 @@
     "1 bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "seafood",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213757/emmas-slow-cooker-clam-chowder/"
 }

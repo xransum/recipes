@@ -18,7 +18,12 @@
     "1 fresh lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220194/roasted-parmesan-asparagus/"
 }

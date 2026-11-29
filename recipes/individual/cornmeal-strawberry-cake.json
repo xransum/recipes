@@ -18,7 +18,12 @@
     "1 cup sliced fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16440/cornmeal-strawberry-cake/"
 }

@@ -16,7 +16,11 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72277/peanut-butter-chicken/"
 }

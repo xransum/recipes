@@ -25,7 +25,11 @@
     "1 (14.5 ounce) can green beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130808/moms-portuguese-beef-stew/"
 }

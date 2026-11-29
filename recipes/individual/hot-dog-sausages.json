@@ -19,7 +19,11 @@
     "4 hot dog buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244199/hot-dog-sausages/"
 }

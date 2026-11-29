@@ -18,7 +18,11 @@
     "1/2 cup tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25135/throw-together-mexican-casserole/"
 }

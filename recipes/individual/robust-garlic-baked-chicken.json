@@ -20,7 +20,11 @@
     "1 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8643/robust-garlic-baked-chicken/"
 }

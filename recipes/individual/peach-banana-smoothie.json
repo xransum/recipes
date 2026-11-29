@@ -12,7 +12,11 @@
     "2 cubes ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232903/peach-banana-smoothie/"
 }

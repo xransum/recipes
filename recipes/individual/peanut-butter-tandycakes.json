@@ -19,7 +19,10 @@
     "2 cups creamy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8194/peanut-butter-tandycakes/"
 }

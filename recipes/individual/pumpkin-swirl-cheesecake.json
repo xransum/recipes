@@ -19,7 +19,13 @@
     "Dash of ground cloves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/127218/pumpkin-swirl-cheesecake/"
 }

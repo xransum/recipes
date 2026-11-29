@@ -20,7 +20,12 @@
     "1 teaspoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/137740/roasted-garlic-and-eggplant-soup/"
 }

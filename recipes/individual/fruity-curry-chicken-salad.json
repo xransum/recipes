@@ -16,7 +16,12 @@
     "3/4 cup light mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8932/fruity-curry-chicken-salad/"
 }

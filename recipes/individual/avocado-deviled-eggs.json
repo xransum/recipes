@@ -17,7 +17,13 @@
     "1 dash hot sauce, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "pork",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236809/avocado-deviled-eggs/"
 }

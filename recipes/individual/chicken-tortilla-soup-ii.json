@@ -20,7 +20,11 @@
     "5 boneless chicken breast halves, cooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13367/chicken-tortilla-soup-ii/"
 }

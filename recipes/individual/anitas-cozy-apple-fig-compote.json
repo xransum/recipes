@@ -11,7 +11,11 @@
     "1 1/2 cups apple cider"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216531/anitas-cozy-apple-fig-compote/"
 }

@@ -17,7 +17,12 @@
     "7 strawberries, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215115/summer-fruit-salad/"
 }

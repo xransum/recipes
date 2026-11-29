@@ -24,7 +24,12 @@
     "1/4 cup chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255989/spicy-chicken-and-hominy-mexican-soup/"
 }

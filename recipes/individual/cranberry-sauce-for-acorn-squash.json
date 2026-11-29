@@ -15,7 +15,13 @@
     "1/2 cup port wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pumpkin",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21559/cranberry-sauce-for-acorn-squash/"
 }

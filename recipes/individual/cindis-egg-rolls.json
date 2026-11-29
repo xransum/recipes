@@ -28,7 +28,10 @@
     "1 1/2 cups sweet and sour sauce for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54004/cindis-egg-rolls/"
 }

@@ -15,7 +15,9 @@
     "1/4 fluid ounce dark rum (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219905/bills-famous-pina-colada/"
 }

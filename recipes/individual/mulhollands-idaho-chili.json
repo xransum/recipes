@@ -18,7 +18,11 @@
     "1 (12 ounce) can tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152404/mulhollands-idaho-chili/"
 }

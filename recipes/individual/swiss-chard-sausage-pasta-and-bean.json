@@ -31,7 +31,13 @@
     "1 (6 ounce) container crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220696/swiss-chard-sausage-pasta-and-bean/"
 }

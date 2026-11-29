@@ -27,7 +27,9 @@
     "1 1/2 tablespoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6996/cinnamon-rolls-ii/"
 }

@@ -27,7 +27,11 @@
     "8 ounces shredded Monterey Jack cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218031/jalapeno-cream-cheese-chicken-enchila/"
 }

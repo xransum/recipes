@@ -26,7 +26,13 @@
     "1 red Thai chile pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245128/spicy-tan-tan-soup-tantanmen-or-dan/"
 }

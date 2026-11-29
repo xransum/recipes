@@ -9,7 +9,11 @@
     "1 medium apple, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254454/peanut-butter-yogurt-dip-from-yoplait/"
 }

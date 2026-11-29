@@ -18,7 +18,9 @@
     "4 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214976/dads-favorite-detroit-style-roquefor/"
 }

@@ -11,7 +11,9 @@
     "1/2 cup Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19619/chicken-on-a-stick/"
 }

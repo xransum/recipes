@@ -21,7 +21,11 @@
     "8 sheets gelatin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256991/guinness-anniversary-cheesecake/"
 }

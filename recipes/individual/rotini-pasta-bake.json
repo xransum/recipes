@@ -16,7 +16,12 @@
     "3 cups shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11939/rotini-pasta-bake/"
 }

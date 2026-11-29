@@ -13,7 +13,11 @@
     "1 (8 ounce) jar cocktail sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23933/crab-and-cheese-spread/"
 }

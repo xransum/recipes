@@ -20,7 +20,11 @@
     "1 (16 ounce) package linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34628/linguine-with-clams-and-porcini-mushr/"
 }

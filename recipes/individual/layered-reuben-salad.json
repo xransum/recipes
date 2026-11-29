@@ -17,7 +17,10 @@
     "3/4 cup shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125670/layered-reuben-salad/"
 }

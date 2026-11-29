@@ -19,7 +19,10 @@
     "1/2 bunch fresh cilantro, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231097/caldo-de-pollo/"
 }

@@ -23,7 +23,11 @@
     "8 cups vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34774/curried-stew-with-lamb/"
 }

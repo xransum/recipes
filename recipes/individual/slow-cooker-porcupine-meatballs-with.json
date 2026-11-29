@@ -26,7 +26,11 @@
     "1 (16 ounce) package frozen pepper and onion stir fry vegetable blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78202/slow-cooker-porcupine-meatballs-with/"
 }

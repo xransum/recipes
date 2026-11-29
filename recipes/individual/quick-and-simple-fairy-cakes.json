@@ -12,7 +12,10 @@
     "4 eggs, beaten, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242306/quick-and-simple-fairy-cakes/"
 }

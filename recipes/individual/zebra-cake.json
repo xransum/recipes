@@ -8,7 +8,11 @@
     "2 cups whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18977/zebra-cake/"
 }

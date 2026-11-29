@@ -25,7 +25,10 @@
     "2 egg whites, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19884/whoopie-pies-viii/"
 }

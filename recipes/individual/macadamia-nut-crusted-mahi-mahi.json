@@ -23,7 +23,11 @@
     "white sugar to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84970/macadamia-nut-crusted-mahi-mahi/"
 }

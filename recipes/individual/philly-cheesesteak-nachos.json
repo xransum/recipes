@@ -13,7 +13,10 @@
     "2 fresh jalapeno peppers, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245684/philly-cheesesteak-nachos/"
 }

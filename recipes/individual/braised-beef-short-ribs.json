@@ -22,7 +22,11 @@
     "4 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16256/braised-beef-short-ribs/"
 }

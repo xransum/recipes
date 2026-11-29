@@ -17,7 +17,11 @@
     "1 untreated cedar plank"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202755/grilled-gingered-salmon/"
 }

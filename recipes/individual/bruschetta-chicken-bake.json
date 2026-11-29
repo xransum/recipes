@@ -15,7 +15,12 @@
     "1 cup CRACKER BARREL Shredded Mozzarella Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246100/bruschetta-chicken-bake/"
 }

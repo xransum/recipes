@@ -14,7 +14,11 @@
     "1 tablespoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240992/lemon-garlic-chicken-breasts/"
 }

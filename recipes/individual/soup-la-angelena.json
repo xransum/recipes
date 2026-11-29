@@ -26,7 +26,12 @@
     "1/4 cup barley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13276/soup-la-angelena/"
 }

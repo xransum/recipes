@@ -9,7 +9,12 @@
     "4 fluid ounces orange pekoe tea, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222557/blueberry-tea-cocktail/"
 }

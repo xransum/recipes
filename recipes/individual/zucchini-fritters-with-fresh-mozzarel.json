@@ -25,7 +25,11 @@
     "sea salt (such as Fleur de sel) for sprinkling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218583/zucchini-fritters-with-fresh-mozzarel/"
 }

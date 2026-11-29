@@ -20,7 +20,9 @@
     "2 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222594/sloppy-joe-sandwiches/"
 }

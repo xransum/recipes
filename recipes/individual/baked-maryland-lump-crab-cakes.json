@@ -20,7 +20,10 @@
     "1 pound lump crab meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139340/baked-maryland-lump-crab-cakes/"
 }

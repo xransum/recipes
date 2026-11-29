@@ -24,7 +24,12 @@
     "1/2 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220636/quick-and-easy-cheesy-red-scalloped-p/"
 }

@@ -25,7 +25,11 @@
     "1/4 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84142/stir-fried-shrimp-with-snow-peas-and/"
 }

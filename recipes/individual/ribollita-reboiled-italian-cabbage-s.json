@@ -29,7 +29,12 @@
     "1/2 cup olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/101494/ribollita-reboiled-italian-cabbage-s/"
 }

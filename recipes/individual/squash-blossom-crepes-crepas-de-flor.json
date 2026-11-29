@@ -27,7 +27,10 @@
     "1 cup grated Manchego cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214570/squash-blossom-crepes-crepas-de-flor/"
 }

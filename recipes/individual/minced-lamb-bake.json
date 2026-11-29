@@ -20,7 +20,11 @@
     "1 cup grated Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "lamb",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64447/minced-lamb-bake/"
 }

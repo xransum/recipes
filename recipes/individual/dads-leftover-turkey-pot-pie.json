@@ -25,7 +25,11 @@
     "4 (9 inch) unbaked pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215447/dads-leftover-turkey-pot-pie/"
 }

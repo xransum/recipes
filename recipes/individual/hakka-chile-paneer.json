@@ -26,7 +26,11 @@
     "1 tablespoon coarsely chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256593/hakka-chile-paneer/"
 }

@@ -13,7 +13,10 @@
     "1 dash garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81191/cadillac-pimento-cheese/"
 }

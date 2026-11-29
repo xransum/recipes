@@ -12,7 +12,10 @@
     "1 pita bread round, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215466/lunch-box-pita-pockets/"
 }

@@ -12,7 +12,10 @@
     "1 tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31845/blt-wraps/"
 }

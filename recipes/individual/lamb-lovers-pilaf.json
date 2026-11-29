@@ -19,7 +19,11 @@
     "1/4 cup slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18831/lamb-lovers-pilaf/"
 }

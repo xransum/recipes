@@ -13,7 +13,10 @@
     "1/2 red bell pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71127/garbanzo-bean-soup-ii/"
 }

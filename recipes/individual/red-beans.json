@@ -19,7 +19,11 @@
     "1 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18914/red-beans/"
 }

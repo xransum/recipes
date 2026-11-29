@@ -15,7 +15,12 @@
     "1 (3.5 ounce) package instant vanilla pudding mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7995/oreo-cookie-cake/"
 }

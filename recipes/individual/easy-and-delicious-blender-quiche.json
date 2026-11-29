@@ -21,7 +21,12 @@
     "1/2 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "french",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15861/easy-and-delicious-blender-quiche/"
 }

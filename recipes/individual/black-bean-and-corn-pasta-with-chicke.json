@@ -15,7 +15,11 @@
     "2 boneless chicken breast halves, cooked and cut into bite-sized pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19417/black-bean-and-corn-pasta-with-chicke/"
 }

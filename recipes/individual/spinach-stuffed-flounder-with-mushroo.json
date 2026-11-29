@@ -15,7 +15,11 @@
     "4 (4 ounce) fillets flounder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21729/spinach-stuffed-flounder-with-mushroo/"
 }

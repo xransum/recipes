@@ -13,7 +13,13 @@
     "1 (16 ounce) package sharp Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "potato",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21142/easy-au-gratin-potatoes/"
 }

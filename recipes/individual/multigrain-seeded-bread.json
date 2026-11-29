@@ -23,7 +23,11 @@
     "1 tablespoon 1% milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15770/multigrain-seeded-bread/"
 }

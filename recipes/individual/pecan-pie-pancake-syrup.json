@@ -16,7 +16,12 @@
     "1/2 cup chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229743/pecan-pie-pancake-syrup/"
 }

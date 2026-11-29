@@ -11,7 +11,13 @@
     "2 maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73882/pineapple-upside-down-cake-martinis/"
 }

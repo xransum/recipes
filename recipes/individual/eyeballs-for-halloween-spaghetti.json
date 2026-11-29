@@ -11,7 +11,12 @@
     "4 black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235027/eyeballs-for-halloween-spaghetti/"
 }

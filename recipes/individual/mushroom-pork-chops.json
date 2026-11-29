@@ -13,7 +13,10 @@
     "1 (10.75 ounce) can condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14746/mushroom-pork-chops/"
 }

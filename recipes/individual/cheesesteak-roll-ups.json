@@ -23,7 +23,12 @@
     "1 (9.74 ounce) package Idahoan Signature™ Russets Mashed Potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255426/cheesesteak-roll-ups/"
 }

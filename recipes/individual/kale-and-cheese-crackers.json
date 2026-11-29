@@ -19,7 +19,10 @@
     "1/2 teaspoon ground ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240260/kale-and-cheese-crackers/"
 }

@@ -21,7 +21,11 @@
     "2 cups cooked chicken, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237721/chicken-and-multi-grain-stir-fry/"
 }

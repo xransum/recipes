@@ -16,7 +16,11 @@
     "1 1/4 pounds chicken tenders"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255743/crunchy-walnut-coated-chicken-strips/"
 }

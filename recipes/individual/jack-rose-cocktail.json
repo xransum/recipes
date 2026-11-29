@@ -10,7 +10,11 @@
     "1/2 fluid ounce grenadine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217212/jack-rose-cocktail/"
 }

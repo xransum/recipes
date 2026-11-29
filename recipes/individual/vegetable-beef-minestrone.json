@@ -21,7 +21,12 @@
     "2 ounces spaghetti, broken into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21051/vegetable-beef-minestrone/"
 }

@@ -16,7 +16,12 @@
     "1 (3 pound) whole chicken, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "mexican",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67325/grilled-mexican-chicken/"
 }

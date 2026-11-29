@@ -18,7 +18,10 @@
     "3 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218341/mexican-flan-cakes/"
 }

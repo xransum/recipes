@@ -21,7 +21,10 @@
     "1 1/4 cups grape jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "drinks"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26597/cocktail-meatballs-ii/"
 }

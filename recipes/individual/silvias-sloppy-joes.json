@@ -14,7 +14,9 @@
     "1 tablespoon yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232957/silvias-sloppy-joes/"
 }

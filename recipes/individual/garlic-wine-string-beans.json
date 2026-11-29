@@ -12,7 +12,10 @@
     "1 teaspoon minced garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68302/garlic-wine-string-beans/"
 }

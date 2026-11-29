@@ -29,7 +29,11 @@
     "Whipped cream or vanilla ice cream, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244894/coffee-dusted-pear-galette/"
 }

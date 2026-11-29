@@ -15,7 +15,13 @@
     "2 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "rice",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242479/cheesy-bbq-rice-bites/"
 }

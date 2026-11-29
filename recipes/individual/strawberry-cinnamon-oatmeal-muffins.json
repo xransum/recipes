@@ -19,7 +19,11 @@
     "1/2 pint chopped fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71909/strawberry-cinnamon-oatmeal-muffins/"
 }

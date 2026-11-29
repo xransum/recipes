@@ -20,7 +20,12 @@
     "2 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139047/tuna-avocado-and-bacon-sandwich/"
 }

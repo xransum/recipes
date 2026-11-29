@@ -16,7 +16,10 @@
     "1 cup uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213109/anns-dirty-rice/"
 }

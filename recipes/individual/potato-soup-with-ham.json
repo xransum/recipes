@@ -19,7 +19,12 @@
     "48 fluid ounces low-sodium chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236009/potato-soup-with-ham/"
 }

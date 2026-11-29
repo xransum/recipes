@@ -33,7 +33,12 @@
     "1 lime, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230489/ponzu-chicken-sandwich/"
 }

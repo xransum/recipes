@@ -20,7 +20,12 @@
     "8 ounces shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21069/kielbasa-pasta-casserole/"
 }

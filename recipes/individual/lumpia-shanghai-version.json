@@ -18,7 +18,10 @@
     "1 1/2 quarts oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40351/lumpia-shanghai-version/"
 }

@@ -12,7 +12,10 @@
     "2 cups walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254497/cream-cheese-grapes/"
 }

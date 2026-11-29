@@ -13,7 +13,12 @@
     "5 medium green tomatoes, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48471/baked-green-tomatoes/"
 }

@@ -19,7 +19,12 @@
     "3/4 teaspoon baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214539/mexican-brownies/"
 }

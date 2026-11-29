@@ -10,7 +10,11 @@
     "1/2 cup fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218885/yummy-watermelon-pops/"
 }

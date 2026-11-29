@@ -25,7 +25,12 @@
     "1 cube chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222655/turkey-breast-with-gravy/"
 }

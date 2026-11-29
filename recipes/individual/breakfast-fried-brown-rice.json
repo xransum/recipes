@@ -19,7 +19,12 @@
     "1/2 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245318/breakfast-fried-brown-rice/"
 }

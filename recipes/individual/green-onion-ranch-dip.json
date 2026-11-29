@@ -12,7 +12,11 @@
     "1 jalapeno pepper, seeded and minced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178551/green-onion-ranch-dip/"
 }

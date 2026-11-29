@@ -16,7 +16,11 @@
     "2 teaspoons salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241303/banana-cornbread/"
 }

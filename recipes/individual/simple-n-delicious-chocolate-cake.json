@@ -17,7 +17,13 @@
     "1 cup cold, strong, brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8014/simple-n-delicious-chocolate-cake/"
 }

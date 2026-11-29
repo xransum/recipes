@@ -26,7 +26,11 @@
     "1 tablespoon chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "tomato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70907/mexican-turkey-burgers-with-pico-de-g/"
 }

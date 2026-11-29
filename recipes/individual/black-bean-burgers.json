@@ -24,7 +24,10 @@
     "8 slices smoked Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220658/black-bean-burgers/"
 }

@@ -12,7 +12,9 @@
     "9 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20880/dutch-babies-i/"
 }

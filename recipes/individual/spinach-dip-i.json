@@ -10,7 +10,10 @@
     "1 (.4 ounce) packet dry vegetable soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14864/spinach-dip-i/"
 }

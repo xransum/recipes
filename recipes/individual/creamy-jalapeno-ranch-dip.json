@@ -14,7 +14,12 @@
     "lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229509/creamy-jalapeno-ranch-dip/"
 }

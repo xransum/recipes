@@ -21,7 +21,11 @@
     "2 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170810/green-tea-mousse-cheesecake/"
 }

@@ -21,7 +21,11 @@
     "1/2 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223426/pumpkin-spice-bread/"
 }

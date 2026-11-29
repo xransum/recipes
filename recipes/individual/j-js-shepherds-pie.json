@@ -15,7 +15,11 @@
     "1 1/2 pounds mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241628/j-js-shepherds-pie/"
 }

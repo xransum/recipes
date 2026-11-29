@@ -28,7 +28,12 @@
     "2 teaspoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215622/tangy-apple-chicken-loaf/"
 }

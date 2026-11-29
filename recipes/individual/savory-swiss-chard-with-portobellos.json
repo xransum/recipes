@@ -15,7 +15,10 @@
     "2 cups grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218591/savory-swiss-chard-with-portobellos/"
 }

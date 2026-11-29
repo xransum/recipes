@@ -21,23 +21,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Soup/Stew",
-    "Milk/Cream",
-    "Fish",
-    "Pork",
-    "Potato",
-    "Shellfish",
-    "Dinner",
-    "Lunch",
-    "Seafood",
-    "Cod",
-    "Clam",
-    "Winter",
-    "Party",
-    "Dill",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free"
+    "pork",
+    "potato",
+    "seafood",
+    "soup"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/triple-seafood-chowder-with-dill-4968"

@@ -10,7 +10,10 @@
     "6 fluid ounces cold milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21667/easy-iced-coffee/"
 }

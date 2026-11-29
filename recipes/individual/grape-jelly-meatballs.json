@@ -12,7 +12,11 @@
     "3 (5 pound) bags frozen cocktail-size meatballs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239824/grape-jelly-meatballs/"
 }

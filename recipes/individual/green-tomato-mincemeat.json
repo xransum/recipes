@@ -22,7 +22,10 @@
     "2 lemons, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15860/green-tomato-mincemeat/"
 }

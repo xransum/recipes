@@ -10,7 +10,13 @@
     "3 tablespoons sweetened strawberry lemonade drink mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218887/refreshing-watermelon-lemonade-slush/"
 }

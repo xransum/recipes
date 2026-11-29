@@ -23,7 +23,11 @@
     "1 cup pipette pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213249/garbanzo-bean-and-sausage-stew/"
 }

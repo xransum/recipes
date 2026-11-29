@@ -10,7 +10,11 @@
     "4 slices shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38004/pizza-burgers-i/"
 }

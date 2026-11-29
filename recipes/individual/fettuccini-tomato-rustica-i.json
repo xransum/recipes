@@ -16,7 +16,10 @@
     "1/2 cup crumbled goat cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35351/fettuccini-tomato-rustica-i/"
 }

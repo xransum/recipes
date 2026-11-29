@@ -26,7 +26,13 @@
     "3/4 cup sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212818/five-meat-habanero-chili/"
 }

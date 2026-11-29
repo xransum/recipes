@@ -12,7 +12,12 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "lamb",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103964/rosemary-and-lamb-crispy-roast-potato/"
 }

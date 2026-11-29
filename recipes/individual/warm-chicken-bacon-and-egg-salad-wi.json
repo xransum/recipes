@@ -21,7 +21,14 @@
     "salt and ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "mushroom",
+    "pork",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232568/warm-chicken-bacon-and-egg-salad-wi/"
 }

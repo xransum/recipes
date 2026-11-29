@@ -15,7 +15,9 @@
     "1 dash sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9002/sesame-oil-chicken-wings/"
 }

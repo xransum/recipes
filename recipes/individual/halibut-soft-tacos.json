@@ -27,7 +27,11 @@
     "4 teaspoons taco sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228267/halibut-soft-tacos/"
 }

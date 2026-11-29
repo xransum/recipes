@@ -12,7 +12,10 @@
     "3 1/2 ounces red lumpfish caviar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89466/swedish-sour-cream-and-caviar-sauce-f/"
 }

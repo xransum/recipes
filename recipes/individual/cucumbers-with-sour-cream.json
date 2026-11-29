@@ -11,7 +11,9 @@
     "2 large cucumbers, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21086/cucumbers-with-sour-cream/"
 }

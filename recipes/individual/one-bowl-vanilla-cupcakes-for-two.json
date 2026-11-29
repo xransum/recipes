@@ -16,7 +16,9 @@
     "1 1/2 tablespoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244661/one-bowl-vanilla-cupcakes-for-two/"
 }

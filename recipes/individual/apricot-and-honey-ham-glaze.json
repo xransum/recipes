@@ -10,7 +10,11 @@
     "2 tablespoons orange marmalade"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214001/apricot-and-honey-ham-glaze/"
 }

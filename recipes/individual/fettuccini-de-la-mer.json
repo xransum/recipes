@@ -25,7 +25,9 @@
     "10 ounces dry fettuccini noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19313/fettuccini-de-la-mer/"
 }

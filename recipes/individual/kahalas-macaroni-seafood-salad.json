@@ -22,7 +22,11 @@
     "paprika to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87854/kahalas-macaroni-seafood-salad/"
 }

@@ -20,7 +20,10 @@
     "1 1/2 cups regular rolled oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140601/poochie-meat-cakes/"
 }

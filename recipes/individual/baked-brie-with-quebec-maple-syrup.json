@@ -11,7 +11,11 @@
     "1 18-inch French baguette, cut into 3/4-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213597/baked-brie-with-quebec-maple-syrup/"
 }

@@ -20,7 +20,11 @@
     "1/2 cup dark rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17456/golden-rum-cake/"
 }

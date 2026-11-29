@@ -15,7 +15,10 @@
     "3  pimento-stuffed green olives, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64406/southern-style-deviled-eggs/"
 }

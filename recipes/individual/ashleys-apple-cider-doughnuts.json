@@ -28,7 +28,11 @@
     "2 tablespoons apple cider"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239019/ashleys-apple-cider-doughnuts/"
 }

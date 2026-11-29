@@ -22,7 +22,10 @@
     "2 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216629/the-best-turkey-chili/"
 }

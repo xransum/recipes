@@ -14,7 +14,10 @@
     "8 skinned, boned duck breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/114442/grilled-wild-duck-breast/"
 }

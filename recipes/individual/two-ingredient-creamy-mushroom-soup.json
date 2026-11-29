@@ -8,7 +8,11 @@
     "2 cups goat's milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244678/two-ingredient-creamy-mushroom-soup/"
 }

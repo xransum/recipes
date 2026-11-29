@@ -11,7 +11,12 @@
     "1 (16 ounce) package prepared chocolate frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17395/chocolate-eclair-cake/"
 }

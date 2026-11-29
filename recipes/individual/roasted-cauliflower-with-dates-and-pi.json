@@ -16,7 +16,10 @@
     "1 clove garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236427/roasted-cauliflower-with-dates-and-pi/"
 }

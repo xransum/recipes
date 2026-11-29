@@ -19,7 +19,12 @@
     "9 ounces shredded Colby cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16881/burrito-pie/"
 }

@@ -11,7 +11,12 @@
     "1/4 avocado - peeled, pitted, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222293/avocado-blueberry-smoothie/"
 }

@@ -22,7 +22,10 @@
     "3/4 cup low-sodium chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/sauteed-chicken-breasts-with-fava-beans-and-green-garlic.html"
 }

@@ -11,7 +11,10 @@
     "1 slice lime wedge"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21458/blue-rita/"
 }

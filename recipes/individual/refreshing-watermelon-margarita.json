@@ -12,7 +12,12 @@
     "1/4 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254420/refreshing-watermelon-margarita/"
 }

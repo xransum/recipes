@@ -16,7 +16,13 @@
     "1 (8 ounce) package cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8106/easy-rich-chocolate-cake/"
 }

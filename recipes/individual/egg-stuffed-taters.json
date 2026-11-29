@@ -20,7 +20,11 @@
     "2 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240534/egg-stuffed-taters/"
 }

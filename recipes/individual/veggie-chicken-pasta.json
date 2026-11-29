@@ -21,7 +21,13 @@
     "1/2 cup feta cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237229/veggie-chicken-pasta/"
 }

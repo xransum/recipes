@@ -20,7 +20,10 @@
     "4 cups strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229849/strawberry-pavlova/"
 }

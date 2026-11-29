@@ -11,7 +11,11 @@
     "1/2 cup sweet pickles, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8790/chicken-salad-spread/"
 }

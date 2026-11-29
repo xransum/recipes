@@ -21,7 +21,11 @@
     "1 (2.25 ounce) package blanched slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8988/janets-chicken-casserole/"
 }

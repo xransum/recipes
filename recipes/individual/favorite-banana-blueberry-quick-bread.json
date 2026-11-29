@@ -19,7 +19,12 @@
     "1 cup mashed bananas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7163/favorite-banana-blueberry-quick-bread/"
 }

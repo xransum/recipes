@@ -18,7 +18,12 @@
     "1/4 cup caramel ice cream topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214846/philly-caramel-cheesecake-bars/"
 }

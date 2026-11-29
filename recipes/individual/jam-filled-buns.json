@@ -16,7 +16,9 @@
     "1/4 cup raspberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6909/jam-filled-buns/"
 }

@@ -23,7 +23,11 @@
     "3 tablespoons limoncello liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213067/refreshing-limoncello-cake/"
 }

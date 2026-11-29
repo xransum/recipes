@@ -15,7 +15,9 @@
     "4 (1-inch thick) pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218083/pork-chop-grill/"
 }

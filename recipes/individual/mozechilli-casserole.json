@@ -13,7 +13,11 @@
     "2 cups mozzarella cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11893/mozechilli-casserole/"
 }

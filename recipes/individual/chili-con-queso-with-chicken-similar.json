@@ -18,7 +18,10 @@
     "1/4 teaspoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218342/chili-con-queso-with-chicken-similar/"
 }

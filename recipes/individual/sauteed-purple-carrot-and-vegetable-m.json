@@ -22,7 +22,10 @@
     "2 cups fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237094/sauteed-purple-carrot-and-vegetable-m/"
 }

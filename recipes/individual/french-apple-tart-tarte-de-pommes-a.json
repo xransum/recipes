@@ -29,7 +29,12 @@
     "1/4 cup apricot jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "french",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77874/french-apple-tart-tarte-de-pommes-a/"
 }

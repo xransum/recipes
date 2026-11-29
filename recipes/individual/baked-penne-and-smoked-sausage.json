@@ -16,7 +16,12 @@
     "1 cup frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "grilled",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204353/baked-penne-and-smoked-sausage/"
 }

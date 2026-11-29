@@ -20,7 +20,11 @@
     "8 skinless, boneless chicken breast halves - pounded thin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70522/garlic-cheddar-chicken/"
 }

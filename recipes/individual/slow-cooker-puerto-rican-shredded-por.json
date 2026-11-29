@@ -21,7 +21,11 @@
     "1 teaspoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242124/slow-cooker-puerto-rican-shredded-por/"
 }

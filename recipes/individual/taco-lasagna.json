@@ -21,7 +21,13 @@
     "1 1/2 cups shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mexican",
+    "pasta",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23105/taco-lasagna/"
 }

@@ -14,7 +14,9 @@
     "1 (2 ounce) can chopped black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15378/cheaters-enchiladas/"
 }

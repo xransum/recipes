@@ -19,7 +19,11 @@
     "4 pounds chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246311/juicy-extra-flavored-grilled-chicken/"
 }

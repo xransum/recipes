@@ -15,7 +15,12 @@
     "1 teaspoon ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233012/no-sugar-oatmeal-cookies/"
 }

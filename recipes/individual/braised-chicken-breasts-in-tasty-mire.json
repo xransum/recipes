@@ -21,7 +21,9 @@
     "2 (32 fluid ounce) containers chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27781/braised-chicken-breasts-in-tasty-mire/"
 }

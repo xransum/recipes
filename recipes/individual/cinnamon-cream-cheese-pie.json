@@ -18,7 +18,10 @@
     "1 cup HERSHEY'S Cinnamon Chips, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36420/cinnamon-cream-cheese-pie/"
 }

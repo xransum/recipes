@@ -19,7 +19,13 @@
     "1 cup chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35725/gorgonzola-pepper-pasta-salad/"
 }

@@ -18,7 +18,9 @@
     "4 slices Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218509/fantastic-chicken-burgers/"
 }

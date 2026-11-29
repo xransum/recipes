@@ -10,7 +10,10 @@
     "1 clove garlic, pressed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47843/yakitori-marinade/"
 }

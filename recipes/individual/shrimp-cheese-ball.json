@@ -20,7 +20,11 @@
     "1/2 cup chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212767/shrimp-cheese-ball/"
 }

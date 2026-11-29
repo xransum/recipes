@@ -19,7 +19,11 @@
     "3/4 cup pomegranate arils"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255671/pomegranate-white-chocolate-muffins/"
 }

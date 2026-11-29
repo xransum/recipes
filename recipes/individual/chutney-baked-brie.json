@@ -13,7 +13,13 @@
     "1 French baguette, cut into 1/2 inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "indian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17638/chutney-baked-brie/"
 }

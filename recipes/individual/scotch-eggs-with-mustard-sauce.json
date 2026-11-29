@@ -24,7 +24,11 @@
     "4 ounces dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24343/scotch-eggs-with-mustard-sauce/"
 }

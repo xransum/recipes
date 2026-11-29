@@ -20,7 +20,11 @@
     "Lime or southwestern vinaigrette (such as Archer Farms™ Chipotle Lime Dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247179/carne-asada-salad/"
 }

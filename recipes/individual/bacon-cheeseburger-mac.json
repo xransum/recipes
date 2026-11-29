@@ -18,7 +18,11 @@
     "1 cup bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241357/bacon-cheeseburger-mac/"
 }

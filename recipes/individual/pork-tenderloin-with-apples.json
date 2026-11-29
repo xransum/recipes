@@ -20,7 +20,10 @@
     "2 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170876/pork-tenderloin-with-apples/"
 }

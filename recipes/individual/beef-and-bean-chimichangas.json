@@ -23,7 +23,9 @@
     "1 tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36766/beef-and-bean-chimichangas/"
 }

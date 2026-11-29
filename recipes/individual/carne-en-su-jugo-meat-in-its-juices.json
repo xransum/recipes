@@ -21,7 +21,11 @@
     "1  lime, cut into 6 wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213701/carne-en-su-jugo-meat-in-its-juices/"
 }

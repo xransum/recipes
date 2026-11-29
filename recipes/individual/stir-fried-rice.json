@@ -14,7 +14,12 @@
     "2 cups Minute White Rice, uncooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150439/stir-fried-rice/"
 }

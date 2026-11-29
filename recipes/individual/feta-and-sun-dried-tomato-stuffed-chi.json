@@ -19,7 +19,12 @@
     "4 strips roasted red pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mediterranean",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165559/feta-and-sun-dried-tomato-stuffed-chi/"
 }

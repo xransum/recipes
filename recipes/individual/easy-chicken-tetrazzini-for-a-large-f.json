@@ -26,7 +26,12 @@
     "1 dash paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232165/easy-chicken-tetrazzini-for-a-large-f/"
 }

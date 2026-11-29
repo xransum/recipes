@@ -22,7 +22,11 @@
     "1/4 teaspoon ground ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206729/red-pepper-potato-soup/"
 }

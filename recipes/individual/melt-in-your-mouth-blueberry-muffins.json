@@ -21,7 +21,10 @@
     "1 cup frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254936/melt-in-your-mouth-blueberry-muffins/"
 }

@@ -20,7 +20,10 @@
     "1/2 teaspoon freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178862/broiled-chicken-breasts-with-herbs-c/"
 }

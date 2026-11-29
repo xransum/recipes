@@ -26,7 +26,12 @@
     "1 pound small shrimp - peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12878/paella-iii/"
 }

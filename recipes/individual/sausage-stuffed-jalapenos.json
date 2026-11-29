@@ -14,7 +14,11 @@
     "1 (8 ounce) bottle Ranch dressing (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83500/sausage-stuffed-jalapenos/"
 }

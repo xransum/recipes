@@ -13,7 +13,9 @@
     "5 ounces dark chocolate, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/227982/tiger-butter-chocolates/"
 }

@@ -24,7 +24,12 @@
     "1 (16 ounce) package confectioners' sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223310/layered-peanut-butter-brownies/"
 }

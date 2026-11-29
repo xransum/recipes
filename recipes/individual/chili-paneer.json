@@ -26,7 +26,11 @@
     "2 green onions, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246254/chili-paneer/"
 }

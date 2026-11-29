@@ -11,7 +11,13 @@
     "1 1/2 cups creamy salad dressing, e.g. Miracle Whip ™"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "holiday",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154205/holiday-apple-side-salad/"
 }

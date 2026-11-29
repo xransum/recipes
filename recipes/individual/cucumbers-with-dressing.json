@@ -11,7 +11,11 @@
     "4 cups sliced cucumbers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230430/cucumbers-with-dressing/"
 }

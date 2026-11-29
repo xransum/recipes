@@ -22,7 +22,10 @@
     "3 drops vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244201/chef-johns-classic-strawberry-shortc/"
 }

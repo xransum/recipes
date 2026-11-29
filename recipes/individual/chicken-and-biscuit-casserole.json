@@ -25,7 +25,11 @@
     "2/3 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8700/chicken-and-biscuit-casserole/"
 }

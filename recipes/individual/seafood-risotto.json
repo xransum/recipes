@@ -20,7 +20,11 @@
     "ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89047/seafood-risotto/"
 }

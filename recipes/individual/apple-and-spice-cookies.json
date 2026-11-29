@@ -20,7 +20,13 @@
     "1 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10491/apple-and-spice-cookies/"
 }

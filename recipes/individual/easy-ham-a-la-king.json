@@ -11,7 +11,10 @@
     "8 baked biscuits, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238952/easy-ham-a-la-king/"
 }

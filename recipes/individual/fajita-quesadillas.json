@@ -15,7 +15,11 @@
     "1 cup shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234487/fajita-quesadillas/"
 }

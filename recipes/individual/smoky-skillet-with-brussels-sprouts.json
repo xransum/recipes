@@ -24,7 +24,11 @@
     "1 teaspoon chopped fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246621/smoky-skillet-with-brussels-sprouts/"
 }

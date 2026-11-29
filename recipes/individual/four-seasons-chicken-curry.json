@@ -26,7 +26,11 @@
     "1/2 cup light cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80662/four-seasons-chicken-curry/"
 }

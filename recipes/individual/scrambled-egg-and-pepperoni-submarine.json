@@ -14,7 +14,11 @@
     "12 slices pepperoni sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81406/scrambled-egg-and-pepperoni-submarine/"
 }

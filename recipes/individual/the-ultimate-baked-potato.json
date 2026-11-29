@@ -20,7 +20,11 @@
     "1 sheet Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245247/the-ultimate-baked-potato/"
 }

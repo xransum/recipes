@@ -24,7 +24,11 @@
     "1 teaspoon garam masala"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33407/quorn-and-chickpea-curry/"
 }

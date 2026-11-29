@@ -18,7 +18,10 @@
     "3 large fresh rosemary sprigs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240702/pine-cone-cheese-ball/"
 }

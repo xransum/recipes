@@ -17,7 +17,13 @@
     "1 tablespoon chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mexican",
+    "pasta",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19326/taco-beef-and-pasta/"
 }

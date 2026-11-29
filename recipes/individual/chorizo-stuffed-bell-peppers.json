@@ -28,7 +28,10 @@
     "1 (10.75 ounce) can tomato soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87137/chorizo-stuffed-bell-peppers/"
 }

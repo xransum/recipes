@@ -14,7 +14,10 @@
     "12 dinner rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176431/buffalo-chicken-sliders/"
 }

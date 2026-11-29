@@ -10,7 +10,9 @@
     "8  chicken legs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16255/logas-microwave-chicken/"
 }

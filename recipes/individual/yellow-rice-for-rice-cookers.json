@@ -14,7 +14,10 @@
     "1 cube chicken bouillon, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228475/yellow-rice-for-rice-cookers/"
 }

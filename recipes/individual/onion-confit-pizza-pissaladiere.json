@@ -35,7 +35,11 @@
     "2 Tbs. minced fresh marjoram"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "seafood"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/onion-confit-pizza-pissaladiere.html"
 }

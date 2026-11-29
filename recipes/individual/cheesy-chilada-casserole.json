@@ -30,7 +30,11 @@
     "1 large tomato, diced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240129/cheesy-chilada-casserole/"
 }

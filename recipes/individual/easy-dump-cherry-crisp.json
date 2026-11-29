@@ -15,7 +15,12 @@
     "1/2 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23171/easy-dump-cherry-crisp/"
 }

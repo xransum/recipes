@@ -15,7 +15,11 @@
     "4 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238172/bacon-avocado-salad/"
 }

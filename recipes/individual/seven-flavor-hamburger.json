@@ -19,7 +19,9 @@
     "6  hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45616/seven-flavor-hamburger/"
 }

@@ -17,7 +17,11 @@
     "5 pounds cooked and peeled whole crawfish tails"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/196664/crawfish-in-red-sauce/"
 }

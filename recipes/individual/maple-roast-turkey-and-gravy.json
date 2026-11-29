@@ -27,7 +27,12 @@
     "1 bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9155/maple-roast-turkey-and-gravy/"
 }

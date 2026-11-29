@@ -30,7 +30,12 @@
     "2 tablespoons soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13262/potato-penne-soup/"
 }

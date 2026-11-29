@@ -21,7 +21,12 @@
     "1 (12 fluid ounce) can evaporated milk, heated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12557/cheddar-quiche/"
 }

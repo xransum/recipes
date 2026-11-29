@@ -20,7 +20,11 @@
     "1/2 cup cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255962/simple-smoky-penne-and-meatballs/"
 }

@@ -10,7 +10,11 @@
     "1 (16 ounce) bottle Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17745/easy-italian-chicken-ii/"
 }

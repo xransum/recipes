@@ -16,7 +16,10 @@
     "Tortilla chips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228693/cheesy-southwest-chicken-skillet/"
 }

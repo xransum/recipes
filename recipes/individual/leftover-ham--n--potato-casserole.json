@@ -26,7 +26,11 @@
     "1/4 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220961/leftover-ham--n--potato-casserole/"
 }

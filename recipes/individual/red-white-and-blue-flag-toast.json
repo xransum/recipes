@@ -12,7 +12,9 @@
     "1 banana, sliced lengthwise and into half rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242404/red-white-and-blue-flag-toast/"
 }

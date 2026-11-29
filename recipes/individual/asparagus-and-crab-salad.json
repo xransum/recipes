@@ -21,7 +21,11 @@
     "1 clove garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206831/asparagus-and-crab-salad/"
 }

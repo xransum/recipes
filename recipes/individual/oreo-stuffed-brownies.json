@@ -13,7 +13,10 @@
     "12 chocolate sandwich cookies (such as Oreo)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236944/oreo-stuffed-brownies/"
 }

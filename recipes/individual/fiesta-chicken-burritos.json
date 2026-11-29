@@ -21,7 +21,10 @@
     "4 large flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241584/fiesta-chicken-burritos/"
 }

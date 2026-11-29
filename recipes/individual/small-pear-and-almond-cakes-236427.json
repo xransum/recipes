@@ -25,25 +25,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Food Processor",
-    "Fruit",
-    "Nut",
-    "Dessert",
-    "Bake",
-    "Christmas",
-    "Thanksgiving",
-    "Pear",
-    "Almond",
-    "Fall",
-    "Winter",
-    "Party",
-    "Gourmet",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/small-pear-and-almond-cakes-236427"

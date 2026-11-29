@@ -26,7 +26,12 @@
     "1 (12 ounce) package pre-cooked chicken sausage, cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234637/bean-and-butternut-squash-soup/"
 }

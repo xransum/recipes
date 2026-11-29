@@ -18,7 +18,11 @@
     "1/4 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17314/turkey-sausage-noodles/"
 }

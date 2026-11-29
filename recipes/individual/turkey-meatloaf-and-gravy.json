@@ -43,7 +43,13 @@
     "salt and freshly ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32151/turkey-meatloaf-and-gravy/"
 }

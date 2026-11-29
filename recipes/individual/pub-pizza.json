@@ -13,7 +13,11 @@
     "4 slices Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26915/pub-pizza/"
 }

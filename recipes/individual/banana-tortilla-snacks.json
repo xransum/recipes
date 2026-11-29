@@ -11,7 +11,11 @@
     "2 tablespoons raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22254/banana-tortilla-snacks/"
 }

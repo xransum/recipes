@@ -18,7 +18,12 @@
     "3/4 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238744/bacon-and-cheddar-cheese-quiche/"
 }

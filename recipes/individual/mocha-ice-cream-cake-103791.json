@@ -18,23 +18,11 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Coffee",
-    "Milk/Cream",
-    "Food Processor",
-    "Chocolate",
-    "Dairy",
-    "Dessert",
-    "Freeze/Chill",
-    "Kid-Friendly",
-    "Frozen Dessert",
-    "Summer",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cake",
+    "chocolate",
+    "dessert",
+    "summer",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/mocha-ice-cream-cake-103791"

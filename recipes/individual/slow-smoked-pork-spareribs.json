@@ -29,7 +29,10 @@
     "1/2 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173108/slow-smoked-pork-spareribs/"
 }

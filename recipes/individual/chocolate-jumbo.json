@@ -22,7 +22,10 @@
     "48 walnut halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10399/chocolate-jumbo/"
 }

@@ -14,7 +14,9 @@
     "4 hamburger buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79028/best-burgers-ever/"
 }

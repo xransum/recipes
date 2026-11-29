@@ -17,7 +17,12 @@
     "1 cup barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8875/cranberry-bbq-chicken/"
 }

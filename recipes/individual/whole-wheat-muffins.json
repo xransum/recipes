@@ -16,7 +16,9 @@
     "1 egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7912/whole-wheat-muffins/"
 }

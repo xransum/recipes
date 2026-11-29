@@ -14,7 +14,12 @@
     "1 pound lump crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256783/maryland-old-bay-crab-cake-dip/"
 }

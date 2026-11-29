@@ -20,7 +20,11 @@
     "3 green onions, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12934/chicken-gumbo-soup/"
 }

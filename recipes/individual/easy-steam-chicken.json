@@ -16,7 +16,10 @@
     "2 sprigs fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80931/easy-steam-chicken/"
 }

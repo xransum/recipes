@@ -21,7 +21,9 @@
     "3 green onions, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/197394/joes-general-tsos-chicken/"
 }

@@ -14,7 +14,10 @@
     "1 1/4 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/102151/easy-baking-powder-drop-biscuits/"
 }

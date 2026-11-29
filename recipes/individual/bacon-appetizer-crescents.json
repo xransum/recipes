@@ -16,7 +16,10 @@
     "2 (8 ounce) packages refrigerated crescent dinner rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216825/bacon-appetizer-crescents/"
 }

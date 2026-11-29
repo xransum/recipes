@@ -18,7 +18,10 @@
     "2 (2 pound) slabs baby back pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49467/spicy-honey-mustard-glazed-pork-ribs/"
 }

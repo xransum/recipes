@@ -14,7 +14,12 @@
     "6 slices Colby-Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "make-ahead",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/167134/make-ahead-baked-egg-sandwiches/"
 }

@@ -10,7 +10,12 @@
     "1 lime wheel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69707/bing-cherry-daiquiri/"
 }

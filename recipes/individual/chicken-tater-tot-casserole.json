@@ -22,7 +22,11 @@
     "1 (16 ounce) package frozen bite-size potato nuggets (such as Tater Tots)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246934/chicken-tater-tot-casserole/"
 }

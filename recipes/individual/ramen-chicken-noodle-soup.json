@@ -18,7 +18,12 @@
     "1 cup cooked, shredded boneless, skinless chicken breast meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244577/ramen-chicken-noodle-soup/"
 }

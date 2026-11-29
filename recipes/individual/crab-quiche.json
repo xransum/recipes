@@ -18,7 +18,11 @@
     "1 green onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71025/crab-quiche/"
 }

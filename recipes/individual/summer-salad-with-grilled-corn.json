@@ -24,7 +24,13 @@
     "avocado, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "grilled",
+    "salad",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247118/summer-salad-with-grilled-corn/"
 }

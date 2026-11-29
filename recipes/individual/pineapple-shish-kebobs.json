@@ -20,7 +20,12 @@
     "1 package bamboo skewers, soaked in water for 60 minutes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218477/pineapple-shish-kebobs/"
 }

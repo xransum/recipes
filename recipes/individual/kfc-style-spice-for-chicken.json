@@ -20,7 +20,9 @@
     "1 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237678/kfc-style-spice-for-chicken/"
 }

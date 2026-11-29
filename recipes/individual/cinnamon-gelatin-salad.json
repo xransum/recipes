@@ -10,7 +10,9 @@
     "1 cup applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68454/cinnamon-gelatin-salad/"
 }

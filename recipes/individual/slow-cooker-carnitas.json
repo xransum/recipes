@@ -16,7 +16,12 @@
     "2 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139603/slow-cooker-carnitas/"
 }

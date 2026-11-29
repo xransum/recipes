@@ -16,7 +16,11 @@
     "1/4 cup low fat, low sodium chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15636/roasted-potato-medley/"
 }

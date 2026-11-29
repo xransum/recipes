@@ -20,7 +20,12 @@
     "1 pound Colby-Monterey Jack cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40267/cheese-and-pasta-in-a-pot/"
 }

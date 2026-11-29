@@ -20,7 +20,13 @@
     "4 ounces goat cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47526/goat-cheese-and-tomato-pizza/"
 }

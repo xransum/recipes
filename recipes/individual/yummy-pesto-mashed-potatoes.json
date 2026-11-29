@@ -10,7 +10,12 @@
     "1 tablespoon basil pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "potato",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91620/yummy-pesto-mashed-potatoes/"
 }

@@ -17,7 +17,11 @@
     "1 (12 fluid ounce) can tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129220/gazpacho-a-la-mrs-landesman/"
 }

@@ -21,7 +21,11 @@
     "1/2 teaspoon onion powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72297/grilled-stuffed-chicken-thighs/"
 }

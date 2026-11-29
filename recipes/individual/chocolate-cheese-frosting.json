@@ -13,7 +13,12 @@
     "1/2 teaspoon ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7737/chocolate-cheese-frosting/"
 }

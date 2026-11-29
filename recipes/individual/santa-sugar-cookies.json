@@ -23,7 +23,11 @@
     "Reddi-wip Original Dairy Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244829/santa-sugar-cookies/"
 }

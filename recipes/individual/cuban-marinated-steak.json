@@ -16,7 +16,9 @@
     "1 1/2 pounds beef rib-eye steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232415/cuban-marinated-steak/"
 }

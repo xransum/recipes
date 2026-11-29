@@ -13,7 +13,11 @@
     "2 ounces blue cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31072/pork-chops-with-blue-cheese-gravy/"
 }

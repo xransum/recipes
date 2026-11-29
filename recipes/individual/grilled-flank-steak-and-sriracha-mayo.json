@@ -20,7 +20,13 @@
     "Brie cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "spicy",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232595/grilled-flank-steak-and-sriracha-mayo/"
 }

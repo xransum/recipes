@@ -23,7 +23,13 @@
     "1 egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80694/hot-and-sour-chicken-soup/"
 }

@@ -22,7 +22,11 @@
     "1 1/2 pounds extra-lean ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228661/heavenly-meatloaf-with-blue-cheese-m/"
 }

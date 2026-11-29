@@ -16,7 +16,9 @@
     "4 quarts water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13258/white-stock/"
 }

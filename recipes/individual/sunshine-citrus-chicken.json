@@ -15,7 +15,10 @@
     "½  orange"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138160/sunshine-citrus-chicken/"
 }

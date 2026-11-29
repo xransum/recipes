@@ -22,7 +22,11 @@
     "Pea shoots for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/english-pea-ricotta-tart.html"
 }

@@ -19,7 +19,11 @@
     "1 pinch salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254554/chef-johns-blackberry-crisp/"
 }

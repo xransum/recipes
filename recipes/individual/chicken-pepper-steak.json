@@ -18,7 +18,10 @@
     "4 roma (plum) tomatoes, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24800/chicken-pepper-steak/"
 }

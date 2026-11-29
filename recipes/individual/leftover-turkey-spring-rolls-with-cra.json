@@ -25,7 +25,12 @@
     "1 dash soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fruit",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212686/leftover-turkey-spring-rolls-with-cra/"
 }

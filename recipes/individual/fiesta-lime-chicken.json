@@ -14,7 +14,11 @@
     "1 large tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254363/fiesta-lime-chicken/"
 }

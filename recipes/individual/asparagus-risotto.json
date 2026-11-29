@@ -19,7 +19,12 @@
     "Salt (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246998/asparagus-risotto/"
 }

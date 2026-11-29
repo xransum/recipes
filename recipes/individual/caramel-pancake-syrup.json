@@ -9,7 +9,10 @@
     "1 cup brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256480/caramel-pancake-syrup/"
 }

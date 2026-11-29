@@ -16,7 +16,10 @@
     "1 (8 ounce) can creamed corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26399/corn-and-chicken-soup/"
 }

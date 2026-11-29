@@ -19,7 +19,12 @@
     "1/4 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230431/spinach-frittata/"
 }

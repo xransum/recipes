@@ -12,7 +12,11 @@
     "3 tablespoons sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13020/savory-mushroom-soup/"
 }

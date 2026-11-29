@@ -17,7 +17,11 @@
     "1 1/2 pounds beef top sirloin steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14508/tangy-grilled-beef/"
 }

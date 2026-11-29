@@ -24,7 +24,12 @@
     "6 tablespoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231635/raspberry-rice-pudding-creme-brulee/"
 }

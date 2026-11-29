@@ -22,7 +22,13 @@
     "2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232268/easy-and-delicious-ham-and-potato-sou/"
 }

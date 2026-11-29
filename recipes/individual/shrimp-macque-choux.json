@@ -46,7 +46,13 @@
     "4 cups cooked penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89469/shrimp-macque-choux/"
 }

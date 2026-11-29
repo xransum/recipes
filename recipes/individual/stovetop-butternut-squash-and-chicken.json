@@ -28,7 +28,12 @@
     "1 tablespoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230259/stovetop-butternut-squash-and-chicken/"
 }

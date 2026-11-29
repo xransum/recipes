@@ -24,7 +24,14 @@
     "4 very ripe bananas, mashed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218586/walnut-banana-bread-pudding/"
 }

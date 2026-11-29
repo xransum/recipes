@@ -23,7 +23,12 @@
     "1/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239289/zucchini-cornbread-pie/"
 }

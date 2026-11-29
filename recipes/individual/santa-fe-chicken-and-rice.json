@@ -17,7 +17,10 @@
     "1/2 cup shredded reduced-fat Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244582/santa-fe-chicken-and-rice/"
 }

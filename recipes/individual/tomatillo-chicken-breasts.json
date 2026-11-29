@@ -26,7 +26,9 @@
     "1 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229067/tomatillo-chicken-breasts/"
 }

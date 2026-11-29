@@ -19,7 +19,11 @@
     "2 pounds milk chocolate candy bar, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17957/tandy-cake/"
 }

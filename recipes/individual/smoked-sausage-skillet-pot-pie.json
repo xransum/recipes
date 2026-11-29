@@ -20,7 +20,12 @@
     "1 egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245917/smoked-sausage-skillet-pot-pie/"
 }

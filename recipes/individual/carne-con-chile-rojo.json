@@ -15,7 +15,9 @@
     "1 cube tomato-flavored bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134261/carne-con-chile-rojo/"
 }

@@ -20,7 +20,12 @@
     "1 cup chopped nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17285/pumpkin-cheese-bread-i/"
 }

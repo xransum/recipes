@@ -19,7 +19,11 @@
     "2 cups chilled tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233505/canned-tomato-soup/"
 }

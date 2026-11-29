@@ -20,7 +20,10 @@
     "1 dash hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214070/charleston-red-rice/"
 }

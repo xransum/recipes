@@ -17,7 +17,10 @@
     "Red onions, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234785/drag-it-through-the-farm-dog/"
 }

@@ -17,7 +17,12 @@
     "Nonstick cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256187/crispy-bacon-twists-with-gouda-and-ap/"
 }

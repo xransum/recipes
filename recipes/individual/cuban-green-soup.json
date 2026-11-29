@@ -10,7 +10,10 @@
     "2 (10 ounce) packages frozen turnip greens with turnip pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29690/cuban-green-soup/"
 }

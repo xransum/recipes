@@ -16,7 +16,11 @@
     "1 chicken thigh with skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171368/garlic-chicken-fragrant-rice-on-a-bud/"
 }

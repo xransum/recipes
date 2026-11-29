@@ -34,7 +34,11 @@
     "6 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228716/fat-grannys-minestrone-soup/"
 }

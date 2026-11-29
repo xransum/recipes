@@ -19,7 +19,13 @@
     "3 tablespoons olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "cheese",
+    "pasta",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233732/delicious-spaghetti-bread/"
 }

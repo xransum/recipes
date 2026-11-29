@@ -19,7 +19,10 @@
     "12 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16198/cherry-chicken-lettuce-wraps/"
 }

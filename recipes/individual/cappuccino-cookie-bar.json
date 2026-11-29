@@ -17,7 +17,11 @@
     "1/2 cup ground coffee beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25036/cappuccino-cookie-bar/"
 }

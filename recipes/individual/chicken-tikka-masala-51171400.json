@@ -33,7 +33,11 @@
     "Equipment: Meat mallet or rolling pin, Microplane"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/chicken-tikka-masala-51171400"
 }

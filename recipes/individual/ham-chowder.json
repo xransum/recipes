@@ -19,7 +19,12 @@
     "1 1/2 cups heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83439/ham-chowder/"
 }

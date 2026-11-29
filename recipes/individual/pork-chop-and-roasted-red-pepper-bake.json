@@ -22,7 +22,12 @@
     "salt and freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91328/pork-chop-and-roasted-red-pepper-bake/"
 }

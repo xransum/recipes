@@ -25,7 +25,11 @@
     "1/2 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173906/cajun-roasted-pork-loin/"
 }

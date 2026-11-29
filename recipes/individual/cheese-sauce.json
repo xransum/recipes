@@ -13,7 +13,11 @@
     "4 drops yellow food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23198/cheese-sauce/"
 }

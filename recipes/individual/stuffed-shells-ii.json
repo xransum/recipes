@@ -22,7 +22,9 @@
     "8 ounces shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11948/stuffed-shells-ii/"
 }

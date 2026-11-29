@@ -20,7 +20,12 @@
     "2 (12 ounce) pork tenderloins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228266/marinated-grilled-pork-tenderloin/"
 }

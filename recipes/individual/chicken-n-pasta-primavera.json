@@ -12,7 +12,11 @@
     "8 ounces fettuccine, cooked according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233016/chicken-n-pasta-primavera/"
 }

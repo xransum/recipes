@@ -20,7 +20,10 @@
     "2 teaspoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246286/white-chocolate-panna-cotta-with-stew/"
 }

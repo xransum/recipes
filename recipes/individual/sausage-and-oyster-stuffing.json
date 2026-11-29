@@ -17,7 +17,11 @@
     "Creole seasoning to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13875/sausage-and-oyster-stuffing/"
 }

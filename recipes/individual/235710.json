@@ -23,7 +23,10 @@
     "1 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235710"
 }

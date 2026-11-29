@@ -12,7 +12,12 @@
     "1 cup sliced fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19099/strawberry-cake-iii/"
 }

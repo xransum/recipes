@@ -15,7 +15,9 @@
     "1  apple - peeled, cored, and finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245620/pork-and-sauerkraut/"
 }

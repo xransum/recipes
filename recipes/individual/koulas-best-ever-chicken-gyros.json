@@ -18,7 +18,9 @@
     "1 cup plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60314/koulas-best-ever-chicken-gyros/"
 }

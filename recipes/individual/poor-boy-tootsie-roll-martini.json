@@ -11,7 +11,11 @@
     "1 chewy chocolate-flavored candy stick (such as Tootsie Roll)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237691/poor-boy-tootsie-roll-martini/"
 }

@@ -15,7 +15,12 @@
     "1/4 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64681/three-sisters-soup/"
 }

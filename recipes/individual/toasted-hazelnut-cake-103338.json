@@ -22,24 +22,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Food Processor",
-    "Mixer",
-    "Egg",
-    "Nut",
-    "Dessert",
-    "Bake",
-    "Passover",
-    "Spring",
-    "Kosher",
-    "Hazelnut",
-    "Gourmet",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Dairy Free",
-    "Peanut Free",
-    "Soy Free"
+    "cake",
+    "dessert",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/toasted-hazelnut-cake-103338"

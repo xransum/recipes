@@ -15,7 +15,11 @@
     "1/2 cup brewed green tea, chilled, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254852/superfood-green-smoothie/"
 }

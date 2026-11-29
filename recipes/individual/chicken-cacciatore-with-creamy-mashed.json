@@ -19,7 +19,11 @@
     "1/4 cup chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230930/chicken-cacciatore-with-creamy-mashed/"
 }

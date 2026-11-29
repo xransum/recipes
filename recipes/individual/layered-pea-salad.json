@@ -15,7 +15,10 @@
     "bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180184/layered-pea-salad/"
 }

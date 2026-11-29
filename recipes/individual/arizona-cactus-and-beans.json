@@ -17,7 +17,11 @@
     "1 (15 ounce) can pinto beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255084/arizona-cactus-and-beans/"
 }

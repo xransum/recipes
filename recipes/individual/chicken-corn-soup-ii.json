@@ -18,7 +18,10 @@
     "1 tablespoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21639/chicken-corn-soup-ii/"
 }

@@ -15,7 +15,11 @@
     "2 1/3 cups mashed overripe bananas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20144/banana-banana-bread/"
 }

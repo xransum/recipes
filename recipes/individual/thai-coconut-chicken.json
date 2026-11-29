@@ -17,7 +17,11 @@
     "1 (14 ounce) can light coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8743/thai-coconut-chicken/"
 }

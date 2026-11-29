@@ -16,7 +16,11 @@
     "1 (16 ounce) package shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216742/dutch-oven-mountain-man-breakfast/"
 }

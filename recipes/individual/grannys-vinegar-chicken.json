@@ -15,7 +15,10 @@
     "1 (12 ounce) jar sliced jalapeno peppers, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36082/grannys-vinegar-chicken/"
 }

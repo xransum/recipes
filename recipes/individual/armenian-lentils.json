@@ -18,7 +18,9 @@
     "1 cup plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149796/armenian-lentils/"
 }

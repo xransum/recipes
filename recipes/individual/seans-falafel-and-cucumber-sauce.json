@@ -33,7 +33,11 @@
     "1 cup chopped tomatoes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25309/seans-falafel-and-cucumber-sauce/"
 }

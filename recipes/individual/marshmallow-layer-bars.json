@@ -21,7 +21,10 @@
     "1 1/2 cups crispy rice cereal (such as Rice Krispies)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236460/marshmallow-layer-bars/"
 }

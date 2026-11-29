@@ -11,7 +11,10 @@
     "1 tablespoon bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18305/fried-spinach/"
 }

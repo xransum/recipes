@@ -21,7 +21,12 @@
     "2 ounces semi-sweet baking chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229408/oreo-ultimate-turtles-cheesecake/"
 }

@@ -12,7 +12,10 @@
     "1 cup quinoa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235316/garlic-quinoa/"
 }

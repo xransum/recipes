@@ -15,7 +15,11 @@
     "1 cup ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187603/susans-key-lime-martini/"
 }

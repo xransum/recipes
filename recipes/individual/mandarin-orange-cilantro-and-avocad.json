@@ -11,7 +11,14 @@
     "1 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "citrus",
+    "mexican",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228496/mandarin-orange-cilantro-and-avocad/"
 }

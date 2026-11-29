@@ -21,7 +21,12 @@
     "1/2 cup plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217922/carrot-cake-oatmeal/"
 }

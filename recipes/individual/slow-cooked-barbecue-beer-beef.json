@@ -27,7 +27,11 @@
     "16 potato buns, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216703/slow-cooked-barbecue-beer-beef/"
 }

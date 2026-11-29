@@ -16,7 +16,11 @@
     "2 cups shredded Colby-Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232812/sour-cream-chicken-enchilada-casserol/"
 }

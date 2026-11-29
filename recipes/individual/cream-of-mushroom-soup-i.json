@@ -18,7 +18,11 @@
     "1 tablespoon sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13096/cream-of-mushroom-soup-i/"
 }

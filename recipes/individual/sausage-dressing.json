@@ -27,7 +27,11 @@
     "1/2 cup chopped orange with skin on"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29907/sausage-dressing/"
 }

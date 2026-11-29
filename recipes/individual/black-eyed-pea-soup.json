@@ -22,7 +22,11 @@
     "1/4 teaspoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217125/black-eyed-pea-soup/"
 }

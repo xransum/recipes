@@ -30,7 +30,10 @@
     "1 drop white vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256075/easy-gingerbread-house/"
 }

@@ -22,7 +22,10 @@
     "1 (3 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223498/bacon-cheeseburger-meatloaf/"
 }

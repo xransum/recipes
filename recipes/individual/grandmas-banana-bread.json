@@ -18,7 +18,11 @@
     "6 very ripe bananas, mashed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23810/grandmas-banana-bread/"
 }

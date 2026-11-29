@@ -12,7 +12,12 @@
     "1 pinch ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174343/chocolate-banana-tofu-pudding/"
 }

@@ -21,7 +21,12 @@
     "Salt and pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77972/classic-clam-chowder/"
 }

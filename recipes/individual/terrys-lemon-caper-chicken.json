@@ -15,7 +15,10 @@
     "2 lemons, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219274/terrys-lemon-caper-chicken/"
 }

@@ -22,7 +22,11 @@
     "6 potatoes, peeled and cut into 3/4 inch chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136629/braised-rabbit-with-mushroom-sauce/"
 }

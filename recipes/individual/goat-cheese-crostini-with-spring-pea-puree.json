@@ -19,7 +19,10 @@
     "Crostini for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/goat-cheese-crostini-with-spring-pea-puree.html"
 }

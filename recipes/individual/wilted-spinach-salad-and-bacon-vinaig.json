@@ -20,7 +20,12 @@
     "3 hard-boiled eggs, peeled and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236818/wilted-spinach-salad-and-bacon-vinaig/"
 }

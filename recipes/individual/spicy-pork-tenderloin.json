@@ -14,7 +14,10 @@
     "2 (1 pound) pork tenderloins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50007/spicy-pork-tenderloin/"
 }

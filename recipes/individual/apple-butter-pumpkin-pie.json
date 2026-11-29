@@ -23,7 +23,12 @@
     "1/2 cup chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37258/apple-butter-pumpkin-pie/"
 }

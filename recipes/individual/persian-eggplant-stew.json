@@ -22,7 +22,11 @@
     "1 (15 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256942/persian-eggplant-stew/"
 }

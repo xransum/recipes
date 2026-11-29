@@ -16,7 +16,10 @@
     "6 tablespoons blackberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82031/morgans-breakfast-polenta/"
 }

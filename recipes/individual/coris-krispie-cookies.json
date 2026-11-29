@@ -16,7 +16,11 @@
     "2 cups colored crispy rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11072/coris-krispie-cookies/"
 }

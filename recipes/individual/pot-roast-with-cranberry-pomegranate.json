@@ -19,7 +19,13 @@
     "2 teaspoons balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fruit",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239255/pot-roast-with-cranberry-pomegranate/"
 }

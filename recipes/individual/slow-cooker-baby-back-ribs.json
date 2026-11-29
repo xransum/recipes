@@ -17,7 +17,12 @@
     "1 (18 ounce) bottle barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "slow-cooker",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228498/slow-cooker-baby-back-ribs/"
 }

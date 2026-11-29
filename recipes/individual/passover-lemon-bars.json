@@ -18,7 +18,11 @@
     "2 large lemons, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84517/passover-lemon-bars/"
 }

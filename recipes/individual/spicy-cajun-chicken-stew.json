@@ -18,7 +18,11 @@
     "1 tablespoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256002/spicy-cajun-chicken-stew/"
 }

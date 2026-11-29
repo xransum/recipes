@@ -18,7 +18,12 @@
     "1 dash hot sauce to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254350/easy-brazilian-black-bean-stew/"
 }

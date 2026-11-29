@@ -12,7 +12,10 @@
     "3 slices bacon, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26784/figs-with-goat-cheese-pecans-and-bac/"
 }

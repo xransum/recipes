@@ -23,7 +23,12 @@
     "1 (14 ounce) can black beans, drained and rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245080/comforting-mexicali-chili-soup/"
 }

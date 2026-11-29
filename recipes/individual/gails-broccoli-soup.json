@@ -26,7 +26,10 @@
     "1 pound processed cheese food (such as Velveeta ), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220267/gails-broccoli-soup/"
 }

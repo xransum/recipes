@@ -11,7 +11,13 @@
     "2 potatoes, peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "quick",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15390/easy-vegetable-soup-i/"
 }

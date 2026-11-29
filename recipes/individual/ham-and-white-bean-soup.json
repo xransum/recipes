@@ -17,7 +17,11 @@
     "2 stalks celery, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220637/ham-and-white-bean-soup/"
 }

@@ -18,7 +18,11 @@
     "2 (9 inch) unbaked pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214194/green-chile-spinach-quiche/"
 }

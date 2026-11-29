@@ -25,7 +25,12 @@
     "2 apples - peeled, cored, and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229621/dylans-apple-cream-coffee-cake/"
 }

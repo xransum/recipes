@@ -15,7 +15,11 @@
     "1 loaf French bread, toasted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54165/balsamic-bruschetta/"
 }

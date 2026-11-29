@@ -9,7 +9,10 @@
     "1/2 pound cooked baby shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24918/cold-shrimp-dip/"
 }

@@ -21,7 +21,10 @@
     "1 cup shredded Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255807/fodmap-stuffed-peppers/"
 }

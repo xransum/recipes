@@ -16,7 +16,12 @@
     "2 cups orzo pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235541/chicken-apple-soup/"
 }

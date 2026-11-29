@@ -16,7 +16,10 @@
     "8 hard-cooked eggs, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222560/bettys-chicken-salad/"
 }

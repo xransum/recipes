@@ -19,7 +19,11 @@
     "3 tomatoes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220669/shrimp-jicama-and-chile-vinegar-sala/"
 }

@@ -16,7 +16,12 @@
     "2 red potatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18889/bilo-walters-easy-herb-potatoes/"
 }

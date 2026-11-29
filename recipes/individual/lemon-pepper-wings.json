@@ -15,7 +15,10 @@
     "16 chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237777/lemon-pepper-wings/"
 }

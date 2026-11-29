@@ -12,7 +12,9 @@
     "8 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255835/guatemalan-espumillas-meringues/"
 }

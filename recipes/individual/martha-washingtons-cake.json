@@ -30,7 +30,11 @@
     "1 cup sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7628/martha-washingtons-cake/"
 }

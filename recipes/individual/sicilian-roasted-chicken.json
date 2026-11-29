@@ -15,7 +15,11 @@
     "1 teaspoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255263/sicilian-roasted-chicken/"
 }

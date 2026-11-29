@@ -11,7 +11,12 @@
     "1/4 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244665/robos-lo-cal-tuna-pineapple-cottag/"
 }

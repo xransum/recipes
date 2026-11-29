@@ -11,7 +11,12 @@
     "1 cup diced fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mexican",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216628/very-berry-delicious-burrito/"
 }

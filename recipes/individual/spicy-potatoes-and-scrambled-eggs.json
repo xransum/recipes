@@ -17,7 +17,12 @@
     "1/2 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "potato",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23913/spicy-potatoes-and-scrambled-eggs/"
 }

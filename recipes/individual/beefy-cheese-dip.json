@@ -13,7 +13,12 @@
     "2 pounds processed cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14943/beefy-cheese-dip/"
 }

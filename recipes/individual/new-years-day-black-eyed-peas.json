@@ -12,7 +12,10 @@
     "1 (14.5 ounce) can whole tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16022/new-years-day-black-eyed-peas/"
 }

@@ -17,7 +17,10 @@
     "1 pound fresh crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68191/karyns-cream-of-crab-soup/"
 }

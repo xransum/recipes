@@ -14,7 +14,9 @@
     "1 small onion, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71756/grandmas-brisket/"
 }

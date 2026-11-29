@@ -18,7 +18,13 @@
     "1 1/2 ounces grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "french",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246437/gratin-de-courgettes-au-parmesan-zuc/"
 }

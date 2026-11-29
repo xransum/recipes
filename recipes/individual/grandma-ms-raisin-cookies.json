@@ -18,7 +18,11 @@
     "2 cups raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9616/grandma-ms-raisin-cookies/"
 }

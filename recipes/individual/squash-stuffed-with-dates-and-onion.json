@@ -17,7 +17,11 @@
     "1  butternut squash"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229963/squash-stuffed-with-dates-and-onion/"
 }

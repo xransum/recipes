@@ -15,7 +15,10 @@
     "1 green bell pepper, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241913/swiss-cheese-toasts/"
 }

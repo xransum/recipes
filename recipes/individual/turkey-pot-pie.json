@@ -23,7 +23,12 @@
     "1/2 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9230/turkey-pot-pie/"
 }

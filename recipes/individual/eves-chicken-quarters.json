@@ -17,7 +17,9 @@
     "1 cup chopped broccoli"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18059/eves-chicken-quarters/"
 }

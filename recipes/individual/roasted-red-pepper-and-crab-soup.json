@@ -18,7 +18,12 @@
     "1 pound cooked crabmeat, flaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112868/roasted-red-pepper-and-crab-soup/"
 }

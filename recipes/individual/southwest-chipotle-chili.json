@@ -17,7 +17,12 @@
     "2 plum tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246386/southwest-chipotle-chili/"
 }

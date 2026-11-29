@@ -18,7 +18,12 @@
     "1 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13807/grilled-whole-turkey/"
 }

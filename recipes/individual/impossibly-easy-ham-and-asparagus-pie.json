@@ -16,7 +16,11 @@
     "7 eggs, lightly whisked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229837/impossibly-easy-ham-and-asparagus-pie/"
 }

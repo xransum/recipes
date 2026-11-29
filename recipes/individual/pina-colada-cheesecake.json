@@ -23,7 +23,11 @@
     "Toasted flaked coconut (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232609/pina-colada-cheesecake/"
 }

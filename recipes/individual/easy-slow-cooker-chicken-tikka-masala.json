@@ -23,7 +23,14 @@
     "lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "quick",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240337/easy-slow-cooker-chicken-tikka-masala/"
 }

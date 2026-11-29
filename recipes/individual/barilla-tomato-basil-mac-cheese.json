@@ -19,7 +19,12 @@
     "2 tablespoons chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254837/barilla-tomato-basil-mac-cheese/"
 }

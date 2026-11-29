@@ -18,7 +18,11 @@
     "1/2 cup chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10580/caramel-apple-bars-i/"
 }

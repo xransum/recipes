@@ -10,7 +10,11 @@
     "1 tablespoon 100% fruit jam, such as raspberry or cherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238784/quick-mini-chocolate-cheesecakes/"
 }

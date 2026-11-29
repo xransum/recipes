@@ -20,7 +20,10 @@
     "10 fluid ounces cola-flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14618/cola-pot-roast-ii/"
 }

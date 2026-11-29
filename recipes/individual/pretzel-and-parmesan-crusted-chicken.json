@@ -27,7 +27,12 @@
     "1/2 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220211/pretzel-and-parmesan-crusted-chicken/"
 }

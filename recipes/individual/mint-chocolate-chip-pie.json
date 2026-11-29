@@ -12,7 +12,11 @@
     "1 quart mint chocolate chip ice cream, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230743/mint-chocolate-chip-pie/"
 }

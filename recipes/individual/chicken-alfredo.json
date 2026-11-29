@@ -18,7 +18,11 @@
     "1/2 cup chopped red bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18444/chicken-alfredo/"
 }

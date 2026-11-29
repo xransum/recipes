@@ -15,7 +15,12 @@
     "2 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232190/quick-and-easy-cream-of-tomato-soup/"
 }

@@ -20,7 +20,11 @@
     "6 (1 inch thick) slices French bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93611/fall-french-onion-soup/"
 }

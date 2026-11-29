@@ -31,7 +31,13 @@
     "6 ounces uncooked tri-color wagon wheel pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67562/meatball-and-pasta-soup/"
 }

@@ -15,7 +15,12 @@
     "12 leaves fresh basil leaves, cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216860/chicken-bruschetta-pasta/"
 }

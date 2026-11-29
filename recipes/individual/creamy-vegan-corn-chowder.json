@@ -21,7 +21,11 @@
     "1 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86310/creamy-vegan-corn-chowder/"
 }

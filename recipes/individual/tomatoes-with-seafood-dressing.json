@@ -18,7 +18,11 @@
     "4 leaves of lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12752/tomatoes-with-seafood-dressing/"
 }

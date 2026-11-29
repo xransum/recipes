@@ -19,7 +19,12 @@
     "1 teaspoon hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241257/harmons-brunswick-stew/"
 }

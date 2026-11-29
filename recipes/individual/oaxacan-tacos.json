@@ -16,7 +16,12 @@
     "4 limes, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26085/oaxacan-tacos/"
 }

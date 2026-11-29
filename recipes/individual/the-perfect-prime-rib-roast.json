@@ -14,7 +14,12 @@
     "3 pounds prime rib roast, ribs removed and trussed onto roast, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240437/the-perfect-prime-rib-roast/"
 }

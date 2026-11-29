@@ -29,7 +29,11 @@
     "2 tablespoons grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12048/jumbo-shells-stuffed-with-turkey/"
 }

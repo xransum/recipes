@@ -16,7 +16,12 @@
     "1 pound feta cheese, cut into small cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237250/spicy-feta-cheese-dip/"
 }

@@ -14,7 +14,10 @@
     "3 pounds bone-in country style pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222636/chinese-pork-ribs/"
 }

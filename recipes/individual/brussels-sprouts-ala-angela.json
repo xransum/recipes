@@ -13,7 +13,10 @@
     "2 (16 ounce) packages Brussels sprouts, trimmed and halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221311/brussels-sprouts-ala-angela/"
 }

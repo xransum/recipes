@@ -11,7 +11,11 @@
     "1/4 cup brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24970/brandy-simple-syrup/"
 }

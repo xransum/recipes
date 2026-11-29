@@ -13,7 +13,10 @@
     "Finely chopped toasted nuts, flaked coconut, chocolate sprinkles, colored sprinkles, unsweetened cocoa, powdered sugar or colored sugars"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219716/eagle-brand-chocolate-truffles/"
 }

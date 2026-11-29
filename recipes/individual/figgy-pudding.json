@@ -25,7 +25,10 @@
     "1/2 teaspoon orange-vanilla flavoring (such as Fiori di Sicilia (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229863/figgy-pudding/"
 }

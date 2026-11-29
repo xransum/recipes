@@ -12,7 +12,10 @@
     "2 onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23562/my-kids-favorite-pork-chops/"
 }

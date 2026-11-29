@@ -18,7 +18,12 @@
     "2 green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231987/twice-baked-potato-casserole/"
 }

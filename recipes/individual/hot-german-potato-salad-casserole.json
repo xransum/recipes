@@ -22,7 +22,13 @@
     "1 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228725/hot-german-potato-salad-casserole/"
 }

@@ -18,7 +18,11 @@
     "paprika to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140593/gruyere-spinach-casserole/"
 }

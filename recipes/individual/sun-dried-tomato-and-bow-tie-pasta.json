@@ -20,7 +20,14 @@
     "1 (16 ounce) package bow tie pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15927/sun-dried-tomato-and-bow-tie-pasta/"
 }

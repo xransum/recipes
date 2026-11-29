@@ -22,7 +22,12 @@
     "3/4 cup quick-cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239968/butterscotch-apple-pecan-cobbler/"
 }

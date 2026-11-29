@@ -20,7 +20,10 @@
     "1 (15.25 ounce) can sweet corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212692/snacks-crazy-sweet-corn-pudding/"
 }

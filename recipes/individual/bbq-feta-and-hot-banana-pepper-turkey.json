@@ -12,7 +12,14 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "grilled",
+    "spicy",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56435/bbq-feta-and-hot-banana-pepper-turkey/"
 }

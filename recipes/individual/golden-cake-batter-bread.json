@@ -17,7 +17,12 @@
     "2 teaspoons vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7150/golden-cake-batter-bread/"
 }

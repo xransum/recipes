@@ -12,7 +12,12 @@
     "10 ounces spinach, rinsed and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19308/tortellini-soup/"
 }

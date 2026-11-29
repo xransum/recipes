@@ -13,7 +13,10 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214778/tzatziki-chicken/"
 }

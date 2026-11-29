@@ -12,7 +12,11 @@
     "Goya Adobo All-Purpose Seasoning with Pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215225/grilled-pork-chops-and-onions/"
 }

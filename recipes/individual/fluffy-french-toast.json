@@ -16,7 +16,11 @@
     "12 thick slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16895/fluffy-french-toast/"
 }

@@ -18,7 +18,12 @@
     "1 tomato, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233296/cheese-and-tomato-macaroni/"
 }

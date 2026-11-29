@@ -21,7 +21,11 @@
     "1/2 teaspoon ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "pumpkin",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150258/autumn-pork-roast/"
 }

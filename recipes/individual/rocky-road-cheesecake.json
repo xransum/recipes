@@ -19,7 +19,12 @@
     "1 cup heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7715/rocky-road-cheesecake/"
 }

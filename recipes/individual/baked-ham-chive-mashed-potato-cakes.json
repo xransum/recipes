@@ -18,7 +18,11 @@
     "1 cup shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256191/baked-ham-chive-mashed-potato-cakes/"
 }

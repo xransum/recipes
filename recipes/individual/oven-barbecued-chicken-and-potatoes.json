@@ -23,7 +23,10 @@
     "1 pinch red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230745/oven-barbecued-chicken-and-potatoes/"
 }

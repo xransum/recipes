@@ -18,7 +18,12 @@
     "1/4 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237126/spinach-and-strawberry-salad-with-fet/"
 }

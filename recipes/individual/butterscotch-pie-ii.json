@@ -20,7 +20,10 @@
     "1/4 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15831/butterscotch-pie-ii/"
 }

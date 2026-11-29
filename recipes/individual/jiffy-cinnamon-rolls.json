@@ -23,7 +23,9 @@
     "3 tablespoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6907/jiffy-cinnamon-rolls/"
 }

@@ -16,7 +16,12 @@
     "1 small onion, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222806/indian-rice-pilaf/"
 }

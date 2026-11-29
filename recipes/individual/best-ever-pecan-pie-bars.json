@@ -17,7 +17,11 @@
     "1 egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235457/best-ever-pecan-pie-bars/"
 }

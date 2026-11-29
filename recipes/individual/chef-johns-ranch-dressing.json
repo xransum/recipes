@@ -20,7 +20,10 @@
     "2 drops Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230048/chef-johns-ranch-dressing/"
 }

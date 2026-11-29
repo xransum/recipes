@@ -18,7 +18,12 @@
     "3 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47022/glos-sausage-fried-rice/"
 }

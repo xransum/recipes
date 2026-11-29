@@ -16,7 +16,11 @@
     "1 drizzle olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256037/ghost-pepper-green-sauce/"
 }

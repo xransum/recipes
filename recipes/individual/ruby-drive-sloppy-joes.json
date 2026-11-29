@@ -16,7 +16,9 @@
     "6 potato rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189123/ruby-drive-sloppy-joes/"
 }

@@ -23,7 +23,11 @@
     "1 pound mozzarella cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pizza",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229858/stromboli-grinder/"
 }

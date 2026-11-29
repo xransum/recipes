@@ -26,7 +26,12 @@
     "1/2 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21353/italian-spaghetti-sauce-with-meatball/"
 }

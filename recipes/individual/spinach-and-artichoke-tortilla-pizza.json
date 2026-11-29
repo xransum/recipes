@@ -14,7 +14,13 @@
     "1/4 cup chopped fresh tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mexican",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231804/spinach-and-artichoke-tortilla-pizza/"
 }

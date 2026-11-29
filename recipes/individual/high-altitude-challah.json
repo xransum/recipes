@@ -20,7 +20,10 @@
     "1 egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160611/high-altitude-challah/"
 }

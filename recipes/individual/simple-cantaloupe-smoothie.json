@@ -10,7 +10,11 @@
     "4 ice cubes, crushed, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238339/simple-cantaloupe-smoothie/"
 }

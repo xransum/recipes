@@ -30,7 +30,10 @@
     "1/2 cup unsalted butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109929/pan-roasted-chicken-with-cherries-and/"
 }

@@ -22,7 +22,15 @@
     "1 roma (plum) tomato, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "grilled",
+    "italian",
+    "pizza",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236574/grilled-buffalo-chicken-pizza/"
 }

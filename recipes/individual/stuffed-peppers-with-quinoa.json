@@ -24,7 +24,9 @@
     "1/2 cup shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238972/stuffed-peppers-with-quinoa/"
 }

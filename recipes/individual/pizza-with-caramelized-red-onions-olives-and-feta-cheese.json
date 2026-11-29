@@ -35,7 +35,13 @@
     "12 Kalamata olives, pitted and halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mediterranean",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pizza-with-caramelized-red-onions-olives-and-feta-cheese.html"
 }

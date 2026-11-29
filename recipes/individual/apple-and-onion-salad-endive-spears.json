@@ -18,7 +18,11 @@
     "6 Belgian endives, separated into individual leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221993/apple-and-onion-salad-endive-spears/"
 }

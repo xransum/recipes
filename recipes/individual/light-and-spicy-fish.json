@@ -13,7 +13,11 @@
     "1/2 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19487/light-and-spicy-fish/"
 }

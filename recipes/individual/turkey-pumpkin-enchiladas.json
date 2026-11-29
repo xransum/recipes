@@ -19,7 +19,11 @@
     "1 (8 ounce) package shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218325/turkey-pumpkin-enchiladas/"
 }

@@ -18,7 +18,10 @@
     "6 kaiser rolls*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238328/sweet-and-sour-hot-ham-sandwiches/"
 }

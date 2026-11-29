@@ -22,7 +22,11 @@
     "3 tablespoons dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23440/chicken-wild-rice-soup-ii/"
 }

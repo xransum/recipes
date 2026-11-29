@@ -19,7 +19,12 @@
     "8 thick slices slightly stale Texas toast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240446/vanilla-almond-spiced-french-toast/"
 }

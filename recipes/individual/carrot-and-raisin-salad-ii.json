@@ -13,7 +13,10 @@
     "1 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25177/carrot-and-raisin-salad-ii/"
 }

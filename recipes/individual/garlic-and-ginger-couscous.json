@@ -12,7 +12,11 @@
     "1 cup couscous"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239159/garlic-and-ginger-couscous/"
 }

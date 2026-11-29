@@ -23,7 +23,10 @@
     "12 ounces shredded extra-sharp Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245619/bacon-cheddar-and-spinach-strata/"
 }

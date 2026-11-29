@@ -16,7 +16,12 @@
     "1 1/2 cups cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9943/coconut-cornflake-cookies/"
 }

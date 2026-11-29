@@ -15,7 +15,11 @@
     "1 (3 inch) piece cinnamon stick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213599/creamy-brown-rice-pudding/"
 }

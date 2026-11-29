@@ -22,7 +22,13 @@
     "2 (12 fluid ounce) cans evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12732/fish-chowder/"
 }

@@ -15,7 +15,12 @@
     "1/2 cup real bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254568/all-american-loaded-baked-potato-sala/"
 }

@@ -24,7 +24,9 @@
     "fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66103/vanilla-port-poached-figs-with-honey/"
 }

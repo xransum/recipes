@@ -14,7 +14,11 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190015/slow-cooker-moscow-chicken/"
 }

@@ -15,7 +15,10 @@
     "1 cup sliced zucchini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25936/harvested-chicken-stew/"
 }

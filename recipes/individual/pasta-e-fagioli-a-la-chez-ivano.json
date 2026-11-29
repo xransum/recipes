@@ -23,7 +23,11 @@
     "2 (15 ounce) cans kidney beans, drained and rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25688/pasta-e-fagioli-a-la-chez-ivano/"
 }

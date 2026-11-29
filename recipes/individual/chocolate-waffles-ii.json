@@ -17,7 +17,10 @@
     "1/2 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25217/chocolate-waffles-ii/"
 }

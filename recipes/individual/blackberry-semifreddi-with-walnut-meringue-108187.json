@@ -25,24 +25,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Mixer",
-    "Egg",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Frozen Dessert",
-    "Blackberry",
-    "Walnut",
-    "Summer",
-    "Gourmet",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/blackberry-semifreddi-with-walnut-meringue-108187"

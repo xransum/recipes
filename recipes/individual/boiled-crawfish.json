@@ -16,7 +16,11 @@
     "10 pounds live crawfish, rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99238/boiled-crawfish/"
 }

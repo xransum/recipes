@@ -18,7 +18,11 @@
     "1 pinch garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12003/chicken-macaroni-salad/"
 }

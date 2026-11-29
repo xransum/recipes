@@ -15,7 +15,11 @@
     "2 mini chocolate-coated peanut and nougat candy, eg: Baby Ruth TM"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10682/baby-ruth-cookies/"
 }

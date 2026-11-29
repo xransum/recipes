@@ -27,7 +27,12 @@
     "1 tablespoon sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245993/soba-noodle-salad-with-chicken-and-se/"
 }

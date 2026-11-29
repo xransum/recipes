@@ -27,7 +27,11 @@
     "1 cup crispy chow mein noodles, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237894/coleslaw-gado-gado/"
 }

@@ -14,7 +14,11 @@
     "Grated lemon peel (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232936/eagle-brand-lemon-cream-pie/"
 }

@@ -13,7 +13,9 @@
     "1 (9 inch) angel food cake"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20180/pink-angel-dessert/"
 }

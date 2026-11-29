@@ -16,7 +16,10 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23764/thai-chicken-balls/"
 }

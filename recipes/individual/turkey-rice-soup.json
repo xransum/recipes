@@ -15,7 +15,12 @@
     "2 (14.5 ounce) cans RED GOLD Petite Diced Tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240374/turkey-rice-soup/"
 }

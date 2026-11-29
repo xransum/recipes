@@ -26,7 +26,11 @@
     "1 cup chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12493/sweet-potato-pie-iv/"
 }

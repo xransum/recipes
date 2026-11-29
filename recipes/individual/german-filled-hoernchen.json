@@ -21,7 +21,9 @@
     "1 egg yolk, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23139/german-filled-hoernchen/"
 }

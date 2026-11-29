@@ -9,7 +9,11 @@
     "4 strawberries, quartered, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247146/strawberry-apple-baby-food/"
 }

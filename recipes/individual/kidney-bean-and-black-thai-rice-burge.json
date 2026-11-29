@@ -23,7 +23,12 @@
     "3/4 cup vital wheat gluten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245798/kidney-bean-and-black-thai-rice-burge/"
 }

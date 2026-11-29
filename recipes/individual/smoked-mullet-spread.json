@@ -10,7 +10,11 @@
     "1 (5 ounce) bottle sweet hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19512/smoked-mullet-spread/"
 }

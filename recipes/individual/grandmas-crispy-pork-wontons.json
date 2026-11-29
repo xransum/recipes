@@ -20,7 +20,10 @@
     "1 quart canola oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141171/grandmas-crispy-pork-wontons/"
 }

@@ -32,7 +32,12 @@
     "1 egg yolk, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152309/chicken-pot-pie-with-cheddar-crust/"
 }

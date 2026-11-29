@@ -20,7 +20,12 @@
     "12 ounces penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23987/pasta-fagioli-ii/"
 }

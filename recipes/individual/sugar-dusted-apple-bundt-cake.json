@@ -26,7 +26,12 @@
     "1 tablespoon orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229698/sugar-dusted-apple-bundt-cake/"
 }

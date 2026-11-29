@@ -24,7 +24,13 @@
     "1 (9 ounce) package tortellini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214546/joes-moms-sausage-and-tortellini-so/"
 }

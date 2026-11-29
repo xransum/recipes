@@ -20,7 +20,12 @@
     "kitchen twine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255322/erics-grilled-pork-on-pork-rollatini/"
 }

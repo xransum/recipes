@@ -10,7 +10,13 @@
     "6 liters lemon-lime soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218041/tropical-orange-guava-punch/"
 }

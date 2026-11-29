@@ -21,7 +21,11 @@
     "1/2 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208296/chicken-and-peas-au-gratin-casserole/"
 }

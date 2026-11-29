@@ -12,7 +12,10 @@
     "2 green bell peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17841/sopp/"
 }

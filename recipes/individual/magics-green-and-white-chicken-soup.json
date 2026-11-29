@@ -25,7 +25,10 @@
     "salt and cracked black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26435/magics-green-and-white-chicken-soup/"
 }

@@ -21,7 +21,11 @@
     "4 slices cooked bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128885/marinated-black-eyed-pea-salad/"
 }

@@ -15,7 +15,11 @@
     "1 (9 inch) baked pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231506/strawberry-cream-pie-to-die-for/"
 }

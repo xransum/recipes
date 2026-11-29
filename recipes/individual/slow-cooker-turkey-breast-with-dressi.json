@@ -19,7 +19,13 @@
     "1/2 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce",
+    "slow-cooker",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229662/slow-cooker-turkey-breast-with-dressi/"
 }

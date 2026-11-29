@@ -19,7 +19,12 @@
     "1 cup chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15994/chocolate-bourbon-pecan-pie/"
 }

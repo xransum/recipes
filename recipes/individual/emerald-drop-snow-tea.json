@@ -15,7 +15,10 @@
     "1/2 apple, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234703/emerald-drop-snow-tea/"
 }

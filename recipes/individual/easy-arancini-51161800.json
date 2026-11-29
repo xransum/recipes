@@ -32,23 +32,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cheese",
-    "Mushroom",
-    "Rice",
-    "Appetizer",
-    "Fry",
-    "Vegetarian",
-    "Oscars",
-    "New Year's Eve",
-    "Mozzarella",
-    "Deep-Fry",
-    "Breadcrumbs",
-    "Sugar Conscious",
-    "Kidney Friendly",
-    "Pescatarian",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cheese",
+    "chicken",
+    "mushroom",
+    "quick"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/easy-arancini-51161800"

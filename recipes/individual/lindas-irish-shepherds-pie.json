@@ -22,7 +22,11 @@
     "8 ounces shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49701/lindas-irish-shepherds-pie/"
 }

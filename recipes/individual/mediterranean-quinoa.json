@@ -18,7 +18,11 @@
     "Italian seasoning to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82264/mediterranean-quinoa/"
 }

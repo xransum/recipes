@@ -37,7 +37,10 @@
     "2 cups cooked rice, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236320/chef-johns-shrimp-etouffee/"
 }

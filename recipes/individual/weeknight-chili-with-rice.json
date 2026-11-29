@@ -16,7 +16,12 @@
     "1 cup spicy salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254433/weeknight-chili-with-rice/"
 }

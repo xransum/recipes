@@ -19,7 +19,10 @@
     "1/2 cup chopped cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24765/moms-baked-beans-ii/"
 }

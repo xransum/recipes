@@ -18,7 +18,12 @@
     "1 cup feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162040/candied-cashew-and-pear-salad/"
 }

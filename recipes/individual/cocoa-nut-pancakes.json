@@ -18,7 +18,12 @@
     "1 teaspoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237205/cocoa-nut-pancakes/"
 }

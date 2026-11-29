@@ -22,7 +22,12 @@
     "1 cup half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240022/butternut-squash-and-parsnip-soup/"
 }

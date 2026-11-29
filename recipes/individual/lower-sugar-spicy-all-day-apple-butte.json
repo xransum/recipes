@@ -21,7 +21,11 @@
     "1/2 teaspoon molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228026/lower-sugar-spicy-all-day-apple-butte/"
 }

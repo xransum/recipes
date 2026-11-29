@@ -12,7 +12,11 @@
     "1 tablespoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241180/cinnamon-roll-waffles-with-cream-chee/"
 }

@@ -13,7 +13,12 @@
     "9 ounces soba noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241437/all-natural-ramen-noodles/"
 }

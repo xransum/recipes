@@ -16,7 +16,12 @@
     "Kangaroo Pita Chips or sliced French bread (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244680/pams-creamy-artichoke-tomato-dip/"
 }

@@ -12,7 +12,10 @@
     "4 wedges lime (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138974/mexican-corn-on-the-cob-elote/"
 }

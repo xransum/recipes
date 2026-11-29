@@ -12,7 +12,11 @@
     "1 (3 ounce) package strawberry flavored Jell-O"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222271/oh-so-refreshing-rhubarb-punch/"
 }

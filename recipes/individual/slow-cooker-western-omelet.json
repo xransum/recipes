@@ -15,7 +15,13 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51267/slow-cooker-western-omelet/"
 }

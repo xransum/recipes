@@ -16,7 +16,11 @@
     "6 (3/4 inch thick) pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215698/glazed-grilled-pork-chops/"
 }

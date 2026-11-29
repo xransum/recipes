@@ -21,7 +21,12 @@
     "1 teaspoon sumac"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254241/delicious-spinach-rice-with-feta/"
 }

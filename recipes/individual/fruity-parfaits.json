@@ -12,7 +12,9 @@
     "2 cups diced fresh fruit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239459/fruity-parfaits/"
 }

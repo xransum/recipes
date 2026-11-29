@@ -12,7 +12,9 @@
     "1 teaspoon mustard powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15224/tropical-chicken-i/"
 }

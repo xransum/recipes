@@ -16,7 +16,10 @@
     "1 garlic clove, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63440/apricot-chops/"
 }

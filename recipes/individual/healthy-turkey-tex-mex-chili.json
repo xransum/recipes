@@ -24,7 +24,12 @@
     "1 bunch green onions, diced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "soup",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233745/healthy-turkey-tex-mex-chili/"
 }

@@ -24,7 +24,12 @@
     "1 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38835/slovak-sauerkraut-christmas-soup/"
 }

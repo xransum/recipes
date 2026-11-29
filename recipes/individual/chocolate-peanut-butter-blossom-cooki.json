@@ -22,7 +22,13 @@
     "Dark chocolate \"kiss\" candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238408/chocolate-peanut-butter-blossom-cooki/"
 }

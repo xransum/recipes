@@ -24,7 +24,12 @@
     "15 leaves fresh Thai basil, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214729/asian-chicken-and-corn-soup/"
 }

@@ -26,7 +26,12 @@
     "3 ounces white chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11239/triple-chocolate-chunk-cookie/"
 }

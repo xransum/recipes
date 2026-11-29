@@ -12,7 +12,10 @@
     "1/2 cup Burgundy wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30822/beef-burgundy-iii/"
 }

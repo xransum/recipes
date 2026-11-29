@@ -24,7 +24,12 @@
     "1/2 grapefruit, peeled and sectioned"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "citrus",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214973/quinoa-salad-with-grapefruit-avocado/"
 }

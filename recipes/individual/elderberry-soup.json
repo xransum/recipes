@@ -13,7 +13,11 @@
     "white sugar to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75737/elderberry-soup/"
 }

@@ -23,7 +23,11 @@
     "1/2 jalapeno pepper, seeded and sliced, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254915/asian-inspired-cucumbers-with-a-kick/"
 }

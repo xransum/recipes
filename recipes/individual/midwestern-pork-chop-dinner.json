@@ -19,7 +19,10 @@
     "2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14748/midwestern-pork-chop-dinner/"
 }

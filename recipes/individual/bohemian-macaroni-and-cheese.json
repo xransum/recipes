@@ -14,7 +14,11 @@
     "1 pound bacon - cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12038/bohemian-macaroni-and-cheese/"
 }

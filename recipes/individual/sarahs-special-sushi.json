@@ -25,7 +25,10 @@
     "wasabi paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/195910/sarahs-special-sushi/"
 }

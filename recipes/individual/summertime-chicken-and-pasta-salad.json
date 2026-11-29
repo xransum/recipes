@@ -20,7 +20,12 @@
     "4 romaine lettuce hearts, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86216/summertime-chicken-and-pasta-salad/"
 }

@@ -13,7 +13,11 @@
     "8 ounces Brie cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88548/baked-chicken-and-brie/"
 }

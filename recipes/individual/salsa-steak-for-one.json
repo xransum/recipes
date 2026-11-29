@@ -15,7 +15,11 @@
     "1 small white onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30749/salsa-steak-for-one/"
 }

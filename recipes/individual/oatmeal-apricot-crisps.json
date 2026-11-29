@@ -18,7 +18,11 @@
     "1/2 cup dry roasted sunflower seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10659/oatmeal-apricot-crisps/"
 }

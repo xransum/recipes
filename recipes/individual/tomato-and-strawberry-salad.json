@@ -16,7 +16,12 @@
     "3 sprigs fresh dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171405/tomato-and-strawberry-salad/"
 }

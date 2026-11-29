@@ -37,7 +37,11 @@
     "1 pound fresh pasta sheets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11876/three-meat-cannelloni-bake/"
 }

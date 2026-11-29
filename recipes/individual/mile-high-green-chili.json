@@ -29,7 +29,12 @@
     "4 ounces cream cheese at room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218772/mile-high-green-chili/"
 }

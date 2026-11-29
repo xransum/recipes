@@ -18,7 +18,12 @@
     "2/3 cup frozen green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81354/potato-curry/"
 }

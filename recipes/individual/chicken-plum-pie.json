@@ -20,7 +20,11 @@
     "1 tablespoon light brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215123/chicken-plum-pie/"
 }

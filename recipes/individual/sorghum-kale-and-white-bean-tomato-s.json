@@ -25,7 +25,12 @@
     "Grated Pecorino Romano or Parmesan cheese for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254269/sorghum-kale-and-white-bean-tomato-s/"
 }

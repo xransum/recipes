@@ -21,7 +21,14 @@
     "1/2 red bell pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pasta",
+    "spicy",
+    "stir-fry",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241085/spicy-tofu-stir-fry/"
 }

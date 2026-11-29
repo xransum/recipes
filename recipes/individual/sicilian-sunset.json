@@ -11,7 +11,11 @@
     "2 lemons, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214634/sicilian-sunset/"
 }

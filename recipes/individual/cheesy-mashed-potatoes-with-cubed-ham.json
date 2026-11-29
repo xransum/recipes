@@ -12,7 +12,11 @@
     "1 pound cubed cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230137/cheesy-mashed-potatoes-with-cubed-ham/"
 }

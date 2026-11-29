@@ -15,7 +15,11 @@
     "1/8 teaspoon curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231492/avocado-egg-and-crab-mash/"
 }

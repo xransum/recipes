@@ -14,7 +14,10 @@
     "2 cubes beef bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16685/sage-pork-chops/"
 }

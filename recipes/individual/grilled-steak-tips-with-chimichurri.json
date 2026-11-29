@@ -20,7 +20,11 @@
     "1 tablespoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246548/grilled-steak-tips-with-chimichurri/"
 }

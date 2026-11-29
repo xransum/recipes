@@ -29,7 +29,13 @@
     "1/4 cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222641/vegetarian-quiche/"
 }

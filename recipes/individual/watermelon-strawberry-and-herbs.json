@@ -11,7 +11,11 @@
     "1/2 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238483/watermelon-strawberry-and-herbs/"
 }

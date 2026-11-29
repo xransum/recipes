@@ -24,7 +24,12 @@
     "1/2 tablespoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155498/pear-and-prosciutto-pizza/"
 }

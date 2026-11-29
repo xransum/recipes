@@ -12,7 +12,10 @@
     "12 ounces pepper jack cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23888/white-chili/"
 }

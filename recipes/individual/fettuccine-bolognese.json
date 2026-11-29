@@ -30,7 +30,12 @@
     "1/2 cup grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/fettuccine-bolognese.html"
 }

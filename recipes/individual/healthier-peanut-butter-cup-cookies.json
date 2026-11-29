@@ -20,7 +20,12 @@
     "40 miniature chocolate covered peanut butter cups, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222075/healthier-peanut-butter-cup-cookies/"
 }

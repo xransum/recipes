@@ -33,7 +33,12 @@
     "1 cup chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79313/carrot-cupcakes-with-white-chocolate/"
 }

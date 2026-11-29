@@ -19,7 +19,12 @@
     "2 cups semisweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10337/beths-chocolate-chip-cookies/"
 }

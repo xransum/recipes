@@ -18,7 +18,9 @@
     "1 tablespoon barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105058/a-firefighters-meatloaf/"
 }

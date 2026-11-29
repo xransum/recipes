@@ -19,7 +19,11 @@
     "1 tablespoon poultry seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212662/turkey-breast-roulade-with-apple-and/"
 }

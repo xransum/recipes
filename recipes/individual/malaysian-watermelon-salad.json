@@ -26,7 +26,11 @@
     "1 bunch green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218131/malaysian-watermelon-salad/"
 }

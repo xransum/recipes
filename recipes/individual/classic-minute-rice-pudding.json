@@ -16,7 +16,11 @@
     "ground cinnamon (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229436/classic-minute-rice-pudding/"
 }

@@ -25,7 +25,12 @@
     "1/4 cup freshly grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217378/moms-spaghetti-bolognese/"
 }

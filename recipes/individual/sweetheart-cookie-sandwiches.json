@@ -23,7 +23,11 @@
     "1 (16 ounce) container prepared chocolate frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16032/sweetheart-cookie-sandwiches/"
 }

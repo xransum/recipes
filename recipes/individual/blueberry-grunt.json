@@ -17,7 +17,10 @@
     "1/2 cup heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12282/blueberry-grunt/"
 }

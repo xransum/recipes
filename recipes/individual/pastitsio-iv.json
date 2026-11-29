@@ -24,7 +24,10 @@
     "1 egg yolk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24084/pastitsio-iv/"
 }

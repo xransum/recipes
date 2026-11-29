@@ -22,7 +22,14 @@
     "1 pound penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11768/pasta-with-spinach-pesto-sauce/"
 }

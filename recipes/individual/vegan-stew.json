@@ -16,7 +16,12 @@
     "2 1/2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23124/vegan-stew/"
 }

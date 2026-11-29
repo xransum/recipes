@@ -19,7 +19,11 @@
     "1/4 cup panko bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72267/blue-cheese-crusted-filet-mignon-with/"
 }

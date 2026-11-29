@@ -20,7 +20,14 @@
     "5 mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "gluten-free",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245951/bacon-breakfast-casserole-gluten-fre/"
 }

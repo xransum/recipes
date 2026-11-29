@@ -16,7 +16,10 @@
     "1/2 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233803/lamb-chops-with-minted-yogurt-sauce/"
 }

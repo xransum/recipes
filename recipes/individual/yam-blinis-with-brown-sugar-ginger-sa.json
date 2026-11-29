@@ -28,7 +28,11 @@
     "1 teaspoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256586/yam-blinis-with-brown-sugar-ginger-sa/"
 }

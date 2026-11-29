@@ -13,7 +13,12 @@
     "2 pounds salmon fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "casserole",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146078/kevins-asian-baked-salmon/"
 }

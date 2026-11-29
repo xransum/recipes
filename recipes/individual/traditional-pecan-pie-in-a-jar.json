@@ -22,7 +22,11 @@
     "2 unbaked 9-inch pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245530/traditional-pecan-pie-in-a-jar/"
 }

@@ -25,7 +25,12 @@
     "chopped fresh coriander (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240527/easy-egg-tacos/"
 }

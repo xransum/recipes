@@ -22,7 +22,11 @@
     "2 cloves garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220214/parsley-and-parmesan-crusted-pork-ten/"
 }

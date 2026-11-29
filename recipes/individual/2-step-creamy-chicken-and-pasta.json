@@ -12,7 +12,11 @@
     "1/2 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177519/2-step-creamy-chicken-and-pasta/"
 }

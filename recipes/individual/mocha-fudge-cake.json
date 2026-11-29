@@ -17,7 +17,12 @@
     "3/4 cup coffee flavored liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8032/mocha-fudge-cake/"
 }

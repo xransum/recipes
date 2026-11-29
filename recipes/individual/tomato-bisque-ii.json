@@ -17,7 +17,11 @@
     "1 quart milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25745/tomato-bisque-ii/"
 }

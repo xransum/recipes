@@ -21,7 +21,13 @@
     "2  firm bananas, thickly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "fruit",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241448/butternut-chicken-and-banana-soup/"
 }

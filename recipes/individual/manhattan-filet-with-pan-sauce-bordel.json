@@ -20,7 +20,10 @@
     "1 tablespoon cold butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237138/manhattan-filet-with-pan-sauce-bordel/"
 }

@@ -12,7 +12,11 @@
     "1 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61791/sauteed-mushrooms-in-garlic/"
 }

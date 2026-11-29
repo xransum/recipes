@@ -20,7 +20,13 @@
     "salt and ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240263/red-wine-risotto-with-mushrooms/"
 }

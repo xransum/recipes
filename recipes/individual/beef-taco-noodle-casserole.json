@@ -18,7 +18,13 @@
     "Sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican",
+    "pasta",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244679/beef-taco-noodle-casserole/"
 }

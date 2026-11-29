@@ -13,7 +13,11 @@
     "1/2 cup ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148776/orange-sunrise-smoothie/"
 }

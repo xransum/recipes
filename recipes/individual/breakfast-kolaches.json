@@ -22,7 +22,11 @@
     "8 slices Cheddar cheese, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33620/breakfast-kolaches/"
 }

@@ -22,7 +22,12 @@
     "8 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "potato",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229859/fried-mortadella-sandwich/"
 }

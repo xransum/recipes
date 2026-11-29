@@ -15,7 +15,10 @@
     "TRISCUIT Deli-Style Rye Crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230915/warm-reuben-spread/"
 }

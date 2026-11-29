@@ -8,7 +8,9 @@
     "1 tablespoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217957/beer-syrup/"
 }

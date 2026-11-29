@@ -14,7 +14,11 @@
     "1 (16 ounce) bottle blue cheese dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78521/blue-cheese-chicken-wing-dip/"
 }

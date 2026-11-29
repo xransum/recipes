@@ -14,7 +14,11 @@
     "1 green tomato, cut into 1/4 inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89770/kentucky-style-fried-green-tomatoes/"
 }

@@ -11,7 +11,11 @@
     "1 cup all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12527/cream-cheese-tart-shells/"
 }

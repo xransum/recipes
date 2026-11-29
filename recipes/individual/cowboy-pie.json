@@ -21,7 +21,11 @@
     "1 jalapeno, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245919/cowboy-pie/"
 }

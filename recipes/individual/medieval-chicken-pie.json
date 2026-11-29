@@ -25,7 +25,10 @@
     "1 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12650/medieval-chicken-pie/"
 }

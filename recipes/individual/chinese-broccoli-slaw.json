@@ -20,7 +20,11 @@
     "2 tablespoons soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187963/chinese-broccoli-slaw/"
 }

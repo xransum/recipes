@@ -38,7 +38,12 @@
     "1 egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/shaved-asparagus---herb-pizza-with-egg.html"
 }

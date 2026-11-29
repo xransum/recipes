@@ -16,7 +16,10 @@
     "2 cups shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162616/not-so-sloppy-joe-casserole/"
 }

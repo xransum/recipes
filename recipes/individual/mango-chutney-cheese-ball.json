@@ -13,7 +13,13 @@
     "1 (9 ounce) jar mango chutney"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "indian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84389/mango-chutney-cheese-ball/"
 }

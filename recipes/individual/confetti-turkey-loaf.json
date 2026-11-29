@@ -21,7 +21,11 @@
     "1/4 cup bottled ketchup-style chili sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216676/confetti-turkey-loaf/"
 }

@@ -17,7 +17,13 @@
     "1 onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/144299/nikujaga-japanese-style-meat-and-pot/"
 }

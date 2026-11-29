@@ -17,7 +17,11 @@
     "2 pounds salmon fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17357/grilled-marinated-salmon/"
 }

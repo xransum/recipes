@@ -16,7 +16,11 @@
     "chili pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "garlic",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21638/shrimp-and-garlic/"
 }

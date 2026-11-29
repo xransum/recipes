@@ -33,7 +33,11 @@
     "Additional extra-virgin olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215955/angry-shrimp-with-tuscan-white-beans/"
 }

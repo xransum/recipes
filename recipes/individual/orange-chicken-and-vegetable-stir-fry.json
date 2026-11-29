@@ -18,7 +18,11 @@
     "4 cups hot cooked rice, cooked without salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177594/orange-chicken-and-vegetable-stir-fry/"
 }

@@ -10,7 +10,11 @@
     "2 cooked thick bacon strips, cut into 12 pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247407/pulled-chicken-pretzel-sliders/"
 }

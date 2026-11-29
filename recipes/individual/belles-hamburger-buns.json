@@ -19,7 +19,10 @@
     "1 tablespoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/114417/belles-hamburger-buns/"
 }

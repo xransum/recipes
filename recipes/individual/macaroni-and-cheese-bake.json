@@ -13,7 +13,12 @@
     "12 slices processed sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19424/macaroni-and-cheese-bake/"
 }

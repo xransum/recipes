@@ -21,7 +21,11 @@
     "2 tablespoons chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23983/home-style-macaroni-and-cheese/"
 }

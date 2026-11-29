@@ -13,7 +13,10 @@
     "10 buttery crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57360/onion-casserole-i/"
 }

@@ -13,7 +13,10 @@
     "1 (.7 ounce) package Italian-style dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19623/great-chicken-marinade/"
 }

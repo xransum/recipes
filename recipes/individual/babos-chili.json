@@ -23,7 +23,11 @@
     "1 tablespoon unsweetened cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chocolate",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238303/babos-chili/"
 }

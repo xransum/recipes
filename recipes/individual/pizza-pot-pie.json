@@ -18,7 +18,12 @@
     "10 pepperoni slices, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256698/pizza-pot-pie/"
 }

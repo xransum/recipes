@@ -19,7 +19,11 @@
     "1 (8 ounce) jar salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23313/tortilla-casserole/"
 }

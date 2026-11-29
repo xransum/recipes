@@ -18,7 +18,12 @@
     "8 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51711/jays-hearty-breakfast-skillet/"
 }

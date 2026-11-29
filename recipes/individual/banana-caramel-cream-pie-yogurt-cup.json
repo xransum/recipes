@@ -10,7 +10,11 @@
     "1 tablespoon whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254466/banana-caramel-cream-pie-yogurt-cup/"
 }

@@ -15,7 +15,13 @@
     "1/2 large tomato, seeded and finely diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222296/habanero-guacamole/"
 }

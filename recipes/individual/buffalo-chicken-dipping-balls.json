@@ -19,7 +19,10 @@
     "1 cup plain bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205646/buffalo-chicken-dipping-balls/"
 }

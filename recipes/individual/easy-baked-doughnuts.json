@@ -18,7 +18,11 @@
     "1/2 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241544/easy-baked-doughnuts/"
 }

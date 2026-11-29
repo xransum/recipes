@@ -18,7 +18,11 @@
     "2 ounces cooked angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8978/garlic-wine-chicken/"
 }

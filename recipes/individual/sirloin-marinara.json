@@ -13,7 +13,12 @@
     "1/2 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16401/sirloin-marinara/"
 }

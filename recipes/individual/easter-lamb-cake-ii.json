@@ -19,7 +19,12 @@
     "4 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "holiday",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17129/easter-lamb-cake-ii/"
 }

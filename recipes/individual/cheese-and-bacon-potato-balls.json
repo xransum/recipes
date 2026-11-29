@@ -16,7 +16,11 @@
     "2 slices bacon, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86964/cheese-and-bacon-potato-balls/"
 }

@@ -28,7 +28,10 @@
     "12 poached or fried eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/corned-beef-hash-with-caramelized-onions-and-chiles.html"
 }

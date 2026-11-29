@@ -21,7 +21,10 @@
     "1 (16 ounce) package frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245396/ham-and-pea-soup/"
 }

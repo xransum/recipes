@@ -23,7 +23,11 @@
     "1 cup cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230869/healthy-sweet-potato-muffins/"
 }

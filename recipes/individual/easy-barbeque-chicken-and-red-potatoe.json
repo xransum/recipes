@@ -13,7 +13,12 @@
     "1 (18 ounce) bottle barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20241/easy-barbeque-chicken-and-red-potatoe/"
 }

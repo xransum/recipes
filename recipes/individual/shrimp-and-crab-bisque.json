@@ -17,7 +17,11 @@
     "1/2 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13432/shrimp-and-crab-bisque/"
 }

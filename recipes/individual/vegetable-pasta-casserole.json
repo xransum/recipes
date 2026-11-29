@@ -25,7 +25,13 @@
     "1 butter flavored cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25332/vegetable-pasta-casserole/"
 }

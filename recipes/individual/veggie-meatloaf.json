@@ -22,7 +22,11 @@
     "1/2 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23727/veggie-meatloaf/"
 }

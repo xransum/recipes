@@ -18,7 +18,9 @@
     "1 drop red food coloring (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217072/cardamom-rose-meringues/"
 }

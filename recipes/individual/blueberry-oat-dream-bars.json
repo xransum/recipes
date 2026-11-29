@@ -22,7 +22,11 @@
     "1 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233087/blueberry-oat-dream-bars/"
 }

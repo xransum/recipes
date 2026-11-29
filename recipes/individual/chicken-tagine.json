@@ -28,7 +28,10 @@
     "1 cup couscous"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180014/chicken-tagine/"
 }

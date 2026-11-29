@@ -19,7 +19,10 @@
     "1 lemon, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241725/deep-fried-calamari-rings/"
 }

@@ -16,7 +16,12 @@
     "1 bunch fresh spinach, washed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212926/corn-soup/"
 }

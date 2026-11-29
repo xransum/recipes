@@ -19,7 +19,11 @@
     "1 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97638/grandpas-beef-mushroom-and-barley/"
 }

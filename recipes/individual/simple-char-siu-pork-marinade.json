@@ -10,7 +10,11 @@
     "1 teaspoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232682/simple-char-siu-pork-marinade/"
 }

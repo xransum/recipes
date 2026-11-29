@@ -12,7 +12,11 @@
     "1 tablespoon chili seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242050/betsys-black-bean-chili/"
 }

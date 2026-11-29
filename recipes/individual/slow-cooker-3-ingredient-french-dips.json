@@ -12,7 +12,11 @@
     "8 large French rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235420/slow-cooker-3-ingredient-french-dips/"
 }

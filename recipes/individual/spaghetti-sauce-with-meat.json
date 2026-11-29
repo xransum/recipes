@@ -31,7 +31,12 @@
     "2 (16 ounce) packages macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11981/spaghetti-sauce-with-meat/"
 }

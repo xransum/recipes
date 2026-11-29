@@ -14,7 +14,10 @@
     "3/4 cup diced tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239682/easy-tacos/"
 }

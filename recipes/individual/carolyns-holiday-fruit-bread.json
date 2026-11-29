@@ -22,7 +22,11 @@
     "1/2 cup black raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152700/carolyns-holiday-fruit-bread/"
 }

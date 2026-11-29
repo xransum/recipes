@@ -25,7 +25,12 @@
     "1 tablespoon melted margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220463/the-italian-irishmans-pie/"
 }

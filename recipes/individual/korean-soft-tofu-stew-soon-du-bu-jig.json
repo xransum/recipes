@@ -16,7 +16,11 @@
     "1 green onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151006/korean-soft-tofu-stew-soon-du-bu-jig/"
 }

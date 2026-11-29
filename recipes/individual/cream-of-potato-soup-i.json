@@ -17,7 +17,11 @@
     "1 (12 fluid ounce) can evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13324/cream-of-potato-soup-i/"
 }

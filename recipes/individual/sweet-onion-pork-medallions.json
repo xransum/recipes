@@ -15,7 +15,10 @@
     "3 cups hot mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239691/sweet-onion-pork-medallions/"
 }

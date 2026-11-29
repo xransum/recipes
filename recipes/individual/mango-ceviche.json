@@ -14,7 +14,13 @@
     "2 limes, juiced (with pulp)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236492/mango-ceviche/"
 }

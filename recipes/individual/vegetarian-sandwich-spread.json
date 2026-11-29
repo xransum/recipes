@@ -10,7 +10,12 @@
     "1/2 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20081/vegetarian-sandwich-spread/"
 }

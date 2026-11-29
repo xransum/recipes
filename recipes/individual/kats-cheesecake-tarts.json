@@ -31,7 +31,11 @@
     "1/4 cup margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36018/kats-cheesecake-tarts/"
 }

@@ -18,7 +18,12 @@
     "2 cups vegetable stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pumpkin",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211210/wild-rice-stuffed-acorn-squash/"
 }

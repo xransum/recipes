@@ -19,7 +19,12 @@
     "2 cups whole wheat flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18120/milwaukee-rye-bread/"
 }

@@ -22,7 +22,11 @@
     "8 dinner rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201313/mini-meatball-subs/"
 }

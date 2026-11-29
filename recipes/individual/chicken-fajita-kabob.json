@@ -22,7 +22,10 @@
     "Fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247165/chicken-fajita-kabob/"
 }

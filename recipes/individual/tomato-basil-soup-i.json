@@ -18,7 +18,11 @@
     "1 bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25746/tomato-basil-soup-i/"
 }

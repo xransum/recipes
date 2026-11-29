@@ -13,7 +13,11 @@
     "toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75386/chicken-livers-with-bacon/"
 }

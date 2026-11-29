@@ -17,7 +17,11 @@
     "1 tablespoon chopped pimento peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8823/spinach-chicken-parmesan/"
 }

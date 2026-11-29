@@ -17,7 +17,12 @@
     "1 tablespoon steak seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50181/grilled-turkey-legs/"
 }

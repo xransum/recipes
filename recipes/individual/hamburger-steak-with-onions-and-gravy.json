@@ -22,7 +22,10 @@
     "1/2 teaspoon seasoned salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78370/hamburger-steak-with-onions-and-gravy/"
 }

@@ -15,7 +15,11 @@
     "1 teaspoon chopped fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89199/split-pea-soup-with-rosemary/"
 }

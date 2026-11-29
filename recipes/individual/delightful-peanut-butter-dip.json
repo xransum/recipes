@@ -14,7 +14,11 @@
     "1 (7.2 ounce) package Original Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247410/delightful-peanut-butter-dip/"
 }

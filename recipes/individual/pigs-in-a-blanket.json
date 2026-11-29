@@ -11,7 +11,9 @@
     "1 (10 ounce) package refrigerated biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21780/pigs-in-a-blanket/"
 }

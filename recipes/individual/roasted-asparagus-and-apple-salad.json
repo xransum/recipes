@@ -20,7 +20,12 @@
     "1/4 pound shredded sharp white Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "roasted",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220621/roasted-asparagus-and-apple-salad/"
 }

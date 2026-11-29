@@ -23,7 +23,11 @@
     "2 tablespoons mayonnaise (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220626/dutch-potato-salad-huzaren-salade/"
 }

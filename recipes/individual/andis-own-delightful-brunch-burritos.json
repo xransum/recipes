@@ -17,7 +17,11 @@
     "1 (5 ounce) package alfalfa sprouts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33622/andis-own-delightful-brunch-burritos/"
 }

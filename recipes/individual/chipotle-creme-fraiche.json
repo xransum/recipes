@@ -8,7 +8,11 @@
     "2 chipotle peppers in adobo sauce, or more to taste, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238601/chipotle-creme-fraiche/"
 }

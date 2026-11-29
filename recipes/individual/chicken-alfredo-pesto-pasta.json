@@ -16,7 +16,13 @@
     "2 tablespoons pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231012/chicken-alfredo-pesto-pasta/"
 }

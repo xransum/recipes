@@ -10,7 +10,11 @@
     "1 sugar pumpkin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22935/pumpkin-puree/"
 }

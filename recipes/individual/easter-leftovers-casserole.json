@@ -17,7 +17,12 @@
     "1 cup Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "holiday",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21575/easter-leftovers-casserole/"
 }

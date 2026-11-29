@@ -23,7 +23,12 @@
     "2 teaspoons Burmese curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246923/myanmar-chicken-and-jackfruit-curry/"
 }

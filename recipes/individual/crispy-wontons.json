@@ -17,7 +17,10 @@
     "Tomato ketchup and hot mustard or Kikkoman Sweet & Sour Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/65710/crispy-wontons/"
 }

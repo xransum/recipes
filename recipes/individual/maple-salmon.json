@@ -15,7 +15,9 @@
     "1 pound salmon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51283/maple-salmon/"
 }

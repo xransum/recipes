@@ -20,7 +20,10 @@
     "1/2 cup grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143099/jenns-chicken-parmesano-supreme/"
 }

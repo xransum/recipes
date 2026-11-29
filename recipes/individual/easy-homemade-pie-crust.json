@@ -15,7 +15,11 @@
     "1 tablespoon cider vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220996/easy-homemade-pie-crust/"
 }

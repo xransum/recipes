@@ -28,7 +28,11 @@
     "1 tablespoon freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237050/kale-white-bean-and-farro-stew/"
 }

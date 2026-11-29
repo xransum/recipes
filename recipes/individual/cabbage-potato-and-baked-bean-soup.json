@@ -17,7 +17,13 @@
     "1 (15 ounce) can pork and beans in tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13267/cabbage-potato-and-baked-bean-soup/"
 }

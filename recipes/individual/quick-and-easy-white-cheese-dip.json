@@ -13,7 +13,12 @@
     "1/2 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "quick",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240987/quick-and-easy-white-cheese-dip/"
 }

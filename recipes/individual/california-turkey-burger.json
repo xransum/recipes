@@ -17,7 +17,12 @@
     "4 small brioche or onion roll hamburger buns, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247314/california-turkey-burger/"
 }

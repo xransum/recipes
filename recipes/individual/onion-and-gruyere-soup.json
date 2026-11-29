@@ -16,7 +16,11 @@
     "2 cups shredded Gruyere cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25659/onion-and-gruyere-soup/"
 }

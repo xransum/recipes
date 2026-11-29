@@ -17,7 +17,11 @@
     "1/4 cup 2% milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229520/creamy-pumpkin-soup/"
 }

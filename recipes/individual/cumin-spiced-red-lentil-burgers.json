@@ -31,7 +31,9 @@
     "8 leaves Bibb lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237086/cumin-spiced-red-lentil-burgers/"
 }

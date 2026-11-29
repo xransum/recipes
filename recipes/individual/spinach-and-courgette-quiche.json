@@ -18,7 +18,11 @@
     "1/4 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239735/spinach-and-courgette-quiche/"
 }

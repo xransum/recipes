@@ -20,7 +20,13 @@
     "1 (8 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mexican",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244298/taco-taters/"
 }

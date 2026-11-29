@@ -18,7 +18,10 @@
     "12 dashes hot sauce (such as Tabasco), or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247352/spicy-salmon-jerky/"
 }

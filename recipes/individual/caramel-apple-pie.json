@@ -20,7 +20,12 @@
     "1/4 cup butter OR margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215382/caramel-apple-pie/"
 }

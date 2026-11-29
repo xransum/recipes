@@ -30,7 +30,11 @@
     "1/4 cup chopped fresh Italian flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223044/chef-johns-minestrone-soup/"
 }

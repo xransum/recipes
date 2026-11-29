@@ -13,7 +13,10 @@
     "1 cup cola-flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99593/easy-cola-chicken/"
 }

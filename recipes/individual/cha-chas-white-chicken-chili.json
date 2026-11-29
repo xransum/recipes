@@ -19,7 +19,11 @@
     "1 cup shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22302/cha-chas-white-chicken-chili/"
 }

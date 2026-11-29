@@ -28,7 +28,11 @@
     "Chopped fresh chives (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247014/tuna-tart-with-mushrooms-and-artichok/"
 }

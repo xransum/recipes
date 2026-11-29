@@ -25,7 +25,11 @@
     "2 ounces raw cashews (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255661/cream-of-broccoli-soup-with-quinoa/"
 }

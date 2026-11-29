@@ -22,7 +22,10 @@
     "8 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88207/tofu-and-rice-stuffed-peppers/"
 }

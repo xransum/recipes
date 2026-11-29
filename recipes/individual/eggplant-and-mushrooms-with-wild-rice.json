@@ -21,7 +21,11 @@
     "1 cup cooked wild rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70323/eggplant-and-mushrooms-with-wild-rice/"
 }

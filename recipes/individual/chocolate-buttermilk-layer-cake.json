@@ -23,7 +23,12 @@
     "24 pieces NESTLE BUTTERFINGER Bites Candy, finely chopped (or more if needed)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232055/chocolate-buttermilk-layer-cake/"
 }

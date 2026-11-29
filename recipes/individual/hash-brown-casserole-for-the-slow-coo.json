@@ -14,7 +14,12 @@
     "1 (32 ounce) package frozen hash brown potatoes, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149855/hash-brown-casserole-for-the-slow-coo/"
 }

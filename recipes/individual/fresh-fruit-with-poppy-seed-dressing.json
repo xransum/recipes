@@ -22,7 +22,11 @@
     "1 cup sliced plums"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24371/fresh-fruit-with-poppy-seed-dressing/"
 }

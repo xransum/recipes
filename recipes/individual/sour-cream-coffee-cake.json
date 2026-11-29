@@ -22,7 +22,11 @@
     "2 teaspoons ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228422/sour-cream-coffee-cake/"
 }

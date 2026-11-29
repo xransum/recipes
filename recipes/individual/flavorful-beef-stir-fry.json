@@ -26,7 +26,10 @@
     "1 tablespoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223389/flavorful-beef-stir-fry/"
 }

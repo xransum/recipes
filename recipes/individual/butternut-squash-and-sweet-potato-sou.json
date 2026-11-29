@@ -20,7 +20,12 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "pumpkin",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219328/butternut-squash-and-sweet-potato-sou/"
 }

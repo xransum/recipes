@@ -14,7 +14,9 @@
     "Vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244337/pork-fries/"
 }

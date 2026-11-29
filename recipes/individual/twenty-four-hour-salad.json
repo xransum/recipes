@@ -16,7 +16,10 @@
     "1 (3 ounce) can bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18544/twenty-four-hour-salad/"
 }

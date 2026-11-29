@@ -27,7 +27,12 @@
     "canola oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "mushroom",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69435/crispy-tofu-and-bacon-wraps/"
 }

@@ -12,7 +12,12 @@
     "1 (2.25 ounce) jar red decorator sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11056/butter-icing-for-sugar-cookies/"
 }

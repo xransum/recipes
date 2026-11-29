@@ -26,7 +26,11 @@
     "3 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155762/schnitzbrot-german-christmas-bread/"
 }

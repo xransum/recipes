@@ -31,7 +31,12 @@
     "2 tablespoons whole-grain mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "pumpkin",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241559/honey-mustard-chicken-with-roasted-ve/"
 }

@@ -29,7 +29,11 @@
     "2 pounds uncooked medium shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213572/husbands-grandmothers-shrimp-gumbo/"
 }

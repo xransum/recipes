@@ -17,7 +17,12 @@
     "1 pound cooked shrimp, peeled, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244817/leek-and-potato-soup-with-shrimp/"
 }

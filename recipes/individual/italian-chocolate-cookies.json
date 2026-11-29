@@ -22,7 +22,13 @@
     "1/4 cup hot milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10216/italian-chocolate-cookies/"
 }

@@ -11,7 +11,10 @@
     "ketchup and mustard to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88052/hot-dog-men/"
 }

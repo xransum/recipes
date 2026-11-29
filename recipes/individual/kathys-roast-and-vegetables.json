@@ -16,7 +16,11 @@
     "6 small new potatoes, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22605/kathys-roast-and-vegetables/"
 }

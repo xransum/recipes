@@ -16,7 +16,11 @@
     "olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246229/grilling-thick-steaks---the-reverse-s/"
 }

@@ -18,7 +18,12 @@
     "1 lime, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230061/sweet-and-spicy-sweet-potato-soup/"
 }

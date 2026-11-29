@@ -18,7 +18,10 @@
     "3 cups broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240708/broccoli-and-chicken-stir-fry/"
 }

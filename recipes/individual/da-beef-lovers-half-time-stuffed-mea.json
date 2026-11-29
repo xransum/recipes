@@ -23,7 +23,11 @@
     "1/4 pound thinly sliced Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45696/da-beef-lovers-half-time-stuffed-mea/"
 }

@@ -40,7 +40,12 @@
     "2 teaspoons minced green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mediterranean",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246426/falafel-dough-pizza/"
 }

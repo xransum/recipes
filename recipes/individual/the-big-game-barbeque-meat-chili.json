@@ -19,7 +19,11 @@
     "13 slices crisply cooked bacon, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241850/the-big-game-barbeque-meat-chili/"
 }

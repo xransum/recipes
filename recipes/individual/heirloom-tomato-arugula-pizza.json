@@ -21,7 +21,12 @@
     "1 1/2 oz. (45 g) Parmigiano-Reggiano cheese, shaved with a\n  vegetable peeler"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/heirloom-tomato-arugula-pizza.html"
 }

@@ -17,7 +17,11 @@
     "1 cup chopped toasted almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15433/angel-food-cake-with-toasted-almonds/"
 }

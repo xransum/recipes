@@ -15,7 +15,10 @@
     "1 green onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/157438/steamed-clams-in-butter-and-sake/"
 }

@@ -27,7 +27,11 @@
     "1/2 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247030/deep-fried-prawn-and-rice-croquettes/"
 }

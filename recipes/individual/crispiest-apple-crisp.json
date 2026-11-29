@@ -24,7 +24,11 @@
     "1 tablespoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220785/crispiest-apple-crisp/"
 }

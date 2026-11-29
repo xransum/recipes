@@ -18,7 +18,10 @@
     "2 (26 ounce) jars pasta sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86446/three-cheese-manicotti-ii/"
 }

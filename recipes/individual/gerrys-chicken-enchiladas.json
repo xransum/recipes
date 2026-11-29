@@ -23,7 +23,9 @@
     "1 (10 ounce) can enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8966/gerrys-chicken-enchiladas/"
 }

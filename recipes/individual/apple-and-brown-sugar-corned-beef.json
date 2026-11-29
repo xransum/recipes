@@ -15,7 +15,11 @@
     "1 head cabbage, cored and cut into large chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216933/apple-and-brown-sugar-corned-beef/"
 }

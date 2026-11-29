@@ -24,7 +24,12 @@
     "1 (8 ounce) package shredded queso quesadilla (white Mexican cheese)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228385/pressure-cooker-tortilla-soup/"
 }

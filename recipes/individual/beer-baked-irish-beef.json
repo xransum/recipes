@@ -24,7 +24,11 @@
     "1 (12 fluid ounce) can or bottle Irish stout beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206418/beer-baked-irish-beef/"
 }

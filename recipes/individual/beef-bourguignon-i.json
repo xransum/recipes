@@ -33,7 +33,11 @@
     "1 pound fresh mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16167/beef-bourguignon-i/"
 }

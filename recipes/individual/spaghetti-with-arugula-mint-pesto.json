@@ -20,7 +20,12 @@
     "1 lb. spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spaghetti-with-arugula-mint-pesto.html"
 }

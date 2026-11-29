@@ -32,7 +32,13 @@
     "Fine sea salt, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pizza",
+    "summer",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/individual-grilled-pizzas.html"
 }

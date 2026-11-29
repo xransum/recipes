@@ -18,7 +18,12 @@
     "1 cup evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219773/mom-moaks-chicken-noodle-soup/"
 }

@@ -22,7 +22,11 @@
     "2 tablespoons half-and-half (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229658/oven-roasted-turkey-breast/"
 }

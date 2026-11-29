@@ -23,7 +23,12 @@
     "1 (26 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14127/ricotta-stuffed-squash/"
 }

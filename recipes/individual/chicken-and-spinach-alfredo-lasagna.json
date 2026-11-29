@@ -24,7 +24,13 @@
     "3 cups shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24075/chicken-and-spinach-alfredo-lasagna/"
 }

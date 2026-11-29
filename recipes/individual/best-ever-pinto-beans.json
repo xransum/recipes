@@ -16,7 +16,9 @@
     "1 (6.5 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220823/best-ever-pinto-beans/"
 }

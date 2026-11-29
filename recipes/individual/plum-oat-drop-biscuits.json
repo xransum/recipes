@@ -18,7 +18,10 @@
     "1 cup fat-free milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244407/plum-oat-drop-biscuits/"
 }

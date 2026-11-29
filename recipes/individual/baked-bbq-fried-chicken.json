@@ -23,7 +23,13 @@
     "1 (12 ounce) bottle barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "fried",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55867/baked-bbq-fried-chicken/"
 }

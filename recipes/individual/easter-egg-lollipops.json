@@ -15,7 +15,11 @@
     "Small candies and/or sprinkles for decorating (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/easter-egg-lollipops.html"
 }

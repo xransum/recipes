@@ -13,7 +13,10 @@
     "4 lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189058/super-simple-salmon/"
 }

@@ -17,7 +17,11 @@
     "¾ cup shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247309/one-pan-cheesy-chicken-and-vegetables/"
 }

@@ -23,7 +23,11 @@
     "1 clove crushed garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6684/italian-bread-i/"
 }

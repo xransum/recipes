@@ -13,7 +13,11 @@
     "1 (12 ounce) package Ghirardelli Dark Melting Wafers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234926/peanut-butter-pretzel-bonbons/"
 }

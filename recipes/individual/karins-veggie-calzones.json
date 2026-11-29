@@ -28,7 +28,12 @@
     "1 cup marinara sauce for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232762/karins-veggie-calzones/"
 }

@@ -22,7 +22,10 @@
     "1 cup walnuts (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254903/gooey-salt-and-caramel-smores-browni/"
 }

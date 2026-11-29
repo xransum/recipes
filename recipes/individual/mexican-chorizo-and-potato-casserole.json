@@ -28,7 +28,14 @@
     "1 cup guacamole"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese",
+    "mexican",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237225/mexican-chorizo-and-potato-casserole/"
 }

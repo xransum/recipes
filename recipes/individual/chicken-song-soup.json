@@ -21,7 +21,10 @@
     "1 tablespoon chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172062/chicken-song-soup/"
 }

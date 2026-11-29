@@ -20,7 +20,10 @@
     "2 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21688/pork-liver-pudding/"
 }

@@ -15,7 +15,10 @@
     "1/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24858/angelas-potatoes/"
 }

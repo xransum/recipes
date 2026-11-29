@@ -15,7 +15,13 @@
     "1 (8 ounce) container plain whole milk yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mediterranean",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140037/manti-turkish-ravioli-with-yogurt/"
 }

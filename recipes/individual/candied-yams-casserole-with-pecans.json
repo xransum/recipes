@@ -21,7 +21,11 @@
     "1/2 cup all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240160/candied-yams-casserole-with-pecans/"
 }

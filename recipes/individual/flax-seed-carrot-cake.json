@@ -25,7 +25,11 @@
     "1 cup grated carrot"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34816/flax-seed-carrot-cake/"
 }

@@ -15,7 +15,11 @@
     "4 large potatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246338/key-sir-alicha-ethiopian-beets-and-p/"
 }

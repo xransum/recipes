@@ -13,7 +13,13 @@
     "1/2 (14 ounce) can pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "pizza",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19924/grilled-zucchini-pizza/"
 }

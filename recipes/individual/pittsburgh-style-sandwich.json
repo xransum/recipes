@@ -13,7 +13,11 @@
     "1/4 cup prepared coleslaw"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140140/pittsburgh-style-sandwich/"
 }

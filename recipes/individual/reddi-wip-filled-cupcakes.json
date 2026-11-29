@@ -15,7 +15,9 @@
     "Candy sprinkles, chopped nuts, toasted coconut, fresh fruit, candy pieces (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254300/reddi-wip-filled-cupcakes/"
 }

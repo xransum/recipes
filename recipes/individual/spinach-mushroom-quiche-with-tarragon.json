@@ -33,7 +33,12 @@
     "¼ cup shredded white Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221197/spinach-mushroom-quiche-with-tarragon/"
 }

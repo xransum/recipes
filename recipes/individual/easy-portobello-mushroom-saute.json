@@ -13,7 +13,12 @@
     "freshly grated Asiago cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88587/easy-portobello-mushroom-saute/"
 }

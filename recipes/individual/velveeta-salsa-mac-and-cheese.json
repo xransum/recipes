@@ -12,7 +12,13 @@
     "12 ounces processed cheese food (such as Velveeta), cut into 1 1/2-inch chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mexican",
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232974/velveeta-salsa-mac-and-cheese/"
 }

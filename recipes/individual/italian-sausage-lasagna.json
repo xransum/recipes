@@ -33,7 +33,11 @@
     "1 teaspoon dried rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229101/italian-sausage-lasagna/"
 }

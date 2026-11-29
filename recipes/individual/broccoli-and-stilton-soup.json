@@ -13,7 +13,11 @@
     "4 ounces stilton cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24414/broccoli-and-stilton-soup/"
 }

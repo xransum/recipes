@@ -12,7 +12,11 @@
     "1 (15 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164049/escarole-soup/"
 }

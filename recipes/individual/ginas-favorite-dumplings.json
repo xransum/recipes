@@ -14,7 +14,10 @@
     "1 quart chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109485/ginas-favorite-dumplings/"
 }

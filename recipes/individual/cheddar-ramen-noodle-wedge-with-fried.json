@@ -17,7 +17,15 @@
     "4 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cheese",
+    "eggs",
+    "fried",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254695/cheddar-ramen-noodle-wedge-with-fried/"
 }

@@ -18,7 +18,11 @@
     "2 large eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76976/classic-thanksgiving-dressing-with-pa/"
 }

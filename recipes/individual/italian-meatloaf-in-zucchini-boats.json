@@ -22,7 +22,12 @@
     "1 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215414/italian-meatloaf-in-zucchini-boats/"
 }

@@ -18,7 +18,9 @@
     "1 (16 ounce) jar picante sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228508/breaded-picante-chicken/"
 }

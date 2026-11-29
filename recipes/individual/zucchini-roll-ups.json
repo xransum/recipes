@@ -14,7 +14,10 @@
     "8 slices thick cut bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220826/zucchini-roll-ups/"
 }

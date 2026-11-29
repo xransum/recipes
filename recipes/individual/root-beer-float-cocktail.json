@@ -10,7 +10,11 @@
     "6 fluid ounces root beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238652/root-beer-float-cocktail/"
 }

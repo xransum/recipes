@@ -27,7 +27,10 @@
     "4 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83204/ohio-meat-pie/"
 }

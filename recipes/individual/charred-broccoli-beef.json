@@ -31,7 +31,10 @@
     "1 pinch cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256889/charred-broccoli-beef/"
 }

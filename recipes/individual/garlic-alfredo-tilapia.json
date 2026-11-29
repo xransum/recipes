@@ -15,7 +15,11 @@
     "1 cup Alfredo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214164/garlic-alfredo-tilapia/"
 }

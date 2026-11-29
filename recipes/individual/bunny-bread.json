@@ -25,7 +25,10 @@
     "6 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220769/bunny-bread/"
 }

@@ -13,7 +13,11 @@
     "2 tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90444/garlic-and-tomato-tilapia/"
 }

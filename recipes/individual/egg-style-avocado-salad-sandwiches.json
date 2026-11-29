@@ -15,7 +15,12 @@
     "8 slices potato bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236896/egg-style-avocado-salad-sandwiches/"
 }

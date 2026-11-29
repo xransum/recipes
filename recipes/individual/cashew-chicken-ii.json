@@ -19,7 +19,10 @@
     "1 cup cashews"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17749/cashew-chicken-ii/"
 }

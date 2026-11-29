@@ -22,7 +22,10 @@
     "1/2 cup Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255329/vincents-country-bacon-and-eggs/"
 }

@@ -15,7 +15,11 @@
     "1 tablespoon sweet chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9424/shortbread-wheels/"
 }

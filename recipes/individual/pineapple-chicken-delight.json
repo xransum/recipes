@@ -13,7 +13,11 @@
     "1 (18 ounce) bottle barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75975/pineapple-chicken-delight/"
 }

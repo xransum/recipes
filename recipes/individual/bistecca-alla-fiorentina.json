@@ -17,7 +17,11 @@
     "1 1/2 cups baby arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/bistecca-alla-fiorentina.html"
 }

@@ -20,7 +20,11 @@
     "1/2 teaspoon ground sage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232007/cheesy-california-chicken-casserole/"
 }

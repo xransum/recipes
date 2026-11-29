@@ -16,7 +16,9 @@
     "4 cups cooked turkey, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13837/turkey-enchiladas/"
 }

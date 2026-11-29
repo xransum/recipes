@@ -17,7 +17,10 @@
     "1 (3/4 pound) salmon filet without skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58213/sweet-n-hot-glazed-salmon/"
 }

@@ -22,7 +22,11 @@
     "1/4 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103218/chicken-and-chinese-vegetable-stir-fr/"
 }

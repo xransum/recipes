@@ -20,7 +20,11 @@
     "Grated Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240723/no-yolks-tuscan-braised-chicken-wi/"
 }

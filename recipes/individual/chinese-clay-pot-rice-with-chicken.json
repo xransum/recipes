@@ -16,7 +16,12 @@
     "1/2 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/126226/chinese-clay-pot-rice-with-chicken/"
 }

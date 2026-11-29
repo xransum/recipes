@@ -13,7 +13,13 @@
     "1 clove garlic, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sauce",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217894/tomato-onion-salad-dressing/"
 }

@@ -19,7 +19,11 @@
     "water as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239402/banana-oat-cottage-cheese-pancakes/"
 }

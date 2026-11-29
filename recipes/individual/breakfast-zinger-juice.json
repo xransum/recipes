@@ -10,7 +10,12 @@
     "2 beets, trimmed and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228897/breakfast-zinger-juice/"
 }

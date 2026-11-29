@@ -17,7 +17,10 @@
     "4 quinces - washed, cored, and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136848/lamb-braised-with-quince-kidonato/"
 }

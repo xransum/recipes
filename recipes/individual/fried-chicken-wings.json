@@ -20,7 +20,10 @@
     "2 quarts vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241152/fried-chicken-wings/"
 }

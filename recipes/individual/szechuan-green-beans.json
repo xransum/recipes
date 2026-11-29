@@ -21,7 +21,11 @@
     "1 tablespoon sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247350/szechuan-green-beans/"
 }

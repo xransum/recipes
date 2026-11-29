@@ -25,7 +25,14 @@
     "Lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256307/spicy-tomato-seafood-and-chorizo-st/"
 }

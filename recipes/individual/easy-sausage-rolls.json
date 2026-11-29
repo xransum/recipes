@@ -13,7 +13,10 @@
     "1  egg white"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232680/easy-sausage-rolls/"
 }

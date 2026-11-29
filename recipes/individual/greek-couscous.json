@@ -19,7 +19,10 @@
     "1 1/2 teaspoons lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218225/greek-couscous/"
 }

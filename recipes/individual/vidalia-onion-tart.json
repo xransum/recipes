@@ -16,7 +16,10 @@
     "1 (9 inch) deep dish frozen pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19443/vidalia-onion-tart/"
 }

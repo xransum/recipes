@@ -12,7 +12,10 @@
     "water to cover"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25409/hamburger-hash/"
 }

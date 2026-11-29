@@ -25,7 +25,9 @@
     "10 pineapple rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16416/candied-chicken-breasts/"
 }

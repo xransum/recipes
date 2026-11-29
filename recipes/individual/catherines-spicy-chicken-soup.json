@@ -26,7 +26,11 @@
     "1 (8 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23874/catherines-spicy-chicken-soup/"
 }

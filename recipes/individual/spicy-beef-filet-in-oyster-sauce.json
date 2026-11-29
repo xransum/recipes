@@ -18,7 +18,12 @@
     "1/2 onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161117/spicy-beef-filet-in-oyster-sauce/"
 }

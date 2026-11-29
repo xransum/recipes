@@ -24,7 +24,12 @@
     "2 avocados"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70985/chicken-avocado-casserole/"
 }

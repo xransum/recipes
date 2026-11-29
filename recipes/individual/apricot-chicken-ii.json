@@ -13,7 +13,10 @@
     "1 tablespoon brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8754/apricot-chicken-ii/"
 }

@@ -22,7 +22,10 @@
     "3 tablespoons chopped fresh thyme leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254913/minestrone-soup-from-libbys/"
 }

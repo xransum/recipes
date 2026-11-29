@@ -9,7 +9,11 @@
     "1 pinch chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25526/chili-con-queso-dip-ii/"
 }

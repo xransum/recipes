@@ -12,7 +12,11 @@
     "3 tablespoons mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145061/red-white-and-blue-potato-salad/"
 }

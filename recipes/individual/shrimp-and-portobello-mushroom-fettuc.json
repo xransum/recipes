@@ -22,7 +22,12 @@
     "1/2 cup green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89369/shrimp-and-portobello-mushroom-fettuc/"
 }

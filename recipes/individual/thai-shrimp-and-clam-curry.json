@@ -22,7 +22,13 @@
     "12 large shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245702/thai-shrimp-and-clam-curry/"
 }

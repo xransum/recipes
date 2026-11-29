@@ -16,7 +16,11 @@
     "1 (15 ounce) can pumpkin puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15564/no-bake-pumpkin-pie-i/"
 }

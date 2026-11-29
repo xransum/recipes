@@ -13,7 +13,10 @@
     "1 quart chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80878/curried-zucchini-soup/"
 }

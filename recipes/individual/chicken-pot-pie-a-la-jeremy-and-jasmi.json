@@ -22,7 +22,10 @@
     "1/2 cup canned sliced carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235757/chicken-pot-pie-a-la-jeremy-and-jasmi/"
 }

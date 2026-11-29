@@ -20,7 +20,12 @@
     "1 cup smoked mozzarella cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17005/chungles-pasta/"
 }

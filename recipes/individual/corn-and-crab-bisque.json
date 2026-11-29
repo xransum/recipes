@@ -22,7 +22,11 @@
     "16 ounces fresh lump crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87507/corn-and-crab-bisque/"
 }

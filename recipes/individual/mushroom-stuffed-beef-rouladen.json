@@ -22,7 +22,10 @@
     "1 tablespoon Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109211/mushroom-stuffed-beef-rouladen/"
 }

@@ -19,7 +19,10 @@
     "1 quart water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39945/sausage-steamed-dinner/"
 }

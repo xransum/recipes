@@ -23,7 +23,12 @@
     "1 tablespoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234535/chef-johns-sausage-and-egg-pizza/"
 }

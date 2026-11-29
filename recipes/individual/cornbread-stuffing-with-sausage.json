@@ -17,7 +17,11 @@
     "1 teaspoon sage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24741/cornbread-stuffing-with-sausage/"
 }

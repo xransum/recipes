@@ -16,7 +16,11 @@
     "1 egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228775/lemon-artichokes-and-eggs/"
 }

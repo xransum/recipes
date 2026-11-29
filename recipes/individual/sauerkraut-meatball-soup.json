@@ -24,7 +24,11 @@
     "1 (16 ounce) can sauerkraut with juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13387/sauerkraut-meatball-soup/"
 }

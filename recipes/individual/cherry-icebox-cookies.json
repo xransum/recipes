@@ -20,7 +20,12 @@
     "1 (2.25 ounce) jar red decorator sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11611/cherry-icebox-cookies/"
 }

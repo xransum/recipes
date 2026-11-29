@@ -14,7 +14,12 @@
     "1 pinch crushed red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16221/pats-simple-penne/"
 }

@@ -9,7 +9,10 @@
     "2 ounces Cheddar cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39747/spam-and-eggs/"
 }

@@ -20,7 +20,13 @@
     "Salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107501/sweet-potato-and-carrot-soup-with-car/"
 }

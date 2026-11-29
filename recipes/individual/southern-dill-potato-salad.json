@@ -19,7 +19,11 @@
     "1 tablespoon dried dill weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200165/southern-dill-potato-salad/"
 }

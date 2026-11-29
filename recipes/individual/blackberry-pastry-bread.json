@@ -23,7 +23,11 @@
     "1 tablespoon confectioner's sugar, for dusting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180927/blackberry-pastry-bread/"
 }

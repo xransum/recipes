@@ -18,7 +18,10 @@
     "1 egg white"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13394/velvety-chicken-corn-soup/"
 }

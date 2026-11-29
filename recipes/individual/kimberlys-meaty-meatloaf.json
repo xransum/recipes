@@ -15,7 +15,9 @@
     "1 (8 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25204/kimberlys-meaty-meatloaf/"
 }

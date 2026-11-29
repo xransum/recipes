@@ -15,7 +15,10 @@
     "1/4 cup white vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82985/annes-homemade-chorizo/"
 }

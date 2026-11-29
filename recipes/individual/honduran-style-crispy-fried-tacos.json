@@ -24,7 +24,10 @@
     "½ teaspoon seasoned salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255921/honduran-style-crispy-fried-tacos/"
 }

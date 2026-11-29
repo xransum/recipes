@@ -14,7 +14,11 @@
     "1 quart lime sherbet"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220565/evergreen-punch/"
 }

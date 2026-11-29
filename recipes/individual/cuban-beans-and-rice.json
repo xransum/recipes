@@ -15,7 +15,11 @@
     "1 cup uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21574/cuban-beans-and-rice/"
 }

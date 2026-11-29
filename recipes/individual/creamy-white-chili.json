@@ -22,7 +22,10 @@
     "1/2 cup heavy whipping cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229949/creamy-white-chili/"
 }

@@ -15,7 +15,13 @@
     "1 (18.25 ounce) package white cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86979/rhubarb-pineapple-upside-down-cake/"
 }

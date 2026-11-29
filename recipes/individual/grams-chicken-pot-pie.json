@@ -15,7 +15,10 @@
     "1 teaspoon chicken bouillon granules"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8809/grams-chicken-pot-pie/"
 }

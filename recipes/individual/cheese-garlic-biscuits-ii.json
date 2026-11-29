@@ -16,7 +16,11 @@
     "1 clove garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22313/cheese-garlic-biscuits-ii/"
 }

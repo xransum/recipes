@@ -14,7 +14,10 @@
     "1 pound kielbasa, cut into 3-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45382/pork-roast-with-sauerkraut-and-kielba/"
 }

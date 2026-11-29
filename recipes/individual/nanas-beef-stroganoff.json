@@ -22,7 +22,10 @@
     "1/4 cup dry white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230302/nanas-beef-stroganoff/"
 }

@@ -12,7 +12,11 @@
     "1 teaspoon granulated sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15858/delicious-apple-salad/"
 }

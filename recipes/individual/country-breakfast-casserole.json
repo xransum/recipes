@@ -19,7 +19,11 @@
     "paprika to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53314/country-breakfast-casserole/"
 }

@@ -17,7 +17,12 @@
     "1 tablespoon ketchup (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143403/aussie-breakfast-egg-mess/"
 }

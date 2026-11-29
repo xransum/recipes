@@ -18,7 +18,11 @@
     "1 (16 ounce) package mozzarella cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26307/twenty-minute-lasagna/"
 }

@@ -16,7 +16,11 @@
     "1/2 cup chopped almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15366/date-and-nut-bread/"
 }

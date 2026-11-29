@@ -18,7 +18,13 @@
     "1/2 teaspoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "french",
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242346/ratatouille-with-curry/"
 }

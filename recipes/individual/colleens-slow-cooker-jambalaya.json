@@ -20,7 +20,12 @@
     "1 pound frozen cooked shrimp without tails"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73634/colleens-slow-cooker-jambalaya/"
 }

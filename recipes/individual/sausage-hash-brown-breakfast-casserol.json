@@ -16,7 +16,12 @@
     "3 large eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241105/sausage-hash-brown-breakfast-casserol/"
 }

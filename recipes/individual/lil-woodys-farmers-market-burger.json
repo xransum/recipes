@@ -38,7 +38,11 @@
     "3 cups arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255192/lil-woodys-farmers-market-burger/"
 }

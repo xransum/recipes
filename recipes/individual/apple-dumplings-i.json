@@ -21,7 +21,11 @@
     "1 recipe pastry for a 9 inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12394/apple-dumplings-i/"
 }

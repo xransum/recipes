@@ -18,7 +18,11 @@
     "Aioli for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/artichoke-and-lemon-fritto-misto.html"
 }

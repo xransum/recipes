@@ -12,7 +12,10 @@
     "oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166991/jalapeno-popper-wontons/"
 }

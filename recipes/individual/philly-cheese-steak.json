@@ -11,7 +11,11 @@
     "1 (8 fl oz) jar cheese spread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214095/philly-cheese-steak/"
 }

@@ -24,7 +24,12 @@
     "1 (12 ounce) tub Goya Frozen Guacamole, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215220/carnitas/"
 }

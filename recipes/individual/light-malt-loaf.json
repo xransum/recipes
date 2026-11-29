@@ -16,7 +16,12 @@
     "1 tablespoon milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24928/light-malt-loaf/"
 }

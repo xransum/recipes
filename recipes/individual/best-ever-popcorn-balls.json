@@ -13,7 +13,10 @@
     "5 quarts plain popped popcorn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20519/best-ever-popcorn-balls/"
 }

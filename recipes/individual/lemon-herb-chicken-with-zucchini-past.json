@@ -25,7 +25,13 @@
     "2 fresh tomatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "citrus",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244985/lemon-herb-chicken-with-zucchini-past/"
 }

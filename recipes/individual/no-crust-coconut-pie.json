@@ -16,7 +16,11 @@
     "7 ounces flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12632/no-crust-coconut-pie/"
 }

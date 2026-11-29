@@ -15,7 +15,9 @@
     "1 tablespoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9800/dutch-cinnamon-biscuits/"
 }

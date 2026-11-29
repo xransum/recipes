@@ -20,7 +20,12 @@
     "1 cup shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "italian",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244108/french-onion-bruschetta/"
 }

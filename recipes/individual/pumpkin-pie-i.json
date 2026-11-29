@@ -17,7 +17,11 @@
     "1 recipe pastry for a 9 inch single crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12103/pumpkin-pie-i/"
 }

@@ -12,7 +12,10 @@
     "1 1/4 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8972/forty-garlic-chicken/"
 }

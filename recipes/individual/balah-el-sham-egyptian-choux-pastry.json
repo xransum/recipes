@@ -19,7 +19,9 @@
     "2 cups corn oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255140/balah-el-sham-egyptian-choux-pastry/"
 }

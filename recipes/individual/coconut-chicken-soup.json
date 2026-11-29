@@ -19,7 +19,13 @@
     "15  green Thai chiles, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218492/coconut-chicken-soup/"
 }

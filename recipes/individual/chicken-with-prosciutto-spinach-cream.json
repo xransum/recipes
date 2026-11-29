@@ -23,7 +23,12 @@
     "1 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169361/chicken-with-prosciutto-spinach-cream/"
 }

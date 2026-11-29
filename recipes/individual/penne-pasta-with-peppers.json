@@ -13,7 +13,12 @@
     "2 yellow bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15540/penne-pasta-with-peppers/"
 }

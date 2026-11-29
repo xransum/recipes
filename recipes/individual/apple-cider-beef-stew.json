@@ -23,7 +23,13 @@
     "1 large McIntosh apple, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "drinks",
+    "fruit",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64014/apple-cider-beef-stew/"
 }

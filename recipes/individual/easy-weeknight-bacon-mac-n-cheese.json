@@ -13,7 +13,12 @@
     "Progresso Italian style panko crispy bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228601/easy-weeknight-bacon-mac-n-cheese/"
 }

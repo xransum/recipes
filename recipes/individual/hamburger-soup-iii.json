@@ -16,7 +16,11 @@
     "1 cup uncooked elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13337/hamburger-soup-iii/"
 }

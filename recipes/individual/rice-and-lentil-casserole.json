@@ -12,7 +12,12 @@
     "1 2/3 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32116/rice-and-lentil-casserole/"
 }

@@ -14,7 +14,11 @@
     "1 (8 ounce) package sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55191/amazing-pork-chops-in-cream-sauce/"
 }

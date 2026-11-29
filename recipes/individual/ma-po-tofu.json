@@ -21,7 +21,10 @@
     "1 tablespoon cornstarch, mixed with equal parts water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42932/ma-po-tofu/"
 }

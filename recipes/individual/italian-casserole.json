@@ -18,7 +18,11 @@
     "1 (12 ounce) package process sharp cheddar cheese singles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19392/italian-casserole/"
 }

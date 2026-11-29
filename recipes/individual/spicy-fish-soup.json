@@ -19,7 +19,12 @@
     "3/4 cup plain nonfat yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16858/spicy-fish-soup/"
 }

@@ -25,7 +25,11 @@
     "1 teaspoon garam masala"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231026/keema-aloo-ground-beef-and-potatoes/"
 }

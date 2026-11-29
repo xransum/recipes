@@ -13,7 +13,10 @@
     "1 pound processed cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23547/potatoes-romanoff/"
 }

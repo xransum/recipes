@@ -21,7 +21,10 @@
     "1/4 cup rye flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17907/ezekiel-bread-ii/"
 }

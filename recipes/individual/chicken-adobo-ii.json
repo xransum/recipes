@@ -15,7 +15,9 @@
     "2 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22816/chicken-adobo-ii/"
 }

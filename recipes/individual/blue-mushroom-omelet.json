@@ -22,7 +22,12 @@
     "1/2 cup shredded part-skim mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221250/blue-mushroom-omelet/"
 }

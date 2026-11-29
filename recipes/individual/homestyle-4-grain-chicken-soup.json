@@ -11,7 +11,10 @@
     "8 ounces cooked chicken, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233835/homestyle-4-grain-chicken-soup/"
 }

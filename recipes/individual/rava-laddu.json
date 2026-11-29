@@ -13,7 +13,10 @@
     "1 cup hot milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85771/rava-laddu/"
 }

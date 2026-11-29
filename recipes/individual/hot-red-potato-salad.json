@@ -20,7 +20,13 @@
     "1/4 cup chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18892/hot-red-potato-salad/"
 }

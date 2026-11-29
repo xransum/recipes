@@ -23,7 +23,10 @@
     "4 lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77942/linguine-with-chicken-and-sauteed-veg/"
 }

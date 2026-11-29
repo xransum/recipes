@@ -16,7 +16,11 @@
     "1 tablespoon chopped fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245089/curried-pumpkin-soup-with-chives/"
 }

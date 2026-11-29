@@ -16,7 +16,9 @@
     "12 pounds whole turkey, neck and giblets removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21431/turkey-and-stuffing/"
 }

@@ -20,7 +20,10 @@
     "1 cup Ocean Spray Fresh Blueberries, cleaned and rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223560/blueberry-bran-muffins/"
 }

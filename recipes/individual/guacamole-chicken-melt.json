@@ -20,7 +20,11 @@
     "4 slices pepper jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176682/guacamole-chicken-melt/"
 }

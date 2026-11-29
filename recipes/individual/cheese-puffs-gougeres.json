@@ -29,7 +29,9 @@
     "2 tablespoons grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154903/cheese-puffs-gougeres/"
 }

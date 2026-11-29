@@ -33,7 +33,9 @@
     "1/3 cup chopped fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107421/bangalore-cornish-hens/"
 }

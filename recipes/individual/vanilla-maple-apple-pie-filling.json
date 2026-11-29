@@ -17,7 +17,12 @@
     "1 dash ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138133/vanilla-maple-apple-pie-filling/"
 }

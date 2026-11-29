@@ -17,7 +17,10 @@
     "stick butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129500/uncle-whites-bread-machine-rolls/"
 }

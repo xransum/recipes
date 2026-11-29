@@ -30,7 +30,11 @@
     "1 (2.8 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246144/sop-buntot-indonesian-oxtail-soup/"
 }

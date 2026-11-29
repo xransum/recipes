@@ -25,7 +25,14 @@
     "1 bunch mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "avocado",
+    "chicken",
+    "fruit",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246153/summer-asian-salad-with-honey-chicken/"
 }

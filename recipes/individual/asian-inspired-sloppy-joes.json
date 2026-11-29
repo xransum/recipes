@@ -25,7 +25,10 @@
     "4 whole-wheat hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246458/asian-inspired-sloppy-joes/"
 }

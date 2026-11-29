@@ -29,7 +29,12 @@
     "1 1/4 lbs. red-skinned potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/hearty-beef-stew-cf.html"
 }

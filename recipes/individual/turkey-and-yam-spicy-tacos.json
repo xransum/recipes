@@ -20,7 +20,12 @@
     "16 warm flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "potato",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216244/turkey-and-yam-spicy-tacos/"
 }

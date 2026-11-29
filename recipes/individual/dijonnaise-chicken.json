@@ -15,7 +15,9 @@
     "1 teaspoon chicken bouillon granules"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20128/dijonnaise-chicken/"
 }

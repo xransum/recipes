@@ -21,7 +21,11 @@
     "4 slices toasted bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255914/pea-pesto-open-faced-sandwiches/"
 }

@@ -21,7 +21,11 @@
     "3 cups coarsely shredded cooked chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230141/slow-cooker-chicken-and-dressing/"
 }

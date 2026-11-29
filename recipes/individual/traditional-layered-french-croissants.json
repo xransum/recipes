@@ -28,7 +28,10 @@
     "1 tablespoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190997/traditional-layered-french-croissants/"
 }

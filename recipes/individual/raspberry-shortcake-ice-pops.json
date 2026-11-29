@@ -10,7 +10,10 @@
     "1/2 cup cottage cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233423/raspberry-shortcake-ice-pops/"
 }

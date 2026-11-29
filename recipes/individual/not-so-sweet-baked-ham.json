@@ -12,7 +12,11 @@
     "3/4 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220999/not-so-sweet-baked-ham/"
 }

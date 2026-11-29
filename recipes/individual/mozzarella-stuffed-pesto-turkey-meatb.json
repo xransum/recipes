@@ -22,7 +22,12 @@
     "2 (24 ounce) jars marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217899/mozzarella-stuffed-pesto-turkey-meatb/"
 }

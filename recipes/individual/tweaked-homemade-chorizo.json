@@ -15,7 +15,10 @@
     "2 cloves garlic, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216716/tweaked-homemade-chorizo/"
 }

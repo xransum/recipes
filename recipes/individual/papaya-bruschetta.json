@@ -18,7 +18,13 @@
     "1 French baguette, cut into 1/2 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68839/papaya-bruschetta/"
 }

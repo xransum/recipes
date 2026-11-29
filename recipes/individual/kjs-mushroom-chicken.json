@@ -16,7 +16,10 @@
     "1 tablespoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15640/kjs-mushroom-chicken/"
 }

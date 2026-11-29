@@ -13,7 +13,10 @@
     "3 tablespoons honey mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162826/apricot-glazed-ham/"
 }

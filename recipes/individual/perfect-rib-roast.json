@@ -15,7 +15,10 @@
     "1 (4 pound) boneless beef rib roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95896/perfect-rib-roast/"
 }

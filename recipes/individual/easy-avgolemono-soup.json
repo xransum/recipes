@@ -13,7 +13,11 @@
     "2 fluid ounces lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13386/easy-avgolemono-soup/"
 }

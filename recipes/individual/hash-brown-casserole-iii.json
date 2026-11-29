@@ -19,7 +19,10 @@
     "1 dash garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21369/hash-brown-casserole-iii/"
 }

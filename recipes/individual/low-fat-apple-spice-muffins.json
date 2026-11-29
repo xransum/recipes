@@ -28,7 +28,10 @@
     "1 cup chopped peeled apple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219934/low-fat-apple-spice-muffins/"
 }

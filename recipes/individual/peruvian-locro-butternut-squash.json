@@ -16,7 +16,10 @@
     "3 cups cooked basmati rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242071/peruvian-locro-butternut-squash/"
 }

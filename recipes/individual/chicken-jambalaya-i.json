@@ -20,7 +20,9 @@
     "2 cups cooked, cubed chicken meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15849/chicken-jambalaya-i/"
 }

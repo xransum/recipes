@@ -16,7 +16,11 @@
     "1 teaspoon vanilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158464/no-bake-haystacks/"
 }

@@ -18,7 +18,10 @@
     "8 fresh basil leaves, cut into thin strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81223/artichoke-cheese-and-olive-antipasto/"
 }

@@ -22,7 +22,11 @@
     "1 tablespoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20261/my-moms-best-bread-pudding/"
 }

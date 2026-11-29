@@ -23,7 +23,9 @@
     "Reddi-wip Fat Free Dairy Whipped Topping (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254303/whole-grain-pancakes-with-fresh-fruit/"
 }

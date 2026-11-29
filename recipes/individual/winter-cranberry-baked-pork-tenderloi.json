@@ -20,7 +20,12 @@
     "Instant soft polenta or sauteed spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244328/winter-cranberry-baked-pork-tenderloi/"
 }

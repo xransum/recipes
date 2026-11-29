@@ -20,7 +20,11 @@
     "1 pound processed American cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17249/chunk-o-cheese-bread/"
 }

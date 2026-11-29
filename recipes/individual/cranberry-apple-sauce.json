@@ -8,7 +8,12 @@
     "6 ounces unsweetened apple juice concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9100/cranberry-apple-sauce/"
 }

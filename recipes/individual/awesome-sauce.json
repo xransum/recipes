@@ -18,7 +18,10 @@
     "1 pork neck"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220986/awesome-sauce/"
 }

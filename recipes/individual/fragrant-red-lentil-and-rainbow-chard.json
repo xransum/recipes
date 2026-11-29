@@ -20,7 +20,11 @@
     "1 bunch Swiss chard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246517/fragrant-red-lentil-and-rainbow-chard/"
 }

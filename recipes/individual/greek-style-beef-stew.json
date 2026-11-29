@@ -32,7 +32,12 @@
     "salt to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216615/greek-style-beef-stew/"
 }

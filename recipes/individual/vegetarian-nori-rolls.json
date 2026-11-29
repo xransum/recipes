@@ -21,7 +21,10 @@
     "1 small carrot, julienned"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25316/vegetarian-nori-rolls/"
 }

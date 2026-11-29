@@ -19,7 +19,10 @@
     "2 tablespoons teriyaki sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13526/stuffed-turkey-legs/"
 }

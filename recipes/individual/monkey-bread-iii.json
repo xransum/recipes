@@ -14,7 +14,11 @@
     "1/2 cup margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6923/monkey-bread-iii/"
 }

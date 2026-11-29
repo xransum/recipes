@@ -27,7 +27,9 @@
     "Fresh whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240280/autumn-applesauce-spice-waffles/"
 }

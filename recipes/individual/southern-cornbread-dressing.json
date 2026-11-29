@@ -22,7 +22,11 @@
     "6 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23161/southern-cornbread-dressing/"
 }

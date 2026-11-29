@@ -14,7 +14,11 @@
     "skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73787/shrimp-brochette/"
 }

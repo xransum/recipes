@@ -10,7 +10,11 @@
     "3 pounds beef stew meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52034/slow-cooker-manly-stew/"
 }

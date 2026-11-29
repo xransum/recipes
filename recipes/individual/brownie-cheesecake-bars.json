@@ -15,7 +15,13 @@
     "Smucker's Chocolate Sundae Syrups Ice Cream Topping, or fruit dessert topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150524/brownie-cheesecake-bars/"
 }

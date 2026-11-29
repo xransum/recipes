@@ -14,7 +14,10 @@
     "2 slices bacon, crisply cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241573/smoky-deviled-eggs/"
 }

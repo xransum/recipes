@@ -20,7 +20,11 @@
     "1 pound shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216027/chicken-philly-pasta/"
 }

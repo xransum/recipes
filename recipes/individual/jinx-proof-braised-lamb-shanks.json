@@ -30,7 +30,10 @@
     "1 teaspoon minced fresh rosemary leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235355/jinx-proof-braised-lamb-shanks/"
 }

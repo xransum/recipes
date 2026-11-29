@@ -25,7 +25,14 @@
     "Salt and pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239907/no-yolks-creamy-chicken-noodle-cas/"
 }

@@ -24,7 +24,13 @@
     "4 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256367/buffalo-chicken-and-potato-casserole/"
 }

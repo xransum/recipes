@@ -14,7 +14,9 @@
     "5 cups whole wheat flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141836/bacon-flavored-dog-biscuits/"
 }

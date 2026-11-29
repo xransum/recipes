@@ -22,7 +22,12 @@
     "smoked paprika for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "grilled",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214050/smoked-salmon-deviled-eggs-and-tomato/"
 }

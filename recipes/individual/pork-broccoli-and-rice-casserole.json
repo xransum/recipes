@@ -16,7 +16,11 @@
     "1 (10 ounce) package frozen broccoli, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75475/pork-broccoli-and-rice-casserole/"
 }

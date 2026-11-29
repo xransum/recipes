@@ -19,7 +19,12 @@
     "5 cups shredded fontina cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168213/pumpkin-hummus-caramelized-onion-and/"
 }

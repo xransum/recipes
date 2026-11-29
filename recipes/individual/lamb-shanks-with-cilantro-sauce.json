@@ -23,7 +23,11 @@
     "1/2 cup frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229687/lamb-shanks-with-cilantro-sauce/"
 }

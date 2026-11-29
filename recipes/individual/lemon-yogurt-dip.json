@@ -9,7 +9,11 @@
     "1 large lemon, zested and juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221035/lemon-yogurt-dip/"
 }

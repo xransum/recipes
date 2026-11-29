@@ -13,7 +13,11 @@
     "1 teaspoon sriracha sauce, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254899/scrambled-peanut-butter-eggs/"
 }

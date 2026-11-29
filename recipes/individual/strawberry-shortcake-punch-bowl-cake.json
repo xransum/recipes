@@ -12,7 +12,13 @@
     "1 (16 ounce) package frozen whipped topping (such as Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240890/strawberry-shortcake-punch-bowl-cake/"
 }

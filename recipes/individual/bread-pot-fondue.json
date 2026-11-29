@@ -19,7 +19,11 @@
     "1 tablespoon butter, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22968/bread-pot-fondue/"
 }

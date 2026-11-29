@@ -15,7 +15,12 @@
     "1 pound medium shrimp - peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87163/thai-spiced-barbecue-shrimp/"
 }

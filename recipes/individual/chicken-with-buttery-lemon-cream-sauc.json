@@ -23,7 +23,11 @@
     "1 lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/108982/chicken-with-buttery-lemon-cream-sauc/"
 }

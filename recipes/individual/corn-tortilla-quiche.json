@@ -19,7 +19,13 @@
     "¼ cup minced fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222606/corn-tortilla-quiche/"
 }

@@ -25,7 +25,12 @@
     "1/2 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "grilled",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100972/smoked-fish-pie/"
 }

@@ -14,7 +14,11 @@
     "2 fluid ounces vodka"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72291/strawberries-flambeed-in-vodka-with-h/"
 }

@@ -16,7 +16,12 @@
     "2 (12 ounce) pork tenderloins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "pork",
+    "roasted",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222360/chipotle-beer-and-lime-roasted-pork/"
 }

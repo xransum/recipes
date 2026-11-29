@@ -19,7 +19,11 @@
     "8 ounces shiitake mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255516/pork-and-shiitake-mushroom-ragu/"
 }

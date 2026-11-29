@@ -18,7 +18,11 @@
     "1 tablespoon chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15384/hearty-potato-bacon-and-onion-soup/"
 }

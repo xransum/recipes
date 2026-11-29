@@ -28,7 +28,11 @@
     "1 tablespoon fish sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238508/chef-johns-hoisin-barbeque-pork-ribs/"
 }

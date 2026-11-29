@@ -13,7 +13,12 @@
     "1 (3 ounce) jar real bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25858/cheesy-potato-casserole/"
 }

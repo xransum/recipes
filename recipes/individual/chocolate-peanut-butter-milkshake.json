@@ -10,7 +10,12 @@
     "12 cubes  ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24480/chocolate-peanut-butter-milkshake/"
 }

@@ -26,7 +26,11 @@
     "1/4 cup chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219990/cajun-baked-catfish-dijon/"
 }

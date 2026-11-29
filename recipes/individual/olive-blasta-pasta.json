@@ -17,7 +17,11 @@
     "1 tablespoon minced fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19413/olive-blasta-pasta/"
 }

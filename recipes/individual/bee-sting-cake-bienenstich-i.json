@@ -30,7 +30,11 @@
     "2 cups pastry cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7485/bee-sting-cake-bienenstich-i/"
 }

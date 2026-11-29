@@ -23,7 +23,12 @@
     "2 teaspoons salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244257/almond-chia-breakfast-bars/"
 }

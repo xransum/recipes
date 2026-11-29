@@ -12,7 +12,10 @@
     "1 (10.5 ounce) can condensed chicken and rice soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39448/pork-chops-german-style/"
 }

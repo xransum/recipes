@@ -17,7 +17,13 @@
     "1 pound deli sliced roast beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "cheese",
+    "pasta",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16396/roast-beef-and-cheese-roll-ups/"
 }

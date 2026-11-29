@@ -26,7 +26,11 @@
     "1 cup golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6951/abbys-super-zucchini-loaf/"
 }

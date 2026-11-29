@@ -19,7 +19,12 @@
     "1 (16 ounce) package spaghettini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231976/sicilian-pasta-salmon-sauce/"
 }

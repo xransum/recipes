@@ -12,7 +12,12 @@
     "1/4 cup frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16594/berry-good-smoothie/"
 }

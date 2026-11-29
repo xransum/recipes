@@ -10,7 +10,11 @@
     "5 sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240288/peanut-butter-parfait/"
 }

@@ -14,7 +14,9 @@
     "1 pint heavy whipping cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/156433/dons-friend-tonjas-cousin-tonis-bo/"
 }

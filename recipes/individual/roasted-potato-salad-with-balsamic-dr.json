@@ -29,7 +29,13 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "roasted",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214735/roasted-potato-salad-with-balsamic-dr/"
 }

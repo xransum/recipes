@@ -11,7 +11,12 @@
     "1 1/2 cups ranch-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11896/angel-hair-pasta-salad/"
 }

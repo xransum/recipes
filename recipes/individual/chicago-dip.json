@@ -16,7 +16,10 @@
     "1 (1 pound) loaf round, crusty Italian bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14972/chicago-dip/"
 }

@@ -21,7 +21,11 @@
     "1 egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/94171/jimmy-dean-sausage-stuffing/"
 }

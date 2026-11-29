@@ -19,7 +19,10 @@
     "1/2 cup steak marinade (such as A.1. Marinades New York Steakhouse)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218092/steakhouse-ribs---new-york-style/"
 }

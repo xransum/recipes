@@ -26,7 +26,11 @@
     "8 slices Swiss Gruyere cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13301/onion-soup-atu/"
 }

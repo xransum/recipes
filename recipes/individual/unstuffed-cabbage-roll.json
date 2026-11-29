@@ -15,7 +15,10 @@
     "1 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235997/unstuffed-cabbage-roll/"
 }

@@ -17,7 +17,13 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "grilled",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47569/grilled-salmon-with-avocado-dip/"
 }

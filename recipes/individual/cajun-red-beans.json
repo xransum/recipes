@@ -25,7 +25,9 @@
     "water as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237017/cajun-red-beans/"
 }

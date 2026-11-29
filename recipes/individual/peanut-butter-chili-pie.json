@@ -17,7 +17,12 @@
     "1 egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218518/peanut-butter-chili-pie/"
 }

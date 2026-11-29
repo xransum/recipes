@@ -18,7 +18,11 @@
     "1/2 cup peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20095/szechuan-beef/"
 }

@@ -21,7 +21,13 @@
     "1 tablespoon maple sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244653/goat-cheese-and-butternut-soup-with-m/"
 }

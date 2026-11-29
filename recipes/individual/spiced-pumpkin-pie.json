@@ -14,7 +14,11 @@
     "1 (9 inch) unbaked pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23430/spiced-pumpkin-pie/"
 }

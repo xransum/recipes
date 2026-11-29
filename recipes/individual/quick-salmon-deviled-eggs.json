@@ -11,7 +11,11 @@
     "paprika to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82442/quick-salmon-deviled-eggs/"
 }

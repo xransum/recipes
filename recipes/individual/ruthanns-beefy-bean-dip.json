@@ -16,7 +16,11 @@
     "16 ounces Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20497/ruthanns-beefy-bean-dip/"
 }

@@ -20,7 +20,12 @@
     "1/2 pound sliced deli turkey meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214076/turkey-and-bacon-panini-with-chipotle/"
 }

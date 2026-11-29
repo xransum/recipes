@@ -15,7 +15,12 @@
     "2 (16 ounce) packages refrigerated cookie dough, frozen"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232691/chocolate-chip-cream-cheese-brownies/"
 }

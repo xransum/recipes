@@ -26,7 +26,11 @@
     "1 cup shredded Colby cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13168/skyline-chili-ii/"
 }

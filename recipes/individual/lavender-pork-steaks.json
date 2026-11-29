@@ -13,7 +13,9 @@
     "4  pork steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63495/lavender-pork-steaks/"
 }

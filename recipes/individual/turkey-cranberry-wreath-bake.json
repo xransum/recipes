@@ -25,7 +25,11 @@
     "1 egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220158/turkey-cranberry-wreath-bake/"
 }

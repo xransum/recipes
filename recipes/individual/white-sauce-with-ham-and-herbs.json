@@ -16,7 +16,11 @@
     "1 cup heavy whipping cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/157345/white-sauce-with-ham-and-herbs/"
 }

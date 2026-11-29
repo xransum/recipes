@@ -11,7 +11,10 @@
     "36 walnut pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234383/stuffed-dates/"
 }

@@ -20,7 +20,11 @@
     "6 snow peas, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71160/quick-oyakodon/"
 }

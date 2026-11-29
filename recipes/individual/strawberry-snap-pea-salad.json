@@ -15,7 +15,12 @@
     "2 pounds strawberries, hulled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223559/strawberry-snap-pea-salad/"
 }

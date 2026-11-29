@@ -23,7 +23,12 @@
     "1/2 teaspoon crushed dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81029/beef-tenderloin-in-creamy-porcini-sau/"
 }

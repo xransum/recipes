@@ -14,7 +14,11 @@
     "2 avocados, cut into 1/4-inch dice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228891/avocado-tuna-mousse/"
 }

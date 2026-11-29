@@ -20,7 +20,10 @@
     "1 medium tomato, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71891/halibut-steaks/"
 }

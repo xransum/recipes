@@ -19,7 +19,12 @@
     "2 (12 ounce) packages frozen mixed vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232413/quick-and-easy-vegetable-beef-soup/"
 }

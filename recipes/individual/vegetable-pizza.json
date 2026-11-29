@@ -22,7 +22,11 @@
     "1/2 cup chopped celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231894/vegetable-pizza/"
 }

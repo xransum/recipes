@@ -13,7 +13,10 @@
     "1 green onion, chopped, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218688/lighter-chicken-egg-foo-young/"
 }

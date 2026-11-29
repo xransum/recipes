@@ -20,7 +20,12 @@
     "3 serrano chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "slow-cooker",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216089/slow-cooker-turkey-and-white-bean-chi/"
 }

@@ -16,7 +16,11 @@
     "1 tablespoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231464/mushroom-honey-lager-sauce/"
 }

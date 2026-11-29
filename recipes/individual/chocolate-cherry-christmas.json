@@ -12,7 +12,13 @@
     "1 cherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240735/chocolate-cherry-christmas/"
 }

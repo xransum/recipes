@@ -21,7 +21,11 @@
     "1 avocado, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238892/butternut-pork-chop/"
 }

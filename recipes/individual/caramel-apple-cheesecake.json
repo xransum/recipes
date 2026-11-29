@@ -24,7 +24,13 @@
     "2 cups diced Granny Smith apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244999/caramel-apple-cheesecake/"
 }

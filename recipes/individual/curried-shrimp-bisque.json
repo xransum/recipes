@@ -21,7 +21,11 @@
     "2 green onions, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86810/curried-shrimp-bisque/"
 }

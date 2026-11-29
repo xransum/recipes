@@ -19,7 +19,10 @@
     "4 pita bread rounds, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78670/greek-chicken-pitas/"
 }

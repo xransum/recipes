@@ -17,7 +17,11 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "gluten-free",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256568/gluten-free-fried-clams/"
 }

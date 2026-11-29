@@ -11,7 +11,12 @@
     "8 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "coconut",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213634/coconut-avocado-smoothie/"
 }

@@ -21,7 +21,11 @@
     "1/2 cup half-and-half or cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134291/pork-loin-chops-in-apple-cream/"
 }

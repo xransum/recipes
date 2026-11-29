@@ -30,7 +30,12 @@
     "1/2 teaspoon file powder (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83370/uncle-danks-gumbo/"
 }

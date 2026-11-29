@@ -18,7 +18,11 @@
     "toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240940/ljs-gorgonzola-stuffed-chicken-breas/"
 }

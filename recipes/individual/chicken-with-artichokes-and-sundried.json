@@ -21,7 +21,10 @@
     "1 (8 ounce) package crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232825/chicken-with-artichokes-and-sundried/"
 }

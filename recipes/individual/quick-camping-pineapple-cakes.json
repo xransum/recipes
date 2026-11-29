@@ -14,7 +14,12 @@
     "18 maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205632/quick-camping-pineapple-cakes/"
 }

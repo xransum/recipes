@@ -13,7 +13,12 @@
     "2 (1 ounce) packages taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13355/taco-soup-vi/"
 }

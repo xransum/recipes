@@ -17,7 +17,11 @@
     "1 collard green leaf, rib removed, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241788/sunflower-seed-pate-in-collard-wrap/"
 }

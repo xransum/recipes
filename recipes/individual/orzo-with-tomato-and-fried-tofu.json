@@ -18,7 +18,12 @@
     "1 (4 ounce) package crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pasta",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97989/orzo-with-tomato-and-fried-tofu/"
 }

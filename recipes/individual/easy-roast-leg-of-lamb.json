@@ -14,7 +14,11 @@
     "1 (15 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "quick",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54887/easy-roast-leg-of-lamb/"
 }

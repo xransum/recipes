@@ -30,7 +30,13 @@
     "Sliced jalapenos and chopped cilantro (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "mushroom",
+    "sauce",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236711/white-chicken-chili-with-salsa-verde/"
 }

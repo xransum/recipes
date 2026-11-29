@@ -13,7 +13,11 @@
     "24 pimento-stuffed green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15078/baked-cheese-olives/"
 }

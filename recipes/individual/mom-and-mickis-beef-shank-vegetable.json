@@ -19,7 +19,11 @@
     "1 sprig parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246744/mom-and-mickis-beef-shank-vegetable/"
 }

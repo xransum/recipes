@@ -29,7 +29,12 @@
     "1/2 red onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "salad",
+    "seafood"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/seared-beef-salad-thai-flavors.html"
 }

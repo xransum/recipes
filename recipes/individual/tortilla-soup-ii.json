@@ -21,7 +21,11 @@
     "1 tablespoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13022/tortilla-soup-ii/"
 }

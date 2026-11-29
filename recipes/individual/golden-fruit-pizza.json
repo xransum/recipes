@@ -23,7 +23,11 @@
     "2 kiwi, peeled and sliced, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237624/golden-fruit-pizza/"
 }

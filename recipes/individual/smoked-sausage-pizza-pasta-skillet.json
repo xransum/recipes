@@ -17,7 +17,14 @@
     "1 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245923/smoked-sausage-pizza-pasta-skillet/"
 }

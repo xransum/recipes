@@ -18,7 +18,10 @@
     "4 tablespoons vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50310/pork-tenderloin-canton/"
 }

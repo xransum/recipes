@@ -26,7 +26,11 @@
     "1 teaspoon millet seed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142061/seeduction-bread/"
 }

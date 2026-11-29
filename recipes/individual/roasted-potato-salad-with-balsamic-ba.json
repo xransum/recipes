@@ -21,7 +21,13 @@
     "5 hard boiled eggs, roughly chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "roasted",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138973/roasted-potato-salad-with-balsamic-ba/"
 }

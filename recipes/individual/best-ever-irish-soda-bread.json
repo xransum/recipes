@@ -17,7 +17,10 @@
     "3 eggs, at room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213826/best-ever-irish-soda-bread/"
 }

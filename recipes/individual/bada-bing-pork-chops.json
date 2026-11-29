@@ -14,7 +14,9 @@
     "6 bone-in pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214215/bada-bing-pork-chops/"
 }

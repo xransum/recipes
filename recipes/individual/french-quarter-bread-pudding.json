@@ -19,7 +19,12 @@
     "1/4 cup golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21550/french-quarter-bread-pudding/"
 }

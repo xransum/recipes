@@ -14,7 +14,11 @@
     "6 skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234348/ultra-easy-pineapple-chicken-kabobs/"
 }

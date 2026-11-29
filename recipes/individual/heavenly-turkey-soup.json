@@ -20,7 +20,11 @@
     "1/2 cup bean sprouts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236658/heavenly-turkey-soup/"
 }

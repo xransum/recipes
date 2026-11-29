@@ -16,7 +16,9 @@
     "1 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53329/braised-tofu/"
 }

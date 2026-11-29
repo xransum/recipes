@@ -24,7 +24,10 @@
     "1 (16 ounce) package whole-wheat spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189576/chicken-meatballs-and-spaghetti/"
 }

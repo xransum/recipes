@@ -21,7 +21,10 @@
     "1 1/3 cups dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150362/potato-and-spinach-croquettes/"
 }

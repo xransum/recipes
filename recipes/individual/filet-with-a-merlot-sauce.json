@@ -19,7 +19,11 @@
     "1 teaspoon fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19636/filet-with-a-merlot-sauce/"
 }

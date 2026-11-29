@@ -11,7 +11,11 @@
     "1/4 cup balsamic vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79704/chicken-avocado-salad/"
 }

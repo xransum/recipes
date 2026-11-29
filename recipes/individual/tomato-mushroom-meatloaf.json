@@ -16,7 +16,13 @@
     "1 (10.75 ounce) can condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235434/tomato-mushroom-meatloaf/"
 }

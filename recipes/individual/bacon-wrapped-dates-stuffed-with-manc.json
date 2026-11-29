@@ -12,7 +12,10 @@
     "24 wooden toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232969/bacon-wrapped-dates-stuffed-with-manc/"
 }

@@ -22,7 +22,10 @@
     "3 tablespoons salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13994/mini-frittatas/"
 }

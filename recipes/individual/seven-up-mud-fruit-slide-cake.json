@@ -15,7 +15,11 @@
     "1/3 teaspoon ground allspice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8348/seven-up-mud-fruit-slide-cake/"
 }

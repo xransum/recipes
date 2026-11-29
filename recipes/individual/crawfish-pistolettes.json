@@ -24,7 +24,9 @@
     "20 brown and serve pistolette rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146303/crawfish-pistolettes/"
 }

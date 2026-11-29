@@ -17,7 +17,12 @@
     "1/2 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187943/apple-cider-chicken-marinade/"
 }

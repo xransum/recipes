@@ -24,7 +24,11 @@
     "2 teaspoons salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239500/massaman-curry-paste/"
 }

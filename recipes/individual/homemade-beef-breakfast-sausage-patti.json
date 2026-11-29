@@ -17,7 +17,11 @@
     "2 pounds ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205747/homemade-beef-breakfast-sausage-patti/"
 }

@@ -16,7 +16,11 @@
     "freshly ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236578/pick-me-up-egg-drop-soup/"
 }

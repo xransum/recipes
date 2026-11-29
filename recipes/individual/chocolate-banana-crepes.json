@@ -25,7 +25,11 @@
     "2 ripe bananas, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85419/chocolate-banana-crepes/"
 }

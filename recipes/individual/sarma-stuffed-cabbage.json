@@ -21,7 +21,10 @@
     "water to cover"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18863/sarma-stuffed-cabbage/"
 }

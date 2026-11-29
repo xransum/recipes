@@ -11,7 +11,11 @@
     "2 tablespoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223442/simple-and-delicious-buttercream-fros/"
 }

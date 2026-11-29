@@ -11,7 +11,11 @@
     "1 tablespoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255997/berry-mango-milkshake/"
 }

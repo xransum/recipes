@@ -8,7 +8,12 @@
     "4 fluid ounces apple cider"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234846/fall-apple-pumpkin-shandy/"
 }

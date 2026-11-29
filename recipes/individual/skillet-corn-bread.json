@@ -19,7 +19,10 @@
     "1 tablespoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231158/skillet-corn-bread/"
 }

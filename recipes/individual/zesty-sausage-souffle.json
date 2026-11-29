@@ -21,7 +21,10 @@
     "1/2 cup shredded extra-sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223159/zesty-sausage-souffle/"
 }

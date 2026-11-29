@@ -21,7 +21,10 @@
     "1/2 cup shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215953/home-style-minestrone/"
 }

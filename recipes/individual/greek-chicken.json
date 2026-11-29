@@ -15,7 +15,10 @@
     "1 (4 pound) chicken, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14527/greek-chicken/"
 }

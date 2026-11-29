@@ -18,7 +18,13 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "indian",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17795/easy-shrimp-curry/"
 }

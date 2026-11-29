@@ -9,7 +9,10 @@
     "2 cubes  chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20925/chicken-bouillon-rice/"
 }

@@ -18,7 +18,10 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "drinks"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49758/beef-martini/"
 }

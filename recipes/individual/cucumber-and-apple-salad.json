@@ -9,7 +9,12 @@
     "1/3 cup raspberry vinaigrette"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238428/cucumber-and-apple-salad/"
 }

@@ -26,7 +26,13 @@
     "1 cup barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220987/baked-bbq-baby-back-ribs/"
 }

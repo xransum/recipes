@@ -33,7 +33,9 @@
     "food coloring, if desired (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216646/zuccotto-cupcakes/"
 }

@@ -18,7 +18,12 @@
     "7 quarts peeled, cored and sliced apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15865/apple-pie-in-a-jar/"
 }

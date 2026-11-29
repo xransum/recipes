@@ -22,7 +22,13 @@
     "1 tablespoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "indian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48339/mild-coconut-tofu-curry/"
 }

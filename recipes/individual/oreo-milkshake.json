@@ -9,7 +9,10 @@
     "6 chocolate sandwich cookies (such as Oreo)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228324/oreo-milkshake/"
 }

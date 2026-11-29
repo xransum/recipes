@@ -22,7 +22,10 @@
     "12 (6 inch) bamboo skewers, soaked in water for 2 hours"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221139/bacon-ranch-chicken-skewers/"
 }

@@ -27,7 +27,14 @@
     "Salt and pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mushroom",
+    "pasta",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239901/no-yolks-tuna-noodle-casserole/"
 }

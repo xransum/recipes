@@ -19,7 +19,11 @@
     "Southwest Fiesta Dressing (recipe below)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217307/beef-fajita-salad/"
 }

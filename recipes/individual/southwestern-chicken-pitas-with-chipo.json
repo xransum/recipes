@@ -28,7 +28,11 @@
     "1 cup shredded white Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51238/southwestern-chicken-pitas-with-chipo/"
 }

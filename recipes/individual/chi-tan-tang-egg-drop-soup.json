@@ -13,7 +13,11 @@
     "3 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12947/chi-tan-tang-egg-drop-soup/"
 }

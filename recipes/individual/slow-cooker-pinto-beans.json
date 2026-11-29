@@ -20,7 +20,11 @@
     "5 cups chicken broth, or as needed to cover"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220822/slow-cooker-pinto-beans/"
 }

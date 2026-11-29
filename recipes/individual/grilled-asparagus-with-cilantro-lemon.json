@@ -20,7 +20,12 @@
     "1 small lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220225/grilled-asparagus-with-cilantro-lemon/"
 }

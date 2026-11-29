@@ -29,7 +29,10 @@
     "2 Tbs. fruity extra-virgin olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "indian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/seared-beef-tenderloin-with-cilantro-and-mint.html"
 }

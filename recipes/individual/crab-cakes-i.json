@@ -18,7 +18,10 @@
     "1 cup cornflakes cereal, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12755/crab-cakes-i/"
 }

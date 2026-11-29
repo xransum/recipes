@@ -18,7 +18,12 @@
     "1 cup hazelnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11525/cinnamon-hazelnut-biscotti/"
 }

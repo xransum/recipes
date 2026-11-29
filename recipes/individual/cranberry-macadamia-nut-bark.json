@@ -11,7 +11,12 @@
     "1 (3.5 ounce) package macadamia nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17051/cranberry-macadamia-nut-bark/"
 }

@@ -14,7 +14,11 @@
     "1 cup chopped nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63959/magic-cookie-bars-from-eagle-brand/"
 }

@@ -22,7 +22,12 @@
     "1 (10 ounce) package baby spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/98974/maine-lobster-lasagna/"
 }

@@ -12,7 +12,11 @@
     "1 pinch Mexican-style chili powder with lime (such as Tajin fruit seasoning)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221159/vampiros-mexicanos-mexican-vampires/"
 }

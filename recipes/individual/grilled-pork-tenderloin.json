@@ -14,7 +14,11 @@
     "1 cup barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14726/grilled-pork-tenderloin/"
 }

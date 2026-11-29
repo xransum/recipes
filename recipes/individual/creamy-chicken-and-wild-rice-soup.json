@@ -17,7 +17,11 @@
     "2 cups heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23852/creamy-chicken-and-wild-rice-soup/"
 }

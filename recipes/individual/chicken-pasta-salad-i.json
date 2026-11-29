@@ -16,7 +16,12 @@
     "1/4 cup Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12064/chicken-pasta-salad-i/"
 }

@@ -28,7 +28,10 @@
     "1/2 medium head cabbage, finely shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53729/fish-tacos/"
 }

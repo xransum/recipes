@@ -20,7 +20,13 @@
     "1/2 cup barley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13451/melanies-beef-barley-soup/"
 }

@@ -22,7 +22,12 @@
     "1 (21 ounce) can cherry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8086/black-forest-chocolate-cake/"
 }

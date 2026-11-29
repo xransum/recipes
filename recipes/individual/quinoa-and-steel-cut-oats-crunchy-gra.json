@@ -25,7 +25,14 @@
     "2 packets stevia powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chocolate",
+    "coconut",
+    "fried",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254717/quinoa-and-steel-cut-oats-crunchy-gra/"
 }

@@ -15,7 +15,11 @@
     "1 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72237/easy-tilapia-with-wine-and-tomatoes/"
 }

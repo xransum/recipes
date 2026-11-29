@@ -13,7 +13,10 @@
     "2 (10 ounce) cans chunk white chicken, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215083/creamy-chicken-spread/"
 }

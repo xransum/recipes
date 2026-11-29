@@ -11,7 +11,11 @@
     "3 drops any color food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62267/marzipan-candy/"
 }

@@ -12,7 +12,9 @@
     "1 small scoop vanilla ice cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240678/maters-adult-butterbeer/"
 }

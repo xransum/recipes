@@ -15,7 +15,12 @@
     "1/2 cup KRAFT Shredded Cheddar & Monterey Jack Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mexican",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241316/mexican-style-lasagna/"
 }

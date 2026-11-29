@@ -16,7 +16,9 @@
     "1 pound ground turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83104/middle-eastern-turkey-dogs/"
 }

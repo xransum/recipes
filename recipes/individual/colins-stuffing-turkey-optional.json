@@ -24,7 +24,12 @@
     "5 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67395/colins-stuffing-turkey-optional/"
 }

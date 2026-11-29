@@ -23,7 +23,10 @@
     "1 cup confectioners' sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256065/double-decker-marshmallow-fudge/"
 }

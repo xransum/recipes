@@ -19,7 +19,11 @@
     "1 unbaked 9 inch pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24710/eggless-tofu-spinach-quiche/"
 }

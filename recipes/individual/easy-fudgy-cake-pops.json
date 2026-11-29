@@ -24,7 +24,12 @@
     "styrofoam blocks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234001/easy-fudgy-cake-pops/"
 }

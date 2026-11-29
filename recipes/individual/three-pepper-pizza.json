@@ -19,7 +19,12 @@
     "1 Tbs. chopped fresh oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/three-pepper-pizza.html"
 }

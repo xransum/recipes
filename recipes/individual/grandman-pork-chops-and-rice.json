@@ -20,7 +20,10 @@
     "2 tablespoons taco sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16809/grandman-pork-chops-and-rice/"
 }

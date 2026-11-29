@@ -15,7 +15,11 @@
     "4 slices bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239752/eggs-creole-over-toast/"
 }

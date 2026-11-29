@@ -13,7 +13,13 @@
     "1 (16 ounce) loaf French bread, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230677/pizza-fondue/"
 }

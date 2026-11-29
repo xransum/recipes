@@ -18,7 +18,10 @@
     "2 cups milk, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7160/herman-sourdough-starter/"
 }

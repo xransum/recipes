@@ -14,7 +14,11 @@
     "1/4 cup chopped onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240571/wild-rice-and-leftover-turkey-cassero/"
 }

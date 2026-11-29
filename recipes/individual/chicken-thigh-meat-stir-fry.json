@@ -25,7 +25,12 @@
     "1 cup sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "spicy",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239267/chicken-thigh-meat-stir-fry/"
 }

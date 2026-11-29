@@ -22,7 +22,14 @@
     "4 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "grilled",
+    "pork",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200340/grilled-filet-mignon-with-gorgonzola/"
 }

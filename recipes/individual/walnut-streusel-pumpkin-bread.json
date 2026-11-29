@@ -33,7 +33,12 @@
     "1/2 cup walnuts, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "nuts",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255477/walnut-streusel-pumpkin-bread/"
 }

@@ -20,7 +20,10 @@
     "1 lemon, zested (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241337/cottage-cheese-puff-pastry/"
 }

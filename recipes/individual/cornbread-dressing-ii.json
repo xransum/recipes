@@ -25,7 +25,12 @@
     "1 pinch dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27220/cornbread-dressing-ii/"
 }

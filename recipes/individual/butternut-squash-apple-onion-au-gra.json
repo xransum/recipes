@@ -20,7 +20,14 @@
     "3 slices bacon, cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "french",
+    "fruit",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88193/butternut-squash-apple-onion-au-gra/"
 }

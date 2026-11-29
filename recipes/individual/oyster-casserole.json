@@ -15,7 +15,10 @@
     "2 (14.75 ounce) cans cream-style corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12867/oyster-casserole/"
 }

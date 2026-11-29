@@ -15,7 +15,10 @@
     "1 (16 ounce) package beef kielbasa, diced into bite size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26626/mimis-slumgullion/"
 }

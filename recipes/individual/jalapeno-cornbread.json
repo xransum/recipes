@@ -16,7 +16,11 @@
     "1 tablespoon chopped jalapeno pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6881/jalapeno-cornbread/"
 }

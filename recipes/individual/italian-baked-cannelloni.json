@@ -31,7 +31,11 @@
     "12 cannelloni pasta shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19320/italian-baked-cannelloni/"
 }

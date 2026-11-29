@@ -18,7 +18,12 @@
     "1 (15 ounce) can red beets, drained and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62417/dilly-tomato-and-beet-salad/"
 }

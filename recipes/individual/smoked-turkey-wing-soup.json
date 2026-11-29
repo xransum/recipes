@@ -15,7 +15,12 @@
     "freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254885/smoked-turkey-wing-soup/"
 }

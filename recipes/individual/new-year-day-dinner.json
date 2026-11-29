@@ -17,7 +17,11 @@
     "1 green bell pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230531/new-year-day-dinner/"
 }

@@ -17,7 +17,10 @@
     "1 1/2 teaspoons Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241585/herbed-potato-rosti/"
 }

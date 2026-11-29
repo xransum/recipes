@@ -20,7 +20,11 @@
     "4 slices whole wheat bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186812/pan-fried-tilapia-sandwich/"
 }

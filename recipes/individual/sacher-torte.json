@@ -31,7 +31,9 @@
     "3 ounces heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110312/sacher-torte/"
 }

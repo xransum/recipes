@@ -20,7 +20,12 @@
     "1 pound cooked, peeled, and deveined shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "low-carb",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228087/low-carb-jambalaya/"
 }

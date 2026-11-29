@@ -39,7 +39,12 @@
     "3 ounces shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "pasta",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244807/philly-cheesesteak-shepherds-pie-wit/"
 }

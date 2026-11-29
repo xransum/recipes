@@ -25,7 +25,10 @@
     "1/2 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255038/sheet-pan-chicken-fajitas/"
 }

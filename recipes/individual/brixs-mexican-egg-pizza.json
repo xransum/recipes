@@ -15,7 +15,13 @@
     "1 (4 ounce) can chopped green chilies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "italian",
+    "mexican",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240810/brixs-mexican-egg-pizza/"
 }

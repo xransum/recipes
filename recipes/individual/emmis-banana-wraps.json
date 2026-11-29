@@ -12,7 +12,11 @@
     "2 large whole wheat tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218670/emmis-banana-wraps/"
 }

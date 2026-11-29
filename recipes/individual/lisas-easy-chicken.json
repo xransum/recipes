@@ -20,7 +20,10 @@
     "1 red onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52307/lisas-easy-chicken/"
 }

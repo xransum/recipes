@@ -22,7 +22,10 @@
     "8 ounces shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13954/addictive-sweet-potato-burritos/"
 }

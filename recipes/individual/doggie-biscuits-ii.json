@@ -20,7 +20,9 @@
     "1 tablespoon milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20866/doggie-biscuits-ii/"
 }

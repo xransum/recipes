@@ -23,7 +23,11 @@
     "1 tablespoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245623/scallop-stir-fry-with-noodles/"
 }

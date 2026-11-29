@@ -22,7 +22,10 @@
     "2 large mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237372/mildly-sweet-whiskey-chicken/"
 }

@@ -19,7 +19,12 @@
     "1 1/3 cups coconut water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254471/septuple-coconut-bread/"
 }

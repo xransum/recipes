@@ -13,7 +13,11 @@
     "2 ounces grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246150/tuna-alfredo-with-penne-pasta/"
 }

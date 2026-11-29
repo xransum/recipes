@@ -14,7 +14,11 @@
     "1 cup quick cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12342/oatmeal-pie-ii/"
 }

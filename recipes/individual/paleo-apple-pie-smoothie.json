@@ -14,7 +14,12 @@
     "1 cup almond milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246617/paleo-apple-pie-smoothie/"
 }

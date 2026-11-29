@@ -20,7 +20,11 @@
     "6 cups bread flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6736/tomato-bread-i/"
 }

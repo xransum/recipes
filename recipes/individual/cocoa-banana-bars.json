@@ -20,7 +20,12 @@
     "1/4 cup unsweetened cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188361/cocoa-banana-bars/"
 }

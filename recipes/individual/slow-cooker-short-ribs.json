@@ -19,7 +19,11 @@
     "1/2 (10.5 ounce) can water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237166/slow-cooker-short-ribs/"
 }

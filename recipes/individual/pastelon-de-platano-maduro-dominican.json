@@ -25,7 +25,11 @@
     "1/2 pound shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237460/pastelon-de-platano-maduro-dominican/"
 }

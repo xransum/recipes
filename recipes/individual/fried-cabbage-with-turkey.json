@@ -16,7 +16,11 @@
     "1 dash togarashi (Japanese red pepper condiment)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241246/fried-cabbage-with-turkey/"
 }

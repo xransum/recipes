@@ -15,7 +15,11 @@
     "2 cups reserved chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15036/chicken-tetrazzini-for-a-crowd/"
 }

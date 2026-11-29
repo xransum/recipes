@@ -16,7 +16,11 @@
     "Paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220048/garlic-chicken-vegetable-and-rice-sk/"
 }

@@ -13,7 +13,10 @@
     "1 onion, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16752/creamy-bacon-dip/"
 }

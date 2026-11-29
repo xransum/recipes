@@ -28,7 +28,12 @@
     "1 1/2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17791/japanese-fruit-cake-iii/"
 }

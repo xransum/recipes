@@ -13,7 +13,12 @@
     "1 (10 ounce) can diced tomatoes and green chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mexican",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16968/mexican-cheese-dip/"
 }

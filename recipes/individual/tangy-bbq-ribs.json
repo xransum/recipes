@@ -14,7 +14,11 @@
     "1 (18 ounce) bottle barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14773/tangy-bbq-ribs/"
 }

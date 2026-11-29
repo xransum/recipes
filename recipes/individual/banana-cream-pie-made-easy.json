@@ -15,7 +15,12 @@
     "1 cup heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22898/banana-cream-pie-made-easy/"
 }

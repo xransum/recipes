@@ -26,7 +26,10 @@
     "1 (8 ounce) package shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255549/maddogs-venison-sloppy-joes/"
 }

@@ -26,7 +26,11 @@
     "1 (10.75 ounce) can milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237566/ground-beef-pinwheels-with-mushroom-s/"
 }

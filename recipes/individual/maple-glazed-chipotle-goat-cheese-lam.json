@@ -19,7 +19,11 @@
     "4 ciabatta buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "lamb",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/96606/maple-glazed-chipotle-goat-cheese-lam/"
 }

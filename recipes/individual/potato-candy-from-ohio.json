@@ -18,7 +18,11 @@
     "1 (18 ounce) jar creamy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220889/potato-candy-from-ohio/"
 }

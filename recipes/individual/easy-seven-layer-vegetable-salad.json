@@ -16,7 +16,11 @@
     "4 ounces shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14245/easy-seven-layer-vegetable-salad/"
 }

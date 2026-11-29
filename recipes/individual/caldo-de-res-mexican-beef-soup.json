@@ -29,7 +29,11 @@
     "4 radishes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85055/caldo-de-res-mexican-beef-soup/"
 }

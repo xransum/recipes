@@ -25,7 +25,11 @@
     "2 cups cooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13830/dinner-in-a-pumpkin-ii/"
 }

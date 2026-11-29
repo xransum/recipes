@@ -19,7 +19,11 @@
     "1/2 cup butterscotch schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233740/caramel-apple-jell-o-shots/"
 }

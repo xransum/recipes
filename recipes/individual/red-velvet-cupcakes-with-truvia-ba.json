@@ -31,7 +31,9 @@
     "1 teaspoon milk (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229465/red-velvet-cupcakes-with-truvia-ba/"
 }

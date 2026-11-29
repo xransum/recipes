@@ -22,7 +22,11 @@
     "1 (10 ounce) bag baby spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171905/simple-sweet-and-spicy-chicken-wraps/"
 }

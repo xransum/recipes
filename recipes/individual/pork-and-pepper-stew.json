@@ -23,7 +23,12 @@
     "1 bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49197/pork-and-pepper-stew/"
 }

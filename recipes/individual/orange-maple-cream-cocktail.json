@@ -10,7 +10,11 @@
     "1 fluid ounce cream soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235784/orange-maple-cream-cocktail/"
 }

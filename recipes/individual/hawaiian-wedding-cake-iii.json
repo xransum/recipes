@@ -13,7 +13,11 @@
     "1 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21849/hawaiian-wedding-cake-iii/"
 }

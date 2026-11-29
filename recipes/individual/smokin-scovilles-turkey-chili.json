@@ -30,7 +30,11 @@
     "1 tablespoon hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84760/smokin-scovilles-turkey-chili/"
 }

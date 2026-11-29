@@ -12,7 +12,10 @@
     "1 (.25 ounce) package unflavored gelatin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17721/strawberry-yogurt-pie-ii/"
 }

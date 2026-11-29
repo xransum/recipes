@@ -23,7 +23,11 @@
     "1 orange, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "grilled",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228530/citrus-honey-brined-smoked-turkey/"
 }

@@ -10,7 +10,12 @@
     "36 graham cracker squares"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110009/frozen-pineapple-ice-cream-sandwich/"
 }

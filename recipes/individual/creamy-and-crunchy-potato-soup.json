@@ -24,7 +24,12 @@
     "1 red apple (Braeburn, Gala, Fuji), cored, diced, for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239037/creamy-and-crunchy-potato-soup/"
 }

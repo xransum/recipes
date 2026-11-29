@@ -20,7 +20,11 @@
     "1 (10 ounce) package chopped frozen spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246223/curried-potato-and-spinach-soup/"
 }

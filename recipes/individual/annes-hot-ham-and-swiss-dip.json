@@ -12,7 +12,11 @@
     "2 (1 pound) loaves cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80438/annes-hot-ham-and-swiss-dip/"
 }

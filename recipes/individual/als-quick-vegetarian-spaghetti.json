@@ -13,7 +13,13 @@
     "2 (8 ounce) cans tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14124/als-quick-vegetarian-spaghetti/"
 }

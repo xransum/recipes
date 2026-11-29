@@ -19,7 +19,11 @@
     "1 cup diced cooked beets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159095/ensalada-roja-con-pollo-red-salad-wi/"
 }

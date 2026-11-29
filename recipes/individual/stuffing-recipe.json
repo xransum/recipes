@@ -25,7 +25,11 @@
     "1 (14.5 ounce) can chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29873/stuffing-recipe/"
 }

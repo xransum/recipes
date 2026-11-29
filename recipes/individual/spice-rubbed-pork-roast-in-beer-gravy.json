@@ -26,7 +26,11 @@
     "1/2 teaspoon onion powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235922/spice-rubbed-pork-roast-in-beer-gravy/"
 }

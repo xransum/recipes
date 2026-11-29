@@ -16,7 +16,11 @@
     "1/4 cup plum sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49198/pork-pineapple-stir-fry/"
 }

@@ -20,7 +20,11 @@
     "1 bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159164/slow-cooker-posole-with-pork-and-chic/"
 }

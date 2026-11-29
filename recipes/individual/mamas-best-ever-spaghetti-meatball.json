@@ -13,7 +13,10 @@
     "12 ounces spaghetti, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241775/mamas-best-ever-spaghetti-meatball/"
 }

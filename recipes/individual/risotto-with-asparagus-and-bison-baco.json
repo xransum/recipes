@@ -18,7 +18,12 @@
     "1/2 cup freshly grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233883/risotto-with-asparagus-and-bison-baco/"
 }

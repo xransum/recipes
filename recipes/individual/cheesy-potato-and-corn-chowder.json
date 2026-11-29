@@ -18,7 +18,12 @@
     "1 cup shredded Mexican-style processed cheese food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12922/cheesy-potato-and-corn-chowder/"
 }

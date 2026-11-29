@@ -18,7 +18,11 @@
     "1 (16 ounce) package uncooked spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217380/busy-moms-spaghetti-bolognese/"
 }

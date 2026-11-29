@@ -32,7 +32,11 @@
     "1 tablespoon chopped fresh marjoram"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256940/moroccan-style-chicken-and-eggplant-s/"
 }

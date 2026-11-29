@@ -13,7 +13,10 @@
     "1 1/2 cups shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36912/summer-style-chicken/"
 }

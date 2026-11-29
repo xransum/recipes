@@ -16,7 +16,9 @@
     "1 (3 pound) pork tenderloin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229426/bacon-pork-tenderloin/"
 }

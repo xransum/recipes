@@ -21,7 +21,10 @@
     "10 slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254833/sweet-potato-toast/"
 }

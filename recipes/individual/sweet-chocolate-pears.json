@@ -15,7 +15,11 @@
     "4 (1 ounce) squares bittersweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17134/sweet-chocolate-pears/"
 }

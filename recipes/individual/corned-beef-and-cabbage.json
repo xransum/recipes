@@ -19,7 +19,10 @@
     "8 potatoes - peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17297/corned-beef-and-cabbage/"
 }

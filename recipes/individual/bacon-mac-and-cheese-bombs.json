@@ -16,7 +16,10 @@
     "1 cup ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256143/bacon-mac-and-cheese-bombs/"
 }

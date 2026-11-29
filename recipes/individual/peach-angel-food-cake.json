@@ -11,7 +11,13 @@
     "1 (15 ounce) can diced peaches"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8272/peach-angel-food-cake/"
 }

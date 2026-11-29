@@ -17,7 +17,13 @@
     "4 ripe peaches, halved and pitted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "grilled",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223175/grilled-chicken-with-peach-sauce/"
 }

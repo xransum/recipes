@@ -11,7 +11,11 @@
     "1 teaspoon maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173730/kale-and-banana-smoothie/"
 }

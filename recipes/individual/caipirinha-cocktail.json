@@ -10,7 +10,11 @@
     "1 1/2 cups ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222877/caipirinha-cocktail/"
 }

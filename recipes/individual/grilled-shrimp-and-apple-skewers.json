@@ -20,7 +20,12 @@
     "16 jumbo shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143491/grilled-shrimp-and-apple-skewers/"
 }

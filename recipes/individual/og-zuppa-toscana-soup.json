@@ -18,7 +18,12 @@
     "¼ bunch kale, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255253/og-zuppa-toscana-soup/"
 }

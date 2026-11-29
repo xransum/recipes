@@ -17,7 +17,11 @@
     "1/4 cup KRAFT Shredded Parmesan Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212734/zesty-penne-sausage-and-peppers/"
 }

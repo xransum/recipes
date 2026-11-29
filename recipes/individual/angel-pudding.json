@@ -11,7 +11,10 @@
     "2 (2.1 ounce) bars chocolate-covered crispy peanut butter flavored candy (e.g., Butterfinger, ™), crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22339/angel-pudding/"
 }

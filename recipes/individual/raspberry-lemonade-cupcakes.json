@@ -23,7 +23,11 @@
     "1/2 cup frozen raspberry lemonade concentrate, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242509/raspberry-lemonade-cupcakes/"
 }

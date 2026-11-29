@@ -19,7 +19,11 @@
     "1 cup peeled, thinly sliced carrot"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221251/mushroom-and-barley-soup/"
 }

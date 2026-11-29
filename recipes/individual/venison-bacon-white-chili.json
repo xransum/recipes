@@ -31,7 +31,11 @@
     "6 cloves garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83394/venison-bacon-white-chili/"
 }

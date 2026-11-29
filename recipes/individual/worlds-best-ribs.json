@@ -11,7 +11,9 @@
     "1 cup barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14563/worlds-best-ribs/"
 }

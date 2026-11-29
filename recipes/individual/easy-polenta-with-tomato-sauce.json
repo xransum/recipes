@@ -14,7 +14,13 @@
     "2 cups spaghetti sauce, or your favorite recipe"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "quick",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88698/easy-polenta-with-tomato-sauce/"
 }

@@ -22,7 +22,11 @@
     "Creole seasoning (such as Tony Chachere's), or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228347/bennos-bacon-potato-salad/"
 }

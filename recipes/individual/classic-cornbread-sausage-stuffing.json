@@ -19,7 +19,11 @@
     "1 large egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255643/classic-cornbread-sausage-stuffing/"
 }

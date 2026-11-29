@@ -19,7 +19,12 @@
     "1 (10 ounce) jar black raspberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11379/sugared-black-raspberry-tea-cookies/"
 }

@@ -21,7 +21,11 @@
     "2 heads Boston lettuce, leaves separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244758/tantalizing-chicken-lettuce-wraps/"
 }

@@ -17,7 +17,12 @@
     "1/2 red onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34727/tangy-pear-and-blue-cheese-salad/"
 }

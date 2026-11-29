@@ -19,7 +19,12 @@
     "4 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152661/turkey-sandwiches-with-cranberry-sauc/"
 }

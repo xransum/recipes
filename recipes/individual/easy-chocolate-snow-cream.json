@@ -11,7 +11,11 @@
     "8 cups clean fresh snow"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236437/easy-chocolate-snow-cream/"
 }

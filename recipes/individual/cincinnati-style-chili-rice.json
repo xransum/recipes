@@ -17,7 +17,12 @@
     "1 (5.5 ounce) package Knorr Rice Sides™ - Beef flavor"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chocolate",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245963/cincinnati-style-chili-rice/"
 }

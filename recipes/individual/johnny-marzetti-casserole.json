@@ -21,7 +21,11 @@
     "1 1/2 cups shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143161/johnny-marzetti-casserole/"
 }

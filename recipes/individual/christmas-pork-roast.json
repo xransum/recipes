@@ -19,7 +19,12 @@
     "1 orange, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230442/christmas-pork-roast/"
 }

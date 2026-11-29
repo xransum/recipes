@@ -21,7 +21,12 @@
     "4 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235132/shrimp-curry-my-dear-mudders-versio/"
 }

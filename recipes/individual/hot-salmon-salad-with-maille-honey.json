@@ -17,7 +17,12 @@
     "Sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229530/hot-salmon-salad-with-maille-honey/"
 }

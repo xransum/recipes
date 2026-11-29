@@ -10,7 +10,11 @@
     "1 (10.5 ounce) can beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20031/slow-cooker-italian-beef/"
 }

@@ -12,7 +12,9 @@
     "1 (1 pound) loaf sliced pumpernickel party bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24728/game-day-sausage-snacks/"
 }

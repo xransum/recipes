@@ -18,7 +18,11 @@
     "4 slices bread, lightly toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25911/mamas-best-broiled-tomato-sandwich/"
 }

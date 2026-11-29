@@ -11,7 +11,12 @@
     "4 Earl Grey tea bags"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236465/peach-orange-iced-tea/"
 }

@@ -26,7 +26,14 @@
     "1/4 teaspoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236605/chef-johns-sunday-pasta-sauce/"
 }

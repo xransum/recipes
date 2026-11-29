@@ -18,7 +18,11 @@
     "1/2 cup blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24719/vegan-banana-blueberry-muffins/"
 }

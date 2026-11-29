@@ -20,7 +20,10 @@
     "1 cup heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76012/whits-chicken-enchiladas/"
 }

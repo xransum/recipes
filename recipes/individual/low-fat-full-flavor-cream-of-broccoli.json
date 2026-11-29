@@ -16,7 +16,10 @@
     "1 (12 fluid ounce) can fat-free evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214764/low-fat-full-flavor-cream-of-broccoli/"
 }

@@ -16,7 +16,9 @@
     "4 cups chopped cooked turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81102/moms-barbeque-style-turkey/"
 }

@@ -11,7 +11,10 @@
     "1 tablespoon vanilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234735/browned-butter-frosting/"
 }

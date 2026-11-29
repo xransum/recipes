@@ -10,7 +10,11 @@
     "1 teaspoon grated orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170369/orange-soy-sauce-reduction/"
 }

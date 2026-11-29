@@ -28,7 +28,10 @@
     "2 cups hot cooked noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236433/elegant-beef-stroganoff/"
 }

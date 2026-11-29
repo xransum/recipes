@@ -18,7 +18,11 @@
     "1/2 teaspoon baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7216/sweet-corn-cake/"
 }

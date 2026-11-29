@@ -21,7 +21,10 @@
     "2 poached eggs (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246529/chef-johns-colcannon-hash/"
 }

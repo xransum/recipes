@@ -15,7 +15,11 @@
     "1 pinch ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236003/tomatoes-and-bacon-egg-muffins/"
 }

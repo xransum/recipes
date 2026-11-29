@@ -19,7 +19,12 @@
     "2 avocados - peeled, pitted, and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233936/minty-peach-chicken-salad/"
 }

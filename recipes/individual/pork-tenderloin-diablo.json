@@ -19,7 +19,10 @@
     "1 teaspoon chopped fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222187/pork-tenderloin-diablo/"
 }

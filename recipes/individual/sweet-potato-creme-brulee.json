@@ -23,7 +23,11 @@
     "Maraschino cherries, for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255016/sweet-potato-creme-brulee/"
 }

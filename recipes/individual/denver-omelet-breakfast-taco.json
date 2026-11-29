@@ -15,7 +15,13 @@
     "1/4 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "mexican",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236207/denver-omelet-breakfast-taco/"
 }

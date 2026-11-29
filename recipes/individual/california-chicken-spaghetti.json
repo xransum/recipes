@@ -16,7 +16,10 @@
     "⅔ cup crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53178/california-chicken-spaghetti/"
 }

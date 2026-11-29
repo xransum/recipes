@@ -15,7 +15,12 @@
     "2 cups mushrooms, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23695/pork-butt-roast-with-vegetables/"
 }

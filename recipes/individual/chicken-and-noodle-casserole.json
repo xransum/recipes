@@ -19,7 +19,11 @@
     "2 cups shredded Colby cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11742/chicken-and-noodle-casserole/"
 }

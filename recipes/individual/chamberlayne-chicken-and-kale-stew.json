@@ -17,7 +17,11 @@
     "2 cups shredded kale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179908/chamberlayne-chicken-and-kale-stew/"
 }

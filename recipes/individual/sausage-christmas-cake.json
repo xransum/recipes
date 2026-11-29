@@ -21,7 +21,12 @@
     "1/2 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9333/sausage-christmas-cake/"
 }

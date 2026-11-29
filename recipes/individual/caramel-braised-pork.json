@@ -27,7 +27,12 @@
     "Steamed white rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "potato",
+    "seafood"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/caramel-braised-pork.html"
 }

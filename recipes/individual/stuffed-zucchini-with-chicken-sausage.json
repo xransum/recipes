@@ -20,7 +20,10 @@
     "1 tablespoon chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215679/stuffed-zucchini-with-chicken-sausage/"
 }

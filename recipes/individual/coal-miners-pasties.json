@@ -20,7 +20,10 @@
     "1 tablespoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12164/coal-miners-pasties/"
 }

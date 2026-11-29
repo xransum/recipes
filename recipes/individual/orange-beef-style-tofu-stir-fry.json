@@ -19,7 +19,11 @@
     "2 carrots, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84886/orange-beef-style-tofu-stir-fry/"
 }

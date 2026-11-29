@@ -18,7 +18,12 @@
     "15 miniature chocolate covered peanut butter cups, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15649/peanut-butter-cup-cookies-ii/"
 }

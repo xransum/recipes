@@ -16,7 +16,10 @@
     "4 skinless, boneless chicken breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20721/garlic-herbed-chicken/"
 }

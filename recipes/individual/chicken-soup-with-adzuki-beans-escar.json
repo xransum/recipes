@@ -22,7 +22,11 @@
     "1/3 medium head escarole, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68804/chicken-soup-with-adzuki-beans-escar/"
 }

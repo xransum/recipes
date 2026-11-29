@@ -23,7 +23,12 @@
     "1 1/2 cups arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244327/juicy-gourmet-burger-sliders/"
 }

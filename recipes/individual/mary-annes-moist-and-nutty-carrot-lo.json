@@ -21,7 +21,12 @@
     "1 1/2 cups raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7033/mary-annes-moist-and-nutty-carrot-lo/"
 }

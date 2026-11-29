@@ -11,7 +11,10 @@
     "2 cups hot water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13469/cranberry-black-cherry-gelatin-salad/"
 }

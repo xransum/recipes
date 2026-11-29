@@ -12,7 +12,11 @@
     "1/8 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233761/cucumber-soup-with-tomatoes/"
 }

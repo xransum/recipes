@@ -13,7 +13,12 @@
     "1/4 cup lemon-lime flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32352/best-strawberry-daiquiri/"
 }

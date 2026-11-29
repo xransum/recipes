@@ -17,7 +17,12 @@
     "3 whole cloves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "citrus",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146231/braised-flank-steak-with-lemon-and-ga/"
 }

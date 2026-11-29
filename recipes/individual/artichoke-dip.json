@@ -12,7 +12,10 @@
     "1 (4 ounce) can diced green chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9541/artichoke-dip/"
 }

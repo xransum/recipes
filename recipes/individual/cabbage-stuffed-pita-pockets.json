@@ -15,7 +15,10 @@
     "1 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218875/cabbage-stuffed-pita-pockets/"
 }

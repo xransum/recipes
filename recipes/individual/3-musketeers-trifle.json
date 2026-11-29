@@ -21,7 +21,9 @@
     "2 (6 ounce) packages chocolate-covered nougat bites (such as 3 Musketeers Bites)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240055/3-musketeers-trifle/"
 }

@@ -12,7 +12,11 @@
     "1 clove garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8576/montana-grilled-chicken/"
 }

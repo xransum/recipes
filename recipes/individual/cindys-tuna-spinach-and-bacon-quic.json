@@ -17,7 +17,12 @@
     "1 (9 inch) unbaked pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148867/cindys-tuna-spinach-and-bacon-quic/"
 }

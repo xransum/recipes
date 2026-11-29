@@ -10,7 +10,11 @@
     "2 fluid ounces cola-flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222548/cuba-libre-cocktail/"
 }

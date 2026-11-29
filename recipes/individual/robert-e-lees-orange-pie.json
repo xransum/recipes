@@ -19,7 +19,11 @@
     "1 large orange, sliced in rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17974/robert-e-lees-orange-pie/"
 }

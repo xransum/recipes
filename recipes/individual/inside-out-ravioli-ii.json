@@ -15,7 +15,11 @@
     "8 ounces shredded Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21462/inside-out-ravioli-ii/"
 }

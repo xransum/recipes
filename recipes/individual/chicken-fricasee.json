@@ -15,7 +15,10 @@
     "1 (10 ounce) package frozen green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28414/chicken-fricasee/"
 }

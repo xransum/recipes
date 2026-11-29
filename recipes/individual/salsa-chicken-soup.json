@@ -12,7 +12,13 @@
     "1 cup cubed cooked chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "pork",
+    "sauce",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244581/salsa-chicken-soup/"
 }

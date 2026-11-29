@@ -20,7 +20,10 @@
     "1/2 cup cashews"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25158/best-chicken-salad-ever-ii/"
 }

@@ -18,7 +18,9 @@
     "8 sandwich buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217813/classic-sloppy-joes/"
 }

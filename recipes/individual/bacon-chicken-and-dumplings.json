@@ -19,7 +19,12 @@
     "1 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22521/bacon-chicken-and-dumplings/"
 }

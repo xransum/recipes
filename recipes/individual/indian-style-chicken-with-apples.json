@@ -18,7 +18,11 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66590/indian-style-chicken-with-apples/"
 }

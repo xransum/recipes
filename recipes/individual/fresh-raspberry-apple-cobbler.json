@@ -29,7 +29,11 @@
     "1/8 teaspoon baking soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234319/fresh-raspberry-apple-cobbler/"
 }

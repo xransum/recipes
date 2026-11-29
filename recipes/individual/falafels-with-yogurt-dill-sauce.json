@@ -29,7 +29,10 @@
     "1/4 teaspoon ground white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220867/falafels-with-yogurt-dill-sauce/"
 }

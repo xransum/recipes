@@ -41,7 +41,11 @@
     "2 (4 ounce) fillets fresh catfish - cut in half crosswise, then cut lengthwise into 1-inch wide strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220110/fried-creole-catfish/"
 }

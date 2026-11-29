@@ -16,7 +16,13 @@
     "2 cups fresh cherries, pitted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "healthy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18430/healthy-and-delicious-cherry-pie/"
 }

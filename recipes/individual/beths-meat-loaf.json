@@ -20,7 +20,11 @@
     "1 teaspoon dry mustard powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217080/beths-meat-loaf/"
 }

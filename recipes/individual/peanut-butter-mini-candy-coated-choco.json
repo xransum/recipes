@@ -17,7 +17,12 @@
     "1 3/4 cups mini candy-coated chocolates"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10986/peanut-butter-mini-candy-coated-choco/"
 }

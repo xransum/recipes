@@ -20,7 +20,12 @@
     "1 cup sweetened dried cranberries (such as Craisins)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229654/sweet-tart-waldorf-apple-salad/"
 }

@@ -24,7 +24,11 @@
     "1 tablespoon chopped fresh herbs (Italian parsley, chervil, or oregano)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228644/bacon-and-cranberry-bean-ragout/"
 }

@@ -15,7 +15,9 @@
     "18 small pork link sausages"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64964/red-cinnamon-apples-with-tiny-pork-sa/"
 }

@@ -17,7 +17,11 @@
     "4 inch-thick halibut steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231537/grilled-halibut/"
 }

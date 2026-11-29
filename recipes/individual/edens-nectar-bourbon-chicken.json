@@ -21,7 +21,9 @@
     "1 untreated cedar plank, soaked in water for 2 hours"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217978/edens-nectar-bourbon-chicken/"
 }

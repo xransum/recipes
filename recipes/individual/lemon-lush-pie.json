@@ -15,7 +15,11 @@
     "1 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12494/lemon-lush-pie/"
 }

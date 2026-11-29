@@ -21,7 +21,11 @@
     "1 1/2 cups crushed potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25937/hot-chicken-salad-v/"
 }

@@ -21,7 +21,11 @@
     "2 cooked chicken breasts, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236197/california-club-chicken-wraps/"
 }

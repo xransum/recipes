@@ -18,7 +18,11 @@
     "1/2 teaspoon garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41116/parmesan-broccoli-balls/"
 }

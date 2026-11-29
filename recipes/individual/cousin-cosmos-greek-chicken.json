@@ -20,7 +20,10 @@
     "1 ripe tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28362/cousin-cosmos-greek-chicken/"
 }

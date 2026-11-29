@@ -10,7 +10,11 @@
     "10 fluid ounces heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20189/polly-welbys-excellent-chocolate-mou/"
 }

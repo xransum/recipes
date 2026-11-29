@@ -9,7 +9,11 @@
     "1/3 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246383/homemade-dark-chocolate-glaze/"
 }

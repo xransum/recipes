@@ -21,7 +21,11 @@
     "1 12x12-inch block of styrofoam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231660/pretty-cake-pops/"
 }

@@ -14,7 +14,13 @@
     "4 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "eggs",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68898/potato-and-cheese-frittata/"
 }

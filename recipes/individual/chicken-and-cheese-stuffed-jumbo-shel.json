@@ -19,7 +19,10 @@
     "1 (29 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19418/chicken-and-cheese-stuffed-jumbo-shel/"
 }

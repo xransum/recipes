@@ -12,7 +12,10 @@
     "1 (1 ounce) package dry ranch salad dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95232/spinach-artichoke-feta-ball/"
 }

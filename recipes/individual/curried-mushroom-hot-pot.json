@@ -19,7 +19,13 @@
     "8 kaffir lime leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149957/curried-mushroom-hot-pot/"
 }

@@ -15,7 +15,11 @@
     "1 tablespoon poultry seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54994/turkey-loaf/"
 }

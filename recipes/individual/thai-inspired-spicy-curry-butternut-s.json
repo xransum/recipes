@@ -22,7 +22,15 @@
     "2 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "indian",
+    "pumpkin",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234072/thai-inspired-spicy-curry-butternut-s/"
 }

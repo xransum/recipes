@@ -22,7 +22,11 @@
     "8 ounces snow peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234070/jameys-restaurant-style-beef-and-bro/"
 }

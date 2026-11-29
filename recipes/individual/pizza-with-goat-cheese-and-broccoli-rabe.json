@@ -19,7 +19,12 @@
     "Williams-Sonoma Calabrian Chiles in Oil, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pizza-with-goat-cheese-and-broccoli-rabe.html"
 }

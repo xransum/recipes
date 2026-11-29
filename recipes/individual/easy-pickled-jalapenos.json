@@ -16,7 +16,12 @@
     "8 jalapeno peppers, cut into 1/4-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254515/easy-pickled-jalapenos/"
 }

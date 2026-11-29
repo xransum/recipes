@@ -19,7 +19,12 @@
     "1 (6 ounce) can tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18193/franks-famous-spaghetti-sauce/"
 }

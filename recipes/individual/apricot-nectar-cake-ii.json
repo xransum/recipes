@@ -18,7 +18,12 @@
     "1 (3 ounce) package lemon flavored Jell-O mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7840/apricot-nectar-cake-ii/"
 }

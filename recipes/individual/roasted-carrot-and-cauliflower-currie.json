@@ -20,7 +20,12 @@
     "1/2 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "roasted",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228566/roasted-carrot-and-cauliflower-currie/"
 }

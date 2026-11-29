@@ -21,7 +21,12 @@
     "Chives or scallions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "italian",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255098/cowboy-skillet-new-potato-medley-it/"
 }

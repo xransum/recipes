@@ -11,7 +11,11 @@
     "3/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75863/frosting-made-easy/"
 }

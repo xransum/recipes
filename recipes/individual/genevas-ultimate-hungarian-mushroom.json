@@ -21,7 +21,11 @@
     "1/2 cup light sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208887/genevas-ultimate-hungarian-mushroom/"
 }

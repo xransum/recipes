@@ -20,7 +20,10 @@
     "1 onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237167/braised-cabernet-beef-short-ribs/"
 }

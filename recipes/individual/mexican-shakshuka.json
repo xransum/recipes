@@ -21,7 +21,10 @@
     "6 eggs, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256299/mexican-shakshuka/"
 }

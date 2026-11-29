@@ -23,7 +23,12 @@
     "1 lemon, quartered and sliced thin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174275/spicy-tomato-jam/"
 }

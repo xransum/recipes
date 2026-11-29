@@ -13,7 +13,12 @@
     "1 zucchini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "quick",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19950/easy-grilled-chicken/"
 }

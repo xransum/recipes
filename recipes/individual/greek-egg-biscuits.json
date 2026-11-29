@@ -17,7 +17,11 @@
     "1/4 cup sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9720/greek-egg-biscuits/"
 }

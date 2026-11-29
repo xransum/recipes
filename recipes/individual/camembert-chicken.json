@@ -17,7 +17,11 @@
     "1 avocado - peeled, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49131/camembert-chicken/"
 }

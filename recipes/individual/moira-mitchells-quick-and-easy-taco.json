@@ -13,7 +13,13 @@
     "1 (8 ounce) package shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "quick",
+    "sandwich",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220634/moira-mitchells-quick-and-easy-taco/"
 }

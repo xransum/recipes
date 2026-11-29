@@ -13,7 +13,10 @@
     "1 dash salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240680/outrageous-mustard-sauce/"
 }

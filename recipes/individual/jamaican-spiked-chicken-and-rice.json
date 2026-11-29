@@ -21,7 +21,12 @@
     "1 small banana, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73333/jamaican-spiked-chicken-and-rice/"
 }

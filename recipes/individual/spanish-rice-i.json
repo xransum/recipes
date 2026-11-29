@@ -15,7 +15,11 @@
     "1 cup tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22718/spanish-rice-i/"
 }

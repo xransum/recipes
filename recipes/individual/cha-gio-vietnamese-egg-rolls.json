@@ -23,7 +23,13 @@
     "oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "mushroom",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245342/cha-gio-vietnamese-egg-rolls/"
 }

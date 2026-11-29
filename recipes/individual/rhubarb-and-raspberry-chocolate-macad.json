@@ -23,7 +23,13 @@
     "1 3/4 ounces dark chocolate, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242350/rhubarb-and-raspberry-chocolate-macad/"
 }

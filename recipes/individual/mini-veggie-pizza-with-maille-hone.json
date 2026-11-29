@@ -28,7 +28,13 @@
     "Balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "italian",
+    "pizza",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229532/mini-veggie-pizza-with-maille-hone/"
 }

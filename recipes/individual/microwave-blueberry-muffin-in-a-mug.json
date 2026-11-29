@@ -20,7 +20,11 @@
     "1/2 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239916/microwave-blueberry-muffin-in-a-mug/"
 }

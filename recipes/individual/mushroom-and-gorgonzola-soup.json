@@ -22,7 +22,12 @@
     "1/4 cup chopped fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148806/mushroom-and-gorgonzola-soup/"
 }

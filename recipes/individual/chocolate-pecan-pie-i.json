@@ -22,7 +22,12 @@
     "1 tablespoon confectioners' sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12122/chocolate-pecan-pie-i/"
 }

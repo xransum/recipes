@@ -10,7 +10,10 @@
     "2 (19 ounce) cans minestrone soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58685/two-by-four-stew/"
 }

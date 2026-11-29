@@ -15,7 +15,11 @@
     "dash salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238694/coconut-chocolate-sugar-free-ice-pops/"
 }

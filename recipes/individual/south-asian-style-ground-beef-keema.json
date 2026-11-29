@@ -22,7 +22,11 @@
     "2 tomatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239854/south-asian-style-ground-beef-keema/"
 }

@@ -34,7 +34,13 @@
     "1/2 (14 ounce) can coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "fruit",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88036/curry-mango-chicken/"
 }

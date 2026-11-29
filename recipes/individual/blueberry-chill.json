@@ -11,7 +11,10 @@
     "1 (21 ounce) can blueberry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178890/blueberry-chill/"
 }

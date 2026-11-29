@@ -13,7 +13,10 @@
     "1 1/2 cups blue cheese salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74705/spicy-hot-chicken-legs/"
 }

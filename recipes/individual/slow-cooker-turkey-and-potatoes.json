@@ -23,7 +23,12 @@
     "4 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "slow-cooker",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216093/slow-cooker-turkey-and-potatoes/"
 }

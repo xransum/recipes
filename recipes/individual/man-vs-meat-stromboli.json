@@ -28,7 +28,12 @@
     "1 egg yolk, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228235/man-vs-meat-stromboli/"
 }

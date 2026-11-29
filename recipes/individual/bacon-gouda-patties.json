@@ -21,7 +21,11 @@
     "2 hamburger buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218266/bacon-gouda-patties/"
 }

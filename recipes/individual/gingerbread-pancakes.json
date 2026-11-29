@@ -20,7 +20,10 @@
     "6 tablespoons vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24275/gingerbread-pancakes/"
 }

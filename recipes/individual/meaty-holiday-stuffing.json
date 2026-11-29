@@ -19,7 +19,12 @@
     "7 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130882/meaty-holiday-stuffing/"
 }

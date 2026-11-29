@@ -21,7 +21,11 @@
     "3 potatoes, peeled and cut into 1-inch chunks, or more as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246087/jamaican-curried-goat/"
 }

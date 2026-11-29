@@ -13,7 +13,11 @@
     "1 blood orange, cut into rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20024/six-things-punch/"
 }

@@ -27,7 +27,11 @@
     "1 cup chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140994/japanese-inspired-beef-tenderloin/"
 }

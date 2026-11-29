@@ -30,7 +30,11 @@
     "10 pounds medium shrimp - peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12866/new-orleans-jambalaya/"
 }

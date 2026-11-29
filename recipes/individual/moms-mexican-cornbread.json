@@ -19,7 +19,12 @@
     "2 jalapeno peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66428/moms-mexican-cornbread/"
 }

@@ -23,7 +23,11 @@
     "Your favorite marinara-style pasta sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82063/quick-sausage-and-bell-pepper-calzone/"
 }

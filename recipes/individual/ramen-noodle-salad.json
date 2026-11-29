@@ -15,7 +15,13 @@
     "1 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta",
+    "salad",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16825/ramen-noodle-salad/"
 }

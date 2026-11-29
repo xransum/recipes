@@ -10,7 +10,11 @@
     "3 tablespoons brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8002/chocolate-ganache-icing/"
 }

@@ -14,7 +14,13 @@
     "10 ounces uncooked pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11855/lemon-pasta-sauce/"
 }

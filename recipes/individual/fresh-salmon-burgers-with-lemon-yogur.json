@@ -31,7 +31,11 @@
     "2 cups fresh arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247243/fresh-salmon-burgers-with-lemon-yogur/"
 }

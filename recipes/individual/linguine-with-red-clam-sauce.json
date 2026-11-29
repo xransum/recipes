@@ -25,7 +25,11 @@
     "1 teaspoon lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244771/linguine-with-red-clam-sauce/"
 }

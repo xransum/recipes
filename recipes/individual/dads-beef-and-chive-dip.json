@@ -14,7 +14,11 @@
     "1 (8 ounce) package shredded mild Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220188/dads-beef-and-chive-dip/"
 }

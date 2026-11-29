@@ -13,7 +13,11 @@
     "1 tablespoon curry paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161601/curried-cauliflower-soup/"
 }

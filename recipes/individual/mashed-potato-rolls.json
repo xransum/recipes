@@ -23,7 +23,10 @@
     "Melted butter for brushing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239332/mashed-potato-rolls/"
 }

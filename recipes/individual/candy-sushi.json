@@ -14,7 +14,11 @@
     "4 pieces red licorice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238376/candy-sushi/"
 }

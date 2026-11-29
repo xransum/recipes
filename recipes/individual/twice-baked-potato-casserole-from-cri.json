@@ -21,7 +21,11 @@
     "4 strips bacon, cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239369/twice-baked-potato-casserole-from-cri/"
 }

@@ -14,7 +14,12 @@
     "3 pimento-stuffed green olives (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171404/austin-margarita-aka-mexican-martini/"
 }

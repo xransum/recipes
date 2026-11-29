@@ -13,7 +13,12 @@
     "3 fluid ounces seltzer water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247295/refreshing-mango-mojito/"
 }

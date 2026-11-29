@@ -25,7 +25,12 @@
     "1 avocado, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254823/californiamexican-cauliflower-rice-w/"
 }

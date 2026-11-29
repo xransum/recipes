@@ -11,7 +11,10 @@
     "1 1/2 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86003/onion-rice-pilaf/"
 }

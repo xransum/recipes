@@ -18,7 +18,11 @@
     "1 1/4 cups shredded mild Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240331/sandys-homemade-broccoli-and-cheddar/"
 }

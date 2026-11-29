@@ -19,7 +19,12 @@
     "1 (6 ounce) can tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255079/papas-tomato-sauce/"
 }

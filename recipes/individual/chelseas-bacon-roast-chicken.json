@@ -21,7 +21,11 @@
     "6 slices of thick-cut bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216160/chelseas-bacon-roast-chicken/"
 }

@@ -29,7 +29,11 @@
     "8 ounces semisweet chocolate chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142764/pain-au-chocolat-chocolate-filled-cr/"
 }

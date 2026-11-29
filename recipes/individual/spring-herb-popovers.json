@@ -16,7 +16,9 @@
     "LAND O LAKES Butter with Canola Oil (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247006/spring-herb-popovers/"
 }

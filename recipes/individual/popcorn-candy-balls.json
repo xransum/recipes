@@ -12,7 +12,10 @@
     "1 cup candy-coated chocolate pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15350/popcorn-candy-balls/"
 }

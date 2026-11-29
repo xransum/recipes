@@ -10,7 +10,10 @@
     "1 head cabbage, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235987/fried-cabbage/"
 }

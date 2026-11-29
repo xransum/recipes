@@ -11,7 +11,10 @@
     "3 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14785/onion-soup-pork-chops/"
 }

@@ -19,7 +19,9 @@
     "1 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115769/slow-roasted-rabbit/"
 }

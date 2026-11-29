@@ -22,7 +22,9 @@
     "cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254889/spicy-portuguese-stuffing-balls/"
 }

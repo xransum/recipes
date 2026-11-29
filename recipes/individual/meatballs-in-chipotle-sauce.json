@@ -20,7 +20,12 @@
     "1/2 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239684/meatballs-in-chipotle-sauce/"
 }

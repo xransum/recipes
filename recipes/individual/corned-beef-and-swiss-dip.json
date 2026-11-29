@@ -22,7 +22,10 @@
     "1 (1 pound) loaf unsliced Italian bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220513/corned-beef-and-swiss-dip/"
 }

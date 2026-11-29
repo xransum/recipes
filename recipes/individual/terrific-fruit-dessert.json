@@ -26,7 +26,10 @@
     "1 teaspoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236261/terrific-fruit-dessert/"
 }

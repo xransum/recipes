@@ -23,7 +23,14 @@
     "2 pounds spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11717/spaghetti-with-tomato-and-sausage-sau/"
 }

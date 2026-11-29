@@ -21,7 +21,11 @@
     "4 eggs, at room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236262/carrot-souffle/"
 }

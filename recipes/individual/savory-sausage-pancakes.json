@@ -15,7 +15,9 @@
     "2 eggs, slightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233289/savory-sausage-pancakes/"
 }

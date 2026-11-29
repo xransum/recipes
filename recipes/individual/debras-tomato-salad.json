@@ -20,7 +20,11 @@
     "8 anchovy filets (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40166/debras-tomato-salad/"
 }

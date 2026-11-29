@@ -17,7 +17,10 @@
     "4 (6 ounce) salmon steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228285/teriyaki-salmon/"
 }

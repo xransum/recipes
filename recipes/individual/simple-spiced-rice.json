@@ -14,7 +14,11 @@
     "1 large bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216813/simple-spiced-rice/"
 }

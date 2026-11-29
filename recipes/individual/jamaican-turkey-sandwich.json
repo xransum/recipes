@@ -29,7 +29,11 @@
     "6 Kaiser rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172935/jamaican-turkey-sandwich/"
 }

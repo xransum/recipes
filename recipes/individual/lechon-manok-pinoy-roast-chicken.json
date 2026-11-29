@@ -23,7 +23,11 @@
     "3  bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247235/lechon-manok-pinoy-roast-chicken/"
 }

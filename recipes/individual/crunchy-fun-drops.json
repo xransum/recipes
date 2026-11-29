@@ -10,7 +10,11 @@
     "1 cup chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24468/crunchy-fun-drops/"
 }

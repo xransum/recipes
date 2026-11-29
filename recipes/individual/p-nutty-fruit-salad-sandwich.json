@@ -13,7 +13,12 @@
     "2 slices whole-wheat bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "salad",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222943/p-nutty-fruit-salad-sandwich/"
 }

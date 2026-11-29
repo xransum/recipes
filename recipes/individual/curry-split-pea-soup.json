@@ -22,7 +22,12 @@
     "4 teaspoons curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217173/curry-split-pea-soup/"
 }

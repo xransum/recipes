@@ -26,7 +26,13 @@
     "2 tablespoons mint jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75645/minty-middle-cheesecake/"
 }

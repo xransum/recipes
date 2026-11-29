@@ -11,7 +11,10 @@
     "1 (16 ounce) carton sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229676/sour-cream-cranberry-jell-o-salad/"
 }

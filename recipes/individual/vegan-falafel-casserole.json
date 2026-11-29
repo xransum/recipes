@@ -20,7 +20,12 @@
     "10 pitted green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mediterranean",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241304/vegan-falafel-casserole/"
 }

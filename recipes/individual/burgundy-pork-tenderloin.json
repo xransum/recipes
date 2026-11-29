@@ -17,7 +17,9 @@
     "1 (.75 ounce) packet dry brown gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16362/burgundy-pork-tenderloin/"
 }

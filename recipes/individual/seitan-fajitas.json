@@ -19,7 +19,10 @@
     "10 whole grain tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237343/seitan-fajitas/"
 }

@@ -21,7 +21,10 @@
     "1 (15 ounce) can garbanzo beans, drained and rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8687/african-chicken-stew/"
 }

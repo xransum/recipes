@@ -17,7 +17,11 @@
     "Grated Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256058/zucchini-noodles-with-mushroom-marina/"
 }

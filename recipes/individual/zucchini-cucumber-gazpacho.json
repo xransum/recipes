@@ -13,7 +13,10 @@
     "1/4 cup yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255112/zucchini-cucumber-gazpacho/"
 }

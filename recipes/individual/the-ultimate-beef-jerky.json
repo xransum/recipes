@@ -15,7 +15,9 @@
     "1 (1 1/2-pound) London broil roast, thinly sliced along the grain"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52806/the-ultimate-beef-jerky/"
 }

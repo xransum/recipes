@@ -20,7 +20,10 @@
     "2 cups shredded queso asadero (white Mexican cheese)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237356/honey-lime-chicken-enchiladas/"
 }

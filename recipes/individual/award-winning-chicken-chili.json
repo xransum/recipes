@@ -19,7 +19,10 @@
     "1 (8 ounce) package shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230608/award-winning-chicken-chili/"
 }

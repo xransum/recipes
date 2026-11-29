@@ -27,7 +27,11 @@
     "1/2 teaspoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229097/quick-homestyle-chicken-and-biscuits/"
 }

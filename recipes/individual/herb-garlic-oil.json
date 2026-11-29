@@ -11,7 +11,11 @@
     "1/2 teaspoon oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245909/herb-garlic-oil/"
 }

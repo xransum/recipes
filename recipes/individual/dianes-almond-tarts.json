@@ -24,7 +24,12 @@
     "24 maraschino cherries with stems"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "gluten-free",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26324/dianes-almond-tarts/"
 }

@@ -11,7 +11,9 @@
     "2 fluid ounces milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162719/whiskey-paralyzer/"
 }

@@ -20,7 +20,13 @@
     "1 tablespoon raw sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/gluten-free-chocolate-tea-cake"
 }

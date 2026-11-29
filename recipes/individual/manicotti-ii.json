@@ -14,7 +14,11 @@
     "12 manicotti shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23835/manicotti-ii/"
 }

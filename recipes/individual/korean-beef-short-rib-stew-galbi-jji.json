@@ -24,7 +24,14 @@
     "sliced green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/185788/korean-beef-short-rib-stew-galbi-jji/"
 }

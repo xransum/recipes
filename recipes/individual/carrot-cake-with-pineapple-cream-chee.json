@@ -30,7 +30,14 @@
     "1 pinch salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "frosting",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237104/carrot-cake-with-pineapple-cream-chee/"
 }

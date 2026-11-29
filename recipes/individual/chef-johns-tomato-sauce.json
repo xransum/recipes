@@ -23,7 +23,11 @@
     "water, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235565/chef-johns-tomato-sauce/"
 }

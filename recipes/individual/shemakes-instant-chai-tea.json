@@ -18,7 +18,9 @@
     "1 teaspoon vanilla powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46350/shemakes-instant-chai-tea/"
 }

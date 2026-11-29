@@ -15,7 +15,11 @@
     "4 saffron threads"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24504/shrimp-paella/"
 }

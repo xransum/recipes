@@ -11,7 +11,10 @@
     "1 (750 milliliter) bottle cold champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136514/party-mimosa/"
 }

@@ -11,7 +11,10 @@
     "1 splash grenadine syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234067/virgin-sunset/"
 }

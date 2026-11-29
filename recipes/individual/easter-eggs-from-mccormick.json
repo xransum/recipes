@@ -12,7 +12,11 @@
     "McCormick Assorted NEON! Food Colors & Egg Dye"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246588/easter-eggs-from-mccormick/"
 }

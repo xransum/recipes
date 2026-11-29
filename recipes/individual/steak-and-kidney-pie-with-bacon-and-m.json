@@ -25,7 +25,13 @@
     "1 egg, beaten with 2 teaspoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104489/steak-and-kidney-pie-with-bacon-and-m/"
 }

@@ -19,7 +19,11 @@
     "1/2 cup chopped onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223081/canned-tuna-loaf/"
 }

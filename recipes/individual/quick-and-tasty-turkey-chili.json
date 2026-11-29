@@ -21,7 +21,12 @@
     "Coarsely chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "quick",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222977/quick-and-tasty-turkey-chili/"
 }

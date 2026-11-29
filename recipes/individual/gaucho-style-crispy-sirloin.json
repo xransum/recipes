@@ -15,7 +15,10 @@
     "1 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244117/gaucho-style-crispy-sirloin/"
 }

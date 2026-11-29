@@ -22,7 +22,11 @@
     "whipping cream or half-and-half to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106159/basic-indian-curry-with-paneer/"
 }

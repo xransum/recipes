@@ -15,7 +15,11 @@
     "1 ounce chopped ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229535/ham-omelette-with-maille-old-style/"
 }

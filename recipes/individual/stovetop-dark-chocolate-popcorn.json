@@ -10,7 +10,11 @@
     "1 tablespoon cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245689/stovetop-dark-chocolate-popcorn/"
 }

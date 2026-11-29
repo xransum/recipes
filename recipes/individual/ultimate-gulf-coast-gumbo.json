@@ -26,7 +26,12 @@
     "2 tablespoons file powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12774/ultimate-gulf-coast-gumbo/"
 }

@@ -21,7 +21,10 @@
     "3 pounds lean and boneless pork loin, cut into 2 1/2 inch strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24847/sweet-and-sour-pork-ii/"
 }

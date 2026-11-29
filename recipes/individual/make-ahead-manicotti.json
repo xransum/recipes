@@ -18,7 +18,12 @@
     "1 (32 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "make-ahead",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11857/make-ahead-manicotti/"
 }

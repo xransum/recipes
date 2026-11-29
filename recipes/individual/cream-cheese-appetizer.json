@@ -9,7 +9,10 @@
     "assorted snack crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44827/cream-cheese-appetizer/"
 }

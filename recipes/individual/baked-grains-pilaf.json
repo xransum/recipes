@@ -18,7 +18,11 @@
     "3 cups low-sodium chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234223/baked-grains-pilaf/"
 }

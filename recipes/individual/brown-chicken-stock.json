@@ -21,7 +21,9 @@
     "1 tablespoon cracked black peppercorns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77046/brown-chicken-stock/"
 }

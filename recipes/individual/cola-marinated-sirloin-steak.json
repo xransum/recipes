@@ -16,7 +16,11 @@
     "2 pounds sirloin steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231934/cola-marinated-sirloin-steak/"
 }

@@ -27,7 +27,11 @@
     "4 sprigs fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13260/polish-beef-soup-with-liver-balls/"
 }

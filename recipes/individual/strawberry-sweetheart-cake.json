@@ -27,7 +27,12 @@
     "1 (8 ounce) container frozen whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220103/strawberry-sweetheart-cake/"
 }

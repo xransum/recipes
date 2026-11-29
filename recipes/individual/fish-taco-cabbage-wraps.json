@@ -17,7 +17,11 @@
     "1 tablespoon chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230630/fish-taco-cabbage-wraps/"
 }

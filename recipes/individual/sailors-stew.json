@@ -20,7 +20,12 @@
     "1 teaspoon whole black peppercorns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58993/sailors-stew/"
 }

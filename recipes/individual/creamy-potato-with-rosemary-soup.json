@@ -24,7 +24,12 @@
     "Garnish: crumbled bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77932/creamy-potato-with-rosemary-soup/"
 }

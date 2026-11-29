@@ -25,7 +25,13 @@
     "1 green onion, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "citrus",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234418/pho-ginger-and-lime-soup/"
 }

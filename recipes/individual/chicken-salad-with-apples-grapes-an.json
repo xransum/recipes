@@ -17,7 +17,10 @@
     "25 seedless red grapes, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222912/chicken-salad-with-apples-grapes-an/"
 }

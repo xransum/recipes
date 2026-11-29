@@ -20,7 +20,9 @@
     "2 teaspoons chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8992/hawaii-chicken/"
 }

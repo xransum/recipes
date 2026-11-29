@@ -15,7 +15,10 @@
     "1/2 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46308/tangy-tomato-dressing/"
 }

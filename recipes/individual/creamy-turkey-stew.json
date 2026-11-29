@@ -23,7 +23,13 @@
     "1/2 cup 18% cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236036/creamy-turkey-stew/"
 }

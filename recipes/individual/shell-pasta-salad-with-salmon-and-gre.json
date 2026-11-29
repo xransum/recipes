@@ -18,7 +18,12 @@
     "8 leaves lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14236/shell-pasta-salad-with-salmon-and-gre/"
 }

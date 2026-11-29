@@ -19,7 +19,13 @@
     "4 slices Havarti cheese with dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245310/herbed-grilled-cheese-and-pork-sandwi/"
 }

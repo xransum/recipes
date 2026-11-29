@@ -18,7 +18,12 @@
     "2 ounces feta cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mediterranean",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11753/pasta-al-mediterraneo/"
 }

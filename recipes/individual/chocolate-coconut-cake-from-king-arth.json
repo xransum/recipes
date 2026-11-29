@@ -20,7 +20,14 @@
     "6 large eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "coconut",
+    "dessert",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242471/chocolate-coconut-cake-from-king-arth/"
 }

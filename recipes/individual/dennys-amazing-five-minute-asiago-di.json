@@ -10,7 +10,11 @@
     "1 clove garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66423/dennys-amazing-five-minute-asiago-di/"
 }

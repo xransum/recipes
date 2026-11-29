@@ -19,7 +19,9 @@
     "4 passion fruits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12138/pavlova-deluxe/"
 }

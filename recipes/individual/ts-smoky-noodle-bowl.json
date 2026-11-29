@@ -21,7 +21,14 @@
     "1 pound shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "pasta",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244660/ts-smoky-noodle-bowl/"
 }

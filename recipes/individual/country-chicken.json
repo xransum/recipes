@@ -15,7 +15,9 @@
     "16 ounces sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92848/country-chicken/"
 }

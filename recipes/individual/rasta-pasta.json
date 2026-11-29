@@ -21,7 +21,11 @@
     "2 (24 ounce) jars meatless spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97710/rasta-pasta/"
 }

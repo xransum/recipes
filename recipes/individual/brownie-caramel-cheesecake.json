@@ -20,7 +20,13 @@
     "1 cup chocolate fudge topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7713/brownie-caramel-cheesecake/"
 }

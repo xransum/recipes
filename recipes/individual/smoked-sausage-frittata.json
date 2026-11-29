@@ -21,7 +21,14 @@
     "Fresh basil leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "eggs",
+    "grilled",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233787/smoked-sausage-frittata/"
 }

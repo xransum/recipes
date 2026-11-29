@@ -18,7 +18,11 @@
     "1 egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24187/easy-pepperoni-bread/"
 }

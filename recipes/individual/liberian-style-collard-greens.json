@@ -20,7 +20,10 @@
     "2 (6 ounce) fillets flounder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221980/liberian-style-collard-greens/"
 }

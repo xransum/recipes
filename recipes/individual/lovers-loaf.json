@@ -25,7 +25,13 @@
     "2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "cheese",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132576/lovers-loaf/"
 }

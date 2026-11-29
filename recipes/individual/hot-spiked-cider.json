@@ -14,7 +14,11 @@
     "3 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18942/hot-spiked-cider/"
 }

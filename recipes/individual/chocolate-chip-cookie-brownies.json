@@ -18,7 +18,12 @@
     "1 Reynolds Bakeware Pan"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238747/chocolate-chip-cookie-brownies/"
 }

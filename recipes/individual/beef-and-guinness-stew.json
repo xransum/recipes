@@ -27,7 +27,13 @@
     "4 cups mashed potatoes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234534/beef-and-guinness-stew/"
 }

@@ -35,7 +35,12 @@
     "salt and black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213556/shrimp-cognac-and-baked-cheese-grits/"
 }

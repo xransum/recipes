@@ -8,7 +8,10 @@
     "1 (16 ounce) can cola-flavored carbonated beverage (such as Coca-Cola)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234098/german-spesi/"
 }

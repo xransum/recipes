@@ -15,7 +15,10 @@
     "6 eggs (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169322/day-before-payday-kielbasa-and-corn/"
 }

@@ -26,7 +26,12 @@
     "1 dash paprika, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255487/perfect-potato-soup/"
 }

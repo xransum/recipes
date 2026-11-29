@@ -31,7 +31,13 @@
     "2 cubed cooked chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta",
+    "pumpkin",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238876/spaghetti-squash-pad-thai/"
 }

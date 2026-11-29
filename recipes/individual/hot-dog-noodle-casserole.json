@@ -18,7 +18,12 @@
     "4 slices bacon, fried and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18844/hot-dog-noodle-casserole/"
 }

@@ -24,7 +24,12 @@
     "1 large roma (plum) tomato, seeded and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68949/spicy-sweet-potato-soup/"
 }

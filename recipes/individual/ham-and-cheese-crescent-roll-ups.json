@@ -11,7 +11,11 @@
     "4 thin slices  Cheddar cheese, cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215436/ham-and-cheese-crescent-roll-ups/"
 }

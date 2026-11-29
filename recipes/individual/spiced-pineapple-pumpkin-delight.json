@@ -15,7 +15,10 @@
     "1 cup crushed pineapple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13818/spiced-pineapple-pumpkin-delight/"
 }

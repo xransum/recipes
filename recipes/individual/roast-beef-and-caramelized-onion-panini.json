@@ -20,7 +20,11 @@
     "4 thin slices Granny Smith apple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "sandwich"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/roast-beef-and-caramelized-onion-panini.html"
 }

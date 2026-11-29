@@ -13,7 +13,12 @@
     "sweetened whipped cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76225/pumpkin-apple-cobbler/"
 }

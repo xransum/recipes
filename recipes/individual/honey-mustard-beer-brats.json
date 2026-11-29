@@ -18,7 +18,9 @@
     "10 hoagie rolls, split lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64538/honey-mustard-beer-brats/"
 }

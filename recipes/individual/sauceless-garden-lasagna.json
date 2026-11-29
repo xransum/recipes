@@ -25,7 +25,13 @@
     "9 roma (plum) tomatoes, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64599/sauceless-garden-lasagna/"
 }

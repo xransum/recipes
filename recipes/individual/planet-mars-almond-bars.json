@@ -18,7 +18,11 @@
     "24 ounces milk chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19883/planet-mars-almond-bars/"
 }

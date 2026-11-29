@@ -14,7 +14,13 @@
     "12 pearl onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "slow-cooker",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213112/slow-cooker-new-england-boiled-dinner/"
 }

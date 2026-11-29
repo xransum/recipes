@@ -24,7 +24,11 @@
     "Fresh flat-leaf parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236057/creamy-chicken-manicotti/"
 }

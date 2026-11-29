@@ -16,7 +16,13 @@
     "1 (2 pound) loaf processed cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93538/easy-cheesy-vegetable-soup/"
 }

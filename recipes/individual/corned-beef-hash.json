@@ -10,7 +10,10 @@
     "1 cup beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33129/corned-beef-hash/"
 }

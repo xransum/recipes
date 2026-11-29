@@ -19,7 +19,11 @@
     "4 (5 ounce) mahi mahi fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236583/greek-style-mahi-mahi/"
 }

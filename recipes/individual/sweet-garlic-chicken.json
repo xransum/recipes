@@ -18,7 +18,12 @@
     "1 onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "garlic",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152329/sweet-garlic-chicken/"
 }

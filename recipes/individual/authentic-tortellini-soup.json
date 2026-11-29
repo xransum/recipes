@@ -16,7 +16,13 @@
     "1 bunch fresh spinach, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241063/authentic-tortellini-soup/"
 }

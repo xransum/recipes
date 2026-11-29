@@ -20,7 +20,12 @@
     "2 red bell peppers, cut into thin strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "salad",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164198/mexican-style-taco-salad/"
 }

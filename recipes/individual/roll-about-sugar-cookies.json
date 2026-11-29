@@ -16,7 +16,12 @@
     "4 teaspoons baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10065/roll-about-sugar-cookies/"
 }

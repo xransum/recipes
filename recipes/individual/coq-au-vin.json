@@ -24,7 +24,12 @@
     "⅛ cup all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16588/coq-au-vin/"
 }

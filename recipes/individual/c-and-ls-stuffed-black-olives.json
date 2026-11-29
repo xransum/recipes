@@ -22,7 +22,10 @@
     "2 cups vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15396/c-and-ls-stuffed-black-olives/"
 }

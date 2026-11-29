@@ -18,7 +18,13 @@
     "1  lime, juiced, or more to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "roasted",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221225/red-ribbon-roasted-salsa/"
 }

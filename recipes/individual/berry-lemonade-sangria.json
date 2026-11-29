@@ -10,7 +10,13 @@
     "1 (12 ounce) can frozen lemonade concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233286/berry-lemonade-sangria/"
 }

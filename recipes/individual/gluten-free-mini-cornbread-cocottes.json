@@ -20,7 +20,11 @@
     "1 teaspoon vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239886/gluten-free-mini-cornbread-cocottes/"
 }

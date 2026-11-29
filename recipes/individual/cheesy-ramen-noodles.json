@@ -9,7 +9,12 @@
     "1 slice American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cheese",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139184/cheesy-ramen-noodles/"
 }

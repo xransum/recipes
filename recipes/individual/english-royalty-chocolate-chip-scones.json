@@ -16,7 +16,10 @@
     "3 tablespoons orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17914/english-royalty-chocolate-chip-scones/"
 }

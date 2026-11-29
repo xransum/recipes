@@ -16,7 +16,13 @@
     "1/2 teaspoon onion powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214661/vivis-bacon-and-tomato-soup/"
 }

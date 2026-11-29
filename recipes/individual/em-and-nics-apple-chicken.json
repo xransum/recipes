@@ -14,7 +14,10 @@
     "1/2 cup golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48187/em-and-nics-apple-chicken/"
 }

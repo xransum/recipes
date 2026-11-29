@@ -23,7 +23,12 @@
     "1 medium tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/101006/amazing-crunchy-tofu-salad/"
 }

@@ -19,7 +19,10 @@
     "1 tablespoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229728/lamb-merguez-sausage-patties/"
 }

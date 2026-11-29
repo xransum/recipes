@@ -13,7 +13,10 @@
     "1 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59143/persian-cucumber-yogurt-maast-o-khia/"
 }

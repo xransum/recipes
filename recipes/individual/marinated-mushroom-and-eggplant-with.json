@@ -29,7 +29,15 @@
     "1 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "indian",
+    "mushroom",
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14579/marinated-mushroom-and-eggplant-with/"
 }

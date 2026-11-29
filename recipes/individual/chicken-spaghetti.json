@@ -14,7 +14,10 @@
     "1 1/2 cups shredded, processed American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23711/chicken-spaghetti/"
 }

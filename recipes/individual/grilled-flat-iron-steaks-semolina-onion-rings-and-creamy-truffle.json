@@ -27,7 +27,11 @@
     "Creamy Truffled Spinach for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/grilled-flat-iron-steaks-semolina-onion-rings-and-creamy-truffle.html"
 }

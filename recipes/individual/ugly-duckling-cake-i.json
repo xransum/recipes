@@ -17,7 +17,11 @@
     "1/2 cup evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7927/ugly-duckling-cake-i/"
 }

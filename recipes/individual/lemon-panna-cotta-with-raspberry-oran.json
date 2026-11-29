@@ -17,7 +17,12 @@
     "1 (6 ounce) container fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83755/lemon-panna-cotta-with-raspberry-oran/"
 }

@@ -21,7 +21,12 @@
     "1/2 cup sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246478/banana-almond-chocolate-chip-muffins/"
 }

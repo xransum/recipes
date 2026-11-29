@@ -15,7 +15,12 @@
     "1 (7.2 ounce) package Original Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246599/spinach-artichoke-dip-from-pretzel/"
 }

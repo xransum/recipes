@@ -23,7 +23,13 @@
     "1 teaspoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "potato",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107311/broken-thermostat-curry/"
 }

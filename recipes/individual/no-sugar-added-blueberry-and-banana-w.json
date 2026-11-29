@@ -16,7 +16,10 @@
     "1 cup fresh or frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160124/no-sugar-added-blueberry-and-banana-w/"
 }

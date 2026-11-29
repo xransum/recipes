@@ -20,7 +20,12 @@
     "1/4 cup butter, melted (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27202/the-big-sandwich/"
 }

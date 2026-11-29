@@ -23,7 +23,10 @@
     "1 (16 ounce) package frozen peas and carrots, not thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/113131/simple-classic-chicken-potpie/"
 }

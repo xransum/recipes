@@ -41,7 +41,11 @@
     "1 tablespoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216872/bolivian-saltenas/"
 }

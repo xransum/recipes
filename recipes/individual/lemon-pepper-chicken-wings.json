@@ -13,7 +13,10 @@
     "1 (3 pound) bag chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236392/lemon-pepper-chicken-wings/"
 }

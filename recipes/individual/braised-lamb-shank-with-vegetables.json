@@ -15,7 +15,10 @@
     "2 ounces butter, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24801/braised-lamb-shank-with-vegetables/"
 }

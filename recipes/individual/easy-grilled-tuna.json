@@ -10,7 +10,12 @@
     "1 cup Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "quick",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220550/easy-grilled-tuna/"
 }

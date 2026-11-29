@@ -20,7 +20,11 @@
     "1 head lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16730/thai-salmon-salad/"
 }

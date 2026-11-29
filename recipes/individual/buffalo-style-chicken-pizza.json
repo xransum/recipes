@@ -14,7 +14,12 @@
     "1 (8 ounce) package shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pizza",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23735/buffalo-style-chicken-pizza/"
 }

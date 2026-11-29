@@ -17,21 +17,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Bread",
-    "Coffee",
-    "Dairy",
-    "Egg",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Banana",
-    "Gourmet",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/banana-espresso-bread-pudding-235988"

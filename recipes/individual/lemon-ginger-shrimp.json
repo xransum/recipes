@@ -20,7 +20,10 @@
     "skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21442/lemon-ginger-shrimp/"
 }

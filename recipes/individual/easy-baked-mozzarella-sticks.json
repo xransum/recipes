@@ -12,7 +12,12 @@
     "8 ounces pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246205/easy-baked-mozzarella-sticks/"
 }

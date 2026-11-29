@@ -21,7 +21,11 @@
     "3 fresh thyme sprigs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/20-minute-beef-stew.html"
 }

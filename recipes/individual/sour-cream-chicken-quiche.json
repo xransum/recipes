@@ -23,7 +23,11 @@
     "3/4 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20014/sour-cream-chicken-quiche/"
 }

@@ -15,7 +15,9 @@
     "Salt and ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92635/creamed-spinach/"
 }

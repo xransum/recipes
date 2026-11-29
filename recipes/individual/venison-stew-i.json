@@ -21,7 +21,10 @@
     "1/4 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13440/venison-stew-i/"
 }

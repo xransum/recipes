@@ -13,7 +13,10 @@
     "1 tablespoon cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7561/caramel-frosting-iii/"
 }

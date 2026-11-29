@@ -19,7 +19,11 @@
     "1/2 cup chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15043/chicken-tortilla-soup-iv/"
 }

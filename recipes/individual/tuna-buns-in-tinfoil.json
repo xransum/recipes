@@ -19,7 +19,9 @@
     "8 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24516/tuna-buns-in-tinfoil/"
 }

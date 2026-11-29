@@ -18,7 +18,10 @@
     "2/3 cup soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231019/creamy-cheese-wontons/"
 }

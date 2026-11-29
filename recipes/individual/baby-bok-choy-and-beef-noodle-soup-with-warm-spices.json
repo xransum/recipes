@@ -27,7 +27,13 @@
     "4 green onions, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/baby-bok-choy-and-beef-noodle-soup-with-warm-spices.html"
 }

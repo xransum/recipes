@@ -13,7 +13,10 @@
     "1 (6 ounce) can lump crabmeat, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59868/robeys-blue-crab-deviled-eggs/"
 }

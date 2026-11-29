@@ -26,7 +26,12 @@
     "3/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213078/moms-hearty-beef-stew-with-dumplings/"
 }

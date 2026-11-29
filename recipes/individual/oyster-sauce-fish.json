@@ -12,7 +12,10 @@
     "garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84984/oyster-sauce-fish/"
 }

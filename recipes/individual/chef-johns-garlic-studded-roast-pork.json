@@ -24,7 +24,11 @@
     "2 cups cooked white beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234931/chef-johns-garlic-studded-roast-pork/"
 }

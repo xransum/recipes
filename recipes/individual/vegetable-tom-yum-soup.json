@@ -20,7 +20,13 @@
     "6 green onions, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148750/vegetable-tom-yum-soup/"
 }

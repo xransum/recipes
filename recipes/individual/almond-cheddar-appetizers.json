@@ -15,7 +15,11 @@
     "1 loaf baguette, cut into 1- to 2-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236424/almond-cheddar-appetizers/"
 }

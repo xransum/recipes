@@ -21,7 +21,9 @@
     "3 hard-cooked eggs, peeled (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76692/singaporean-tender-pork-spare-ribs/"
 }

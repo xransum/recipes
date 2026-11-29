@@ -21,7 +21,11 @@
     "8 bone-in, skin-on chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233073/easy-oven-fried-chicken/"
 }

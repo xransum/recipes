@@ -20,7 +20,11 @@
     "1 (16 ounce) package spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233633/jans-yummy-spaghetti/"
 }

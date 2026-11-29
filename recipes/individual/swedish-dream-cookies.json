@@ -18,7 +18,11 @@
     "1 cup flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11486/swedish-dream-cookies/"
 }

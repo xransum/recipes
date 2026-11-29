@@ -20,7 +20,12 @@
     "6 1/2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23870/hearty-chicken-vegetable-soup-iii/"
 }

@@ -13,7 +13,10 @@
     "1 teaspoon minced fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51916/pinkish-deviled-eggs/"
 }

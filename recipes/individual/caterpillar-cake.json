@@ -12,7 +12,12 @@
     "1/2 cup flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8122/caterpillar-cake/"
 }

@@ -13,7 +13,11 @@
     "Lime Wedge"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217809/the-sparkling-sauza-margarita/"
 }

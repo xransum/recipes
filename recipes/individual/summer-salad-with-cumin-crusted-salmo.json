@@ -30,7 +30,11 @@
     "1 pound salmon fillet, skin removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78021/summer-salad-with-cumin-crusted-salmo/"
 }

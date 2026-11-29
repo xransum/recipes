@@ -17,7 +17,11 @@
     "1/2 teaspoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17281/molasses-banana-bread/"
 }

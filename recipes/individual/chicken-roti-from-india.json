@@ -24,7 +24,11 @@
     "1/2 cup fresh shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16842/chicken-roti-from-india/"
 }

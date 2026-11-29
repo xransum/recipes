@@ -26,7 +26,11 @@
     "1/2 cup chopped parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15348/bean-bacon-and-pepper-soup/"
 }

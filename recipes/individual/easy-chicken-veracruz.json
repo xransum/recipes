@@ -20,7 +20,10 @@
     "capers, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238608/easy-chicken-veracruz/"
 }

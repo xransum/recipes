@@ -19,7 +19,11 @@
     "1/4 teaspoon baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229149/green-tomato-bread/"
 }

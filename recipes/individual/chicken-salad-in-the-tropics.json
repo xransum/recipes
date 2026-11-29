@@ -25,7 +25,11 @@
     "1/4 cup cashews"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14317/chicken-salad-in-the-tropics/"
 }

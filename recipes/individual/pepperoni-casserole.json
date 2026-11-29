@@ -17,7 +17,10 @@
     "2 (3 ounce) packages sliced pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53514/pepperoni-casserole/"
 }

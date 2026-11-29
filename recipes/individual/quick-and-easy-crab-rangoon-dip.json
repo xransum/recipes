@@ -19,7 +19,11 @@
     "1 (7 ounce) jar duck sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24917/quick-and-easy-crab-rangoon-dip/"
 }

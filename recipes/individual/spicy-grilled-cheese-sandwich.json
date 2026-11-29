@@ -12,7 +12,14 @@
     "1 jalapeno pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "sandwich",
+    "spicy",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85901/spicy-grilled-cheese-sandwich/"
 }

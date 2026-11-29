@@ -15,7 +15,11 @@
     "1 cup chopped celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14214/turkey-macaroni-salad/"
 }

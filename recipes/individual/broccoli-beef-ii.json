@@ -21,7 +21,11 @@
     "1 pound broccoli, separated into florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39380/broccoli-beef-ii/"
 }

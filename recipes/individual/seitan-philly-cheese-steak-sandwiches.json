@@ -19,7 +19,12 @@
     "4 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238551/seitan-philly-cheese-steak-sandwiches/"
 }

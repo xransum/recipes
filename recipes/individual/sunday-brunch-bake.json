@@ -16,7 +16,12 @@
     "1 (8 ounce) package KRAFT Finely Shredded Triple Cheddar Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223325/sunday-brunch-bake/"
 }

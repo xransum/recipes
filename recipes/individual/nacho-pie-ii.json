@@ -15,7 +15,10 @@
     "1 cup shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69908/nacho-pie-ii/"
 }

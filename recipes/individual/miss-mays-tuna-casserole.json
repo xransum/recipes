@@ -18,7 +18,11 @@
     "1 1/2 cups American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19302/miss-mays-tuna-casserole/"
 }

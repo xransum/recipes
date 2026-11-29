@@ -10,7 +10,11 @@
     "1 lemon twist"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222549/original-champagne-cocktail/"
 }

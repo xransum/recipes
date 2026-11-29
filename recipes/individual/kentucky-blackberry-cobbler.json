@@ -22,7 +22,11 @@
     "1/4 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218017/kentucky-blackberry-cobbler/"
 }

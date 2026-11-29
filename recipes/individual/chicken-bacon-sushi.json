@@ -14,7 +14,11 @@
     "3 slices Havarti cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246428/chicken-bacon-sushi/"
 }

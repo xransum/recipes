@@ -13,7 +13,14 @@
     "4 fluid ounces hard lemonade (such as Mike's Hard Lemonade)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "drinks",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244838/frozen-lemon-sorbet-martini/"
 }

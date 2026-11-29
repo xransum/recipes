@@ -15,7 +15,12 @@
     "1 egg, lightly beaten and scrambled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256207/cauliflower-fried-rice/"
 }

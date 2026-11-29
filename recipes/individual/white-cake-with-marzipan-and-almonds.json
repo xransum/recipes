@@ -21,7 +21,11 @@
     "1 ¾ ounces blanched almonds, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256088/white-cake-with-marzipan-and-almonds/"
 }

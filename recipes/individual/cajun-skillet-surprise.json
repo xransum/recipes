@@ -27,7 +27,12 @@
     "1/2 pound shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31988/cajun-skillet-surprise/"
 }

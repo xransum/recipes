@@ -17,7 +17,12 @@
     "8 slices cooked OSCAR MAYER Maple Bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245628/ore-ida-sweet-and-savory-bacon-quiche/"
 }

@@ -12,7 +12,13 @@
     "2/3 (3 ounce) can real bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218324/baked-potato-dip-ii/"
 }

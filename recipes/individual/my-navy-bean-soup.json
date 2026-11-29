@@ -16,7 +16,11 @@
     "1/2 pound bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17018/my-navy-bean-soup/"
 }

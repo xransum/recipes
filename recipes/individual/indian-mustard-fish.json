@@ -16,7 +16,11 @@
     "2 pounds salmon, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83352/indian-mustard-fish/"
 }

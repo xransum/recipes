@@ -19,7 +19,11 @@
     "1/4 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80542/asparagus-and-smoked-salmon-salad/"
 }

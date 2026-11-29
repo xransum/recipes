@@ -20,7 +20,12 @@
     "1 (8 ounce) can crushed pineapple, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232001/pineapple-ham-loaf/"
 }

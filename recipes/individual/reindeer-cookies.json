@@ -19,7 +19,11 @@
     "72 chocolate chips, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230562/reindeer-cookies/"
 }

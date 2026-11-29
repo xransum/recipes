@@ -13,7 +13,12 @@
     "8 ounces medium Cheddar cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153687/peanut-butter-apple-and-cheddar-pie/"
 }

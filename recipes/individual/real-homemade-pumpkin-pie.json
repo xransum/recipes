@@ -18,7 +18,11 @@
     "2 (9 inch) unbaked pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19468/real-homemade-pumpkin-pie/"
 }

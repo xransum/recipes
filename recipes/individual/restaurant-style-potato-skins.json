@@ -16,7 +16,10 @@
     "1 (16 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15077/restaurant-style-potato-skins/"
 }

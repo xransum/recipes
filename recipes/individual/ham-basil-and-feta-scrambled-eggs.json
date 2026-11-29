@@ -13,7 +13,11 @@
     "1 1/2 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58111/ham-basil-and-feta-scrambled-eggs/"
 }

@@ -21,7 +21,11 @@
     "2 (12 ounce) packages wonton wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26769/deluxe-egg-rolls/"
 }

@@ -21,7 +21,11 @@
     "2 cups ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216066/halloween-halfling-meatloaf/"
 }

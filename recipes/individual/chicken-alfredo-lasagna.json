@@ -20,7 +20,12 @@
     "1 (8 ounce) package shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239512/chicken-alfredo-lasagna/"
 }

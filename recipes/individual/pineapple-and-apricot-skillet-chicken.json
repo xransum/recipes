@@ -23,7 +23,10 @@
     "1 red bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72006/pineapple-and-apricot-skillet-chicken/"
 }

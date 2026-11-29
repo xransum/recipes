@@ -19,7 +19,11 @@
     "1 (9 inch) deep dish pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81553/hot-dog-pie/"
 }

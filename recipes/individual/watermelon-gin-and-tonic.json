@@ -11,7 +11,11 @@
     "2 cups tonic water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237801/watermelon-gin-and-tonic/"
 }

@@ -14,7 +14,9 @@
     "1 pound cooked ham, thinly sliced and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21563/barbeque-ham/"
 }

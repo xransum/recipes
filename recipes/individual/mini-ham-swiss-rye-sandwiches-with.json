@@ -17,7 +17,11 @@
     "Toothpicks (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129035/mini-ham-swiss-rye-sandwiches-with/"
 }

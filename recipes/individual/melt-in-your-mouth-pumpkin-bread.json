@@ -17,7 +17,12 @@
     "2 cups canned pumpkin puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18086/melt-in-your-mouth-pumpkin-bread/"
 }

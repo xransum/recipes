@@ -15,7 +15,10 @@
     "1/2 cup white vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228997/blueberry-chicken/"
 }

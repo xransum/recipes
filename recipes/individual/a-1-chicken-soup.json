@@ -17,7 +17,10 @@
     "1 (12 ounce) package thin egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25651/a-1-chicken-soup/"
 }

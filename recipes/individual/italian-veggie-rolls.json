@@ -23,7 +23,13 @@
     "1 (26 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13915/italian-veggie-rolls/"
 }

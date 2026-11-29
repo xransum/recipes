@@ -30,7 +30,11 @@
     "1/2 cup crushed toffee candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8433/pumpkin-roll-with-toffee-cream-fillin/"
 }

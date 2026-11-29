@@ -21,7 +21,12 @@
     "1 (9 inch) unbaked deep dish pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39799/quiche-southern-egg-pie/"
 }

@@ -14,7 +14,10 @@
     "1 pound seasonal vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229539/marinated-chicken-with-maille-dijo/"
 }

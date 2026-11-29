@@ -13,7 +13,10 @@
     "1/2 (10.75 ounce) can milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16373/easy-ham-and-noodles/"
 }

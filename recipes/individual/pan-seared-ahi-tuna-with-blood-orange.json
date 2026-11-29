@@ -15,7 +15,11 @@
     "2 cups blood orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141967/pan-seared-ahi-tuna-with-blood-orange/"
 }

@@ -23,7 +23,13 @@
     "1 1/4 cups frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "citrus",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/167303/blueberry-lemon-loaf/"
 }

@@ -15,7 +15,11 @@
     "8 Granny Smith apples - peeled, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12377/grandma-oples-apple-pie/"
 }

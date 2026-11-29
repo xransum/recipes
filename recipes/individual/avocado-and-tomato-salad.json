@@ -11,7 +11,13 @@
     "1 (8 ounce) bottle balsamic vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "salad",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51539/avocado-and-tomato-salad/"
 }

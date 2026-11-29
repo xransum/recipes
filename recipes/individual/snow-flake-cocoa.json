@@ -14,7 +14,10 @@
     "Candy canes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153671/snow-flake-cocoa/"
 }

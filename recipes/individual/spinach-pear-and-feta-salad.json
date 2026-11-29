@@ -14,7 +14,12 @@
     "1/2 cup raspberry vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83264/spinach-pear-and-feta-salad/"
 }

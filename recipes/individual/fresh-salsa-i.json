@@ -16,7 +16,13 @@
     "1 (28 ounce) can whole peeled tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26787/fresh-salsa-i/"
 }

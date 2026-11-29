@@ -16,7 +16,13 @@
     "1/2 teaspoon nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245037/chocolate-pumpkin-bundt-cake/"
 }

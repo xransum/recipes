@@ -20,7 +20,9 @@
     "12 wooden skewers, soaked in water for 30 minutes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142074/spiedies/"
 }

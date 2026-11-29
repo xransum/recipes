@@ -13,7 +13,10 @@
     "Salt and pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76982/herbed-cream-cheese-with-scallions-an/"
 }

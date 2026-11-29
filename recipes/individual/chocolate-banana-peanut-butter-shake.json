@@ -11,7 +11,13 @@
     "4 cubes ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25848/chocolate-banana-peanut-butter-shake/"
 }

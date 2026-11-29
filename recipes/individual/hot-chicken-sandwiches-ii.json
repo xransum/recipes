@@ -11,7 +11,10 @@
     "6 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52585/hot-chicken-sandwiches-ii/"
 }

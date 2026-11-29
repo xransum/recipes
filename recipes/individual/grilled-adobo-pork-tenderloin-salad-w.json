@@ -21,7 +21,12 @@
     "1 pound Napa cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86190/grilled-adobo-pork-tenderloin-salad-w/"
 }

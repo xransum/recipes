@@ -17,7 +17,11 @@
     "1 (2.5 ounce) jar apricot baby food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17850/baby-food-cake-ii/"
 }

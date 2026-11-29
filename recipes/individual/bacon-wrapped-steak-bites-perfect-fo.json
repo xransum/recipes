@@ -12,7 +12,10 @@
     "toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239938/bacon-wrapped-steak-bites-perfect-fo/"
 }

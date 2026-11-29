@@ -15,7 +15,11 @@
     "2/3 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23809/crazy-crust-pizza-dough/"
 }

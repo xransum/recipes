@@ -16,7 +16,9 @@
     "3 (6 ounce) packages bite-size Cheddar cheese fish crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188330/ranch-pretzels-and-goldfish/"
 }

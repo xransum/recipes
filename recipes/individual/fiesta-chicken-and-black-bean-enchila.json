@@ -25,7 +25,9 @@
     "Salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237011/fiesta-chicken-and-black-bean-enchila/"
 }

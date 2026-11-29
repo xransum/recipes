@@ -15,7 +15,11 @@
     "1 tablespoon cracked black peppercorns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56946/roast-chicken-with-cracked-peppercorn/"
 }

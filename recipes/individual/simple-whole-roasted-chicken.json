@@ -17,7 +17,11 @@
     "5 cloves garlic, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70679/simple-whole-roasted-chicken/"
 }

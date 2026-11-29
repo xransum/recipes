@@ -21,7 +21,11 @@
     "Crushed red pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238751/easy-lemon-halibut/"
 }

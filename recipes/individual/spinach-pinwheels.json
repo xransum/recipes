@@ -11,7 +11,9 @@
     "1 (10 ounce) package frozen chopped spinach, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15528/spinach-pinwheels/"
 }

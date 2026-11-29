@@ -14,7 +14,12 @@
     "1 scoop vanilla protein powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245768/superfood-berry-green-smoothie/"
 }

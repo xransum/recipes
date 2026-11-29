@@ -12,7 +12,10 @@
     "toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66391/bacon-wrapped-halibut/"
 }

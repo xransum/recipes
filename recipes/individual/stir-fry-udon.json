@@ -28,7 +28,13 @@
     "1 cup sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "soup",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246895/stir-fry-udon/"
 }

@@ -22,7 +22,11 @@
     "2 tablespoons sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6995/braided-egg-bread/"
 }

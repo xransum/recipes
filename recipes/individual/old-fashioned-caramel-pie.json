@@ -14,7 +14,10 @@
     "1 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19431/old-fashioned-caramel-pie/"
 }

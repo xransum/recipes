@@ -19,7 +19,11 @@
     "1/2 cup tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237639/spicy-spanish-style-rice/"
 }

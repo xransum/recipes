@@ -14,7 +14,14 @@
     "1 (8 ounce) package sliced pepperoni sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pizza",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25425/slow-cooker-pizza/"
 }

@@ -25,7 +25,11 @@
     "Chopped fresh parsley and mint (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256052/slow-cooker-mediterranean-meatball-pi/"
 }

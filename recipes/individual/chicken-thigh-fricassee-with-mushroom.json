@@ -20,7 +20,10 @@
     "12 Nicoise olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86939/chicken-thigh-fricassee-with-mushroom/"
 }

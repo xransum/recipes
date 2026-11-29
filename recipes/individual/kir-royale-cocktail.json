@@ -8,7 +8,11 @@
     "6 fluid ounces chilled Champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222527/kir-royale-cocktail/"
 }

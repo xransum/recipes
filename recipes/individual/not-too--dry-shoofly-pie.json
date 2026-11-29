@@ -17,7 +17,11 @@
     "1 recipe pastry for a 9 inch single crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12160/not-too--dry-shoofly-pie/"
 }

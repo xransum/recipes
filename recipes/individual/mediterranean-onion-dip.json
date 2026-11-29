@@ -13,7 +13,12 @@
     "10 pitted kalamata olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87768/mediterranean-onion-dip/"
 }

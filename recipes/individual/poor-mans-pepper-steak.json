@@ -16,7 +16,11 @@
     "2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30559/poor-mans-pepper-steak/"
 }

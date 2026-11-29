@@ -15,7 +15,13 @@
     "1/2 lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "roasted",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245658/roasted-garlic-blue-cheese-dressing/"
 }

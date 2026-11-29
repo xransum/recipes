@@ -13,7 +13,10 @@
     "1 tablespoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240076/southern-style-dry-rub-for-pork-or-ch/"
 }

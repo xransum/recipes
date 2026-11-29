@@ -22,7 +22,10 @@
     "1 (10 ounce) package frozen sweetened strawberries, thawed, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246832/strawberry-blintzes/"
 }

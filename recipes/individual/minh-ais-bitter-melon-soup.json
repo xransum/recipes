@@ -16,7 +16,12 @@
     "1  green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178090/minh-ais-bitter-melon-soup/"
 }

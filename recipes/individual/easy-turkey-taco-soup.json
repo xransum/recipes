@@ -14,7 +14,14 @@
     "1 (1 ounce) package ranch dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "quick",
+    "sandwich",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219755/easy-turkey-taco-soup/"
 }

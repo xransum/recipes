@@ -15,7 +15,11 @@
     "red leaf lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87424/avocado-salad-with-bacon-and-sour-cre/"
 }

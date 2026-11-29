@@ -22,7 +22,12 @@
     "2 tablespoons cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24506/shrimp-egg-foo-yung/"
 }

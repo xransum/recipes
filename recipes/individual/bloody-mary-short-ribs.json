@@ -21,7 +21,11 @@
     "20 small mushrooms, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/167078/bloody-mary-short-ribs/"
 }

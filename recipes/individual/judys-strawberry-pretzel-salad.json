@@ -17,7 +17,12 @@
     "1 (16 ounce) package frozen strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16080/judys-strawberry-pretzel-salad/"
 }

@@ -16,7 +16,12 @@
     "3 tablespoons soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143444/fried-rice-with-ham/"
 }

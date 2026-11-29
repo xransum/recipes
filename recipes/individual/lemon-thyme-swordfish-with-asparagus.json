@@ -21,7 +21,10 @@
     "1 pound fresh steamed asparagus tips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21447/lemon-thyme-swordfish-with-asparagus/"
 }

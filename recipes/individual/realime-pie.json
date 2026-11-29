@@ -13,7 +13,10 @@
     "Whipped cream or whipped topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241056/realime-pie/"
 }

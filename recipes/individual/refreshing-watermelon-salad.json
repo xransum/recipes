@@ -15,7 +15,11 @@
     "sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111853/refreshing-watermelon-salad/"
 }

@@ -11,7 +11,9 @@
     "1 apple - peeled, cored and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97332/the-best-ugly-turkey/"
 }

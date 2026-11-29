@@ -18,7 +18,10 @@
     "1 cup uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73832/peruvian-cilantro-rice/"
 }

@@ -21,7 +21,10 @@
     "4 slices Italian bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163924/mr-heads-spicy-tuna-melt/"
 }

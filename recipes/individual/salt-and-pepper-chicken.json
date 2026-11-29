@@ -13,7 +13,9 @@
     "1 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17027/salt-and-pepper-chicken/"
 }

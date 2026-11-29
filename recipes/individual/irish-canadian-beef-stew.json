@@ -23,7 +23,11 @@
     "¼ teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213343/irish-canadian-beef-stew/"
 }

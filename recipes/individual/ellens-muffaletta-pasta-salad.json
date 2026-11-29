@@ -23,7 +23,13 @@
     "1 (8 ounce) bottle Italian-style salad dressing, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241563/ellens-muffaletta-pasta-salad/"
 }

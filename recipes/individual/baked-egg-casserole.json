@@ -19,7 +19,11 @@
     "6 slices white bread, toasted and cut into triangles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48283/baked-egg-casserole/"
 }

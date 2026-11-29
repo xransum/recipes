@@ -25,7 +25,11 @@
     "1 cup mango - peeled, seeded and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214817/mango-blueberry-muffins-with-coconut/"
 }

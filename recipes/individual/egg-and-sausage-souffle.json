@@ -17,7 +17,10 @@
     "1/2 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103486/egg-and-sausage-souffle/"
 }

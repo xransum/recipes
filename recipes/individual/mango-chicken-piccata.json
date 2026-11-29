@@ -23,7 +23,11 @@
     "1 teaspoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168665/mango-chicken-piccata/"
 }

@@ -18,7 +18,10 @@
     "1 (15.25 ounce) can whole kernel corn, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75444/kidney-beans-and-corn/"
 }

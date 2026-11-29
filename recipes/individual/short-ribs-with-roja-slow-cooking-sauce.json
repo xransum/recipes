@@ -16,7 +16,11 @@
     "Green Rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/short-ribs-with-roja-slow-cooking-sauce.html"
 }

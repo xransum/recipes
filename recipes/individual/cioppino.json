@@ -26,7 +26,10 @@
     "1 1/2 pounds cod fillets, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12816/cioppino/"
 }

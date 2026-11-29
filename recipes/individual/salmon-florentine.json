@@ -17,7 +17,10 @@
     "2 cups chopped spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241515/salmon-florentine/"
 }

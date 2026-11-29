@@ -17,7 +17,9 @@
     "1 cup barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256872/slow-cooked-chicken-drumsticks/"
 }

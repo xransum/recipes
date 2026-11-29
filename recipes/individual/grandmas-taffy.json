@@ -16,7 +16,9 @@
     "8 drops any color food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67636/grandmas-taffy/"
 }

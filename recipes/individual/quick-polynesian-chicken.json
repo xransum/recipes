@@ -10,7 +10,10 @@
     "1 (15.25 ounce) can fruit cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8793/quick-polynesian-chicken/"
 }

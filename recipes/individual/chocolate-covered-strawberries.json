@@ -11,7 +11,10 @@
     "1 pound fresh strawberries with leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21712/chocolate-covered-strawberries/"
 }

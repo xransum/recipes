@@ -19,7 +19,12 @@
     "1/2 teaspoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246947/pulled-pork-hatch-chile-stew/"
 }

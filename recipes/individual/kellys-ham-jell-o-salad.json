@@ -18,7 +18,10 @@
     "1 cup chopped cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229938/kellys-ham-jell-o-salad/"
 }

@@ -13,7 +13,10 @@
     "2 ounces Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21695/sweet-and-simple-pork-chops/"
 }

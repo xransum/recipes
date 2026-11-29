@@ -25,7 +25,10 @@
     "1 1/2 cups heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216752/chicken-cordon-bleu-a-la-kerry/"
 }

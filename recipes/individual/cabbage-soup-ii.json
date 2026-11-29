@@ -15,7 +15,11 @@
     "1 tablespoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15833/cabbage-soup-ii/"
 }

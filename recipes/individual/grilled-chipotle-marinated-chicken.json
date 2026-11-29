@@ -21,7 +21,12 @@
     "2 (3 pound) whole chickens, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150140/grilled-chipotle-marinated-chicken/"
 }

@@ -18,7 +18,9 @@
     "1 ripe banana, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228317/elvis-pancakes/"
 }

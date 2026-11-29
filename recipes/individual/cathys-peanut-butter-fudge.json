@@ -15,7 +15,12 @@
     "1 cup creamy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15249/cathys-peanut-butter-fudge/"
 }

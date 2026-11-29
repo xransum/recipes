@@ -15,7 +15,12 @@
     "1 pound boneless pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214217/slow-cooker-thai-pork-with-peppers/"
 }

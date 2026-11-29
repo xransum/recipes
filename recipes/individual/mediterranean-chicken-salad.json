@@ -16,7 +16,11 @@
     "1/2 cup sun-dried tomato and oregano salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23794/mediterranean-chicken-salad/"
 }

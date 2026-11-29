@@ -19,7 +19,11 @@
     "chopped roasted peanuts (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68530/west-african-peanut-soup/"
 }

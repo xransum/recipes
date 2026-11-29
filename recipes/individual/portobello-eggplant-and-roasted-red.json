@@ -24,7 +24,13 @@
     "4 thin slices Asiago cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "roasted",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218636/portobello-eggplant-and-roasted-red/"
 }

@@ -14,7 +14,11 @@
     "2 cups barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86976/bills-smoked-bbq-baby-back-ribs/"
 }

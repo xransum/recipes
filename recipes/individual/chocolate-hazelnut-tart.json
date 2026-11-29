@@ -21,7 +21,12 @@
     "1 1/4 cups chocolate hazelnut spread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15791/chocolate-hazelnut-tart/"
 }

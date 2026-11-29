@@ -15,7 +15,12 @@
     "3 drops peppermint oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17921/chocolate-mint-cookies-ii/"
 }

@@ -20,7 +20,11 @@
     "2 1/2 cups uncooked elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238023/easy-classic-goulash/"
 }

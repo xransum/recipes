@@ -27,7 +27,14 @@
     "Chopped pecans (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238940/red-velvet-cake-with-cream-cheese-fro/"
 }

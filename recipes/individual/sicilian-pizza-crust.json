@@ -16,7 +16,12 @@
     "3 cups all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257101/sicilian-pizza-crust/"
 }

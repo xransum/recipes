@@ -19,7 +19,11 @@
     "1/2 cup prepared hollandaise sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221987/honeymoon-eggs-benedict/"
 }

@@ -17,7 +17,12 @@
     "sea salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "stir-fry",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216739/basic-chinese-stir-fry-vegetables/"
 }

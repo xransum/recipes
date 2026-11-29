@@ -23,7 +23,9 @@
     "2 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217410/barbacoa/"
 }

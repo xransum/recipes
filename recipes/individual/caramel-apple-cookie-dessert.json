@@ -15,7 +15,13 @@
     "1 (18 ounce) container caramel dip"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22876/caramel-apple-cookie-dessert/"
 }

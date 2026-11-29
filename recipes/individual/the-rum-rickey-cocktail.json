@@ -11,7 +11,11 @@
     "1 lime wedge"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222896/the-rum-rickey-cocktail/"
 }

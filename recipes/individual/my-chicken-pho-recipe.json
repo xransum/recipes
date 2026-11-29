@@ -18,7 +18,12 @@
     "1 cup chopped bok choy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107366/my-chicken-pho-recipe/"
 }

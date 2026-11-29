@@ -25,7 +25,12 @@
     "Salt and freshly ground pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "nuts",
+    "pork",
+    "sauce"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/chestnut-and-sausage-dressing.html"
 }

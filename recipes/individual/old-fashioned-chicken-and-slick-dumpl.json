@@ -23,7 +23,11 @@
     "4 tablespoons rendered chicken fat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11792/old-fashioned-chicken-and-slick-dumpl/"
 }

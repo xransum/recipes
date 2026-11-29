@@ -23,7 +23,13 @@
     "2 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216565/pizza-rustica-a-sicilian-sausage-and/"
 }

@@ -21,7 +21,10 @@
     "2 hard-cooked eggs, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13368/chicken-corn-soup-i/"
 }

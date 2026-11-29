@@ -21,7 +21,12 @@
     "4 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16290/eggnog-cheesecake-ii/"
 }

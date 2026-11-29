@@ -24,7 +24,10 @@
     "2 medium tomatoes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43720/thai-tuna-burgers/"
 }

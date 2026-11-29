@@ -14,7 +14,11 @@
     "1 avocado - peeled, pitted, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219053/texas-caviar-wisconsin-style/"
 }

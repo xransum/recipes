@@ -21,7 +21,12 @@
     "1 tablespoon melted butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168667/peggys-broccoli-casserole/"
 }

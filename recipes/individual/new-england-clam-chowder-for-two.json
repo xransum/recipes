@@ -19,7 +19,12 @@
     "Oyster crackers (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245879/new-england-clam-chowder-for-two/"
 }

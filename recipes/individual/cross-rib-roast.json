@@ -24,7 +24,10 @@
     "1 (10.75 ounce) can condensed golden mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219640/cross-rib-roast/"
 }

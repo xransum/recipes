@@ -12,7 +12,11 @@
     "1 (0.53 ounce) package McCormick French Onion Dip Seasoning Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256801/charleston-blt-dip/"
 }

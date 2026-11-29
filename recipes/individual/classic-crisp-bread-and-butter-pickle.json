@@ -21,7 +21,11 @@
     "7 Ball or Kerr Pint (16 oz) Jars with lids and bands"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217933/classic-crisp-bread-and-butter-pickle/"
 }

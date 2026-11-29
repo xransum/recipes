@@ -21,7 +21,11 @@
     "Toasted coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241599/tropical-coconut-quinoa-pudding/"
 }

@@ -20,7 +20,10 @@
     "1 tablespoon chopped fresh oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256214/easy-skillet-chicken-riced-cauliflo/"
 }

@@ -25,7 +25,10 @@
     "2 cups fully cooked ham, cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220537/fabulous-colcannon-mashed-potatoes-a/"
 }

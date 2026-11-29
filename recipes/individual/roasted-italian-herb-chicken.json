@@ -11,7 +11,11 @@
     "1 cup Italian-style dried bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15024/roasted-italian-herb-chicken/"
 }

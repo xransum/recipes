@@ -19,7 +19,11 @@
     "1 pinch salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220651/quick-and-easy-oatmeal-muffins/"
 }

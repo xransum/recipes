@@ -15,7 +15,12 @@
     "2 bananas, peeled and halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7116/banana-bread---quick-bread-for-machin/"
 }

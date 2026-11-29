@@ -11,7 +11,10 @@
     "1 pinch pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89408/rice-with-herbes-de-provence/"
 }

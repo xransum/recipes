@@ -26,7 +26,10 @@
     "3 sprigs cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247107/makhani-daal-buttery-lentils/"
 }

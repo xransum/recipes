@@ -15,7 +15,10 @@
     "Ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222752/yummy-cheese-fries/"
 }

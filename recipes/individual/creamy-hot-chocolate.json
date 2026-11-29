@@ -12,7 +12,11 @@
     "Mini marshmallows (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63969/creamy-hot-chocolate/"
 }

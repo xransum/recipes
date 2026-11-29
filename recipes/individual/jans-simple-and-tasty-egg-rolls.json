@@ -23,7 +23,11 @@
     "Chinese hot prepared mustard (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239410/jans-simple-and-tasty-egg-rolls/"
 }

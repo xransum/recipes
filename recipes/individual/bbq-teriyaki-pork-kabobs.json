@@ -25,7 +25,14 @@
     "12 bite-size chunks fresh pineapple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "grilled",
+    "mushroom",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50870/bbq-teriyaki-pork-kabobs/"
 }

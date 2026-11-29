@@ -15,7 +15,9 @@
     "cooking spray (such as Pam)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222368/melt-in-your-mouth-crepes/"
 }

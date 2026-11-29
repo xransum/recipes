@@ -14,7 +14,11 @@
     "1 thin slice orange, twisted into a wheel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255510/best-cranberry-orange-relish/"
 }

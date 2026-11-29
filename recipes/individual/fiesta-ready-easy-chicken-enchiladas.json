@@ -14,7 +14,10 @@
     "1 1/2 cups salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244154/fiesta-ready-easy-chicken-enchiladas/"
 }

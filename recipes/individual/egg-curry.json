@@ -21,7 +21,12 @@
     "4 hard-boiled eggs, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247110/egg-curry/"
 }

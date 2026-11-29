@@ -24,7 +24,11 @@
     "4 (2 pound) lobsters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257021/jalapeno-spiked-lobster/"
 }

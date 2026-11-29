@@ -19,7 +19,11 @@
     "2 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186686/easy-apricot-chicken-in-a-pan/"
 }

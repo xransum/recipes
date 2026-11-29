@@ -15,23 +15,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Blender",
-    "Ice Cream Machine",
-    "Dairy",
-    "Egg",
-    "Fruit",
-    "Dessert",
-    "Frozen Dessert",
-    "Mango",
-    "Macadamia Nut",
-    "Summer",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/mango-macadamia-nut-ice-cream-2046"

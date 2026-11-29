@@ -25,7 +25,11 @@
     "2 pounds smoked ham hocks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23864/calico-bean-soup/"
 }

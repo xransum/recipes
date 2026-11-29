@@ -15,7 +15,11 @@
     "2 tablespoons chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217192/tuscan-grill-panini/"
 }

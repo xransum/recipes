@@ -29,7 +29,13 @@
     "1 teaspoon seasoned salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222169/mexican-rice-salad/"
 }

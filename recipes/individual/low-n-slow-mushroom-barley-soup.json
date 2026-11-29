@@ -25,7 +25,11 @@
     "1 tablespoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220344/low-n-slow-mushroom-barley-soup/"
 }

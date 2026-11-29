@@ -12,7 +12,12 @@
     "1 cup cubed cooked turkey or chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244836/sensational-turkey-noodle-soup/"
 }

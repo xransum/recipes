@@ -19,7 +19,11 @@
     "1 (8 ounce) can slices canned pineapple, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33122/pineapple-orange-pancakes/"
 }

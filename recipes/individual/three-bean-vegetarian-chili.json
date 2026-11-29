@@ -25,7 +25,11 @@
     "Sour cream, shredded Cheddar cheese, fresh cilantro leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254689/three-bean-vegetarian-chili/"
 }

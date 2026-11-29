@@ -29,7 +29,11 @@
     "1 head romaine lettuce, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221053/black-lemon-chicken-salad/"
 }

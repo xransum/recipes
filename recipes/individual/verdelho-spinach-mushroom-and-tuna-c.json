@@ -22,7 +22,12 @@
     "4 slices bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51209/verdelho-spinach-mushroom-and-tuna-c/"
 }

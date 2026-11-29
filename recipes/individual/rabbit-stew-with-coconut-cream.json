@@ -20,7 +20,11 @@
     "2/3 cup cream of coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84175/rabbit-stew-with-coconut-cream/"
 }

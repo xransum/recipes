@@ -25,7 +25,12 @@
     "dried Italian seasoning, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230655/hearty-crab-pizza/"
 }

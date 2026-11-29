@@ -14,7 +14,13 @@
     "1/4 pound shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pizza",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241748/easy-bubble-pizza/"
 }

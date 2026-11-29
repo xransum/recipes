@@ -11,7 +11,12 @@
     "white sugar to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149448/fresh-mint-and-cilantro-melon-salad/"
 }

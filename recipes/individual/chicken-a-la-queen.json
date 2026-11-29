@@ -27,7 +27,10 @@
     "1 tablespoon chopped fresh tarragon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216876/chicken-a-la-queen/"
 }

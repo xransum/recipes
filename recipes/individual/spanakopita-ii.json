@@ -20,7 +20,9 @@
     "3/4 pound butter, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24242/spanakopita-ii/"
 }

@@ -16,7 +16,11 @@
     "2 (13.5 ounce) packages corn tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/98707/grey-cup-nachos/"
 }

@@ -14,7 +14,11 @@
     "1 (16 ounce) package herb-seasoned dry bread stuffing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8917/easy-deviled-chicken/"
 }

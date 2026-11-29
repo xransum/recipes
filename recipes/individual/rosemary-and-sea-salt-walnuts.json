@@ -12,7 +12,9 @@
     "2 cups walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215743/rosemary-and-sea-salt-walnuts/"
 }

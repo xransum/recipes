@@ -37,7 +37,12 @@
     "Maraschino cherries, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246796/tres-leches-cake-from-reynolds-wrapr/"
 }

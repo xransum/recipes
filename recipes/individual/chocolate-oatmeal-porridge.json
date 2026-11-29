@@ -12,7 +12,11 @@
     "5 tablespoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228018/chocolate-oatmeal-porridge/"
 }

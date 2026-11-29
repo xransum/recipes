@@ -35,7 +35,13 @@
     "1/2 cup milk, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89257/pork-rib-stew-with-sage-cornmeal-dump/"
 }

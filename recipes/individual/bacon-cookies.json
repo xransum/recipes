@@ -18,7 +18,11 @@
     "1 egg yolk, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78375/bacon-cookies/"
 }

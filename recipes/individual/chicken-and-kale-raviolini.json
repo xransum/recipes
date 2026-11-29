@@ -16,7 +16,11 @@
     "Shredded Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236766/chicken-and-kale-raviolini/"
 }

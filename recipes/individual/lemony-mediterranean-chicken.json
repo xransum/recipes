@@ -21,7 +21,11 @@
     "1 lemon, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231707/lemony-mediterranean-chicken/"
 }

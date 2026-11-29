@@ -17,7 +17,12 @@
     "1 1/2 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211127/pressure-cooker-carnitas/"
 }

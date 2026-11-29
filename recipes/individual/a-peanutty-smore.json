@@ -10,7 +10,9 @@
     "1 peanut butter cup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143267/a-peanutty-smore/"
 }

@@ -19,7 +19,11 @@
     "freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14111/cauliflower-and-white-cheddar-cheese/"
 }

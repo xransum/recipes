@@ -20,7 +20,10 @@
     "1/2 teaspoon ground white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17628/basic-ham-and-bean-soup/"
 }

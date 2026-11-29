@@ -21,7 +21,10 @@
     "1 (12 fluid ounce) can light-flavored beer (such as Bud Light)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214617/baked-beer-can-chicken/"
 }

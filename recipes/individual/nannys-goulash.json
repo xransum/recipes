@@ -20,7 +20,10 @@
     "1 (14.5 ounce) can whole peeled tomatoes with liquid, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50908/nannys-goulash/"
 }

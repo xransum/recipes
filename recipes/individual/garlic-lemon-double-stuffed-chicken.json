@@ -22,7 +22,12 @@
     "1/2 teaspoon paprika (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "citrus",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68380/garlic-lemon-double-stuffed-chicken/"
 }

@@ -13,7 +13,12 @@
     "1 pint half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25744/easy-tomato-crab-soup/"
 }

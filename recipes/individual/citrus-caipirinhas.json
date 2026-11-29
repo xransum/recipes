@@ -14,7 +14,11 @@
     "4 lemon slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/citrus-caipirinhas.html"
 }

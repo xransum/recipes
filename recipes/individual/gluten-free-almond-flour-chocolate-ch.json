@@ -21,7 +21,14 @@
     "1/2 cup chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "gluten-free",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242466/gluten-free-almond-flour-chocolate-ch/"
 }

@@ -13,7 +13,12 @@
     "1 (8 ounce) package shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "italian",
+    "pizza",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238828/impossibly-easy-pizza-bake/"
 }

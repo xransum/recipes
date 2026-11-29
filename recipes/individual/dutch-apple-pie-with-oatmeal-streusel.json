@@ -25,7 +25,12 @@
     "1/2 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15683/dutch-apple-pie-with-oatmeal-streusel/"
 }

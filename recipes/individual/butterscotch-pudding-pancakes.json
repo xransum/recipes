@@ -11,7 +11,10 @@
     "2 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255796/butterscotch-pudding-pancakes/"
 }

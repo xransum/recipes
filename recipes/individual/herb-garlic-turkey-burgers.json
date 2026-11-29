@@ -14,7 +14,12 @@
     "4 Pepperidge Farm Sesame Topped Hamburger Buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239683/herb-garlic-turkey-burgers/"
 }

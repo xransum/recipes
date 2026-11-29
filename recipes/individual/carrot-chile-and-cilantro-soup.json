@@ -15,7 +15,11 @@
     "5 cups vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25317/carrot-chile-and-cilantro-soup/"
 }

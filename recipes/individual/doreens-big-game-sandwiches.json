@@ -23,7 +23,9 @@
     "coarse salt and cracked black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56760/doreens-big-game-sandwiches/"
 }

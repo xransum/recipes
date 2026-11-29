@@ -12,7 +12,10 @@
     "1 1/2 teaspoons salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21179/hungry-mans-hash-browns/"
 }

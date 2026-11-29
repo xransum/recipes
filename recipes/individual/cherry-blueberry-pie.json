@@ -17,7 +17,11 @@
     "2 teaspoons sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64787/cherry-blueberry-pie/"
 }

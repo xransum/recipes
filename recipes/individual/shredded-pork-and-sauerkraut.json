@@ -20,7 +20,10 @@
     "1 (3 pound) bone-in pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245622/shredded-pork-and-sauerkraut/"
 }

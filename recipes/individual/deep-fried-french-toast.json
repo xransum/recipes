@@ -15,7 +15,12 @@
     "8 thick slices (1-inch thick) French bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162597/deep-fried-french-toast/"
 }

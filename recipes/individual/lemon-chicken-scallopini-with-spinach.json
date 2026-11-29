@@ -15,7 +15,10 @@
     "4 cups fresh baby spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235642/lemon-chicken-scallopini-with-spinach/"
 }

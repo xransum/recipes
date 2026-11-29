@@ -27,7 +27,12 @@
     "2 (8 ounce) packages shredded Italian cheese blend with Asiago cheese (such as Sargento)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220440/sea-purb-seafood-pasta/"
 }

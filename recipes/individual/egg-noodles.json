@@ -14,7 +14,10 @@
     "1 tablespoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11991/egg-noodles/"
 }

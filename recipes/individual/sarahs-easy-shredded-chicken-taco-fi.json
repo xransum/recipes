@@ -16,7 +16,12 @@
     "1/4 cup tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220326/sarahs-easy-shredded-chicken-taco-fi/"
 }

@@ -17,7 +17,10 @@
     "5 cups red leaf lettuce, torn into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/184262/sweet-and-sour-salad/"
 }

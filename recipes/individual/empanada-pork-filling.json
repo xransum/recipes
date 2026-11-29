@@ -15,7 +15,9 @@
     "1 small potato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212955/empanada-pork-filling/"
 }

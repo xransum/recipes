@@ -22,7 +22,11 @@
     "1 tablespoon tomato bouillon with chicken flavoring (such as Knorr)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232939/absolutely-wonderful-chicken-vegetabl/"
 }

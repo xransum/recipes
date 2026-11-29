@@ -11,7 +11,10 @@
     "1 (10 ounce) package pita bread rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56738/bacon-roll-ups/"
 }

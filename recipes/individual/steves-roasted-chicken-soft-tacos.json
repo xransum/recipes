@@ -14,7 +14,10 @@
     "1/2 cup shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234856/steves-roasted-chicken-soft-tacos/"
 }

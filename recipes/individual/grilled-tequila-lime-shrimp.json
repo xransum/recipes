@@ -19,7 +19,12 @@
     "1 large lime, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148818/grilled-tequila-lime-shrimp/"
 }

@@ -22,7 +22,13 @@
     "1/2 cup crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "fruit",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147533/crisp-apple-and-sausage-salad/"
 }

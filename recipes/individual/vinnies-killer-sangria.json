@@ -12,7 +12,11 @@
     "1 (12 fluid ounce) can frozen grape juice concentrate, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200229/vinnies-killer-sangria/"
 }

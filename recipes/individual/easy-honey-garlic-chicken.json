@@ -14,7 +14,11 @@
     "12 chicken drumsticks, patted dry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254939/easy-honey-garlic-chicken/"
 }

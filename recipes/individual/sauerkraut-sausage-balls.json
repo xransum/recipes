@@ -24,7 +24,10 @@
     "2 cups seasoned bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24904/sauerkraut-sausage-balls/"
 }

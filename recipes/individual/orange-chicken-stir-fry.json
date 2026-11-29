@@ -23,7 +23,11 @@
     "1 cup sliced carrot"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230250/orange-chicken-stir-fry/"
 }

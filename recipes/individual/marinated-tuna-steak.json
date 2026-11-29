@@ -17,7 +17,10 @@
     "4 (4 ounce) tuna steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39455/marinated-tuna-steak/"
 }

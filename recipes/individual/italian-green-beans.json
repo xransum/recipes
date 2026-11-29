@@ -10,7 +10,10 @@
     "1 pound fresh green beans, rinsed and trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25263/italian-green-beans/"
 }

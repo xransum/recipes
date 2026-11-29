@@ -21,7 +21,10 @@
     "1 (14.5 ounce) can chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254880/dry-brined-turkey/"
 }

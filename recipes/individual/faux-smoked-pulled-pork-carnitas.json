@@ -26,7 +26,11 @@
     "2 dried chipotle chile peppers, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254509/faux-smoked-pulled-pork-carnitas/"
 }

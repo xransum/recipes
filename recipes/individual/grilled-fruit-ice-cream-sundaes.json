@@ -21,7 +21,11 @@
     "4 tablespoons Reddi-wip Original Dairy Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254288/grilled-fruit-ice-cream-sundaes/"
 }

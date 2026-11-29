@@ -21,7 +21,9 @@
     "16 skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244753/dads-homemade-corn-dogs/"
 }

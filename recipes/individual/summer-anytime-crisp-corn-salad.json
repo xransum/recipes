@@ -16,7 +16,13 @@
     "1 small tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "salad",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214920/summer-anytime-crisp-corn-salad/"
 }

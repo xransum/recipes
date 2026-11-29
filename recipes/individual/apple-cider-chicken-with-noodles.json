@@ -21,7 +21,11 @@
     "2 cups cooked wide noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240115/apple-cider-chicken-with-noodles/"
 }

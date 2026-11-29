@@ -11,7 +11,13 @@
     "1 teaspoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244224/healthy-cocoa-banana-pb-smoothie/"
 }

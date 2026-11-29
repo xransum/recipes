@@ -23,7 +23,12 @@
     "1/2 bunch fresh cilantro, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255830/stupendous-chipotle-black-bean-soup/"
 }

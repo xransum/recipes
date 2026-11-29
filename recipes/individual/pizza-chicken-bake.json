@@ -14,7 +14,14 @@
     "½ pound shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "pasta",
+    "pizza",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235060/pizza-chicken-bake/"
 }

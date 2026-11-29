@@ -15,7 +15,9 @@
     "6 slices white bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73327/broiled-vegetable-sandwiches/"
 }

@@ -15,7 +15,11 @@
     "1 (12 fluid ounce) can fat-free evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218807/monas-lighter-pumpkin-pie/"
 }

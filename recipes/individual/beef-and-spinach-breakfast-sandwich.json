@@ -15,7 +15,11 @@
     "4 whole wheat round thin sandwich breads, split, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "breakfast",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254523/beef-and-spinach-breakfast-sandwich/"
 }

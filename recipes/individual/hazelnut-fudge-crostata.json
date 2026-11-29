@@ -18,7 +18,12 @@
     "Small mint leaves or other small edible leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245322/hazelnut-fudge-crostata/"
 }

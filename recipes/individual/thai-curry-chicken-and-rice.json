@@ -18,7 +18,12 @@
     "2 cups hot cooked long-grain white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212505/thai-curry-chicken-and-rice/"
 }

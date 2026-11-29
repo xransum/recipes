@@ -21,7 +21,10 @@
     "Freshly grated Parmigiano-Reggiano cheese, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255021/creamy-bay-scallop-spaghetti/"
 }

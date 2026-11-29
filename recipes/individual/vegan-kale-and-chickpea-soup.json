@@ -16,7 +16,11 @@
     "1 cup almond milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236927/vegan-kale-and-chickpea-soup/"
 }

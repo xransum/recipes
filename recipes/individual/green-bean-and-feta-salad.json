@@ -19,7 +19,11 @@
     "4 ounces feta cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20668/green-bean-and-feta-salad/"
 }

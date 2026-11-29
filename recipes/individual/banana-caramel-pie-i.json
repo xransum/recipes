@@ -15,7 +15,11 @@
     "2 (1.4 ounce) bars English toffee-flavored candy, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17958/banana-caramel-pie-i/"
 }

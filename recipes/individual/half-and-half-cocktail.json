@@ -8,7 +8,11 @@
     "8 fluid ounces stout"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222887/half-and-half-cocktail/"
 }

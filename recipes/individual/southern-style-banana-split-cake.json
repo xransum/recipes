@@ -19,7 +19,12 @@
     "12 ounces crushed peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15439/southern-style-banana-split-cake/"
 }

@@ -19,7 +19,11 @@
     "2 teaspoons vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256757/authentic-southern-banana-pudding/"
 }

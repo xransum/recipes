@@ -28,7 +28,12 @@
     "2 (10.5 ounce) cans beef consomme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "rice",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223374/beef-tips-and-merlot-gravy-with-beef/"
 }

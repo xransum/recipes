@@ -20,7 +20,10 @@
     "1 teaspoon garam masala"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138127/rosys-palak-paneer/"
 }

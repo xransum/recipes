@@ -15,7 +15,11 @@
     "1 (9 inch) angel food cake"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17654/cherries-in-the-snow-cake-ii/"
 }

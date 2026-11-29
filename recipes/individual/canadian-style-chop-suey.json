@@ -15,7 +15,11 @@
     "1 (14 ounce) can stewed tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19909/canadian-style-chop-suey/"
 }

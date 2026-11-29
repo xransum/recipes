@@ -26,7 +26,14 @@
     "1 lemon, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "citrus",
+    "coconut",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223320/lemon-coconut-thai-inspired-pasta/"
 }

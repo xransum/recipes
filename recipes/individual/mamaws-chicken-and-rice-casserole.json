@@ -16,7 +16,11 @@
     "1/2 cup butter, sliced into pats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233983/mamaws-chicken-and-rice-casserole/"
 }

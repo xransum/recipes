@@ -22,7 +22,11 @@
     "1 lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50347/indian-tandoori-chicken/"
 }

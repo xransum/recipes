@@ -18,7 +18,11 @@
     "2 (6 ounce) packages toffee baking bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25589/toffee-bar-cake/"
 }

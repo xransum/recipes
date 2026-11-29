@@ -27,7 +27,12 @@
     "1/2 cup grated Parmigiano-Reggiano or Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229455/chef-johns-chicken-riggies/"
 }

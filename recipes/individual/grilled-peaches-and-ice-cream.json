@@ -10,7 +10,11 @@
     "8 scoops ice cream, such as Market Pantry Vanilla Bean or Sea Salt Caramel Pretzel Ice Cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247167/grilled-peaches-and-ice-cream/"
 }

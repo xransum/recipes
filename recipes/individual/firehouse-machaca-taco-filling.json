@@ -16,7 +16,12 @@
     "1 tablespoon chopped jalapeno pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30702/firehouse-machaca-taco-filling/"
 }

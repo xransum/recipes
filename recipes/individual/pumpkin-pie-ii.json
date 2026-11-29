@@ -19,7 +19,11 @@
     "1 recipe unbaked 9 inch pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22999/pumpkin-pie-ii/"
 }

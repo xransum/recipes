@@ -9,7 +9,9 @@
     "6 fluid ounces Irish stout beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22721/irish-car-bomb-ii/"
 }

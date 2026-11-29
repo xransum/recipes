@@ -16,7 +16,11 @@
     "1 Avocado from Mexico, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240211/turkey-wrap-by-avocados-from-mexico/"
 }

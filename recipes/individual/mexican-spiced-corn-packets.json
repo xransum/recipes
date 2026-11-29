@@ -21,7 +21,10 @@
     "Lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244392/mexican-spiced-corn-packets/"
 }

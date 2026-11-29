@@ -22,7 +22,11 @@
     "1 2/3 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215335/sister-schuberts-sloppy-joes/"
 }

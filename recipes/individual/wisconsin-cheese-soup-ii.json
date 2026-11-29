@@ -17,7 +17,11 @@
     "2 cups shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24396/wisconsin-cheese-soup-ii/"
 }

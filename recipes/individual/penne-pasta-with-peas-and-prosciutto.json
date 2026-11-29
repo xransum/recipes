@@ -22,7 +22,12 @@
     "1/2 cup grated Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237141/penne-pasta-with-peas-and-prosciutto/"
 }

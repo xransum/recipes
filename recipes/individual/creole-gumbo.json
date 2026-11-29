@@ -18,7 +18,12 @@
     "2 tablespoons Cajun-style seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17179/creole-gumbo/"
 }

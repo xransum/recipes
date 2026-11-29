@@ -13,7 +13,13 @@
     "8 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175067/gourmet-grilled-cheese/"
 }

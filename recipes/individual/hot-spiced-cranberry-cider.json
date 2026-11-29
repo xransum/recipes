@@ -12,7 +12,13 @@
     "1 lemon, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32555/hot-spiced-cranberry-cider/"
 }

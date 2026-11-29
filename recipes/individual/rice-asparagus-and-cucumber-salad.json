@@ -21,7 +21,11 @@
     "4 heads butter lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14419/rice-asparagus-and-cucumber-salad/"
 }

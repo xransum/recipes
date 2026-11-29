@@ -18,7 +18,12 @@
     "1 cup half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236610/leek-and-potato-chowder/"
 }

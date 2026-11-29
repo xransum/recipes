@@ -27,7 +27,12 @@
     "1 tablespoon garlic pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232123/spicy-sausage-and-red-pepper-soup/"
 }

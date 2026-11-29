@@ -33,7 +33,11 @@
     "1/2 (4 ounce) bar white chocolate, shaved into curls, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247330/pink-champagne-cake/"
 }

@@ -19,7 +19,11 @@
     "1 tablespoon cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6816/italian-bread-ii/"
 }

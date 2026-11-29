@@ -16,7 +16,12 @@
     "1/2 cup Borden Gouda Shreds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mexican",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255689/ham-gouda-quesadilla/"
 }

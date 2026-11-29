@@ -19,7 +19,12 @@
     "8 ounces fresh mozzarella cheese, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87648/fresh-tomato-shrimp-pasta/"
 }

@@ -26,7 +26,14 @@
     "Salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241970/layered-chicken-parmesan-gnocchi-bake/"
 }

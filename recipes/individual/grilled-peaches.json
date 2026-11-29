@@ -14,7 +14,11 @@
     "2 1/2 ounces blue cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40856/grilled-peaches/"
 }

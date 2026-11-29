@@ -9,7 +9,10 @@
     "3 ripe bananas, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187063/bacon-fried-bananas/"
 }

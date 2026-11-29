@@ -13,7 +13,11 @@
     "1 pinch salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255630/tofu-basil-dressing/"
 }

@@ -19,7 +19,14 @@
     "3/4 cup barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "pasta",
+    "soup",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11999/bbq-chili-pasta/"
 }

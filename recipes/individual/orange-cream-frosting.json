@@ -13,7 +13,11 @@
     "2 drops orange food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25623/orange-cream-frosting/"
 }

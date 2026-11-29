@@ -22,7 +22,11 @@
     "10 bamboo skewers, soaked in water for 20 minutes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160106/mango-spiced-steak-skewers/"
 }

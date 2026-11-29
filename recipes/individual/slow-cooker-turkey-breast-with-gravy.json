@@ -10,7 +10,11 @@
     "1 (10.75 ounce) can Cheddar cheese soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "slow-cooker",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232138/slow-cooker-turkey-breast-with-gravy/"
 }

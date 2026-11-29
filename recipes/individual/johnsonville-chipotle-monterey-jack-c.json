@@ -17,7 +17,12 @@
     "Salsa (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246356/johnsonville-chipotle-monterey-jack-c/"
 }

@@ -18,7 +18,11 @@
     "Orange slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177827/citrus-balsamic-salmon/"
 }

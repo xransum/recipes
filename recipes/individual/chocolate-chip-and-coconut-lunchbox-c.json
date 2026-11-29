@@ -20,7 +20,13 @@
     "2 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234222/chocolate-chip-and-coconut-lunchbox-c/"
 }

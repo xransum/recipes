@@ -16,7 +16,10 @@
     "1 1/2 cups green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21316/tuna-cheese-mac/"
 }

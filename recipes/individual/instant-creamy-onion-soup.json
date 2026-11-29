@@ -11,7 +11,10 @@
     "1 tablespoon grated onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23872/instant-creamy-onion-soup/"
 }

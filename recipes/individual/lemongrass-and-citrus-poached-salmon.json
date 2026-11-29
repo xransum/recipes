@@ -16,7 +16,11 @@
     "1 teaspoon white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36200/lemongrass-and-citrus-poached-salmon/"
 }

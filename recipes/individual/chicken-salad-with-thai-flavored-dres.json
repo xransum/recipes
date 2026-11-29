@@ -23,7 +23,14 @@
     "chopped honey-roasted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76979/chicken-salad-with-thai-flavored-dres/"
 }

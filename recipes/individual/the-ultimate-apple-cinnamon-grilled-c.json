@@ -16,7 +16,14 @@
     "1/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214812/the-ultimate-apple-cinnamon-grilled-c/"
 }

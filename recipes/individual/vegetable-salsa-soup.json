@@ -11,7 +11,12 @@
     "1 cup frozen mixed vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sauce",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17144/vegetable-salsa-soup/"
 }

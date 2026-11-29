@@ -25,7 +25,11 @@
     "1 (2 1/2 pound) uncooked prepared beef, veal and pork meatloaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219963/creamy-mushroom-meatloaf/"
 }

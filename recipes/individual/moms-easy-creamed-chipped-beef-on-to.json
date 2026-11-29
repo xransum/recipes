@@ -14,7 +14,10 @@
     "16 slices bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152669/moms-easy-creamed-chipped-beef-on-to/"
 }

@@ -9,7 +9,12 @@
     "3 cups hot cocoa mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254260/3-ingredient-frozen-hot-chocolate/"
 }

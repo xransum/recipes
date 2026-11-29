@@ -15,7 +15,10 @@
     "1 (14.5 ounce) can chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28005/chicken-a-la-good/"
 }

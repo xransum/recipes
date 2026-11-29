@@ -16,7 +16,11 @@
     "1/2 cup cottage cheese, creamed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10639/brown-edge-cookies/"
 }

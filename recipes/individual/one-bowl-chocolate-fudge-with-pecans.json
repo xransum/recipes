@@ -15,7 +15,11 @@
     "1/2 teaspoon sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231611/one-bowl-chocolate-fudge-with-pecans/"
 }

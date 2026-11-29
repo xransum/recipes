@@ -24,7 +24,12 @@
     "Lemons or limes for juicing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246309/camp-bread/"
 }

@@ -29,7 +29,12 @@
     "edible carnations, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8278/champagne-cake-with-buttercream-icing/"
 }

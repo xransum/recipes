@@ -22,7 +22,11 @@
     "8 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "potato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/breakfast-skillet-with-green-onion-home-fries.html"
 }

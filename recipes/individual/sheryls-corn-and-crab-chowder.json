@@ -32,7 +32,13 @@
     "1 pound fresh lump crabmeat, shell pieces removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174755/sheryls-corn-and-crab-chowder/"
 }

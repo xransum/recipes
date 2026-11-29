@@ -16,7 +16,12 @@
     "Toasted sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238297/spinach-cheese-tortellini-with-zucchi/"
 }

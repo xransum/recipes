@@ -13,7 +13,11 @@
     "1 small apple, sliced into toothpick-sized slivers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216627/sweet-ham-roll-ups/"
 }

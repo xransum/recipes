@@ -16,7 +16,13 @@
     "1 (12 fluid ounce) can evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15355/slow-cooker-corn-chowder/"
 }

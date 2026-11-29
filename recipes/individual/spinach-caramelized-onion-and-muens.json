@@ -18,7 +18,12 @@
     "2 cups shredded Muenster cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214162/spinach-caramelized-onion-and-muens/"
 }

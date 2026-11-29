@@ -23,7 +23,10 @@
     "12 candy-coated chocolate eggs (such as Cadbury Mini Eggs)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217488/mini-egg-cupcakes/"
 }

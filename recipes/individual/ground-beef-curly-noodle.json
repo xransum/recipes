@@ -11,7 +11,10 @@
     "1 (10 ounce) can whole kernel corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73402/ground-beef-curly-noodle/"
 }

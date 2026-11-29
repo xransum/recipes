@@ -14,7 +14,11 @@
     "5 potatoes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27252/best-potatoes-youll-ever-taste/"
 }

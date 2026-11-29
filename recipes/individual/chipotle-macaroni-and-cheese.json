@@ -22,7 +22,12 @@
     "1 cup shredded pepper jack cheese OR sprinkle with Spice Islands Paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218698/chipotle-macaroni-and-cheese/"
 }

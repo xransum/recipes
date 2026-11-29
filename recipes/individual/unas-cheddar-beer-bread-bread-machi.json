@@ -27,7 +27,11 @@
     "2 tablespoons margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79017/unas-cheddar-beer-bread-bread-machi/"
 }

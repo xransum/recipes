@@ -13,7 +13,11 @@
     "water to cover"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238249/crazy-simple-cottage-ham-potatoes-a/"
 }

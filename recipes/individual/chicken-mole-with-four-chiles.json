@@ -29,7 +29,11 @@
     "1 whole chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165436/chicken-mole-with-four-chiles/"
 }

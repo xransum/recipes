@@ -22,7 +22,13 @@
     "4 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "eggs",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246499/poached-egg-and-chicken-salad-with-ko/"
 }

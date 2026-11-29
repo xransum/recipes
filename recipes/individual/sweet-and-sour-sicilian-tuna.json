@@ -13,7 +13,10 @@
     "1 cup sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97441/sweet-and-sour-sicilian-tuna/"
 }

@@ -14,7 +14,10 @@
     "1 1/2 pounds Baby Swiss cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239472/baby-swiss-cheese-fondue/"
 }

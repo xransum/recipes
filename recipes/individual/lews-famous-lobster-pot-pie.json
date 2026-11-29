@@ -36,7 +36,11 @@
     "1/2 cup diced potato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220119/lews-famous-lobster-pot-pie/"
 }

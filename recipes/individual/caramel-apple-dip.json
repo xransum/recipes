@@ -10,7 +10,11 @@
     "1/2 cup brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21587/caramel-apple-dip/"
 }

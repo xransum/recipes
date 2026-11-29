@@ -14,7 +14,12 @@
     "1 bitter melon, seeded and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "seafood",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212909/bitter-melon-stir-fry/"
 }

@@ -27,7 +27,12 @@
     "12 1-pint canning jars with lids and rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246016/pickled-salad/"
 }

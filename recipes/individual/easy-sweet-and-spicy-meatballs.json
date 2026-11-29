@@ -11,7 +11,12 @@
     "30 prepared meatballs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221189/easy-sweet-and-spicy-meatballs/"
 }

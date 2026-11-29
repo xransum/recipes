@@ -28,7 +28,10 @@
     "2/3 cup toasted shaved coconut*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233298/german-chocolate-cupcakes/"
 }

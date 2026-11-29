@@ -15,7 +15,11 @@
     "1/2 cup pico de gallo"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247150/one-skillet-chicken-burrito-bowls/"
 }

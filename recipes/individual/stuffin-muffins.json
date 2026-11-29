@@ -17,7 +17,9 @@
     "1 (1 pound) loaf sliced white bread (air dried at least 2 hours), cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245095/stuffin-muffins/"
 }

@@ -14,7 +14,11 @@
     "1 (10 ounce) can RO*TEL Diced Tomatoes and Green Chilies, undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232328/beef-enchilada-bake/"
 }

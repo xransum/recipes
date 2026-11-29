@@ -21,7 +21,10 @@
     "freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9317/roast-goose-with-wild-rice-stuffing/"
 }

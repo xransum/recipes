@@ -13,7 +13,10 @@
     "1 cup caramel topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19030/banana-caramel-fluff/"
 }

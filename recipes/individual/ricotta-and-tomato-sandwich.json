@@ -14,7 +14,12 @@
     "2 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33413/ricotta-and-tomato-sandwich/"
 }

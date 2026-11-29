@@ -20,7 +20,13 @@
     "24 pieces Butterfinger Bites, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232045/crumble-topped-chocolate-peanut-butte/"
 }

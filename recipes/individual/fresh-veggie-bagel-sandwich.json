@@ -15,7 +15,11 @@
     "1/2 cup alfalfa sprouts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75194/fresh-veggie-bagel-sandwich/"
 }

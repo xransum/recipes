@@ -18,7 +18,9 @@
     "1 pound whole pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238449/cayenne-sugar-nuts/"
 }

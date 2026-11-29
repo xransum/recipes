@@ -16,7 +16,15 @@
     "6 cherry tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "grilled",
+    "italian",
+    "pasta",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8865/grilled-chicken-and-pasta-salad/"
 }

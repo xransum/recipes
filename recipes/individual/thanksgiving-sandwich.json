@@ -12,7 +12,13 @@
     "4 slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "pork",
+    "potato",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235742/thanksgiving-sandwich/"
 }

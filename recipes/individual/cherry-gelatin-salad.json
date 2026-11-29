@@ -10,7 +10,10 @@
     "2 cups boiling water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232979/cherry-gelatin-salad/"
 }

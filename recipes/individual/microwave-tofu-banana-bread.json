@@ -12,7 +12,12 @@
     "1 cup pancake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142736/microwave-tofu-banana-bread/"
 }

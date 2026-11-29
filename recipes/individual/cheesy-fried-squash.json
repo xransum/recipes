@@ -14,7 +14,12 @@
     "1 large sweet onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22267/cheesy-fried-squash/"
 }

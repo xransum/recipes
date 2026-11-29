@@ -16,7 +16,10 @@
     "2 cups crisp rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71063/cheese-and-chive-crisps/"
 }

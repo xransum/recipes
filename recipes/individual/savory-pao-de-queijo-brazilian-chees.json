@@ -16,7 +16,12 @@
     "1 1/3 cups grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254722/savory-pao-de-queijo-brazilian-chees/"
 }

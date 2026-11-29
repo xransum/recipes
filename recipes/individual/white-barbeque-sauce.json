@@ -11,7 +11,10 @@
     "1 tablespoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30475/white-barbeque-sauce/"
 }

@@ -9,7 +9,11 @@
     "water to cover"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256733/homemade-pureed-sweet-potato-baby-foo/"
 }

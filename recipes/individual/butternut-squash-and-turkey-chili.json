@@ -21,7 +21,12 @@
     "1 teaspoon garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131107/butternut-squash-and-turkey-chili/"
 }

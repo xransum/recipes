@@ -13,7 +13,12 @@
     "2 cinnamon sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42714/hot-cranberry-tea/"
 }

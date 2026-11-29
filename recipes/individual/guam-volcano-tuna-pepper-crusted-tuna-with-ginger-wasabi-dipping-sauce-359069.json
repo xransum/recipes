@@ -23,7 +23,10 @@
     "None; the beauty of this dish is its spontaneity. However, the dipping sauce can be prepared 1 hour ahead."
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/guam-volcano-tuna-pepper-crusted-tuna-with-ginger-wasabi-dipping-sauce-359069"
 }

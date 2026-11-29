@@ -22,7 +22,10 @@
     "1 cup grated Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236275/easy-southwestern-chicken/"
 }

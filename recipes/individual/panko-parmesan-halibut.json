@@ -17,7 +17,11 @@
     "2 (6 ounce) halibut fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241115/panko-parmesan-halibut/"
 }

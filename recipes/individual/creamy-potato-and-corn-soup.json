@@ -17,7 +17,11 @@
     "water, as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234972/creamy-potato-and-corn-soup/"
 }

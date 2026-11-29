@@ -20,7 +20,10 @@
     "Cheddar cheese slices for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/michael-voltaggios-texas-short-ribs.html"
 }

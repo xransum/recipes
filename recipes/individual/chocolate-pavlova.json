@@ -22,7 +22,10 @@
     "1 (1 ounce) square bittersweet chocolate, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60928/chocolate-pavlova/"
 }

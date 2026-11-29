@@ -15,7 +15,10 @@
     "skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25467/ham-and-pineapple-kabobs/"
 }

@@ -22,7 +22,12 @@
     "1 cup assorted vegetables (green pepper, onion, mushrooms, and spinach leaves)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240361/pizza-stromboli/"
 }

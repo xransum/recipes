@@ -33,7 +33,13 @@
     "1/4 cup chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245098/southwestern-chicken-and-corn-soup/"
 }

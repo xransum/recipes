@@ -14,7 +14,10 @@
     "1/2 teaspoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230906/bourbon-fried-apples/"
 }

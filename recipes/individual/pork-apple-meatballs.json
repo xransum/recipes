@@ -23,7 +23,11 @@
     "2 teaspoons brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216036/pork-apple-meatballs/"
 }

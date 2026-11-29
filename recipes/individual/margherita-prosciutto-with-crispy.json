@@ -25,7 +25,12 @@
     "1/4 pound Margherita Prosciutto, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "italian",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235125/margherita-prosciutto-with-crispy/"
 }

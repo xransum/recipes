@@ -18,7 +18,11 @@
     "1 pound tomatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8957/hunter-style-chicken/"
 }

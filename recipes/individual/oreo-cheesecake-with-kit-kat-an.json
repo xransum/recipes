@@ -34,7 +34,12 @@
     "5 (1.69 ounce) packages candy-coated milk chocolate pieces (such as M&M's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240310/oreo-cheesecake-with-kit-kat-an/"
 }

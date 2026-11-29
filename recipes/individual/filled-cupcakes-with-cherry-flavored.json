@@ -19,7 +19,10 @@
     "1 cup NESTLE TOLL HOUSE Delightfulls Cherry Flavored Morsels, coarsely chopped, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239562/filled-cupcakes-with-cherry-flavored/"
 }

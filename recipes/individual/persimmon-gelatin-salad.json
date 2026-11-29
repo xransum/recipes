@@ -11,7 +11,10 @@
     "2 cups persimmon pulp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24861/persimmon-gelatin-salad/"
 }

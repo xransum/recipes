@@ -19,7 +19,10 @@
     "1 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242132/saturday-morning-blueberry-pancakes/"
 }

@@ -23,7 +23,13 @@
     "2 cups shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213655/delicious-spinach-and-turkey-lasagna/"
 }

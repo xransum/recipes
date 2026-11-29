@@ -13,7 +13,9 @@
     "24 ounces white chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234304/reindeer-food/"
 }

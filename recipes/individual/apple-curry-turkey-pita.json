@@ -15,7 +15,13 @@
     "1/2 cup plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "bread",
+    "fruit",
+    "indian",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99873/apple-curry-turkey-pita/"
 }

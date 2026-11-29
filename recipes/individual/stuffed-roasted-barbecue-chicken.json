@@ -22,7 +22,13 @@
     "1/4 cup barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "mushroom",
+    "roasted",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232973/stuffed-roasted-barbecue-chicken/"
 }

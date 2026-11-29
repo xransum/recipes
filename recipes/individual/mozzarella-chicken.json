@@ -19,7 +19,10 @@
     "1 cup dry white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8876/mozzarella-chicken/"
 }

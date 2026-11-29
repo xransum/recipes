@@ -11,7 +11,11 @@
     "1 (16 ounce) package frozen non-dairy whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133222/butterscotch-fruit-salad/"
 }

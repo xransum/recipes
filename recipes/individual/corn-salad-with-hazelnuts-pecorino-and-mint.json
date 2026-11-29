@@ -22,22 +22,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Salad",
-    "Dinner",
-    "Lunch",
-    "Corn",
-    "Hazelnut",
-    "Nut",
-    "Mint",
-    "Cheese",
-    "Summer",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "No Sugar Added",
-    "Kosher"
+    "cheese",
+    "salad",
+    "vegan",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/corn-salad-with-hazelnuts-pecorino-and-mint"

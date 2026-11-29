@@ -3,7 +3,10 @@
   "directions": [],
   "ingredients": [],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Food Network",
   "sourceUrl": "http://www.foodnetwork.com/magazine/recipes/food-network-magazine-september-2010-recipe-index"
 }

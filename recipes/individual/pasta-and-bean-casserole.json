@@ -26,7 +26,13 @@
     "1/2 cup shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "italian",
+    "pasta",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69425/pasta-and-bean-casserole/"
 }

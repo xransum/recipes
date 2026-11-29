@@ -20,7 +20,10 @@
     "8 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14559/greek-burgers/"
 }

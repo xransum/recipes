@@ -33,7 +33,10 @@
     "1 tablespoon balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235901/peppercorn-roast-beef/"
 }

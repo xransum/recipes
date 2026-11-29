@@ -20,7 +20,11 @@
     "5 tablespoons rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47151/pound-cake-with-rum-topping/"
 }

@@ -25,7 +25,11 @@
     "1 tablespoon grated lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16220/lemon-mushroom-herb-chicken/"
 }

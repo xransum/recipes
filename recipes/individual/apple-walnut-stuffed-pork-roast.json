@@ -24,7 +24,12 @@
     "1 (3 pound) boneless rolled pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59599/apple-walnut-stuffed-pork-roast/"
 }

@@ -28,7 +28,12 @@
     "1 green onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255319/troys-korean-glazed-chicken-breast-w/"
 }

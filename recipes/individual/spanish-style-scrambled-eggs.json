@@ -15,7 +15,11 @@
     "1 dash hot pepper sauce (such as Tabasco) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216670/spanish-style-scrambled-eggs/"
 }

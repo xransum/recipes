@@ -14,7 +14,9 @@
     "4 sprigs parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255114/savory-oregano-salami/"
 }

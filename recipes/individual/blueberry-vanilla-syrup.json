@@ -16,7 +16,11 @@
     "1 whole vanilla bean"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245642/blueberry-vanilla-syrup/"
 }

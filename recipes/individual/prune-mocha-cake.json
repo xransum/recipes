@@ -26,7 +26,12 @@
     "1 1/2 tablespoons strong brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7377/prune-mocha-cake/"
 }

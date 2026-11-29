@@ -19,7 +19,11 @@
     "1/2 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236115/deep-fried-hot-wings-and-drumettes/"
 }

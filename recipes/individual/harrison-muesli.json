@@ -13,7 +13,9 @@
     "1 cup vanilla yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233519/harrison-muesli/"
 }

@@ -18,7 +18,11 @@
     "1 small tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26831/hot-swiss-and-spinach-dip-with-yogurt/"
 }

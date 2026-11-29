@@ -18,7 +18,13 @@
     "1/2 fluid ounce orgeat almond syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254444/grilled-pineapple-mai-tai/"
 }

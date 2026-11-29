@@ -19,7 +19,12 @@
     "1 (15 ounce) jar mushroom Alfredo sauce (such as Bertolli)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228964/zucchini-linguine-alfredo/"
 }

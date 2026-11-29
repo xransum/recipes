@@ -23,7 +23,12 @@
     "3/4 cup shredded smoked provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247346/spinach-salad-chicken-bake/"
 }

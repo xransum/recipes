@@ -20,7 +20,12 @@
     "Fresh basil sprigs (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213915/four-cheese-roasted-vegetables/"
 }

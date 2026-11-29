@@ -15,7 +15,10 @@
     "1 packet instant, banana-flavored oatmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139035/banana-brown-sugar-pancakes/"
 }

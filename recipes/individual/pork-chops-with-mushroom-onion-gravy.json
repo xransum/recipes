@@ -16,7 +16,11 @@
     "1 onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21497/pork-chops-with-mushroom-onion-gravy/"
 }

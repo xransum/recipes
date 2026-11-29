@@ -10,7 +10,11 @@
     "2 cups shredded pepperjack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64030/white-nacho-cheese-sauce/"
 }

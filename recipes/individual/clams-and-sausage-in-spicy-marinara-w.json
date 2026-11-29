@@ -29,7 +29,12 @@
     "Coarse sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238621/clams-and-sausage-in-spicy-marinara-w/"
 }

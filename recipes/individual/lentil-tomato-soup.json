@@ -17,7 +17,11 @@
     "1/4 teaspoon ground cloves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18046/lentil-tomato-soup/"
 }

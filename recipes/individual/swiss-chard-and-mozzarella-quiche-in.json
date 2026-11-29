@@ -23,7 +23,12 @@
     "1 1/2 cups dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215079/swiss-chard-and-mozzarella-quiche-in/"
 }

@@ -18,7 +18,11 @@
     "1/2 cup sunflower seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256059/kale-salad-with-balsamic-dressing/"
 }

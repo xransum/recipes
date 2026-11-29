@@ -16,7 +16,13 @@
     "1 pound angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17102/angel-shrimp-pasta/"
 }

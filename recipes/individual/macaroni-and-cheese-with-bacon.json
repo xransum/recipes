@@ -14,7 +14,11 @@
     "1 pound bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/108675/macaroni-and-cheese-with-bacon/"
 }

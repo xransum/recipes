@@ -15,7 +15,11 @@
     "1 (24 ounce) container refrigerated prepared mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233029/shepherds-pie-from-birds-eye/"
 }

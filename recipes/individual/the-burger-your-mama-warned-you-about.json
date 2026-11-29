@@ -18,7 +18,10 @@
     "1 tablespoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139691/the-burger-your-mama-warned-you-about/"
 }

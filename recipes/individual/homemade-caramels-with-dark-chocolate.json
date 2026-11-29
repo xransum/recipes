@@ -20,7 +20,10 @@
     "1 tablespoon sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245574/homemade-caramels-with-dark-chocolate/"
 }

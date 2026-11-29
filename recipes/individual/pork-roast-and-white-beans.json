@@ -12,7 +12,10 @@
     "1 (12 fluid ounce) can or bottle beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235866/pork-roast-and-white-beans/"
 }

@@ -18,7 +18,11 @@
     "8 ounces fresh mozzarella cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206293/toasted-caprese-sandwich/"
 }

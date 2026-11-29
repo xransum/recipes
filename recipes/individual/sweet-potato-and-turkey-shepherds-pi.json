@@ -35,7 +35,12 @@
     "1 teaspoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147624/sweet-potato-and-turkey-shepherds-pi/"
 }

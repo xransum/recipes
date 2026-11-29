@@ -18,7 +18,11 @@
     "1 prepared deep-dish pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256227/pumpkin-chai-pie-dairy-free/"
 }

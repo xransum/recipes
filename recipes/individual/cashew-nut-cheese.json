@@ -18,7 +18,11 @@
     "1 ½ cloves garlic, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241234/cashew-nut-cheese/"
 }

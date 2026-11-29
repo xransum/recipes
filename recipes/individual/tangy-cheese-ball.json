@@ -12,7 +12,10 @@
     "10 ounces pecans, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24287/tangy-cheese-ball/"
 }

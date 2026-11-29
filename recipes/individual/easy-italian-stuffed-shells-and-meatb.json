@@ -20,7 +20,13 @@
     "24 frozen cooked meatballs, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93249/easy-italian-stuffed-shells-and-meatb/"
 }

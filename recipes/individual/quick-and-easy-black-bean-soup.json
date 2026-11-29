@@ -30,7 +30,12 @@
     "sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220179/quick-and-easy-black-bean-soup/"
 }

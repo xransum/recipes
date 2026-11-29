@@ -13,7 +13,10 @@
     "½ cup honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83506/honey-glazed-stuffed-chicken/"
 }

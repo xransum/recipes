@@ -19,7 +19,12 @@
     "8 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254985/philly-steak-and-cheese-sliders/"
 }

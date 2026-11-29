@@ -18,7 +18,11 @@
     "6 slices processed American cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24150/most-excellent-breakfast-casserole/"
 }

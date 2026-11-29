@@ -21,7 +21,12 @@
     "1/2 zucchini, cut into matchsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "avocado",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221920/vegetarian-sushi/"
 }

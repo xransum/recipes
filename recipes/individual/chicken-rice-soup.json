@@ -18,7 +18,11 @@
     "3/4 (8 ounce) package cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231194/chicken-rice-soup/"
 }

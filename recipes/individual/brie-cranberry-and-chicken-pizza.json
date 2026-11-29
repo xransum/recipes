@@ -15,7 +15,13 @@
     "8 ounces shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9045/brie-cranberry-and-chicken-pizza/"
 }

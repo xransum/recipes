@@ -15,7 +15,10 @@
     "1 cube chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36116/cracker-pork-chops/"
 }

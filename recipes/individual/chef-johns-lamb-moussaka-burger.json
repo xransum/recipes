@@ -36,7 +36,11 @@
     "4 hamburger buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236861/chef-johns-lamb-moussaka-burger/"
 }

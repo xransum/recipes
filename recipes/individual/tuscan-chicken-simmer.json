@@ -14,7 +14,10 @@
     "1 cup KRAFT Finely Shredded Italian* Style Five Cheese Blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212503/tuscan-chicken-simmer/"
 }

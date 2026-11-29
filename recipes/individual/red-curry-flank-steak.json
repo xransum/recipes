@@ -18,7 +18,12 @@
     "1 bunch fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221975/red-curry-flank-steak/"
 }

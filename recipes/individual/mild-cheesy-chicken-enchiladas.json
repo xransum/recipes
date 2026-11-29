@@ -16,7 +16,10 @@
     "1/2 cup black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15604/mild-cheesy-chicken-enchiladas/"
 }

@@ -22,7 +22,11 @@
     "2 slices provolone cheese, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223506/poulet-de-provencal/"
 }

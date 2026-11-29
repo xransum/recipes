@@ -28,7 +28,11 @@
     "1/4 cup cilantro leaves, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212366/rajma-kidney-bean-curry/"
 }

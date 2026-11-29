@@ -19,7 +19,10 @@
     "2 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140775/heavenly-health-dog-biscuits/"
 }

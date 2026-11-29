@@ -21,7 +21,13 @@
     "4 tablespoons cocoa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17095/chocolate-oatmeal-cake/"
 }

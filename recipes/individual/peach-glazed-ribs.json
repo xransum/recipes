@@ -22,7 +22,10 @@
     "1/4 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242380/peach-glazed-ribs/"
 }

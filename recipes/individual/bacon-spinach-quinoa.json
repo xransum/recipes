@@ -13,7 +13,10 @@
     "1 tablespoon chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232830/bacon-spinach-quinoa/"
 }

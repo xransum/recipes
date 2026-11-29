@@ -30,7 +30,13 @@
     "appetizer picks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239747/sea-salt-and-rosemary-pizza-bianca-bi/"
 }

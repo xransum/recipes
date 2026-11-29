@@ -14,7 +14,12 @@
     "2 carrots, peeled and grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140514/lemon-lime-vegetable-salad/"
 }

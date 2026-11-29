@@ -15,7 +15,12 @@
     "1 pound thinly sliced smoked turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "mexican",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57370/zesty-tortilla-roll-ups/"
 }

@@ -15,7 +15,11 @@
     "20 buttery round crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78974/alabi-potato-salad/"
 }

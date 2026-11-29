@@ -14,7 +14,10 @@
     "1 (2.8 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78143/never-enough-green-bean-casserole/"
 }

@@ -15,7 +15,11 @@
     "4 slices shredded pepperjack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155841/open-faced-broiled-roast-beef-sandwic/"
 }

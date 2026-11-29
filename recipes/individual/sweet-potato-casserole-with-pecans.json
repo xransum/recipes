@@ -21,7 +21,11 @@
     "1/2 cup margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228685/sweet-potato-casserole-with-pecans/"
 }

@@ -19,7 +19,11 @@
     "1/4 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240406/stuffed-cream-cheese-mushrooms/"
 }

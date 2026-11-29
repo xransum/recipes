@@ -15,7 +15,12 @@
     "2 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "coconut",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246128/chuck-and-heathers-panang-curry/"
 }

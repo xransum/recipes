@@ -19,7 +19,12 @@
     "10 leaves fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork",
+    "sauce",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241129/kale-and-butter-beans-soup-with-pesto/"
 }

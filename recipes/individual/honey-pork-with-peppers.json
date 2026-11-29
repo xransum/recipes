@@ -19,7 +19,9 @@
     "1 red bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16372/honey-pork-with-peppers/"
 }

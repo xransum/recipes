@@ -20,7 +20,12 @@
     "1/3 pound chopped strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237316/white-chocolate-strawberry-mousse-pie/"
 }

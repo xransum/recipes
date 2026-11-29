@@ -17,7 +17,11 @@
     "1/2 cup grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66439/onions-au-gratin/"
 }

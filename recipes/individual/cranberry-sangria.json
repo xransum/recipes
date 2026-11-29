@@ -19,7 +19,12 @@
     "2 fluid ounces apple brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216447/cranberry-sangria/"
 }

@@ -19,7 +19,13 @@
     "3/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229204/basil-pesto-and-bacon-mashed-sweet-po/"
 }

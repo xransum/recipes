@@ -12,7 +12,11 @@
     "1 tablespoon maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172845/sweet-and-spicy-swiss-chard/"
 }

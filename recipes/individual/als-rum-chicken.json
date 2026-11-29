@@ -13,7 +13,9 @@
     "1 (10 ounce) jar sweet and sour sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8973/als-rum-chicken/"
 }

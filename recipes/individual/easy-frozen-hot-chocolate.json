@@ -13,7 +13,13 @@
     "3 cups ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "spicy",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254261/easy-frozen-hot-chocolate/"
 }

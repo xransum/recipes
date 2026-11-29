@@ -16,7 +16,12 @@
     "¼ cup freshly grated Parmesan"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88228/stuffed-tomato-basil-chicken/"
 }

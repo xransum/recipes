@@ -12,7 +12,11 @@
     "1 (1 ounce) packet dry au jus mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246721/mississippi-roast---slow-cooker-peppe/"
 }

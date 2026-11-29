@@ -20,7 +20,12 @@
     "Sliced green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256672/dairy-free-chili-queso-dip/"
 }

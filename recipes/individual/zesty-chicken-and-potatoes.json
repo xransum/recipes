@@ -16,7 +16,10 @@
     "5 chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76846/zesty-chicken-and-potatoes/"
 }

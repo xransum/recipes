@@ -27,7 +27,10 @@
     "1 egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15409/almond-crusted-halibut-crystal-sympho/"
 }

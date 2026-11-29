@@ -12,7 +12,10 @@
     "1 (20 ounce) bottle peach-flavored iced tea"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141133/bill-and-annettes-one-pot-kraut-spec/"
 }

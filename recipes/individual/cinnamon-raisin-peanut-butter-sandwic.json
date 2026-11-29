@@ -12,7 +12,11 @@
     "8 slices whole-grain bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88394/cinnamon-raisin-peanut-butter-sandwic/"
 }

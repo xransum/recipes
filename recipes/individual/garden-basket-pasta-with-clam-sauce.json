@@ -21,7 +21,12 @@
     "1 pound dry fettuccine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11816/garden-basket-pasta-with-clam-sauce/"
 }

@@ -16,7 +16,10 @@
     "1 cup shredded Colby cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213659/american-turkey-tacos/"
 }

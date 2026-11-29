@@ -17,7 +17,12 @@
     "1 (1.45 ounce) bar German sweet chocolate (such as Baker's), chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235897/german-chocolate-drop-cookies/"
 }

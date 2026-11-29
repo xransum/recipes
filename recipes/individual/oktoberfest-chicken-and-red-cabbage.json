@@ -23,7 +23,10 @@
     "1/2 teaspoon ground cinnamon (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228364/oktoberfest-chicken-and-red-cabbage/"
 }

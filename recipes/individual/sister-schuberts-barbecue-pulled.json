@@ -9,7 +9,13 @@
     "2 cups favorite prepared barbecue pulled pork, beef or chicken, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215340/sister-schuberts-barbecue-pulled/"
 }

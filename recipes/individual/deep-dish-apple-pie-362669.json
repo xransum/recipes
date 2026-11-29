@@ -32,7 +32,12 @@
     "Vanilla ice cream for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/deep-dish-apple-pie-362669"
 }

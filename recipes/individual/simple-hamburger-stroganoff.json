@@ -16,7 +16,11 @@
     "2 (10.75 ounce) cans condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23260/simple-hamburger-stroganoff/"
 }

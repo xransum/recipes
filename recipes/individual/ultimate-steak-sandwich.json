@@ -21,7 +21,12 @@
     "1/2 teaspoon Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214826/ultimate-steak-sandwich/"
 }

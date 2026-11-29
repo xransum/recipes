@@ -10,7 +10,10 @@
     "1 pound bulk pork sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240806/easy-sauerkraut-and-sausage-balls/"
 }

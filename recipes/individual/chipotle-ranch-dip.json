@@ -13,7 +13,11 @@
     "1 canned chipotle chile in adobo sauce, minced, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219054/chipotle-ranch-dip/"
 }

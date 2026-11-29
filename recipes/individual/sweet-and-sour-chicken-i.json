@@ -25,7 +25,9 @@
     "2 green bell pepper, cut into 1 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8536/sweet-and-sour-chicken-i/"
 }

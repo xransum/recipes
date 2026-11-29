@@ -28,7 +28,13 @@
     "Salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134263/rollitos-de-pollo-en-salsa-de-guajill/"
 }

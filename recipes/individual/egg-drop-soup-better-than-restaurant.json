@@ -16,7 +16,11 @@
     "1/2 teaspoon ground white pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115965/egg-drop-soup-better-than-restaurant/"
 }

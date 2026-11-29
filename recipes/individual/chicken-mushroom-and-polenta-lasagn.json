@@ -24,7 +24,12 @@
     "1 cup shredded Mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142512/chicken-mushroom-and-polenta-lasagn/"
 }

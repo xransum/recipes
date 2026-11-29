@@ -12,7 +12,10 @@
     "1/3 cup ice water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12171/moms-pie-crust/"
 }

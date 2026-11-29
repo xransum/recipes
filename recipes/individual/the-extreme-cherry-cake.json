@@ -17,7 +17,12 @@
     "14 maraschino cherries, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25007/the-extreme-cherry-cake/"
 }

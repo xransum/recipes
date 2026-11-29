@@ -13,7 +13,11 @@
     "3 fresh lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233471/the-guatermelon-especial-cocktail/"
 }

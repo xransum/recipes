@@ -16,7 +16,11 @@
     "1 tablespoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23876/mexican-soup/"
 }

@@ -22,7 +22,10 @@
     "1/4 teaspoon ground thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179348/bison-stew/"
 }

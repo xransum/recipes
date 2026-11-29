@@ -21,7 +21,10 @@
     "1 recipe pastry for a 9 inch single crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22379/pumpkin-chiffon-pie/"
 }

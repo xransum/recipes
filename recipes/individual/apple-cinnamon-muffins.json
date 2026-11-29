@@ -25,7 +25,10 @@
     "1 cup rolled oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69670/apple-cinnamon-muffins/"
 }

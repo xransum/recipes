@@ -12,7 +12,9 @@
     "1 (12 fluid ounce) can or bottle chile sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22204/oven-barbecued-beef-brisket-ii/"
 }

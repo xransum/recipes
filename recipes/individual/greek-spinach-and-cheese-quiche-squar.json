@@ -18,7 +18,13 @@
     "1 tablespoon dried minced onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246101/greek-spinach-and-cheese-quiche-squar/"
 }

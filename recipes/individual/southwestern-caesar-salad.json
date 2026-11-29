@@ -27,7 +27,11 @@
     "1 orange bell pepper, sliced into thin rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38162/southwestern-caesar-salad/"
 }

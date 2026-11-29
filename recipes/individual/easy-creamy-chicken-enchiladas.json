@@ -14,7 +14,11 @@
     "10 Old El Paso flour tortillas for soft tacos & fajitas (6 inch)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234278/easy-creamy-chicken-enchiladas/"
 }

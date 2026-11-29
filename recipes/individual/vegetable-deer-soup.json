@@ -29,7 +29,11 @@
     "1 pinch garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161028/vegetable-deer-soup/"
 }

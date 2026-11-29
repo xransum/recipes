@@ -17,7 +17,11 @@
     "8 thin cut pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14498/honey-mustard-bbq-pork-chops/"
 }

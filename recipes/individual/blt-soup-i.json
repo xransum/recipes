@@ -18,7 +18,12 @@
     "1 cup hot half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sandwich",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13052/blt-soup-i/"
 }

@@ -22,7 +22,10 @@
     "Pinch of salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228730/caramel-pecan-kringle/"
 }

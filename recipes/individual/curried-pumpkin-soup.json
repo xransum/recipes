@@ -19,7 +19,11 @@
     "1 teaspoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12887/curried-pumpkin-soup/"
 }

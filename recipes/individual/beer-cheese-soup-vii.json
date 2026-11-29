@@ -20,7 +20,11 @@
     "12 ounces processed cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20863/beer-cheese-soup-vii/"
 }

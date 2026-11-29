@@ -14,7 +14,10 @@
     "1 pound American cheese slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64655/bacon-cheeseburgers/"
 }

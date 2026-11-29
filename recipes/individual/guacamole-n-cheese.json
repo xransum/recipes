@@ -12,7 +12,12 @@
     "1 medium tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221289/guacamole-n-cheese/"
 }

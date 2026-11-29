@@ -21,7 +21,12 @@
     "3 pounds sweet onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12821/firehouse-clam-bake-new-england-style/"
 }

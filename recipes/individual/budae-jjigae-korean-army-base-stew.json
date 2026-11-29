@@ -21,7 +21,12 @@
     "1 slice American cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255397/budae-jjigae-korean-army-base-stew/"
 }

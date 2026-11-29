@@ -9,7 +9,11 @@
     "6 cups lemonade (such as Newman's Own)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237665/mimis-punch/"
 }

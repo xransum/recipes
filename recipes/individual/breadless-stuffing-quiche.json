@@ -20,7 +20,11 @@
     "1/2 cup feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245219/breadless-stuffing-quiche/"
 }

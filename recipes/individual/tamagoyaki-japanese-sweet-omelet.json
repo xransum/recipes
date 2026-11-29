@@ -11,7 +11,12 @@
     "1 egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "breakfast",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254314/tamagoyaki-japanese-sweet-omelet/"
 }

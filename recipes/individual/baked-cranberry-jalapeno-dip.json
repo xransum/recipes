@@ -16,7 +16,13 @@
     "Baguette slices, toasted (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246999/baked-cranberry-jalapeno-dip/"
 }

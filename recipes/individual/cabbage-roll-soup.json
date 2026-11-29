@@ -18,7 +18,11 @@
     "1 dash hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231255/cabbage-roll-soup/"
 }

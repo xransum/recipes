@@ -20,7 +20,11 @@
     "6 potatoes, peeled and cut into inch-thick wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239928/greek-style-potatoes/"
 }

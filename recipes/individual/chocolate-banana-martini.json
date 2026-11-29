@@ -13,7 +13,12 @@
     "1/2 banana, peeled and sliced lengthwise into quarters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76314/chocolate-banana-martini/"
 }

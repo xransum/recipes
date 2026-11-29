@@ -17,7 +17,9 @@
     "3 pounds beef tenderloin, cut into 2 1/2x3/4-inch strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159725/idaho-finger-steaks/"
 }

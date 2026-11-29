@@ -18,7 +18,11 @@
     "1/2 cup thinly sliced green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216613/dulac-dirty-rice/"
 }

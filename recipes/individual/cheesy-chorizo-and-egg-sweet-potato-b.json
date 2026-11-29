@@ -21,7 +21,12 @@
     "1/4 cup shredded pepperjack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245197/cheesy-chorizo-and-egg-sweet-potato-b/"
 }

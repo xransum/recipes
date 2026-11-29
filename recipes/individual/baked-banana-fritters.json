@@ -14,7 +14,12 @@
     "2 bananas, cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246231/baked-banana-fritters/"
 }

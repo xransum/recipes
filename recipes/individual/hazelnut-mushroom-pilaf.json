@@ -18,7 +18,13 @@
     "1/2 cup chopped toasted hazelnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "nuts",
+    "pasta",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18891/hazelnut-mushroom-pilaf/"
 }

@@ -10,7 +10,12 @@
     "1 (12 fluid ounce) can or bottle cola-flavored carbonated beverage (such as Coke)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200184/cola-cake/"
 }

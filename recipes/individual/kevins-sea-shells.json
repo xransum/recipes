@@ -23,7 +23,10 @@
     "1 cup freshly shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215983/kevins-sea-shells/"
 }

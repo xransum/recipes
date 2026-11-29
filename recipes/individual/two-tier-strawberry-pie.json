@@ -20,7 +20,11 @@
     "2 cups fresh strawberries, hulled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49640/two-tier-strawberry-pie/"
 }

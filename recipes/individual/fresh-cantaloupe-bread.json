@@ -19,7 +19,10 @@
     "1 tablespoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17874/fresh-cantaloupe-bread/"
 }

@@ -15,7 +15,11 @@
     "1 (5 ounce) bottle processed cheese spread with jalapenos"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11754/cheezy-chicken-spaghetti-bake/"
 }

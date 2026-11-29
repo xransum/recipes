@@ -22,7 +22,12 @@
     "4 large bananas, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247382/bolo-de-banana-caramelizada-carameli/"
 }

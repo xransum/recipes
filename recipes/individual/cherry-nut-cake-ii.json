@@ -22,7 +22,13 @@
     "1 Golden Delicious apple - peeled, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7517/cherry-nut-cake-ii/"
 }

@@ -22,7 +22,10 @@
     "4 dashes hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56901/salmon-with-tomatoes/"
 }

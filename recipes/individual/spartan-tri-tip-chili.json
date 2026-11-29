@@ -29,7 +29,12 @@
     "1 green bell pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230778/spartan-tri-tip-chili/"
 }

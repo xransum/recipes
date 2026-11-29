@@ -18,7 +18,10 @@
     "1/4 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13092/skillet-chili/"
 }

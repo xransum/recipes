@@ -12,7 +12,10 @@
     "2 cups cornflakes cereal, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53483/coconut-macaroons-iv/"
 }

@@ -15,7 +15,9 @@
     "2 pounds beef chuck steaks, well trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15513/herbed-chuck-steaks/"
 }

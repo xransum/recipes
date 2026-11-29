@@ -22,7 +22,10 @@
     "1 (9 inch) unbaked deep dish pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221977/heides-kentucky-derby-dessert/"
 }

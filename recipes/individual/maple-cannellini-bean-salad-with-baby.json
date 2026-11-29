@@ -23,7 +23,12 @@
     "3 slices bacon, cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228251/maple-cannellini-bean-salad-with-baby/"
 }

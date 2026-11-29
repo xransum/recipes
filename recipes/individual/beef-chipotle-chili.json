@@ -24,7 +24,11 @@
     "1 can (7 oz.) chipotle chilies in adobo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-chipotle-chili.html"
 }

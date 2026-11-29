@@ -16,7 +16,13 @@
     "1/2 cup chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "italian",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13953/chinese-cold-pasta-salad/"
 }

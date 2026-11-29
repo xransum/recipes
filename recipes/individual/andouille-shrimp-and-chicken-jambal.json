@@ -26,7 +26,11 @@
     "1 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241359/andouille-shrimp-and-chicken-jambal/"
 }

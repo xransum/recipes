@@ -11,7 +11,11 @@
     "2 (16 ounce) cans baked beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44525/hawaiian-hot-dog-surprise/"
 }

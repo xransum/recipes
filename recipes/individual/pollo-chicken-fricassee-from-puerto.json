@@ -23,7 +23,10 @@
     "2 fresh or dried bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107613/pollo-chicken-fricassee-from-puerto/"
 }

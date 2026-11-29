@@ -25,7 +25,10 @@
     "2 green bell peppers, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220130/chef-johns-chicken-cacciatore/"
 }

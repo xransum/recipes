@@ -24,7 +24,12 @@
     "1 tsp. chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/braised-beef-stew.html"
 }

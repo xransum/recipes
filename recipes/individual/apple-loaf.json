@@ -19,7 +19,12 @@
     "1 cup apples - peeled, cored and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6891/apple-loaf/"
 }

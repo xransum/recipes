@@ -23,7 +23,11 @@
     "6 ounces shredded cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256994/boxty-with-liver-and-bacon/"
 }

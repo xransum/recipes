@@ -25,7 +25,11 @@
     "10 mussels, cleaned and debearded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238236/italian-cioppino/"
 }

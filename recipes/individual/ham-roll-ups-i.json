@@ -11,7 +11,10 @@
     "2 pounds cooked ham, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23942/ham-roll-ups-i/"
 }

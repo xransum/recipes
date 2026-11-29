@@ -22,7 +22,12 @@
     "12 slices PEPPERIDGE FARM Garlic Texas Toast, prepared as directed on package"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216821/sausage-and-peppers-lasagna/"
 }

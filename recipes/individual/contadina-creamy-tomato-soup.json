@@ -17,7 +17,11 @@
     "Chopped fresh basil (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235490/contadina-creamy-tomato-soup/"
 }

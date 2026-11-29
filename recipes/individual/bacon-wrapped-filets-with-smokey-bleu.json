@@ -25,7 +25,12 @@
     "4 ounces smoked blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255424/bacon-wrapped-filets-with-smokey-bleu/"
 }

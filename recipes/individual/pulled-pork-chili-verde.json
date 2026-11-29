@@ -33,7 +33,13 @@
     "1 (14 ounce) can coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246956/pulled-pork-chili-verde/"
 }

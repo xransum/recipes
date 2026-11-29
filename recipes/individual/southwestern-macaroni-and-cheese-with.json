@@ -20,7 +20,11 @@
     "3 green onions, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241905/southwestern-macaroni-and-cheese-with/"
 }

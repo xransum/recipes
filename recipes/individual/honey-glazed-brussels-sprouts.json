@@ -17,7 +17,10 @@
     "1 tablespoon toasted sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229000/honey-glazed-brussels-sprouts/"
 }

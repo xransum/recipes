@@ -20,7 +20,12 @@
     "1 teaspoon baking soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10381/soft-oatmeal-raisin-cookies/"
 }

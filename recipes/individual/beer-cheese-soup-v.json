@@ -18,7 +18,11 @@
     "1 (12 fluid ounce) can or bottle beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25703/beer-cheese-soup-v/"
 }

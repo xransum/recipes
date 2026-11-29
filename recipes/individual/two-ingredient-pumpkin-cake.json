@@ -10,7 +10,13 @@
     "1 (15 ounce) can pumpkin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77375/two-ingredient-pumpkin-cake/"
 }

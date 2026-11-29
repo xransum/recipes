@@ -9,7 +9,10 @@
     "2 1/2 ounces thin-sliced beef luncheon meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14906/cream-cheese-pickles/"
 }

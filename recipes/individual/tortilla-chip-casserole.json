@@ -15,7 +15,11 @@
     "1/2 cup shredded processed cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16977/tortilla-chip-casserole/"
 }

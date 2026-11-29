@@ -17,7 +17,10 @@
     "1 quart vegetable oil for deep-frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73458/fried-dill-pickles/"
 }

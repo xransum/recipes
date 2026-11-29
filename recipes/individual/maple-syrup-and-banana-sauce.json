@@ -11,7 +11,11 @@
     "3 bananas, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/199893/maple-syrup-and-banana-sauce/"
 }

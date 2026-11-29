@@ -19,7 +19,11 @@
     "1 red bell pepper, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149756/lamb-chops-with-preserved-lemon-moro/"
 }

@@ -15,7 +15,12 @@
     "2 tablespoons chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11853/orzo-with-parmesan-and-basil/"
 }

@@ -12,7 +12,10 @@
     "4 scoops vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237145/creamsicle-punch/"
 }

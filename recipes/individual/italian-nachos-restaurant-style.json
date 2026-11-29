@@ -14,7 +14,10 @@
     "1 1/4 cups pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103990/italian-nachos-restaurant-style/"
 }

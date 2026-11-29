@@ -21,7 +21,13 @@
     "1 teaspoon creme de cassis liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17538/old-fashioned-pound-cake-with-raspber/"
 }

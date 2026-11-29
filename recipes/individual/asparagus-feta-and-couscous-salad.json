@@ -15,7 +15,12 @@
     "Black pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91810/asparagus-feta-and-couscous-salad/"
 }

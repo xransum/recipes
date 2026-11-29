@@ -15,7 +15,11 @@
     "1 cup corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216956/fresh-peach-cobbler/"
 }

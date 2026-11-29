@@ -20,7 +20,10 @@
     "6  onion rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16246/biggest-bestest-burger/"
 }

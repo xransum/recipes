@@ -22,7 +22,13 @@
     "Freshly ground black pepper, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241533/smokey-sausage-kale-sweet-potato-s/"
 }

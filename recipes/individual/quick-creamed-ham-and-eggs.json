@@ -16,7 +16,11 @@
     "4 biscuits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237315/quick-creamed-ham-and-eggs/"
 }

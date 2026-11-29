@@ -9,7 +9,12 @@
     "2 teaspoons chocolate syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27115/chocolate-martini-iii/"
 }

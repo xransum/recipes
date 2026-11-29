@@ -19,7 +19,11 @@
     "1 Red Delicious apple - peeled, cored and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76088/baked-chicken-with-apple-stuffing/"
 }

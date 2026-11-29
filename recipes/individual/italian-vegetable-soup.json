@@ -24,7 +24,12 @@
     "1 cup macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13028/italian-vegetable-soup/"
 }

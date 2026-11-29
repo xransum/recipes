@@ -20,7 +20,11 @@
     "1 pound bittersweet chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44655/willie-cake/"
 }

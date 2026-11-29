@@ -15,7 +15,10 @@
     "1 pound spinach, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228312/bushala-swiss-chard-soup/"
 }

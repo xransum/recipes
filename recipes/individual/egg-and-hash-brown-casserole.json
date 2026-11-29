@@ -23,7 +23,13 @@
     "1 1/2 teaspoons chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218876/egg-and-hash-brown-casserole/"
 }

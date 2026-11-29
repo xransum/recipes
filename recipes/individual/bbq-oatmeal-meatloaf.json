@@ -18,7 +18,13 @@
     "6 slices bacon, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "breakfast",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218588/bbq-oatmeal-meatloaf/"
 }

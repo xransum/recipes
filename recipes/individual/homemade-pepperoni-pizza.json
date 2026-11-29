@@ -30,7 +30,10 @@
     "1 cup shredded mozzarella cheese, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240376/homemade-pepperoni-pizza/"
 }

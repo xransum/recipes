@@ -14,7 +14,11 @@
     "1/4 cup mashed ripe banana"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247058/egg-and-peach-mash/"
 }

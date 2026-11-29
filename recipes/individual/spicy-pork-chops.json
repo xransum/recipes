@@ -16,7 +16,10 @@
     "1 green bell pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71334/spicy-pork-chops/"
 }

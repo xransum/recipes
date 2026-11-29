@@ -19,7 +19,10 @@
     "1 (6 ounce) can sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8695/chicken-supreme-ii/"
 }

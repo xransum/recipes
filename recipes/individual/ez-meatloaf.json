@@ -15,7 +15,9 @@
     "1 (28 ounce) jar pasta sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26603/ez-meatloaf/"
 }

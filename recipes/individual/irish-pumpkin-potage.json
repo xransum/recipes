@@ -20,7 +20,10 @@
     "1 teaspoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13798/irish-pumpkin-potage/"
 }

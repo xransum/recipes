@@ -14,7 +14,11 @@
     "12 ounces any flavor fruit jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9938/grannys-filled-cookies/"
 }

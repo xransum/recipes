@@ -20,7 +20,11 @@
     "1 (14 ounce) jar pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111368/pinwheel-italian-calzones/"
 }

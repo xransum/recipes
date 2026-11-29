@@ -21,7 +21,10 @@
     "2 lemons, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42756/baked-stuffed-clams/"
 }

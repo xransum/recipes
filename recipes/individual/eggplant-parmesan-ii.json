@@ -16,7 +16,12 @@
     "1/2 teaspoon dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25321/eggplant-parmesan-ii/"
 }

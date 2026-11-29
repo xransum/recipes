@@ -18,7 +18,10 @@
     "1 teaspoon dried parsley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240573/jans-loaded-pizza-fries/"
 }

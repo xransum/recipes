@@ -18,7 +18,9 @@
     "6 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/183365/warm-tuna-buns/"
 }

@@ -15,7 +15,10 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163630/poached-eggs-and-asparagus/"
 }

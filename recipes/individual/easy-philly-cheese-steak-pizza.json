@@ -19,7 +19,14 @@
     "2 cups shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mushroom",
+    "pizza",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244459/easy-philly-cheese-steak-pizza/"
 }

@@ -9,7 +9,10 @@
     "1 (.88 ounce) package McCormick Gluten-Free Turkey Gravy Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238481/turkey-gravy-from-mccormick/"
 }

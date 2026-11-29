@@ -18,7 +18,12 @@
     "1 (1 pound) package potato gnocchi"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142663/aussie-beef-and-peppers-with-gnocchi/"
 }

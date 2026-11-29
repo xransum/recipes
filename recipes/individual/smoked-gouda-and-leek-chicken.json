@@ -14,7 +14,12 @@
     "4 thin slices prosciutto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172926/smoked-gouda-and-leek-chicken/"
 }

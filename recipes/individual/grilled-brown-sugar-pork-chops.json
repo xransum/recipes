@@ -17,7 +17,11 @@
     "6 boneless pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35200/grilled-brown-sugar-pork-chops/"
 }

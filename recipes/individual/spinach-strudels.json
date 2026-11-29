@@ -22,7 +22,9 @@
     "1/2 cup plain bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85149/spinach-strudels/"
 }

@@ -21,7 +21,10 @@
     "2 leaves Chinese cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202388/chinese-pearl-meatballs/"
 }

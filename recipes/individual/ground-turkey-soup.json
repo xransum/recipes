@@ -15,7 +15,12 @@
     "1 cup pearl barley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12895/ground-turkey-soup/"
 }

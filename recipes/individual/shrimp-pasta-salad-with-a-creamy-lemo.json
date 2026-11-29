@@ -27,7 +27,15 @@
     "1/2 lemon, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "italian",
+    "pasta",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237178/shrimp-pasta-salad-with-a-creamy-lemo/"
 }

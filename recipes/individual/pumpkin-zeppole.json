@@ -21,7 +21,10 @@
     "Canola oil, for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245270/pumpkin-zeppole/"
 }

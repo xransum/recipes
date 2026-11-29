@@ -34,7 +34,13 @@
     "Handful of fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "sauce",
+    "tomato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-ravioli-with-fresh-tomato-sauce.html"
 }

@@ -13,7 +13,13 @@
     "1 (16 ounce) package beef frankfurters, cut into bite size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22901/hot-dog-soup/"
 }

@@ -21,7 +21,12 @@
     "1/2 cup shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22516/magic-mango-bread/"
 }

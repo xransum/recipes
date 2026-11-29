@@ -20,7 +20,11 @@
     "3 cups oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150227/fried-katayef-egyptian-dessert/"
 }

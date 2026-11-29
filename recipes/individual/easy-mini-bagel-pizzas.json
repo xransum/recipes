@@ -12,7 +12,10 @@
     "16 slices turkey pepperoni (such as Hormel)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232789/easy-mini-bagel-pizzas/"
 }

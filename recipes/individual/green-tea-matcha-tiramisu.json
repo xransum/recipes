@@ -22,7 +22,10 @@
     "3 strawberries, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242235/green-tea-matcha-tiramisu/"
 }

@@ -14,7 +14,13 @@
     "1 dash Dash of nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "make-ahead",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75611/freezer-peach-pie-filling/"
 }

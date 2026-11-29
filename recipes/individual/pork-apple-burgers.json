@@ -16,7 +16,10 @@
     "1 (20 ounce) can sliced pineapple, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18008/pork-apple-burgers/"
 }

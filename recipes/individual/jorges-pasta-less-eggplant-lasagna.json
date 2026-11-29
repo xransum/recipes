@@ -36,7 +36,12 @@
     "8 ounces frozen chopped spinach, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220426/jorges-pasta-less-eggplant-lasagna/"
 }

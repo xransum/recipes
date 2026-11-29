@@ -23,7 +23,10 @@
     "1/4 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221402/authentic-polish-pickle-soup-zupa-or/"
 }

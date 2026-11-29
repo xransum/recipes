@@ -23,7 +23,12 @@
     "2 (8 ounce) containers creme fraiche"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22169/macaroni-and-peppers-in-white-sauce/"
 }

@@ -19,7 +19,10 @@
     "1 cup barley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13283/beef-and-barley-soup-i/"
 }

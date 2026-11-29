@@ -18,7 +18,12 @@
     "1/2 teaspoon garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219769/dirty-alfredo/"
 }

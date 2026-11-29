@@ -16,7 +16,11 @@
     "2 eggs, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230215/bacon-sweet-potato-cornbread/"
 }

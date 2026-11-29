@@ -16,7 +16,12 @@
     "1 cup miniature marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15191/chocolate-peanut-butter-pie-v/"
 }

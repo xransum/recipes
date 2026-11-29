@@ -16,7 +16,11 @@
     "3 cups shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103375/jalapeno-and-monterey-jack-grits/"
 }

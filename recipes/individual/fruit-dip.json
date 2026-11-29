@@ -10,7 +10,10 @@
     "1/8 teaspoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19055/fruit-dip/"
 }

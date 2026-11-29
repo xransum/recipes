@@ -12,7 +12,10 @@
     "1 cup cold brew coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255355/banana-milk-coffee/"
 }

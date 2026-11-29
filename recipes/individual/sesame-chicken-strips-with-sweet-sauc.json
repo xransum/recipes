@@ -18,7 +18,10 @@
     "2 tablespoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24799/sesame-chicken-strips-with-sweet-sauc/"
 }

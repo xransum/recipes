@@ -20,7 +20,10 @@
     "1 dash hot pepper sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45562/shrimp-over-cheese-grits/"
 }

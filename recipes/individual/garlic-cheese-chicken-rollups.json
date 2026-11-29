@@ -13,7 +13,11 @@
     "1 (7 ounce) package garlic cheese spread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15448/garlic-cheese-chicken-rollups/"
 }

@@ -16,7 +16,10 @@
     "1 (1.5 ounce) bar milk chocolate candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7764/death-by-chocolate-i/"
 }

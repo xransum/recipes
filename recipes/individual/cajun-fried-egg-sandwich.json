@@ -18,7 +18,12 @@
     "1 slice tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "fried",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244476/cajun-fried-egg-sandwich/"
 }

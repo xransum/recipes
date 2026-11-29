@@ -24,7 +24,10 @@
     "1 tablespoon orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87249/tuna-with-rice-pilaf/"
 }

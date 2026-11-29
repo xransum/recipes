@@ -13,7 +13,11 @@
     "1/2 cup peppercorn Ranch salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54607/teriyaki-mushrooms/"
 }

@@ -28,7 +28,11 @@
     "1 tablespoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236286/jalapeno-apple-hot-wings/"
 }

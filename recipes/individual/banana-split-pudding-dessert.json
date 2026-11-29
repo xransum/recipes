@@ -24,7 +24,11 @@
     "12 maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240307/banana-split-pudding-dessert/"
 }

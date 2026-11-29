@@ -20,7 +20,10 @@
     "1 (26 ounce) jar tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232853/accidental-spicy-spinach-shells/"
 }

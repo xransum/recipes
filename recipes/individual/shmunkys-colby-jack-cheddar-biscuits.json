@@ -19,7 +19,10 @@
     "1 cup 2% milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214647/shmunkys-colby-jack-cheddar-biscuits/"
 }

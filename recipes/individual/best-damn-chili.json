@@ -38,7 +38,11 @@
     "1/2 teaspoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233613/best-damn-chili/"
 }

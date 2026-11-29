@@ -13,7 +13,11 @@
     "1 (29 ounce) can sliced peaches in light syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22778/southern-peach-cobbler/"
 }

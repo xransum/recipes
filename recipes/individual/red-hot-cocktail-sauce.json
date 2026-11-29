@@ -9,7 +9,13 @@
     "1 habanero pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16989/red-hot-cocktail-sauce/"
 }

@@ -23,7 +23,11 @@
     "1 (12 ounce) can cherry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245751/pretty-much-a-piece-of-heaven-black/"
 }

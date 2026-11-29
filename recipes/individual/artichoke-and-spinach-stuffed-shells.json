@@ -23,7 +23,10 @@
     "1/2 cup grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220990/artichoke-and-spinach-stuffed-shells/"
 }

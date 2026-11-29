@@ -22,7 +22,10 @@
     "¼ teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105570/best-meatloaf-in-the-whole-wide-world/"
 }

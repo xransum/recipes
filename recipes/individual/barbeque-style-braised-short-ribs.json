@@ -19,7 +19,10 @@
     "1 cup beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218722/barbeque-style-braised-short-ribs/"
 }

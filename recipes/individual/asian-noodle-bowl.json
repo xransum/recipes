@@ -21,7 +21,11 @@
     "Soy sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233870/asian-noodle-bowl/"
 }

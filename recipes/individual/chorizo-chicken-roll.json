@@ -16,7 +16,11 @@
     "1 1/2 teaspoons olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105084/chorizo-chicken-roll/"
 }

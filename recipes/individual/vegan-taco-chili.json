@@ -15,7 +15,14 @@
     "1 (11 ounce) can Mexican-style corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "mushroom",
+    "sandwich",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21111/vegan-taco-chili/"
 }

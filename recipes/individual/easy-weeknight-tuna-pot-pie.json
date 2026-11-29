@@ -15,7 +15,11 @@
     "1 (8 ounce) package refrigerated crescent rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79601/easy-weeknight-tuna-pot-pie/"
 }

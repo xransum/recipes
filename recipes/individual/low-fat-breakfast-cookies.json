@@ -22,7 +22,12 @@
     "1/2 cup dried cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228017/low-fat-breakfast-cookies/"
 }

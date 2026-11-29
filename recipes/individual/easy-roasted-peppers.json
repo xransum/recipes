@@ -8,7 +8,12 @@
     "6 red bell peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14101/easy-roasted-peppers/"
 }

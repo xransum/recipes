@@ -32,7 +32,11 @@
     "1 tablespoon Stevia In The Raw (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256464/cherry-lattice-pie/"
 }

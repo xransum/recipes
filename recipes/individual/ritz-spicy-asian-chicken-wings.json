@@ -22,7 +22,11 @@
     "2 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235908/ritz-spicy-asian-chicken-wings/"
 }

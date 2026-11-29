@@ -26,7 +26,12 @@
     "1 teaspoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mushroom",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145494/black-eyed-pea-pie/"
 }

@@ -11,7 +11,12 @@
     "1 (12 ounce) container frozen whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233560/apple-salad/"
 }

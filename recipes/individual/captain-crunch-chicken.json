@@ -10,7 +10,9 @@
     "5 cups dry sweetened cereal, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15128/captain-crunch-chicken/"
 }

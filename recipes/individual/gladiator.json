@@ -10,7 +10,10 @@
     "1 fluid ounce lemon-lime soda (such as Sprite)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237408/gladiator/"
 }

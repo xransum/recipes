@@ -20,7 +20,10 @@
     "1 tablespoon brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "frosting"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245259/stuffing-meatloaf-with-a-sweet-glaze/"
 }

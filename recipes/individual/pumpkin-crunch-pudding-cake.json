@@ -23,7 +23,12 @@
     "1 teaspoon pumpkin pie spice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255490/pumpkin-crunch-pudding-cake/"
 }

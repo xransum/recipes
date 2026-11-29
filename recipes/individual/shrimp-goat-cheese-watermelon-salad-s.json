@@ -20,7 +20,12 @@
     "4 sprigs fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241442/shrimp-goat-cheese-watermelon-salad-s/"
 }

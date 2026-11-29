@@ -18,7 +18,11 @@
     "2 tablespoons Dijon-style mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76992/classic-american-style-potato-salad/"
 }

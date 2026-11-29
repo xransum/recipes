@@ -20,7 +20,10 @@
     "1 egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22671/beef-and-biscuit/"
 }

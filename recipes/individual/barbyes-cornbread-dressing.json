@@ -20,7 +20,12 @@
     "1/2 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15890/barbyes-cornbread-dressing/"
 }

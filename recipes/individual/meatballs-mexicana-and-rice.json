@@ -29,7 +29,10 @@
     "1 (11 ounce) can Mexican-style corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160027/meatballs-mexicana-and-rice/"
 }

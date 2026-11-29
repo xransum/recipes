@@ -20,7 +20,11 @@
     "1 tablespoon hot water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233360/darins-vegetable-spaghetti-sauce/"
 }

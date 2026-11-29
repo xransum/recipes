@@ -30,7 +30,12 @@
     "1/4 cup slivered fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/tortellini-in-broth.html"
 }

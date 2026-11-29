@@ -18,7 +18,10 @@
     "1 bunch fresh parsley, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155552/lemony-quinoa/"
 }

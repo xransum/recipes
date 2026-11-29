@@ -10,7 +10,11 @@
     "½ teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27261/ham-with-redeye-gravy/"
 }

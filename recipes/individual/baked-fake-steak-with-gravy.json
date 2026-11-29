@@ -21,7 +21,11 @@
     "1 (.75 ounce) packet dry brown gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51011/baked-fake-steak-with-gravy/"
 }

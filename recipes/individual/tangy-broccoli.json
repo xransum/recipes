@@ -10,7 +10,9 @@
     "4 ounces process cheese food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18341/tangy-broccoli/"
 }

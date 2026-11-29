@@ -24,7 +24,12 @@
     "1 tomato, seeded and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233900/spicy-fish-tacos-with-fresh-lime-sauc/"
 }

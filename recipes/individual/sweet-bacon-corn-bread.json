@@ -21,7 +21,10 @@
     "Reynolds Bakeware Pan"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238762/sweet-bacon-corn-bread/"
 }

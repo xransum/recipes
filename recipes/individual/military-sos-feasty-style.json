@@ -15,7 +15,10 @@
     "3 sprigs fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55079/military-sos-feasty-style/"
 }

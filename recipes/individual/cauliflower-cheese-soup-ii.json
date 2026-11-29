@@ -13,7 +13,13 @@
     "2 pounds processed cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25695/cauliflower-cheese-soup-ii/"
 }

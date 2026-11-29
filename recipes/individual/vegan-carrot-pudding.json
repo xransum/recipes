@@ -19,7 +19,11 @@
     "2 cups shredded carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231623/vegan-carrot-pudding/"
 }

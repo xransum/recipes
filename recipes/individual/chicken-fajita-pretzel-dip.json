@@ -17,7 +17,13 @@
     "1 (7.2 ounce) package Original Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "mexican",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247406/chicken-fajita-pretzel-dip/"
 }

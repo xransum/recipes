@@ -26,7 +26,11 @@
     "1/4 cup Parmesan-Romano cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232815/bleu-baked-chicken-and-rice/"
 }

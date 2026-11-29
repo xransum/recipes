@@ -12,7 +12,12 @@
     "24 chocolate covered graham cracker cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8403/cupcake-graveyard/"
 }

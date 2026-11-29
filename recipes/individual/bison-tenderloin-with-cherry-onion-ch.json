@@ -26,7 +26,11 @@
     "Salt and black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "indian",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233877/bison-tenderloin-with-cherry-onion-ch/"
 }

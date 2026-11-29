@@ -16,7 +16,11 @@
     "1 cup blueberries, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6766/oatmeal-blueberry-muffins/"
 }

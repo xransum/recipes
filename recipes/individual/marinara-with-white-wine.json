@@ -21,7 +21,10 @@
     "1 small bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130869/marinara-with-white-wine/"
 }

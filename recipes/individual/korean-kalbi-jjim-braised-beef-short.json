@@ -27,7 +27,13 @@
     "2 green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246648/korean-kalbi-jjim-braised-beef-short/"
 }

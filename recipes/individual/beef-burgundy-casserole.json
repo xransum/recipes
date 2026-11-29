@@ -16,7 +16,11 @@
     "4 cups cooked egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14686/beef-burgundy-casserole/"
 }

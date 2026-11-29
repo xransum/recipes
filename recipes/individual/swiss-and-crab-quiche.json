@@ -18,7 +18,11 @@
     "1 (9 inch) unbaked pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229200/swiss-and-crab-quiche/"
 }

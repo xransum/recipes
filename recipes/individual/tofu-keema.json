@@ -19,7 +19,11 @@
     "1  fresh jalapeno pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43805/tofu-keema/"
 }

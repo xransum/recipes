@@ -20,7 +20,13 @@
     "2 Roma tomatoes, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "quick",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220231/easy-salmon-whole-wheat-pasta-salad/"
 }

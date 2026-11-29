@@ -9,7 +9,12 @@
     "1 small apple - peeled, cored and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73110/peanut-butter-and-apple-sandwich/"
 }

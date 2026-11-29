@@ -14,7 +14,14 @@
     "2 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "italian",
+    "sandwich",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66248/smoked-mozzarella-and-pesto-sandwich/"
 }

@@ -13,7 +13,12 @@
     "4 chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202784/easy-spicy-mexican-american-chicken/"
 }

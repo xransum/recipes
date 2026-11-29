@@ -12,7 +12,9 @@
     "4 scoops low-fat vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77430/balsamic-strawberries/"
 }

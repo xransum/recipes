@@ -19,7 +19,11 @@
     "3/4 cup brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233925/chicken-and-brown-rice-soup/"
 }

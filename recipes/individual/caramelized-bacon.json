@@ -11,7 +11,9 @@
     "1 pound sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38554/caramelized-bacon/"
 }

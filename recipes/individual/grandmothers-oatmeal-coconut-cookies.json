@@ -22,7 +22,13 @@
     "1 cup flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "coconut",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231430/grandmothers-oatmeal-coconut-cookies/"
 }

@@ -19,7 +19,12 @@
     "1/2 teaspoon liquid aminos"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233657/spicy-egg-cucumber-salad/"
 }

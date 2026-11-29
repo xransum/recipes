@@ -19,7 +19,11 @@
     "1/2 cup shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147094/chocolaty-caramel-nut-popcorn/"
 }

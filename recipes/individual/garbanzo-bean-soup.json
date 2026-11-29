@@ -13,7 +13,11 @@
     "1 cup acini di pepe pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55059/garbanzo-bean-soup/"
 }

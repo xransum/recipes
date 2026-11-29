@@ -16,7 +16,11 @@
     "1 cup cooked quinoa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242036/buffalo-chicken-quinoa-bites/"
 }

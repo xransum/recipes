@@ -16,7 +16,12 @@
     "paprika for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214713/potato-salad-deviled-eggs/"
 }

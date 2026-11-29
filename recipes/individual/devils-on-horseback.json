@@ -15,7 +15,9 @@
     "10 bacon slices, cut in half crosswise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215385/devils-on-horseback/"
 }

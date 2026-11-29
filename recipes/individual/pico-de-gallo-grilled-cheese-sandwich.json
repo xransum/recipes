@@ -18,7 +18,14 @@
     "10 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "sandwich",
+    "summer",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235970/pico-de-gallo-grilled-cheese-sandwich/"
 }

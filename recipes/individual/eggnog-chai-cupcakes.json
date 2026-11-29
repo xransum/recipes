@@ -21,7 +21,9 @@
     "1 teaspoon rum extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245176/eggnog-chai-cupcakes/"
 }

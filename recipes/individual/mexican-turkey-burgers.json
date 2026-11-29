@@ -22,7 +22,10 @@
     "2 cups shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59507/mexican-turkey-burgers/"
 }

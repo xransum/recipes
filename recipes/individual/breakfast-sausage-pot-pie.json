@@ -16,7 +16,11 @@
     "1  egg, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255972/breakfast-sausage-pot-pie/"
 }

@@ -13,7 +13,10 @@
     "2 quarts boiling beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30782/liver-dumplings/"
 }

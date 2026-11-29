@@ -37,7 +37,14 @@
     "1 green onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "indian",
+    "potato",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246560/fried-chicken-biryani-filipino-style/"
 }

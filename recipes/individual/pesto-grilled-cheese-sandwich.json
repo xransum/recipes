@@ -15,7 +15,15 @@
     "1 slice American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "italian",
+    "sandwich",
+    "sauce",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189891/pesto-grilled-cheese-sandwich/"
 }

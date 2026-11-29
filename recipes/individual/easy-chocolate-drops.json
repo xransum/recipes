@@ -10,7 +10,11 @@
     "3 cups whole wheat flake cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15558/easy-chocolate-drops/"
 }

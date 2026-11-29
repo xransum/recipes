@@ -18,7 +18,12 @@
     "12  lasagna noodles, uncooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217195/simply-lasagna/"
 }

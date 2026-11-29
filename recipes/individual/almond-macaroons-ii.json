@@ -13,7 +13,10 @@
     "2 drops red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17430/almond-macaroons-ii/"
 }

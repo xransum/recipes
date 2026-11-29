@@ -18,7 +18,11 @@
     "1 (3 pound) beef brisket"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206870/beef-brisket-with-chipotle-tomatillo/"
 }

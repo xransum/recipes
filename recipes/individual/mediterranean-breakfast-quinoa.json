@@ -16,7 +16,11 @@
     "5 dried apricots, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217006/mediterranean-breakfast-quinoa/"
 }

@@ -11,7 +11,10 @@
     "1 carrot"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19687/cream-cheese-penguins/"
 }

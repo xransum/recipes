@@ -23,7 +23,13 @@
     "1 (6 ounce) package fresh baby spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256553/skillet-breakfast-pizza/"
 }

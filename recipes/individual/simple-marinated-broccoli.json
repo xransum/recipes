@@ -11,7 +11,11 @@
     "3 heads broccoli, cut into florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232574/simple-marinated-broccoli/"
 }

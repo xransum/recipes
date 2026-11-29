@@ -23,7 +23,12 @@
     "1/2 cup minced onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215732/a-green-bean-and-walnut-casserole/"
 }

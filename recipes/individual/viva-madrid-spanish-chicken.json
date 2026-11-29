@@ -20,7 +20,10 @@
     "dried thyme to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77144/viva-madrid-spanish-chicken/"
 }

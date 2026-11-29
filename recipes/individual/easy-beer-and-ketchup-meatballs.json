@@ -15,7 +15,10 @@
     "1 onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16234/easy-beer-and-ketchup-meatballs/"
 }

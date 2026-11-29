@@ -11,7 +11,11 @@
     "1 large Granny Smith apple, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219040/cinnamon-apple-and-havarti-tea-sandwi/"
 }

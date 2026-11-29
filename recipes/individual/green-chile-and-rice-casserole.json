@@ -13,7 +13,11 @@
     "1 (16 ounce) package shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45212/green-chile-and-rice-casserole/"
 }

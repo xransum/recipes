@@ -14,7 +14,11 @@
     "1/2 (8 ounce) container frozen whipped topping (such as Cool Whip), thawed, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239125/chocolate-silk-pie/"
 }

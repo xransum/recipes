@@ -13,7 +13,11 @@
     "4 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14715/easy-teriyaki-chops/"
 }

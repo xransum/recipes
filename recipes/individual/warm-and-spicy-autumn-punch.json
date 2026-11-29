@@ -16,7 +16,11 @@
     "2 1/4 cups pineapple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20505/warm-and-spicy-autumn-punch/"
 }

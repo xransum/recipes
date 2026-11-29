@@ -20,7 +20,12 @@
     "1 1/2 cups cubed fully cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236002/cheddar-ham-chowder/"
 }

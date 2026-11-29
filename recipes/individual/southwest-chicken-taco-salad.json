@@ -30,7 +30,13 @@
     "1/2 cup ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "mexican",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237459/southwest-chicken-taco-salad/"
 }

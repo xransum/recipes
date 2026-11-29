@@ -12,7 +12,12 @@
     "3 cups coarsely crushed chocolate creme-filled sandwich cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77307/cookies-n-creme-fudge/"
 }

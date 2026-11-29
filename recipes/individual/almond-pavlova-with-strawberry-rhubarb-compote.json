@@ -30,7 +30,11 @@
     "2 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/almond-pavlova-with-strawberry-rhubarb-compote.html"
 }

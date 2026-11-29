@@ -13,7 +13,12 @@
     "3 fluid ounces chilled club soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168925/strawberry-gin-cocktail/"
 }

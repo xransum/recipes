@@ -12,7 +12,10 @@
     "10 slices bacon, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9309/water-chestnut-wraparounds/"
 }

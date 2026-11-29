@@ -24,7 +24,11 @@
     "1 fresh blackberry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231770/raspberry-cake-topped-with-fruit/"
 }

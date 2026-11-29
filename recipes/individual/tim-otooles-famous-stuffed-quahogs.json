@@ -19,7 +19,10 @@
     "1/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213766/tim-otooles-famous-stuffed-quahogs/"
 }

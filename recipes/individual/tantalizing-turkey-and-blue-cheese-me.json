@@ -21,7 +21,11 @@
     "1 teaspoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148910/tantalizing-turkey-and-blue-cheese-me/"
 }

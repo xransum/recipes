@@ -16,7 +16,11 @@
     "1/2 (10.5 ounce) package miniature marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229691/mashed-sweet-potatoes-with-marshmallo/"
 }

@@ -12,7 +12,10 @@
     "1 (12 ounce) container frozen whipped topping (Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235747/pear-salad/"
 }

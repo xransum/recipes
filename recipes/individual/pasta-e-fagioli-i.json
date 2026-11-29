@@ -18,7 +18,11 @@
     "1/4 pound seashell pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13238/pasta-e-fagioli-i/"
 }

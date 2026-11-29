@@ -22,7 +22,13 @@
     "1/4 cup strawberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24933/strawberry-cheesecake-muffins/"
 }

@@ -14,7 +14,11 @@
     "1/2 cup sliced green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216942/maple-glazed-chicken-with-sweet-potat/"
 }

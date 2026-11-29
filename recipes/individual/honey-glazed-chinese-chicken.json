@@ -13,7 +13,10 @@
     "1 green onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216966/honey-glazed-chinese-chicken/"
 }

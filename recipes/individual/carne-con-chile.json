@@ -14,7 +14,9 @@
     "2 pounds pork stew meat, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217165/carne-con-chile/"
 }

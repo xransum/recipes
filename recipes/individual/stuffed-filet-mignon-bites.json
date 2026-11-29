@@ -15,7 +15,10 @@
     "20 slices thinly sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150289/stuffed-filet-mignon-bites/"
 }

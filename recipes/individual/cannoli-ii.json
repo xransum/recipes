@@ -22,7 +22,11 @@
     "1/2 cup candied cherries (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15186/cannoli-ii/"
 }

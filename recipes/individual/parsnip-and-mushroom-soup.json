@@ -20,7 +20,12 @@
     "kosher salt to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130735/parsnip-and-mushroom-soup/"
 }

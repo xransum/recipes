@@ -15,7 +15,10 @@
     "2 cups white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9071/aunt-wandas-turkey-carcass-soup/"
 }

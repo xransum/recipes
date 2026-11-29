@@ -14,7 +14,11 @@
     "2 cups favorite barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105626/chicken-and-potato-parcels/"
 }

@@ -18,7 +18,10 @@
     "3/4 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17611/blueberry-pancakes/"
 }

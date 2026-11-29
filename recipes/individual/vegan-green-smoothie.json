@@ -11,7 +11,11 @@
     "5 dates, pitted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245302/vegan-green-smoothie/"
 }

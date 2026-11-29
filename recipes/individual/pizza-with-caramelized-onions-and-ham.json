@@ -17,7 +17,11 @@
     "5 oz. (155 g) ham, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pizza-with-caramelized-onions-and-ham.html"
 }

@@ -20,7 +20,12 @@
     "8 ounces goat cheese, cut into large chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40341/rigatoni-with-eggplant-mushrooms-and/"
 }

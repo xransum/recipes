@@ -17,7 +17,11 @@
     "1/4 bunch fresh spinach, tough stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143069/super-delicious-zuppa-toscana/"
 }

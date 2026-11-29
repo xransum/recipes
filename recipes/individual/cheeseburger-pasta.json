@@ -12,7 +12,11 @@
     "2 cups uncooked medium shell-shaped pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151614/cheeseburger-pasta/"
 }

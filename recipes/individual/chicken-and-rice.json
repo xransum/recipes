@@ -10,7 +10,10 @@
     "1 (10.75 ounce) can  condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8909/chicken-and-rice/"
 }

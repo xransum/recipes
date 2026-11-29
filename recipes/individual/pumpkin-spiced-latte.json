@@ -13,7 +13,10 @@
     "3 pinches pumpkin pie spice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/127890/pumpkin-spiced-latte/"
 }

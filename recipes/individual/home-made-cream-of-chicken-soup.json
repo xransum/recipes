@@ -15,7 +15,10 @@
     "1/2 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13179/home-made-cream-of-chicken-soup/"
 }

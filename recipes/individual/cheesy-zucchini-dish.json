@@ -21,7 +21,10 @@
     "⅓ cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13853/cheesy-zucchini-dish/"
 }

@@ -12,7 +12,10 @@
     "1  ripe mango, peeled and diced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34102/fruity-chicken-salad/"
 }

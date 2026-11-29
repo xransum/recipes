@@ -26,7 +26,12 @@
     "3 grapefruit, peeled and segmented, juices reserved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/angel-food-cake-with-grapefruit.html"
 }

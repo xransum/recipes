@@ -23,7 +23,13 @@
     "4 cups shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71380/poblano-chicken-enchilada-casserole/"
 }

@@ -19,7 +19,14 @@
     "1 (10 ounce) bag mixed salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "grilled",
+    "mushroom",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150288/grilled-mushroom-sandwich-with-citrus/"
 }

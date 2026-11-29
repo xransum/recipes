@@ -10,7 +10,11 @@
     "1/2 teaspoon ground mustard (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232670/white-cheddar-and-horseradish-spread/"
 }

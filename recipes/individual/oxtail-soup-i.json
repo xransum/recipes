@@ -23,7 +23,11 @@
     "2 ounces dried mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12913/oxtail-soup-i/"
 }

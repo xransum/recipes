@@ -10,7 +10,12 @@
     "1 (8 ounce) can cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246602/cranberry-brie-holiday-bites/"
 }

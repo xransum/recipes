@@ -16,7 +16,11 @@
     "1 (17.25 ounce) package frozen puff pastry, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82469/asparagus-and-mushroom-puff-pastry-pi/"
 }

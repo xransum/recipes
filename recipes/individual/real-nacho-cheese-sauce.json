@@ -14,7 +14,11 @@
     "1/2 teaspoon hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246530/real-nacho-cheese-sauce/"
 }

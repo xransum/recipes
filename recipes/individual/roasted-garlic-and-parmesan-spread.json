@@ -15,7 +15,14 @@
     "salt to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "italian",
+    "roasted",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238675/roasted-garlic-and-parmesan-spread/"
 }

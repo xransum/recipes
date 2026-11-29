@@ -17,7 +17,11 @@
     "7 fluid ounces low-sodium chicken broth, or more if needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220789/semi-indulgent-easy-brown-rice/"
 }

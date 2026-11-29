@@ -26,7 +26,10 @@
     "5 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/green-garlic-and-spinach-souffle.html"
 }

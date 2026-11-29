@@ -12,7 +12,12 @@
     "6 pita breads"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "indian",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14513/tandoori-grilled-chicken/"
 }

@@ -13,7 +13,10 @@
     "1 small orange, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212669/easy-orange-duck/"
 }

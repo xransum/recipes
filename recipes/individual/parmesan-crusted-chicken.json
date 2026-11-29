@@ -13,7 +13,11 @@
     "4 teaspoons Italian seasoned dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219431/parmesan-crusted-chicken/"
 }

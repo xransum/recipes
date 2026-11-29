@@ -18,7 +18,12 @@
     "2 carrots, cut into rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "pumpkin",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234647/sweet-roasted-autumn-root-vegetables/"
 }

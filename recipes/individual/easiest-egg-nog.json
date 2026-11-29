@@ -11,7 +11,10 @@
     "1 dash ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18387/easiest-egg-nog/"
 }

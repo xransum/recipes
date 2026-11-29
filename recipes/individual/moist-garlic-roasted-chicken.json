@@ -13,7 +13,11 @@
     "6 sprigs thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104934/moist-garlic-roasted-chicken/"
 }

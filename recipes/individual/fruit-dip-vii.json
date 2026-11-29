@@ -8,7 +8,10 @@
     "1 (1.55 ounce) bar milk chocolate with crispy rice, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25182/fruit-dip-vii/"
 }

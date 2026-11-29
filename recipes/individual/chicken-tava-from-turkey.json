@@ -19,7 +19,12 @@
     "8 pepperoncini peppers (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59332/chicken-tava-from-turkey/"
 }

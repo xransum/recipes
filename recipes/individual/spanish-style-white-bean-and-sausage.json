@@ -20,7 +20,11 @@
     "12 ounces kale, stems removed and leaves coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81283/spanish-style-white-bean-and-sausage/"
 }

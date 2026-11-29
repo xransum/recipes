@@ -18,7 +18,12 @@
     "1 cup cubed cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47525/ham-and-cheesy-potatoes/"
 }

@@ -24,24 +24,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Food Processor",
-    "Fruit",
-    "Ginger",
-    "Dessert",
-    "Bake",
-    "Christmas",
-    "Thanksgiving",
-    "Dried Fruit",
-    "Raisin",
-    "Apple",
-    "Spice",
-    "Winter",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "dessert",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/spiced-apple-pie-with-raisins-104530"

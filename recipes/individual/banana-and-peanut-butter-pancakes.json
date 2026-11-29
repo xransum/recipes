@@ -15,7 +15,11 @@
     "1 small banana, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110248/banana-and-peanut-butter-pancakes/"
 }

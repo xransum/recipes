@@ -29,7 +29,10 @@
     "salt and freshly ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213620/sweet-and-sour-cabbage-soup/"
 }

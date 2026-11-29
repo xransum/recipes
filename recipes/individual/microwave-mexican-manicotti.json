@@ -20,7 +20,10 @@
     "chopped green onions for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139726/microwave-mexican-manicotti/"
 }

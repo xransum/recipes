@@ -24,7 +24,10 @@
     "1 (20 ounce) can sauerkraut, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109571/sauerkraut-on-bread-dough/"
 }

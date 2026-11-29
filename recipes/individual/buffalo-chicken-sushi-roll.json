@@ -16,7 +16,12 @@
     "French-fried onions (such as French's) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "bread",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239021/buffalo-chicken-sushi-roll/"
 }

@@ -23,7 +23,10 @@
     "1/2 cup crumbled queso fresco"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235332/chicken-enchiladas-verdes/"
 }

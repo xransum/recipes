@@ -18,7 +18,10 @@
     "2 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246295/hanger-steak-with-shiitakes-cranberr/"
 }

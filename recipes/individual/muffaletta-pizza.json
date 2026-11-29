@@ -31,7 +31,12 @@
     "4 ounces thinly sliced prosciutto, cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26871/muffaletta-pizza/"
 }

@@ -19,7 +19,11 @@
     "1/2 cup grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246448/whole-family-pasta-with-broccoli-and/"
 }

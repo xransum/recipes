@@ -22,7 +22,10 @@
     "1 teaspoon minced crisp-cooked bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246310/hamachi-tostada/"
 }

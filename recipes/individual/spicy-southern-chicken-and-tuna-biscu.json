@@ -19,7 +19,12 @@
     "1 head lettuce, leaves rinsed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200658/spicy-southern-chicken-and-tuna-biscu/"
 }

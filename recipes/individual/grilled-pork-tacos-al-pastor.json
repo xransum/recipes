@@ -34,7 +34,13 @@
     "1 large jalapeno pepper, thinly sliced - or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "mexican",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234270/grilled-pork-tacos-al-pastor/"
 }

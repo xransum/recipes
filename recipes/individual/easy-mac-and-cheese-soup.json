@@ -14,7 +14,13 @@
     "1 cup cubed cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23858/easy-mac-and-cheese-soup/"
 }

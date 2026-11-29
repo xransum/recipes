@@ -15,7 +15,11 @@
     "1 large orange, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/197655/manteca-fried-carnitas/"
 }

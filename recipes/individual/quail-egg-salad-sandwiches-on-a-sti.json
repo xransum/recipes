@@ -17,7 +17,11 @@
     "1/4 teaspoon ground paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239819/quail-egg-salad-sandwiches-on-a-sti/"
 }

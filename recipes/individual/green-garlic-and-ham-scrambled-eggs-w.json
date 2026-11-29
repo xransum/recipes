@@ -16,7 +16,12 @@
     "1/2 cup shredded white Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202089/green-garlic-and-ham-scrambled-eggs-w/"
 }

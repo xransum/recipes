@@ -20,7 +20,10 @@
     "3 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33182/souffle-a-la-kc/"
 }

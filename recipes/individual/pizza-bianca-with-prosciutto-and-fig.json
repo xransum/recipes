@@ -28,7 +28,12 @@
     "4 1/2 oz. Parmigiano-Reggiano cheese, shaved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pizza-bianca-with-prosciutto-and-fig.html"
 }

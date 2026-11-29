@@ -14,7 +14,12 @@
     "1 (12 ounce) can cherry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "french",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217872/moms-french-cherry-cream-pie/"
 }

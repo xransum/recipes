@@ -15,7 +15,12 @@
     "1 cup cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/185675/leftover-turkey-cheesecake/"
 }

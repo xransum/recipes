@@ -23,7 +23,11 @@
     "12 ounces processed cheese food (such as Velveeta), cut into 1/2-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234800/sausage-and-macaroni-bake/"
 }

@@ -22,7 +22,11 @@
     "2 tablespoons chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255640/moms-comforting-chicken-stew/"
 }

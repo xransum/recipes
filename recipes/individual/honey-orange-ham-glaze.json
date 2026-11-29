@@ -8,7 +8,11 @@
     "3/4 cup orange marmalade"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "frosting",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220958/honey-orange-ham-glaze/"
 }

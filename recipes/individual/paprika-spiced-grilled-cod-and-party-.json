@@ -24,7 +24,15 @@
     "4 flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "mexican",
+    "sauce",
+    "seafood",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215627/paprika-spiced-grilled-cod-and-party-/"
 }

@@ -16,7 +16,10 @@
     "1 (1 pound) loaf dry white bread, crusts removed and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25264/grandma-newmans-potato-and-sausage-s/"
 }

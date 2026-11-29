@@ -15,7 +15,11 @@
     "1/4 cup flaked coconut, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12323/fresh-peach-angel-pie/"
 }

@@ -22,7 +22,11 @@
     "1/2 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234904/peanut-butter-meringue-pie/"
 }

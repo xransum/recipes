@@ -15,7 +15,11 @@
     "1 tablespoon chopped fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241320/cheesy-egg-in-a-bowl/"
 }

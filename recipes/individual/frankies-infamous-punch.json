@@ -10,7 +10,11 @@
     "2 liters carbonated water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20432/frankies-infamous-punch/"
 }

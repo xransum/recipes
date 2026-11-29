@@ -23,7 +23,12 @@
     "1 (8 ounce) package farfalle (bow tie) pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26472/the-best-chicken-soup-ever/"
 }

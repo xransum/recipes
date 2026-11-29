@@ -19,7 +19,10 @@
     "6 pounds beef steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17404/johns-mango-steak/"
 }

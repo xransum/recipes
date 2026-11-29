@@ -34,7 +34,11 @@
     "Cilantro or Thai basil for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247016/thai-spicy-tuna-lettuce-wraps/"
 }

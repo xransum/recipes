@@ -18,7 +18,9 @@
     "8 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218788/fayes-duck-dressing/"
 }

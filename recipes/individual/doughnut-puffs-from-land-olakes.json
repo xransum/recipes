@@ -27,7 +27,10 @@
     "LAND O LAKES Butter with Canola Oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247002/doughnut-puffs-from-land-olakes/"
 }

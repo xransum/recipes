@@ -20,7 +20,12 @@
     "1 (4 ounce) package feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82746/gourmet-white-pizza/"
 }

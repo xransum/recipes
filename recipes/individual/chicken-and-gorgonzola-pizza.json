@@ -22,7 +22,13 @@
     "4 ounces shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159385/chicken-and-gorgonzola-pizza/"
 }

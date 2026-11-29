@@ -15,7 +15,11 @@
     "salt and pepper to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74680/microwave-tater-tot-casserole/"
 }

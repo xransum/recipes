@@ -21,7 +21,11 @@
     "1 1/2 cups cooked lobster claw, cut into bite-sized pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215828/annies-lobster-bisque/"
 }

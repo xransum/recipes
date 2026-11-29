@@ -13,7 +13,12 @@
     "1 fluid ounce club soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142718/j-los-asian-mojito/"
 }

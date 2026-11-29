@@ -16,7 +16,11 @@
     "1 pound halibut, cut into 2-inch squares"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "healthy",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241117/light-and-crispy-fried-halibut/"
 }

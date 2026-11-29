@@ -26,7 +26,11 @@
     "1 dash red food coloring, or desired amount"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237117/creamy-strawberry-dessert-squares/"
 }

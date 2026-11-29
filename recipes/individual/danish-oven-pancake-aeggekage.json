@@ -19,7 +19,10 @@
     "whipped cream, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139517/danish-oven-pancake-aeggekage/"
 }

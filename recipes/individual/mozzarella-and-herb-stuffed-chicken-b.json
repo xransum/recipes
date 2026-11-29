@@ -22,7 +22,11 @@
     "2 teaspoons grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245850/mozzarella-and-herb-stuffed-chicken-b/"
 }

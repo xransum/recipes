@@ -16,7 +16,13 @@
     "1 (16 ounce) package frozen hash brown potatoes, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "holiday",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20900/easter-breakfast-casserole/"
 }

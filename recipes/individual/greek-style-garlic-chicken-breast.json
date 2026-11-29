@@ -15,7 +15,11 @@
     "⅓ teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54202/greek-style-garlic-chicken-breast/"
 }

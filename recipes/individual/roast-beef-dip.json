@@ -10,7 +10,11 @@
     "1 (8 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16863/roast-beef-dip/"
 }

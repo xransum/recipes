@@ -12,7 +12,11 @@
     "lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "make-ahead",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254827/freezer-pear-honey-jam/"
 }

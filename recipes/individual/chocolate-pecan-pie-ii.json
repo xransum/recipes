@@ -16,7 +16,12 @@
     "12 pecan halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12381/chocolate-pecan-pie-ii/"
 }

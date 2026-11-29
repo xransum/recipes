@@ -14,7 +14,11 @@
     "1 teaspoon kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242205/spelt-pizza-dough/"
 }

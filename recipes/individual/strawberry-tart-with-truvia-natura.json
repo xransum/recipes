@@ -31,7 +31,11 @@
     "1/2 teaspoon Truvia natural sweetener spoonable***"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229476/strawberry-tart-with-truvia-natura/"
 }

@@ -29,7 +29,11 @@
     "1/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219491/to-die-for-chicken-pot-pie/"
 }

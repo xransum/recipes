@@ -17,7 +17,11 @@
     "4 pounds baby back ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232593/master-sauce-ribs/"
 }

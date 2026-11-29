@@ -16,7 +16,10 @@
     "paprika, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247034/deviled-eggs-with-spam-with-bacon/"
 }

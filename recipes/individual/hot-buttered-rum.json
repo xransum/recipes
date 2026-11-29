@@ -12,7 +12,10 @@
     "1 quart vanilla ice cream, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21485/hot-buttered-rum/"
 }

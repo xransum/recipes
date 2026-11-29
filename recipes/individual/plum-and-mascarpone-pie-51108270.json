@@ -23,24 +23,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Cheese",
-    "Dairy",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Vegetarian",
-    "Kid-Friendly",
-    "High Fiber",
-    "Plum",
-    "Vanilla",
-    "Summer",
-    "Marscarpone",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "dessert",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/plum-and-mascarpone-pie-51108270"

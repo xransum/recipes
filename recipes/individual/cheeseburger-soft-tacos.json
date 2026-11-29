@@ -21,7 +21,10 @@
     "12 dill pickle slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164996/cheeseburger-soft-tacos/"
 }

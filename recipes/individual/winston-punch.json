@@ -9,7 +9,11 @@
     "1 (12 fluid ounce) can or bottle chilled lemon-lime soda per serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59314/winston-punch/"
 }

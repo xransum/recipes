@@ -12,7 +12,10 @@
     "1 quart whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168646/auntie-anitas-lobster-stew/"
 }

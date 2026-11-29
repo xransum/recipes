@@ -30,7 +30,11 @@
     "1 tablespoon chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236806/chef-johns-shrimp-and-grits/"
 }

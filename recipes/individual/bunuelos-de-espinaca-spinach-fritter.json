@@ -18,7 +18,9 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236662/bunuelos-de-espinaca-spinach-fritter/"
 }

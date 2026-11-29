@@ -26,7 +26,10 @@
     "6 oz. baby spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/breaded-chicken-with-lemon-green-onion-tahini.html"
 }

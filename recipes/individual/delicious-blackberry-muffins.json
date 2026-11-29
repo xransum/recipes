@@ -20,7 +20,10 @@
     "11 ounces fresh blackberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254923/delicious-blackberry-muffins/"
 }

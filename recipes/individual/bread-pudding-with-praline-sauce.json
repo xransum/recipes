@@ -22,7 +22,12 @@
     "1/2 cup chopped toasted pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229263/bread-pudding-with-praline-sauce/"
 }

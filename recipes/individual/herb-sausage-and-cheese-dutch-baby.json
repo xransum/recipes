@@ -21,7 +21,10 @@
     "1/2 teaspoon minced fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256989/herb-sausage-and-cheese-dutch-baby/"
 }

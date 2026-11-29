@@ -21,7 +21,10 @@
     "Toasted sunflower or pumpkin seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229636/spiced-pumpkin-puree-shooters/"
 }

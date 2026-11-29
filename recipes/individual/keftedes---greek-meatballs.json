@@ -22,7 +22,11 @@
     "lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/192466/keftedes---greek-meatballs/"
 }

@@ -16,7 +16,10 @@
     "2 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99597/savory-rice-pancakes/"
 }

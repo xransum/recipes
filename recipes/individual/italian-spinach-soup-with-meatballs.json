@@ -20,7 +20,12 @@
     "2 teaspoons dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246222/italian-spinach-soup-with-meatballs/"
 }

@@ -17,7 +17,11 @@
     "3 cups half and half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103198/lemon-artichoke-soup/"
 }

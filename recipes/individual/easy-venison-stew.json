@@ -11,7 +11,11 @@
     "4 carrots, cut into 1 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32081/easy-venison-stew/"
 }

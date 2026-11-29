@@ -15,7 +15,12 @@
     "1/2 cup fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13235/tomato-orzo-soup/"
 }

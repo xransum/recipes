@@ -15,7 +15,11 @@
     "1 teaspoon fresh lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8657/julies-chicken-salad/"
 }

@@ -11,7 +11,12 @@
     "2 fluid ounces triple sec"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221232/kims-peach-margarita/"
 }

@@ -33,7 +33,12 @@
     "2 limes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255130/paleo-mexican-pulled-pork/"
 }

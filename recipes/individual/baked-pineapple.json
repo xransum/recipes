@@ -13,7 +13,11 @@
     "5 slices fresh bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20904/baked-pineapple/"
 }

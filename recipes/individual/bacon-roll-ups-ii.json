@@ -11,7 +11,10 @@
     "1 pound sliced bacon, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26703/bacon-roll-ups-ii/"
 }

@@ -25,7 +25,12 @@
     "1 cup French fried onion rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219129/amazing-spinach-artichoke-casserole/"
 }

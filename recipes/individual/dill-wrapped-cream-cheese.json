@@ -11,7 +11,10 @@
     "1 teaspoon dried dill weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17669/dill-wrapped-cream-cheese/"
 }

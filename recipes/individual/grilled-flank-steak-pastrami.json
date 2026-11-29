@@ -16,7 +16,11 @@
     "1 (1 1/2-pound) trimmed beef flank steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244698/grilled-flank-steak-pastrami/"
 }

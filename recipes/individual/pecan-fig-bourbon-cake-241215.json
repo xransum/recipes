@@ -32,23 +32,11 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Bourbon",
-    "Milk/Cream",
-    "Food Processor",
-    "Mixer",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Fig",
-    "Pecan",
-    "Gourmet",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "cake",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/pecan-fig-bourbon-cake-241215"

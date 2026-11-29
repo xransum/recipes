@@ -23,7 +23,11 @@
     "1 (6.5 ounce) can chopped clams"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81112/seafood-chowder/"
 }

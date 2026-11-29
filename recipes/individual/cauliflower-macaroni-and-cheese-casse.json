@@ -20,7 +20,12 @@
     "2 slices bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254512/cauliflower-macaroni-and-cheese-casse/"
 }

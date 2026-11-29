@@ -22,7 +22,10 @@
     "2/3 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9592/oatmeal-cinnamon-drops/"
 }

@@ -29,7 +29,11 @@
     "1 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64376/tempeh-kabobs-with-moroccan-couscous/"
 }

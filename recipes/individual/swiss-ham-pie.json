@@ -20,7 +20,10 @@
     "1 cup diced ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237047/swiss-ham-pie/"
 }

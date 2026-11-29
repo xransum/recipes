@@ -27,7 +27,12 @@
     "4 oz. (125 g) spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup",
+    "turkey"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/turkey-meatball-soup-with-spinach-and-farro.html"
 }

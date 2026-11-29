@@ -18,7 +18,11 @@
     "1 1/2 tablespoons Asian plum wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158229/the-real-deal-korean-beef-ribs/"
 }

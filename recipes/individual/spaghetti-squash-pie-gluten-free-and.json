@@ -26,7 +26,13 @@
     "3 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "gluten-free",
+    "pasta",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245545/spaghetti-squash-pie-gluten-free-and/"
 }

@@ -18,7 +18,12 @@
     "4 slices crisp cooked bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13193/chinese-creamy-corn-soup/"
 }

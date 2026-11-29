@@ -16,7 +16,10 @@
     "1/2 teaspoon mustard seed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70505/yellow-pickled-eggs/"
 }

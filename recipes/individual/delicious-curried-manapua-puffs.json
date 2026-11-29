@@ -17,7 +17,9 @@
     "5 (10 ounce) packages refrigerated biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21095/delicious-curried-manapua-puffs/"
 }

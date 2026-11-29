@@ -22,7 +22,12 @@
     "4 (1/2 ounce) slices thinly sliced prosciutto di Parma"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134280/parma-wrapped-chicken-with-mediterran/"
 }

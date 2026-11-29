@@ -24,7 +24,12 @@
     "1 pinch dried marjoram"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231034/bobbies-spaghetti-sauce/"
 }

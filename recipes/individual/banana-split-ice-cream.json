@@ -18,7 +18,11 @@
     "1 (15 ounce) can crushed pineapple, with juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20257/banana-split-ice-cream/"
 }

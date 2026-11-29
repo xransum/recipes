@@ -13,7 +13,11 @@
     "1/8 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256579/spiced-peanut-butter-yogurt-dip/"
 }

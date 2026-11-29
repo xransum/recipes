@@ -10,7 +10,11 @@
     "1/2 pound processed cheese (such as Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230529/new-years-black-eye-pea-dip/"
 }

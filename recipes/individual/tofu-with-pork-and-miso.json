@@ -13,7 +13,10 @@
     "1 (14 ounce) package tofu, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47662/tofu-with-pork-and-miso/"
 }

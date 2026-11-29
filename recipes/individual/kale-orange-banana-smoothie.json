@@ -12,7 +12,13 @@
     "2 ripe bananas, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220172/kale-orange-banana-smoothie/"
 }

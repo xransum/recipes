@@ -13,7 +13,10 @@
     "4 chicken legs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16798/super-orange-chicken/"
 }

@@ -14,7 +14,11 @@
     "1 (10 ounce) can diced tomatoes and green chiles (such as RO*TEL), undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256768/tennessee-sausage-n-cheese-dip/"
 }

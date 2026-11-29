@@ -23,7 +23,10 @@
     "1 (10.75 ounce) can condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23427/chicken-pot-pie-vii/"
 }

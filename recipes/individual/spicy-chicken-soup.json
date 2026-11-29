@@ -13,7 +13,11 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21782/spicy-chicken-soup/"
 }

@@ -11,7 +11,11 @@
     "2 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246183/arts-southern-style-chocolate-gravy/"
 }

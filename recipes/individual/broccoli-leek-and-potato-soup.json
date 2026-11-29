@@ -24,7 +24,12 @@
     "3 green onions, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158138/broccoli-leek-and-potato-soup/"
 }

@@ -19,7 +19,12 @@
     "1 (4 ounce) bar dark chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245749/easy-dressed-up-black-forest-cake/"
 }

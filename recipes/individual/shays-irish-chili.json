@@ -19,7 +19,11 @@
     "1 (15 ounce) can sliced potatoes, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154010/shays-irish-chili/"
 }

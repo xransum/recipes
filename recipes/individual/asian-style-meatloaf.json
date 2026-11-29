@@ -20,7 +20,11 @@
     "2 tablespoons ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36948/asian-style-meatloaf/"
 }

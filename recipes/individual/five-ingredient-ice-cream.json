@@ -13,7 +13,10 @@
     "1 pint heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19002/five-ingredient-ice-cream/"
 }

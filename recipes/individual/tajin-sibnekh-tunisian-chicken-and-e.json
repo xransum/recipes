@@ -23,7 +23,11 @@
     "1 pinch salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162192/tajin-sibnekh-tunisian-chicken-and-e/"
 }

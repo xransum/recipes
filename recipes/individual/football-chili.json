@@ -20,7 +20,10 @@
     "3 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235466/football-chili/"
 }

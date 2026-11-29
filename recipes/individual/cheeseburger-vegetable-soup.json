@@ -19,7 +19,11 @@
     "8 ounces sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13061/cheeseburger-vegetable-soup/"
 }

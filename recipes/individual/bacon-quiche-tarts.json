@@ -17,7 +17,11 @@
     "1 (10 ounce) can refrigerated flaky biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23788/bacon-quiche-tarts/"
 }

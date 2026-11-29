@@ -14,7 +14,11 @@
     "1 recipe pastry for a 9 inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12318/beef-and-pepper-pie/"
 }

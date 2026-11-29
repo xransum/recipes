@@ -23,7 +23,9 @@
     "3 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86731/crawfish-etouffee/"
 }

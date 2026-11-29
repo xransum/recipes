@@ -21,7 +21,11 @@
     "1/4 cup finely shredded Asiago cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241279/spinach-bacon-egg-casserole/"
 }

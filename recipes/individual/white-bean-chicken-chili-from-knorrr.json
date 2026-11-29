@@ -17,7 +17,10 @@
     "1 medium zucchini, quartered lengthwise and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245961/white-bean-chicken-chili-from-knorrr/"
 }

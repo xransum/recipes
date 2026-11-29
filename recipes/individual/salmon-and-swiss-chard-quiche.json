@@ -21,7 +21,11 @@
     "3 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103877/salmon-and-swiss-chard-quiche/"
 }

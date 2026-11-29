@@ -14,7 +14,10 @@
     "2 teaspoons sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78209/super-duper-oatmeal/"
 }

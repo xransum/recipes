@@ -10,7 +10,11 @@
     "10 cubes ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32546/fresh-pineapple-coolers/"
 }

@@ -25,7 +25,10 @@
     "1 bunch kale, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232406/kale-and-cabbage-soup/"
 }

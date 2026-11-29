@@ -16,7 +16,11 @@
     "2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33174/moms-breakfast-strata/"
 }

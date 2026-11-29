@@ -28,7 +28,11 @@
     "1 tablespoon pumpkin seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "lamb",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222191/lamb-braised-in-pomegranate/"
 }

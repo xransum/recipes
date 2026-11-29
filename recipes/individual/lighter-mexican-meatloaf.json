@@ -23,7 +23,12 @@
     "1 (28 ounce) can enchilada sauce, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mexican",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219802/lighter-mexican-meatloaf/"
 }

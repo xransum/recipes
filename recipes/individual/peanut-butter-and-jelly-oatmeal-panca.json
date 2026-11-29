@@ -18,7 +18,11 @@
     "1/4 cup strawberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213560/peanut-butter-and-jelly-oatmeal-panca/"
 }

@@ -19,7 +19,10 @@
     "4 slices shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186804/pork-chops-with-tomatoes-and-string-b/"
 }

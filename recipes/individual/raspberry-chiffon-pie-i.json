@@ -19,7 +19,10 @@
     "1 (9 inch) vanilla wafer crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12312/raspberry-chiffon-pie-i/"
 }

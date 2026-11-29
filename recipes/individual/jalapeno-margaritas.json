@@ -15,7 +15,11 @@
     "1 limes, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218313/jalapeno-margaritas/"
 }

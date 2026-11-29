@@ -16,7 +16,11 @@
     "2 tablespoons chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256804/hoosier-corn-queso-dip/"
 }

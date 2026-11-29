@@ -11,7 +11,10 @@
     "6 cloves garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237306/amazing-garlic-chicken-livers/"
 }

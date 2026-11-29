@@ -23,7 +23,11 @@
     "2 (5.8 ounce) boxes couscous"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257063/north-african-paella/"
 }

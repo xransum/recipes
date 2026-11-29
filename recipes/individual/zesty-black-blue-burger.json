@@ -28,7 +28,11 @@
     "2 tablespoons brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256904/zesty-black-blue-burger/"
 }

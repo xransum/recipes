@@ -13,7 +13,12 @@
     "1 (8 ounce) box chicken-flavored crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68461/buffalo-chicken-dip/"
 }

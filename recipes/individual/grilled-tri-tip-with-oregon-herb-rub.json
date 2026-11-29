@@ -20,7 +20,11 @@
     "1 (2 1/2 pound) beef tri-tip roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64497/grilled-tri-tip-with-oregon-herb-rub/"
 }

@@ -19,7 +19,10 @@
     "Salt and freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76998/sausage-hash-with-apples-sage/"
 }

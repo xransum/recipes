@@ -23,7 +23,12 @@
     "1 (10 ounce) package frozen chopped spinach, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231870/cheesy-flounder-florentine/"
 }

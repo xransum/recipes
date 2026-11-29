@@ -33,7 +33,11 @@
     "1 teaspoon clear vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220930/aunt-marys-delicious-bunny-cake/"
 }

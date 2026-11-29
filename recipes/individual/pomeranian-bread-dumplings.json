@@ -24,7 +24,11 @@
     "2 stale dinner rolls, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238834/pomeranian-bread-dumplings/"
 }

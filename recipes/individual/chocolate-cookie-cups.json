@@ -12,7 +12,12 @@
     "1/2 cup chocolate sandwich cookies (such as Oreo), crushed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240883/chocolate-cookie-cups/"
 }

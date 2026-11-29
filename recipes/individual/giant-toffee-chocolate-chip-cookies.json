@@ -20,7 +20,12 @@
     "1 cup chopped white chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10983/giant-toffee-chocolate-chip-cookies/"
 }

@@ -16,7 +16,12 @@
     "4 (10 inch) flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sandwich",
+    "seafood",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187635/fruit-veggie-and-tuna-salad-wrap/"
 }

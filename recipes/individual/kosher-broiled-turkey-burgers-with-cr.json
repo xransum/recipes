@@ -18,7 +18,11 @@
     "1/2 cup whole cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235248/kosher-broiled-turkey-burgers-with-cr/"
 }

@@ -13,7 +13,9 @@
     "10 chocolate mint candies, coarsely crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9496/mock-eggnog/"
 }

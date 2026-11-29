@@ -14,7 +14,11 @@
     "Salt and freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76959/classic-chicken-and-rice-soup/"
 }

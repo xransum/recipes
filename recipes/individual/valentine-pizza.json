@@ -20,7 +20,10 @@
     "1 (2.25 ounce) can sliced black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31785/valentine-pizza/"
 }

@@ -23,7 +23,10 @@
     "1/4 cup fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15795/raspberry-chiffon-pie-ii/"
 }

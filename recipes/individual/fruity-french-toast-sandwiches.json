@@ -15,7 +15,11 @@
     "2 slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246208/fruity-french-toast-sandwiches/"
 }

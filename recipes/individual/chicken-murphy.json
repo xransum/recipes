@@ -21,7 +21,11 @@
     "1 pound angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34870/chicken-murphy/"
 }

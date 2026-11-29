@@ -14,7 +14,11 @@
     "1 tablespoon lemon extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7250/donnas-pound-cake/"
 }

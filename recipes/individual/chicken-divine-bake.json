@@ -19,7 +19,11 @@
     "2 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241550/chicken-divine-bake/"
 }

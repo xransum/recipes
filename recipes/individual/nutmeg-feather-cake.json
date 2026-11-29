@@ -19,7 +19,11 @@
     "1 cup buttermilk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71169/nutmeg-feather-cake/"
 }

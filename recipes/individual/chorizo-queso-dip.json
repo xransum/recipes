@@ -12,7 +12,10 @@
     "1 (8 ounce) package processed cheese (such as Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221371/chorizo-queso-dip/"
 }

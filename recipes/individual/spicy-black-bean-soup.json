@@ -27,7 +27,12 @@
     "1/4 teaspoon dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13349/spicy-black-bean-soup/"
 }

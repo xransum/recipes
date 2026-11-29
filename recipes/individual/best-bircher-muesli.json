@@ -11,7 +11,9 @@
     "1 1/4 cups soy milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106721/best-bircher-muesli/"
 }

@@ -14,7 +14,11 @@
     "2 large tomatoes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18829/fresh-corn-and-tomato-casserole/"
 }

@@ -24,7 +24,12 @@
     "4 teaspoons cilantro, fresh, rough chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mexican",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164994/mission-mexican-pizza/"
 }

@@ -16,7 +16,10 @@
     "1 (10 ounce) package frozen bell pepper stir-fry mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16327/italian-style-beef-sandwiches/"
 }

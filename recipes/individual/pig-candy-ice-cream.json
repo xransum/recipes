@@ -17,7 +17,11 @@
     "1/2 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221206/pig-candy-ice-cream/"
 }

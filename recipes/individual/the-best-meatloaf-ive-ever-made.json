@@ -24,7 +24,9 @@
     "3 tablespoons ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74360/the-best-meatloaf-ive-ever-made/"
 }

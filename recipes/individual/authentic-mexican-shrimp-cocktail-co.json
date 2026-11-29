@@ -21,7 +21,13 @@
     "2 avocados - peeled, pitted, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "mexican",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228393/authentic-mexican-shrimp-cocktail-co/"
 }

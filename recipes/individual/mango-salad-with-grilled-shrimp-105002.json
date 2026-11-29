@@ -24,21 +24,12 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Salad",
-    "Fruit",
-    "Shellfish",
-    "Backyard BBQ",
-    "Lime",
-    "Mango",
-    "Mint",
-    "Shrimp",
-    "Summer",
-    "Grill",
-    "Grill/Barbecue",
-    "Healthy",
-    "Jalapeño",
-    "Cilantro",
-    "Gourmet"
+    "fruit",
+    "grilled",
+    "salad",
+    "seafood",
+    "spicy",
+    "summer"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/mango-salad-with-grilled-shrimp-105002"

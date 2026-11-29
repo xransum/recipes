@@ -18,7 +18,10 @@
     "1 pinch Chinese five-spice powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53935/chinese-pork-tenderloin/"
 }

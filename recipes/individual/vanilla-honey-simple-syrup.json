@@ -11,7 +11,10 @@
     "2 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214915/vanilla-honey-simple-syrup/"
 }

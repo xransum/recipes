@@ -26,7 +26,14 @@
     "1 teaspoon instant coffee powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "gluten-free",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257154/gluten-free-walnut-and-chocolate-poun/"
 }

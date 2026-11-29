@@ -10,7 +10,9 @@
     "2 (12 ounce) bottles barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161919/pressure-cooker-barbeque-pork/"
 }

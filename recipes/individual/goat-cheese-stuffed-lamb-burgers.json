@@ -23,7 +23,10 @@
     "1 tablespoon chopped fresh oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145444/goat-cheese-stuffed-lamb-burgers/"
 }

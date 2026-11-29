@@ -22,7 +22,11 @@
     "2 teaspoons dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11940/my-own-macaroni-and-cheese/"
 }

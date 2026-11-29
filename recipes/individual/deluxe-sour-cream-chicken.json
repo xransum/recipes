@@ -16,7 +16,11 @@
     "6 skinless, boneless chicken breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25723/deluxe-sour-cream-chicken/"
 }

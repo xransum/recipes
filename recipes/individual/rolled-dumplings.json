@@ -13,7 +13,10 @@
     "2 (14.5 ounce) cans chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13239/rolled-dumplings/"
 }

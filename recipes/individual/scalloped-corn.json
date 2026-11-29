@@ -15,7 +15,9 @@
     "1 (8.5 ounce) package corn muffin mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9204/scalloped-corn/"
 }

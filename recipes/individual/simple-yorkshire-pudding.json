@@ -12,7 +12,11 @@
     "1 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240795/simple-yorkshire-pudding/"
 }

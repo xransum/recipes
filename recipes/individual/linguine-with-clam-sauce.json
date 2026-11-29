@@ -15,7 +15,11 @@
     "1 (16 ounce) package linguini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11951/linguine-with-clam-sauce/"
 }

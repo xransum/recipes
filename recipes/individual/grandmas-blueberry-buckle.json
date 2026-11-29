@@ -22,7 +22,10 @@
     "2/3 cup cold butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235251/grandmas-blueberry-buckle/"
 }

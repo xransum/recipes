@@ -20,7 +20,11 @@
     "1 large potato, peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76297/vegetarian-cassoulet/"
 }

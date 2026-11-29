@@ -18,7 +18,10 @@
     "2 cups crispy rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19214/chocolate-chip-krispies/"
 }

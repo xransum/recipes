@@ -24,7 +24,11 @@
     "1 fresh jalapeno pepper, seeded and chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245087/south-meets-north-fajita-poutine/"
 }

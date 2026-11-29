@@ -17,7 +17,11 @@
     "2 1/2 cups uncooked medium shell-shaped pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177569/chicken-cacciatore-and-pasta/"
 }

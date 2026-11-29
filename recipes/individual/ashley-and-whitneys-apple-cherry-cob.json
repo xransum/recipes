@@ -27,7 +27,11 @@
     "Ice cream, such as butter pecan or cinnamon; or half-and-half; or light cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233406/ashley-and-whitneys-apple-cherry-cob/"
 }

@@ -19,7 +19,12 @@
     "1/2 cup unsweetened cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7762/chocolate-mocha-cake-ii/"
 }

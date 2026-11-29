@@ -15,7 +15,11 @@
     "2 cups raspberry jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70594/nanas-old-fashioned-jelly-cake/"
 }

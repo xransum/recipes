@@ -19,7 +19,12 @@
     "4 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "fruit",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240144/apple-cider-chicken-and-mushrooms/"
 }

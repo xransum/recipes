@@ -20,7 +20,12 @@
     "4 ounces feta cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87438/pork-chops-with-fresh-tomato-onion/"
 }

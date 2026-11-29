@@ -19,7 +19,10 @@
     "6 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15983/grannys-cherokee-casserole/"
 }

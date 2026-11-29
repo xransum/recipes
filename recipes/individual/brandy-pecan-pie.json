@@ -19,7 +19,11 @@
     "1 (9 inch) unbaked pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56525/brandy-pecan-pie/"
 }

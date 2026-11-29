@@ -16,7 +16,10 @@
     "4 slices bacon, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84536/yellow-chicken/"
 }

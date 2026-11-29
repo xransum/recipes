@@ -28,7 +28,10 @@
     "1 teaspoon Spice Islands Pure Vanilla Extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244891/caramel-budino-with-sea-salt-caramel/"
 }

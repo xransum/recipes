@@ -22,7 +22,11 @@
     "1 (8 ounce) package dry egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26358/awesome-chicken-noodle-soup/"
 }

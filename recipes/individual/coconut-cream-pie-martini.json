@@ -9,7 +9,12 @@
     "3 fluid ounces half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231322/coconut-cream-pie-martini/"
 }

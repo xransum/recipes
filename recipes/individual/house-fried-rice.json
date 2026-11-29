@@ -21,7 +21,14 @@
     "1/4 cup soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "pork",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18294/house-fried-rice/"
 }

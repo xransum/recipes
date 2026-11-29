@@ -15,7 +15,11 @@
     "4 ounces shredded Colby-Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236314/eggplant-with-salsa-flavor/"
 }

@@ -21,7 +21,10 @@
     "2 cups barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/98539/vegetarian-ribs/"
 }

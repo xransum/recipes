@@ -17,7 +17,11 @@
     "1/2 cup red enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16530/chili-potato-burritos/"
 }

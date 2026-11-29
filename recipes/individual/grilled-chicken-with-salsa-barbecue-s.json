@@ -19,7 +19,13 @@
     "1 (2 to 3 pound) whole chicken, cut into parts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "mexican",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8572/grilled-chicken-with-salsa-barbecue-s/"
 }

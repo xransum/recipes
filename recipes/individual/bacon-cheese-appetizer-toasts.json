@@ -18,7 +18,10 @@
     "1 (12 ounce) loaf cocktail-size rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241912/bacon-cheese-appetizer-toasts/"
 }

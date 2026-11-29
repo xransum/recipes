@@ -16,7 +16,12 @@
     "1 lb. (500 g) fresh spaghetti, cooked until al dente and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spaghetti-with-arugula-pesto.html"
 }

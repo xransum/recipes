@@ -35,7 +35,13 @@
     "1 teaspoon Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46815/crab-stuffed-filet-mignon-with-whiske/"
 }

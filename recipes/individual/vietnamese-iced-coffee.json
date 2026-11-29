@@ -11,7 +11,10 @@
     "16 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77768/vietnamese-iced-coffee/"
 }

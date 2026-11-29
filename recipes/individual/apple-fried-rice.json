@@ -24,7 +24,14 @@
     "1 green onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "fruit",
+    "mushroom",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255461/apple-fried-rice/"
 }

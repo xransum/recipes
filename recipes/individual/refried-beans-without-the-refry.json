@@ -15,7 +15,11 @@
     "9 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70312/refried-beans-without-the-refry/"
 }

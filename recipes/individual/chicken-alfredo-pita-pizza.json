@@ -22,7 +22,15 @@
     "1/2 cup sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "italian",
+    "mediterranean",
+    "mushroom",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232929/chicken-alfredo-pita-pizza/"
 }

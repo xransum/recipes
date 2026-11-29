@@ -17,7 +17,12 @@
     "1 teaspoon garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25742/tomato-soup-ii/"
 }

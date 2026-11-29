@@ -18,7 +18,11 @@
     "5 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13118/silky-and-creamy-wild-rice-soup/"
 }

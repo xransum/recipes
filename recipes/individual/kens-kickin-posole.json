@@ -25,7 +25,11 @@
     "2 (29 ounce) cans white hominy, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214167/kens-kickin-posole/"
 }

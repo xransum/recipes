@@ -26,7 +26,10 @@
     "Garnish: sauteed hazelnuts and dried cranberries*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77939/creamy-parsnip-with-ginger-soup/"
 }

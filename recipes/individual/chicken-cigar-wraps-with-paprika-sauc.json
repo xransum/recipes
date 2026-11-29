@@ -26,7 +26,11 @@
     "1/4 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83519/chicken-cigar-wraps-with-paprika-sauc/"
 }

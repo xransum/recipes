@@ -19,7 +19,11 @@
     "2 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13383/calico-wild-rice-soup/"
 }

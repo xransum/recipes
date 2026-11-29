@@ -12,7 +12,10 @@
     "1 tablespoon mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/209578/blt/"
 }

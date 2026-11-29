@@ -26,7 +26,11 @@
     "1 (4.5 ounce) can sliced mushrooms, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230235/swedish-ish-meatballs/"
 }

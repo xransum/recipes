@@ -16,7 +16,11 @@
     "3 (28 ounce) jars spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25193/italian-meatballs/"
 }

@@ -13,7 +13,11 @@
     "3 pounds boneless pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39447/simple-savory-pork-roast/"
 }

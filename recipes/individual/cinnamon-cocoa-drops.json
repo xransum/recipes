@@ -13,7 +13,10 @@
     "1 teaspoon cocoa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9746/cinnamon-cocoa-drops/"
 }

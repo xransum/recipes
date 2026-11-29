@@ -16,7 +16,13 @@
     "1/2 teaspoon coarse sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230058/salted-caramel-chocolate-cheesecake/"
 }

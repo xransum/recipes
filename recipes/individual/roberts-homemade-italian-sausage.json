@@ -24,7 +24,12 @@
     "1 pound lean ground pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158794/roberts-homemade-italian-sausage/"
 }

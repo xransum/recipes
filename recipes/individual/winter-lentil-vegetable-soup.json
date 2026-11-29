@@ -21,7 +21,10 @@
     "1/4 teaspoon curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22142/winter-lentil-vegetable-soup/"
 }

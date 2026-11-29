@@ -14,7 +14,10 @@
     "1 cup orange muscat wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/157644/greek-chicken-maybe/"
 }

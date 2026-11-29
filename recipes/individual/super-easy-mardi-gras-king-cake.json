@@ -18,7 +18,12 @@
     "1/2 cup multi-colored sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60241/super-easy-mardi-gras-king-cake/"
 }

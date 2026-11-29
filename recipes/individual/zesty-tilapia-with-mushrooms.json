@@ -16,7 +16,10 @@
     "2 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51153/zesty-tilapia-with-mushrooms/"
 }

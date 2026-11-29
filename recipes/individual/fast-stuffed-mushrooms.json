@@ -13,7 +13,11 @@
     "2 slices American cheese, halved and divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240405/fast-stuffed-mushrooms/"
 }

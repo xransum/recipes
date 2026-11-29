@@ -13,7 +13,10 @@
     "12 slider-size burger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230867/buffalo-chicken-wing-sliders/"
 }

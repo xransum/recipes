@@ -12,7 +12,11 @@
     "2 cups barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71564/roasted-barbecued-turkey-legs/"
 }

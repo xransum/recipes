@@ -18,7 +18,11 @@
     "1 (250 g) package PHILADELPHIA Chocolate Brick Cream Cheese, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239589/chocolate-hazelnut-thumbprints/"
 }

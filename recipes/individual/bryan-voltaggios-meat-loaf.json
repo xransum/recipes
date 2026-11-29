@@ -36,7 +36,12 @@
     "1 tsp. Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert",
+    "mushroom"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/bryan-voltaggios-meat-loaf.html"
 }

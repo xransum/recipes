@@ -14,7 +14,11 @@
     "2 (9 inch) prepared vanilla wafer crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12184/cherry-icebox-pie/"
 }

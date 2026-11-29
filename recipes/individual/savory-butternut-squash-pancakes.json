@@ -24,7 +24,10 @@
     "1 teaspoon maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228024/savory-butternut-squash-pancakes/"
 }

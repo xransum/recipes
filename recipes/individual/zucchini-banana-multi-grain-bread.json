@@ -20,7 +20,11 @@
     "2 cups baking mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237720/zucchini-banana-multi-grain-bread/"
 }

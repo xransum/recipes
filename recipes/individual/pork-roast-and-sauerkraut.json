@@ -19,7 +19,11 @@
     "1 pound kielbasa sausage, cut into 3-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240836/pork-roast-and-sauerkraut/"
 }

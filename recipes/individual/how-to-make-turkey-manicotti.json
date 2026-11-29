@@ -34,7 +34,10 @@
     "1 tablespoon chopped Italian parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235159/how-to-make-turkey-manicotti/"
 }

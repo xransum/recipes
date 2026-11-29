@@ -20,7 +20,12 @@
     "Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245461/cheesy-oven-roasted-fingerling-fries/"
 }

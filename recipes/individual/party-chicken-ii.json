@@ -15,7 +15,11 @@
     "1 (10.75 ounce) can  condensed cream of celery soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8816/party-chicken-ii/"
 }

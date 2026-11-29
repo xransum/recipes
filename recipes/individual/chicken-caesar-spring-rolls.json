@@ -13,7 +13,9 @@
     "1/2 cup Caesar salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220992/chicken-caesar-spring-rolls/"
 }

@@ -14,7 +14,10 @@
     "1 box toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230991/meat-candy/"
 }

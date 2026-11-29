@@ -19,7 +19,12 @@
     "1 small onion, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204324/lite-sausage-primavera/"
 }

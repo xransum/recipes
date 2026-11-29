@@ -22,7 +22,9 @@
     "1 recipe Chocolate Buttercream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7650/dobos-torte/"
 }

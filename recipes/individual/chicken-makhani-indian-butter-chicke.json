@@ -30,7 +30,11 @@
     "1/4 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45957/chicken-makhani-indian-butter-chicke/"
 }

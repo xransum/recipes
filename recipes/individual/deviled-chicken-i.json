@@ -18,7 +18,10 @@
     "¼ cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20454/deviled-chicken-i/"
 }

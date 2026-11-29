@@ -20,7 +20,10 @@
     "1 cup Bibb lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50723/korean-barbequed-beef/"
 }

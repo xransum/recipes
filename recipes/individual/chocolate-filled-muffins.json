@@ -23,7 +23,10 @@
     "1 cup flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6904/chocolate-filled-muffins/"
 }

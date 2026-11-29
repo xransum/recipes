@@ -16,7 +16,12 @@
     "1/4 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24132/apple-raisin-french-toast-strata/"
 }

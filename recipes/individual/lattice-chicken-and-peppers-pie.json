@@ -18,7 +18,10 @@
     "1 (11 ounce) container refrigerated soft breadsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238113/lattice-chicken-and-peppers-pie/"
 }

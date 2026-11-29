@@ -11,7 +11,11 @@
     "1 (12 ounce) container fat free frozen whipped topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15597/dream-pie/"
 }

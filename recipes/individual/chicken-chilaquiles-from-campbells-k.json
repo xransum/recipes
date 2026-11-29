@@ -22,7 +22,9 @@
     "4 wedges lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239678/chicken-chilaquiles-from-campbells-k/"
 }

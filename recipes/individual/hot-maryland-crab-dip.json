@@ -17,7 +17,12 @@
     "2 small baguette loaves, sliced into about 4 to 5 pieces each"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51499/hot-maryland-crab-dip/"
 }

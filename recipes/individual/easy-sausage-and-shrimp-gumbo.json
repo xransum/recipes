@@ -19,7 +19,13 @@
     "1 pound peeled and deveined small shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "quick",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256344/easy-sausage-and-shrimp-gumbo/"
 }

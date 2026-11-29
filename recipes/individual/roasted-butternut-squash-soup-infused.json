@@ -22,7 +22,13 @@
     "4 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate",
+    "pumpkin",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245562/roasted-butternut-squash-soup-infused/"
 }

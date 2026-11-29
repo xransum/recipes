@@ -21,7 +21,10 @@
     "1/2 cup pearl barley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206842/funky-cholent/"
 }

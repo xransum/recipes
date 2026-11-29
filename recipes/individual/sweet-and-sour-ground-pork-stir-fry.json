@@ -17,7 +17,10 @@
     "1 green bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236920/sweet-and-sour-ground-pork-stir-fry/"
 }

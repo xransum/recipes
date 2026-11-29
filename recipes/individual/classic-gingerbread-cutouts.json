@@ -24,7 +24,9 @@
     "3 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23073/classic-gingerbread-cutouts/"
 }

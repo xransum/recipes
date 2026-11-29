@@ -18,7 +18,10 @@
     "1 tablespoon unsalted butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220673/basmati-rice-pilaf/"
 }

@@ -22,7 +22,11 @@
     "Sliced black olives (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255415/bushs-spicy-sriracha-layered-dip/"
 }

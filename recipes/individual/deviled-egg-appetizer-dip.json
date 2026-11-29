@@ -13,7 +13,11 @@
     "1 teaspoon red hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232059/deviled-egg-appetizer-dip/"
 }

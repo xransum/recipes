@@ -18,7 +18,12 @@
     "3 pounds squid, cleaned and sliced into rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29152/calamari-with-tomato-sauce/"
 }

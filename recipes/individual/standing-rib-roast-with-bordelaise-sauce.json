@@ -14,7 +14,11 @@
     "1 jar Bordelaise Finishing Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "sauce"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/standing-rib-roast-with-bordelaise-sauce.html"
 }

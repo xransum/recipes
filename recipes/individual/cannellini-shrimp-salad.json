@@ -18,7 +18,10 @@
     "3/4 pound cooked tiny shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63177/cannellini-shrimp-salad/"
 }

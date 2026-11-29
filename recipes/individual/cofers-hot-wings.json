@@ -13,7 +13,10 @@
     "4 pounds chicken wings, tips removed and wings cut in half at joint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236285/cofers-hot-wings/"
 }

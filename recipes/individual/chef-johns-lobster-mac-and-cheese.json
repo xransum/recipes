@@ -31,7 +31,11 @@
     "2 tablespoons grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241498/chef-johns-lobster-mac-and-cheese/"
 }

@@ -16,7 +16,11 @@
     "1 pound thinly sliced Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216756/baked-ham-and-cheese-party-sandwiches/"
 }

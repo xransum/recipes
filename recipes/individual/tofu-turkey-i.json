@@ -30,7 +30,10 @@
     "3 sprigs fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14113/tofu-turkey-i/"
 }

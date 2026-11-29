@@ -24,7 +24,11 @@
     "1/2 cup frozen corn kernels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13358/beef-stew-iv/"
 }

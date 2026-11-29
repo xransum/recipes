@@ -14,7 +14,10 @@
     "4 ounces feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36160/greek-bifteki/"
 }

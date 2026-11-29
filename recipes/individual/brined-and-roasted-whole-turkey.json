@@ -16,7 +16,11 @@
     "1 cup white wine, chicken broth or water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234271/brined-and-roasted-whole-turkey/"
 }

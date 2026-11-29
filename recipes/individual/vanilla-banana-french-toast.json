@@ -14,7 +14,12 @@
     "1 banana, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201151/vanilla-banana-french-toast/"
 }

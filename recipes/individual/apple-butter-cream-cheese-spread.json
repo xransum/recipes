@@ -11,7 +11,12 @@
     "1 pinch ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229898/apple-butter-cream-cheese-spread/"
 }

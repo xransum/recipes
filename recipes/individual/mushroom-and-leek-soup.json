@@ -16,7 +16,12 @@
     "1/2 cup uncooked orzo pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15146/mushroom-and-leek-soup/"
 }

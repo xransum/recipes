@@ -14,7 +14,11 @@
     "1 pound frozen cooked, peeled, and deveined shrimp, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241380/easy-buffalo-shrimp/"
 }

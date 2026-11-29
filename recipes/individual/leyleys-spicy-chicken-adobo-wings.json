@@ -17,7 +17,10 @@
     "1 whole head garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73000/leyleys-spicy-chicken-adobo-wings/"
 }

@@ -13,7 +13,12 @@
     "3 (28 ounce) cans crushed tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215034/spaghetti-sauce-with-cauliflower/"
 }

@@ -30,7 +30,10 @@
     "1/4 teaspoon powdered yellow food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72483/biriyani/"
 }

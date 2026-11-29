@@ -9,7 +9,11 @@
     "2 apples, cored and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/108437/mango-tango/"
 }

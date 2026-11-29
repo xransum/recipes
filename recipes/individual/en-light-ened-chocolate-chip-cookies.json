@@ -20,7 +20,13 @@
     "PAM Original No-Stick Cooking Spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238929/en-light-ened-chocolate-chip-cookies/"
 }

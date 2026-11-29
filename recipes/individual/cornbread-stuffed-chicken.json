@@ -26,7 +26,12 @@
     "1 (6 pound) whole chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46042/cornbread-stuffed-chicken/"
 }

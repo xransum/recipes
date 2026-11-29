@@ -16,7 +16,9 @@
     "1 ½ cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72738/texas-yum-yum/"
 }

@@ -16,7 +16,11 @@
     "1 (3 pound) salmon fillet, with skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/116006/annes-fabulous-grilled-salmon/"
 }

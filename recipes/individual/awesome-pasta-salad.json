@@ -16,7 +16,12 @@
     "1 (8 ounce) bottle Italian salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52734/awesome-pasta-salad/"
 }

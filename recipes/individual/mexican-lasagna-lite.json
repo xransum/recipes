@@ -19,7 +19,12 @@
     "1 (8 ounce) package shredded low-fat Mexican cheese blend, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mexican",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222011/mexican-lasagna-lite/"
 }

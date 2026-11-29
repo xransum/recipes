@@ -19,7 +19,12 @@
     "2 cups red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216071/true-bangers-and-mash-with-onion-grav/"
 }

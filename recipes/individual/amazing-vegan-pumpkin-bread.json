@@ -26,7 +26,12 @@
     "1 dash ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255627/amazing-vegan-pumpkin-bread/"
 }

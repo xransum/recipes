@@ -13,7 +13,10 @@
     "2 (1 ounce) packages ranch dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254806/crack-potatoes/"
 }

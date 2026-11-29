@@ -26,7 +26,12 @@
     "16 cups all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11108/christmas-cookies-i/"
 }

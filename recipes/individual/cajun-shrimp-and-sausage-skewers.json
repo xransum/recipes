@@ -29,7 +29,11 @@
     "1 lb. andouille sausages, thickly sliced crosswise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "seafood"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/cajun-shrimp-and-sausage-skewers.html"
 }

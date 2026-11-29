@@ -14,7 +14,11 @@
     "1 teaspoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13272/black-bean-soup-iii/"
 }

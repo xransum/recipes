@@ -22,7 +22,11 @@
     "1 tablespoon minced fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54024/pakistani-lentil-curry/"
 }

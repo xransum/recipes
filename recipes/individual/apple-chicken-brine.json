@@ -11,7 +11,10 @@
     "1 teaspoon herbes de Provence, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240073/apple-chicken-brine/"
 }

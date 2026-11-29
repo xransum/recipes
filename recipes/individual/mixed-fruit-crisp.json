@@ -20,7 +20,10 @@
     "1/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19892/mixed-fruit-crisp/"
 }

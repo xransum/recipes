@@ -15,7 +15,10 @@
     "1 tablespoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8577/pecan-breaded-chicken-breasts/"
 }

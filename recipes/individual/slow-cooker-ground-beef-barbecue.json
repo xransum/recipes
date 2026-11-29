@@ -17,7 +17,12 @@
     "3 1/2 cups ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "slow-cooker",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217123/slow-cooker-ground-beef-barbecue/"
 }

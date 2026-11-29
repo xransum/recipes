@@ -12,7 +12,10 @@
     "12 skinless chicken drumsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80966/healthier-hot-legs/"
 }

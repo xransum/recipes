@@ -12,7 +12,11 @@
     "8 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34423/bbq-pork-sandwiches/"
 }

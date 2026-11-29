@@ -25,7 +25,12 @@
     "1 (19 ounce) can kidney beans, drained and rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8835/chicken-chili/"
 }

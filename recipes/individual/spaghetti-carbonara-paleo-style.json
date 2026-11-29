@@ -17,7 +17,11 @@
     "3 sprigs fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233443/spaghetti-carbonara-paleo-style/"
 }

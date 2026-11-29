@@ -22,7 +22,14 @@
     "Lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "salad",
+    "sandwich",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222153/grilled-salmon-sandwich-with-green-ap/"
 }

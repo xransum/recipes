@@ -21,7 +21,11 @@
     "1 cup cottage cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236897/cheesy-wheat-pancakes/"
 }

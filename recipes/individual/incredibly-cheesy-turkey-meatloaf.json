@@ -16,7 +16,11 @@
     "1/2 cup ketchup (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71251/incredibly-cheesy-turkey-meatloaf/"
 }

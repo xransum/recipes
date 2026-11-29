@@ -18,7 +18,11 @@
     "1 (16 ounce) container cream cheese frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25059/frosted-banana-bars/"
 }

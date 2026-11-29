@@ -17,7 +17,11 @@
     "1 teaspoon dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229661/roasted-turkey-breast-with-herbs/"
 }

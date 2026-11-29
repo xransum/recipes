@@ -12,7 +12,10 @@
     "1 (14.5 ounce) can diced tomatoes with green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8985/spanish-rice-chicken-i/"
 }

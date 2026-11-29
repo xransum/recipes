@@ -16,7 +16,12 @@
     "Shaved Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254842/barilla-super-green-pasta/"
 }

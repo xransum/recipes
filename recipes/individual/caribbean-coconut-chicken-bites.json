@@ -37,7 +37,11 @@
     "1 lime, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220794/caribbean-coconut-chicken-bites/"
 }

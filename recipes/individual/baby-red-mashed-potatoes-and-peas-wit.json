@@ -26,7 +26,11 @@
     "Extra virgin olive oil for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234779/baby-red-mashed-potatoes-and-peas-wit/"
 }

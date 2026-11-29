@@ -25,7 +25,13 @@
     "1 (5 ounce) can chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "nuts",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232851/asian-chicken-and-wild-rice-salad/"
 }

@@ -25,7 +25,14 @@
     "1 head Bibb lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "grilled",
+    "mexican",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242272/smoked-tofu-and-guacamole-lettuce-wra/"
 }

@@ -25,7 +25,13 @@
     "12 individually wrapped caramels, unwrapped, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238735/caramel-pecan-cinnamon-roll-cookies/"
 }

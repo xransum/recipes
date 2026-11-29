@@ -13,7 +13,12 @@
     "1 (4 ounce) link cooked Italian sausage, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231522/english-muffin-pizza/"
 }

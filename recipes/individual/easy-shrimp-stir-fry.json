@@ -26,7 +26,13 @@
     "2 cups hot cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "quick",
+    "seafood",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231520/easy-shrimp-stir-fry/"
 }

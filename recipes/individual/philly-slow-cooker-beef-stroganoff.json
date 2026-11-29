@@ -15,7 +15,12 @@
     "225 grams fettuccine, cooked, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179694/philly-slow-cooker-beef-stroganoff/"
 }

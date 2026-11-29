@@ -16,7 +16,10 @@
     "1 gallon cold apple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240293/steves-apple-brine-for-turkey/"
 }

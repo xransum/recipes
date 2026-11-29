@@ -16,7 +16,11 @@
     "5 pounds all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79350/virginia-clise-bread/"
 }

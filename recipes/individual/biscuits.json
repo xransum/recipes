@@ -14,7 +14,9 @@
     "8 ounces crumbled cooked bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238958/biscuits/"
 }

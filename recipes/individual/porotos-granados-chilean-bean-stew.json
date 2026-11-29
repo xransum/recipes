@@ -16,7 +16,11 @@
     "1 banana pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188282/porotos-granados-chilean-bean-stew/"
 }

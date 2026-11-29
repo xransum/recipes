@@ -27,7 +27,12 @@
     "1 (1/2 inch) piece fresh ginger, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246188/sichuan-pork-stir-fry/"
 }

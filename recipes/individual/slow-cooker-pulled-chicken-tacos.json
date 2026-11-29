@@ -27,7 +27,11 @@
     "Serving suggestions: diced red onion, chopped cilantro leaves, fresh lime juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241534/slow-cooker-pulled-chicken-tacos/"
 }

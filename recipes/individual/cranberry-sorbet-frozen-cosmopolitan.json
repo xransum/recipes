@@ -19,7 +19,11 @@
     "8 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229573/cranberry-sorbet-frozen-cosmopolitan/"
 }

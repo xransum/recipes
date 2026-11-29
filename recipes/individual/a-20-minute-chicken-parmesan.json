@@ -17,7 +17,11 @@
     "1/4 cup chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230664/a-20-minute-chicken-parmesan/"
 }

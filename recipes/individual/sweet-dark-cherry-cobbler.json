@@ -23,7 +23,11 @@
     "3 tablespoons shortening"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234300/sweet-dark-cherry-cobbler/"
 }

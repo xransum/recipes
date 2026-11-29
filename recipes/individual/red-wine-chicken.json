@@ -13,7 +13,9 @@
     "1/2 teaspoon chopped fresh thyme leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155766/red-wine-chicken/"
 }

@@ -21,7 +21,10 @@
     "1 teaspoon cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17486/brioche/"
 }

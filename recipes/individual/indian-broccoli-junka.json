@@ -19,7 +19,12 @@
     "1 teaspoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246966/indian-broccoli-junka/"
 }

@@ -18,7 +18,12 @@
     "1 cup chopped nuts*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239556/nestle-toll-house-caramel-fille/"
 }

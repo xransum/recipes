@@ -25,7 +25,11 @@
     "1/2 pound ditalini pasta (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45426/lentil-and-sausage-soup/"
 }

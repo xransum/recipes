@@ -13,7 +13,11 @@
     "3 teaspoons sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85337/microwave-baked-potato/"
 }

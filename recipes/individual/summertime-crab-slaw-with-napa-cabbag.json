@@ -12,7 +12,10 @@
     "3 green onions, sliced thin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238060/summertime-crab-slaw-with-napa-cabbag/"
 }

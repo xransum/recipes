@@ -19,7 +19,11 @@
     "1 tablespoon honey mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229038/baked-hawaiian-sandwiches/"
 }

@@ -17,7 +17,12 @@
     "1 orange, peeled, sectioned, and cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "frosting",
+    "holiday",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/209954/holiday-turkey-with-honey-orange-glaz/"
 }

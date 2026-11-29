@@ -25,7 +25,11 @@
     "5 ounces crushed potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222238/chef-johns-turkey-noodle-casserole/"
 }

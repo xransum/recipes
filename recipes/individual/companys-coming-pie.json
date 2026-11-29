@@ -14,7 +14,10 @@
     "6 3/4 ounces instant chocolate fudge pudding mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12378/companys-coming-pie/"
 }

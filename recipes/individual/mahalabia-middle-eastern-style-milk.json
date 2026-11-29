@@ -15,7 +15,10 @@
     "2 cardamom pods, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238382/mahalabia-middle-eastern-style-milk/"
 }

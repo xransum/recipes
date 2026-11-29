@@ -15,7 +15,10 @@
     "2 cups cubed cooked pork roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216818/nippy-pork-salad/"
 }

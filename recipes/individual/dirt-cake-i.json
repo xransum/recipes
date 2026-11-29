@@ -19,7 +19,11 @@
     "32 ounces chocolate sandwich cookies with creme filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7255/dirt-cake-i/"
 }

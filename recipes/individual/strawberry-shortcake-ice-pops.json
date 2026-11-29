@@ -15,7 +15,10 @@
     "2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217973/strawberry-shortcake-ice-pops/"
 }

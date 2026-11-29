@@ -16,7 +16,11 @@
     "2 preserved duck eggs (century eggs), peeled and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105409/pork-and-century-egg-rice-congee/"
 }

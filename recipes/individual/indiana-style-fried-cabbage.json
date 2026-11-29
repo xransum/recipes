@@ -14,7 +14,11 @@
     "1 onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18296/indiana-style-fried-cabbage/"
 }

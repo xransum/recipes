@@ -17,7 +17,12 @@
     "1 cup shredded Mexican blend cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240365/sausage-sweet-potato-chili/"
 }

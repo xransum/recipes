@@ -18,7 +18,10 @@
     "3/4 teaspoon chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245082/bacon-cauliflower-saute/"
 }

@@ -11,7 +11,11 @@
     "1 tablespoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/191650/peanut-butter-bacon-and-honey-sandwi/"
 }

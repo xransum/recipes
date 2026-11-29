@@ -18,7 +18,10 @@
     "1 bunch chopped fresh dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62584/cabbage-borsht/"
 }

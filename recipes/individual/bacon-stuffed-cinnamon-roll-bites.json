@@ -13,7 +13,10 @@
     "1 (12 ounce) package bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245048/bacon-stuffed-cinnamon-roll-bites/"
 }

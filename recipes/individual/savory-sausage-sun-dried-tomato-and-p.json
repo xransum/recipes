@@ -22,7 +22,14 @@
     "1 teaspoon cracked black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "dessert",
+    "pork",
+    "pumpkin",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255942/savory-sausage-sun-dried-tomato-and-p/"
 }

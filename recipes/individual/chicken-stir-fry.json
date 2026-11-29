@@ -25,7 +25,11 @@
     "1 tablespoon sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223382/chicken-stir-fry/"
 }

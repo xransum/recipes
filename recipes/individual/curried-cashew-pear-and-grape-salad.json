@@ -28,7 +28,12 @@
     "1/2 cup halved seedless red grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81565/curried-cashew-pear-and-grape-salad/"
 }

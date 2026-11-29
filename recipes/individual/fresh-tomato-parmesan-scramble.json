@@ -15,7 +15,12 @@
     "1 teaspoon grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202417/fresh-tomato-parmesan-scramble/"
 }

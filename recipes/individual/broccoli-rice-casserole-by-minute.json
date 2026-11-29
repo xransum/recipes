@@ -15,7 +15,11 @@
     "1/2 cup fresh bread cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229434/broccoli-rice-casserole-by-minute/"
 }

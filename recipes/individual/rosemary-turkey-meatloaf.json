@@ -21,7 +21,10 @@
     "1 tablespoon Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31780/rosemary-turkey-meatloaf/"
 }

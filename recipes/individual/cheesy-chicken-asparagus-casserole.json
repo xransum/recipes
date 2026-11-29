@@ -23,7 +23,12 @@
     "1 (8 ounce) package shredded Cheddar-Monterey Jack cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220249/cheesy-chicken-asparagus-casserole/"
 }

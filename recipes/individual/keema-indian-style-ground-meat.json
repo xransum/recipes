@@ -13,7 +13,12 @@
     "3/4 cup beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "indian",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44445/keema-indian-style-ground-meat/"
 }

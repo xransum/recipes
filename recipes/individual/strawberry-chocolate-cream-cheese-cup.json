@@ -24,7 +24,12 @@
     "12 strawberries, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221258/strawberry-chocolate-cream-cheese-cup/"
 }

@@ -14,7 +14,11 @@
     "10 hot dog buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87053/sheboygan-grilled-brats/"
 }

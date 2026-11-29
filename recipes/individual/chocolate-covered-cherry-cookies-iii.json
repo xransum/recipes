@@ -25,7 +25,13 @@
     "36 walnut halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10171/chocolate-covered-cherry-cookies-iii/"
 }

@@ -19,7 +19,11 @@
     "1 cup Marsala wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140829/pork-marsala/"
 }

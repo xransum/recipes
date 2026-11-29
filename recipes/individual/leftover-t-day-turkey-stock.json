@@ -19,7 +19,10 @@
     "4 quarts water, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235266/leftover-t-day-turkey-stock/"
 }

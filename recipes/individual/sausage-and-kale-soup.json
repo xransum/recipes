@@ -18,7 +18,12 @@
     "1/2 teaspoon oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222727/sausage-and-kale-soup/"
 }

@@ -19,7 +19,11 @@
     "1 (4 ounce) can diced green chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12936/spicy-black-and-red-bean-soup/"
 }

@@ -14,7 +14,11 @@
     "6 ounces hot pepper sauce (such as Frank's RedHot)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240786/warm-chicken-wing-dip/"
 }

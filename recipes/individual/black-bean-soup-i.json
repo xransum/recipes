@@ -18,7 +18,11 @@
     "1 tablespoon distilled white vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12901/black-bean-soup-i/"
 }

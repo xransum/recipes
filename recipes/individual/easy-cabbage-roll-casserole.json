@@ -20,7 +20,13 @@
     "8 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "casserole",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231094/easy-cabbage-roll-casserole/"
 }

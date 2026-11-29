@@ -20,7 +20,14 @@
     "8 ounces shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11949/easy-lasagna-i/"
 }

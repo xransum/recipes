@@ -26,7 +26,11 @@
     "20 almond coconut candies (such as Raffaello)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244521/raffaello-cake/"
 }

@@ -24,7 +24,11 @@
     "4 cups shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87531/sloppy-joe-mac-and-cheese/"
 }

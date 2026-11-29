@@ -15,7 +15,11 @@
     "1/4 cup pumpkin puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239008/simple-pumpkin-cupcakes/"
 }

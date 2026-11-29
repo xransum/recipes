@@ -20,7 +20,10 @@
     "1 small head cabbage, finely shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231833/spicy-cajun-cabbage/"
 }

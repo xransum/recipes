@@ -22,7 +22,13 @@
     "¼ cup green salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mexican",
+    "pork",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143165/breakfast-burritos-with-green-salsa/"
 }

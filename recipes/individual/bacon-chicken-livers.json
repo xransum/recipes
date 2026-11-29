@@ -11,7 +11,10 @@
     "4 tablespoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20043/bacon-chicken-livers/"
 }

@@ -22,7 +22,12 @@
     "1 (16 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18350/baked-spaghetti-with-chicken/"
 }

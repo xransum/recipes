@@ -19,7 +19,12 @@
     "6 lettuce leaves - rinsed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217271/grilled-chicken-pineapple-sliders/"
 }

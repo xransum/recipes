@@ -20,7 +20,10 @@
     "1 1/2 cups shredded lettuce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240981/easy-beer-bratwurst/"
 }

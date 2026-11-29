@@ -19,7 +19,11 @@
     "1/3 cup almond milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242089/gluten-free-and-dairy-free-bread/"
 }

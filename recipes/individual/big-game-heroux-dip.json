@@ -27,7 +27,11 @@
     "2 cups mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186826/big-game-heroux-dip/"
 }

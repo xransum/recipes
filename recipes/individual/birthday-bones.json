@@ -12,7 +12,9 @@
     "1 cup skim milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27197/birthday-bones/"
 }

@@ -15,7 +15,12 @@
     "1 tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23945/hot-artichoke-dip-with-green-chiles/"
 }

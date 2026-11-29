@@ -34,7 +34,11 @@
     "1 tablespoon hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180905/macaroni-and-cheese-with-caramelized/"
 }

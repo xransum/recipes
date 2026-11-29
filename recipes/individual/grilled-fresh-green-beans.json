@@ -14,7 +14,12 @@
     "1 portobello mushroom, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "mushroom",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239132/grilled-fresh-green-beans/"
 }

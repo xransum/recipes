@@ -22,7 +22,12 @@
     "Grated Parmesan or Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231916/hearty-pasta-sauce--ragu-style/"
 }

@@ -15,7 +15,10 @@
     "1 jar Belgian beer and onion braising base"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/belgian-beer-and-onion-beef.html"
 }

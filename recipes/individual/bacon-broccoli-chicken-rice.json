@@ -14,7 +14,11 @@
     "4 slices bacon, crisp-cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245954/bacon-broccoli-chicken-rice/"
 }

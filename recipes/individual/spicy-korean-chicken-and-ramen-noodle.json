@@ -23,7 +23,14 @@
     "Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "pasta",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246782/spicy-korean-chicken-and-ramen-noodle/"
 }

@@ -23,7 +23,11 @@
     "2  green onions, roughly chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241596/spice-rubbed-flattened-roast-chicken/"
 }

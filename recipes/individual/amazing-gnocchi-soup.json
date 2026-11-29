@@ -19,7 +19,12 @@
     "1 pinch dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233903/amazing-gnocchi-soup/"
 }

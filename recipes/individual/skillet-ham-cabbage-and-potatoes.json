@@ -15,7 +15,10 @@
     "2 cups cubed cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21560/skillet-ham-cabbage-and-potatoes/"
 }

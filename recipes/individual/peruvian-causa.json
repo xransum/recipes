@@ -19,7 +19,11 @@
     "3 hard-boiled eggs, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236190/peruvian-causa/"
 }

@@ -18,7 +18,11 @@
     "1 (7 inch) wheel Brie cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245597/baked-brie-en-croute/"
 }

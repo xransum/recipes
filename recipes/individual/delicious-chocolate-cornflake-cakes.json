@@ -10,7 +10,10 @@
     "2 3/4 cups cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86807/delicious-chocolate-cornflake-cakes/"
 }

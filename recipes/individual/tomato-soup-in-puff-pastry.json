@@ -22,7 +22,11 @@
     "1 egg, beat with 1 tablespoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240372/tomato-soup-in-puff-pastry/"
 }

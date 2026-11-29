@@ -21,7 +21,12 @@
     "1/4 head cabbage, shredded (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215781/slow-cooker-apple-pork-chops/"
 }

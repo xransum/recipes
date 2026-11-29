@@ -23,7 +23,11 @@
     "1 (15 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "lamb",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159535/olive-lamb-and-red-pepper-casserole/"
 }

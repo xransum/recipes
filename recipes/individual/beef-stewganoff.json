@@ -29,7 +29,11 @@
     "1 (10 ounce) package frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230338/beef-stewganoff/"
 }

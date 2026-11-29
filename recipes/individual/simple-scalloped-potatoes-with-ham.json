@@ -18,7 +18,11 @@
     "6 ounces baked ham, sliced into 1/4-inch thickness and cut into 1/4-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236632/simple-scalloped-potatoes-with-ham/"
 }

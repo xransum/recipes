@@ -12,7 +12,11 @@
     "1 bunch green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24912/ham-roll-ups-ii/"
 }

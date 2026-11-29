@@ -11,7 +11,12 @@
     "1 (4 ounce) package sliced pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219886/easy-pizza-dip/"
 }

@@ -22,7 +22,12 @@
     "1/2 cup diced celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214578/buffalo-chicken-burgers-with-blue-che/"
 }

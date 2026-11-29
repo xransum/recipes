@@ -17,7 +17,11 @@
     "Chopped green onions, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241969/family-favorite-chili-mac/"
 }

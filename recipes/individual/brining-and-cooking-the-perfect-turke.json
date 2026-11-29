@@ -32,7 +32,11 @@
     "1/4 cup cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230066/brining-and-cooking-the-perfect-turke/"
 }

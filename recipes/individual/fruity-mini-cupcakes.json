@@ -16,7 +16,9 @@
     "4 (0.13 ounce) packages unsweetened fruit-flavored drink mix (such as Kool-Aid)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220706/fruity-mini-cupcakes/"
 }

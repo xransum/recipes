@@ -21,7 +21,11 @@
     "1/2 teaspoon baking soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8210/spiced-yogurt-pound-cake/"
 }

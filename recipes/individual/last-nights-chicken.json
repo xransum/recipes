@@ -16,7 +16,9 @@
     "1 cup orange-flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9047/last-nights-chicken/"
 }

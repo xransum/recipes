@@ -34,7 +34,11 @@
     "3 ounces finely textured pate (such as foie gras), sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235856/shooters-steak-sandwich/"
 }

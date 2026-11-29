@@ -17,7 +17,12 @@
     "1 (4 ounce) package semi-soft cheese with garlic and herbs (such as Alouette)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "italian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147940/nikols-garlic-bruschetta/"
 }

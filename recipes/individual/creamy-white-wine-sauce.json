@@ -12,7 +12,10 @@
     "1 teaspoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20895/creamy-white-wine-sauce/"
 }

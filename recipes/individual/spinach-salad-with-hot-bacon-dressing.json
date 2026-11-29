@@ -30,7 +30,13 @@
     "1 cup sliced cherry tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "salad",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221965/spinach-salad-with-hot-bacon-dressing/"
 }

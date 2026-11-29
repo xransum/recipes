@@ -17,7 +17,12 @@
     "1 (16 ounce) loaf garlic sourdough bread, sliced in half lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234955/baked-cheese-spread/"
 }

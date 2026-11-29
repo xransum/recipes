@@ -23,7 +23,12 @@
     "1 cup turkey stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235264/turkey-paupiettes-with-apple-maple-st/"
 }

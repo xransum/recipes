@@ -12,7 +12,12 @@
     "1 (18.25 ounce) package white cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17691/pineapple-upside-down-cake-vii/"
 }

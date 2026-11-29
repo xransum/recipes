@@ -16,7 +16,10 @@
     "1 cup brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165587/bacon-wrapped-pineapple-and-water-che/"
 }

@@ -32,7 +32,11 @@
     "Freshly ground pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "sauce"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/ziti-with-arugula-pesto-and-chicken.html"
 }

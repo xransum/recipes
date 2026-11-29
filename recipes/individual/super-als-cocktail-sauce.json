@@ -10,7 +10,12 @@
     "6 tablespoons ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21318/super-als-cocktail-sauce/"
 }

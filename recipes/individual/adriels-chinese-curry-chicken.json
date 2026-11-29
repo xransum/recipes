@@ -20,7 +20,13 @@
     "2 potatoes - peeled, halved, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214774/adriels-chinese-curry-chicken/"
 }

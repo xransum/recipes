@@ -28,7 +28,11 @@
     "Black sesame seeds (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247019/asian-tuna-with-poached-egg/"
 }

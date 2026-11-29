@@ -19,7 +19,10 @@
     "1 dash ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47407/gyros-burgers/"
 }

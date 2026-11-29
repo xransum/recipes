@@ -26,7 +26,10 @@
     "1 wedge lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187342/banh-mi/"
 }

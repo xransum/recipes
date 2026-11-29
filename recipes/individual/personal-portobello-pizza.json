@@ -14,7 +14,13 @@
     "1 clove garlic, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55498/personal-portobello-pizza/"
 }

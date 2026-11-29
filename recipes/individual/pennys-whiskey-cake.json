@@ -20,7 +20,11 @@
     "1/2 cup whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213568/pennys-whiskey-cake/"
 }

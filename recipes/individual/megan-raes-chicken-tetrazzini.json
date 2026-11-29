@@ -22,7 +22,11 @@
     "1/2 cup dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111135/megan-raes-chicken-tetrazzini/"
 }

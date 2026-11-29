@@ -16,7 +16,11 @@
     "3 tablespoons Borden Cheddar and Monterey Jack Shreds, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255903/bacon-egg-biscuit-cups/"
 }

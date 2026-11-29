@@ -14,7 +14,12 @@
     "1/2 cup margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235878/easy-monkey-bread-muffins/"
 }

@@ -15,7 +15,12 @@
     "1 (21 ounce) can strawberry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142412/rhubarb-and-strawberry-cobbler/"
 }

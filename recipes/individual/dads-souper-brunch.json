@@ -13,7 +13,11 @@
     "4 English muffins, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20751/dads-souper-brunch/"
 }

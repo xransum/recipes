@@ -13,7 +13,12 @@
     "1 teaspoon ground ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237330/carrot-cake-smoothie/"
 }

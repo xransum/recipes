@@ -15,7 +15,10 @@
     "1 (16 ounce) package wide egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23915/beef-tips-and-noodles/"
 }

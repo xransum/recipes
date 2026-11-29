@@ -19,7 +19,10 @@
     "3 tablespoons white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247466/balsamic-chicken-breasts-with-porcini/"
 }

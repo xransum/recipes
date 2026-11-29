@@ -22,7 +22,10 @@
     "8 fresh flat-leaf parsley sprigs (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/stout-braised-short-ribs.html"
 }

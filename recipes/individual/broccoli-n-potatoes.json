@@ -16,7 +16,10 @@
     "1/3 (8 ounce) package shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237204/broccoli-n-potatoes/"
 }

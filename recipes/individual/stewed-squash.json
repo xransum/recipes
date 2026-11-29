@@ -13,7 +13,10 @@
     "2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18888/stewed-squash/"
 }

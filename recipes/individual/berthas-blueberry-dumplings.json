@@ -15,7 +15,10 @@
     "1 pint blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24695/berthas-blueberry-dumplings/"
 }

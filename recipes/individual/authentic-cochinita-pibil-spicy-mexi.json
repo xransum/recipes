@@ -22,7 +22,11 @@
     "7 1/2 ounces achiote paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213709/authentic-cochinita-pibil-spicy-mexi/"
 }

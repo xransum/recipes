@@ -15,7 +15,10 @@
     "1 (6 ounce) can sliced mushrooms, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8820/cream-of-mushroom-chicken/"
 }

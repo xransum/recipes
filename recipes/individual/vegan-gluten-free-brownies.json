@@ -21,7 +21,13 @@
     "3/4 cup cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "gluten-free",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232377/vegan-gluten-free-brownies/"
 }

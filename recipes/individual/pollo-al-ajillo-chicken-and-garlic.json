@@ -16,7 +16,11 @@
     "1/2 cup port wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68444/pollo-al-ajillo-chicken-and-garlic/"
 }

@@ -20,7 +20,11 @@
     "65 chocolate-mint layer candies (such as Andes), unwrapped, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240521/andes-mint-cookies/"
 }

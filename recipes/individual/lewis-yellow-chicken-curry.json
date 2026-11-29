@@ -13,7 +13,11 @@
     "1 cup plain Greek yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234999/lewis-yellow-chicken-curry/"
 }

@@ -28,7 +28,12 @@
     "1 cup corn kernels, blanched"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mushroom",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16500/lambless-shepherds-pie/"
 }

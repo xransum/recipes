@@ -22,7 +22,11 @@
     "2 cups dark brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76964/moist-tender-spice-cake/"
 }

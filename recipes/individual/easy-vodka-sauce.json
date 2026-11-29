@@ -11,7 +11,11 @@
     "1 pint heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24082/easy-vodka-sauce/"
 }

@@ -24,7 +24,10 @@
     "Crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247402/mediterranean-tuna-bites/"
 }

@@ -16,7 +16,11 @@
     "1/2 lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229454/artichoke-hearts-gratin/"
 }

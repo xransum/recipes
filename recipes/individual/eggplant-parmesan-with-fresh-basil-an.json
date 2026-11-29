@@ -21,7 +21,12 @@
     "1/2 cup freshly grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223361/eggplant-parmesan-with-fresh-basil-an/"
 }

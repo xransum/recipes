@@ -16,7 +16,12 @@
     "6 ounces smoked salmon, torn or cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76938/smoked-salmon-watercress-salad-with/"
 }

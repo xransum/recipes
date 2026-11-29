@@ -19,7 +19,12 @@
     "1 pinch sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256557/strawberry-oat-chocolate-chip-greek-y/"
 }

@@ -15,7 +15,9 @@
     "1/2 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76895/pan-seared-chicken-breasts-with-shall/"
 }

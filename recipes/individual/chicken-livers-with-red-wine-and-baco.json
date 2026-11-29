@@ -12,7 +12,10 @@
     "1/4 cup chopped pitted green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112792/chicken-livers-with-red-wine-and-baco/"
 }

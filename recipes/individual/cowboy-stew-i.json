@@ -13,7 +13,11 @@
     "1 (4 ounce) can diced green chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12976/cowboy-stew-i/"
 }

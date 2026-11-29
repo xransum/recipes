@@ -20,7 +20,12 @@
     "1 teaspoon crushed red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218542/shanghai-noodle-salad/"
 }

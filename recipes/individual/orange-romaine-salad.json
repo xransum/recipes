@@ -15,7 +15,11 @@
     "3 oranges, peeled and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89712/orange-romaine-salad/"
 }

@@ -25,7 +25,11 @@
     "3 fresh chile peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257028/seafood-squid-ink-tagliatelle-with-ch/"
 }

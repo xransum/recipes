@@ -24,7 +24,11 @@
     "Cooked white rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "garlic"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-broccoli-crisp-garlic-saute.html"
 }

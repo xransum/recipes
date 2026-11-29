@@ -18,7 +18,10 @@
     "4 cups mixed salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189966/balsamic-baked-tilapia/"
 }

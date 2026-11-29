@@ -20,7 +20,12 @@
     "1 tablespoon all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238399/dads-mushroom-and-barley-soup/"
 }

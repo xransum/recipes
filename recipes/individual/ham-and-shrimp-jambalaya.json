@@ -22,7 +22,11 @@
     "1/2 pound cooked ham, cut into 1-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241280/ham-and-shrimp-jambalaya/"
 }

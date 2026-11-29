@@ -15,7 +15,9 @@
     "6 eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26500/simmer-family-turkey-stuffing/"
 }

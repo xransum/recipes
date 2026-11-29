@@ -16,7 +16,11 @@
     "1 dash Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246603/buffalo-chicken-fingers-from-pretzel/"
 }

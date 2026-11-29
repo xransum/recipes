@@ -19,7 +19,11 @@
     "4 cups spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221252/chicken-eggplant-stir-fry/"
 }

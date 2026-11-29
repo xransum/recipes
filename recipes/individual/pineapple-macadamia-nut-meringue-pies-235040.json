@@ -30,24 +30,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Food Processor",
-    "Mixer",
-    "Dairy",
-    "Egg",
-    "Fruit",
-    "Nut",
-    "Dessert",
-    "Bake",
-    "Vegetarian",
-    "Pineapple",
-    "Macadamia Nut",
-    "Summer",
-    "Gourmet",
-    "Kidney Friendly",
-    "Pescatarian",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/pineapple-macadamia-nut-meringue-pies-235040"

@@ -16,7 +16,11 @@
     "4 (6 inch) pita bread (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190276/easy-shakshuka/"
 }

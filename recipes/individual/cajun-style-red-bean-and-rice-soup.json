@@ -24,7 +24,12 @@
     "6 tablespoons thinly sliced green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15108/cajun-style-red-bean-and-rice-soup/"
 }

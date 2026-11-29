@@ -11,7 +11,11 @@
     "3 cups carbonated water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172778/strawberry-mint-soda/"
 }

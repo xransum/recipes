@@ -25,7 +25,10 @@
     "1/2 cup chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173252/zucchini-bread-with-dried-cranberries/"
 }

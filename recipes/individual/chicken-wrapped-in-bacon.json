@@ -16,7 +16,10 @@
     "1/2 cup flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240086/chicken-wrapped-in-bacon/"
 }

@@ -10,7 +10,10 @@
     "1 maraschino cherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22545/cocoa-sleigh-ride/"
 }

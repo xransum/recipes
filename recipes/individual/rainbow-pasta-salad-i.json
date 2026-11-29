@@ -14,7 +14,12 @@
     "1 (16 ounce) bottle Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19352/rainbow-pasta-salad-i/"
 }

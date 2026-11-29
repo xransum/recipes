@@ -19,7 +19,13 @@
     "Spicy Chile Pizza Oil for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "pizza",
+    "summer",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/grill-pizza-corn-peppers-basil.html"
 }

@@ -14,7 +14,10 @@
     "32 ounces cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16559/mini-pizzas/"
 }

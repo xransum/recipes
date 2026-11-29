@@ -11,7 +11,11 @@
     "1 packet dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16438/potato-and-pork-bake/"
 }

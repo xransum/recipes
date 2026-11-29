@@ -10,7 +10,10 @@
     "2 maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36428/cherry-popping-scotsman/"
 }

@@ -22,7 +22,11 @@
     "2 tablespoons cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231285/hawaiian-style-sausage-and-rice/"
 }

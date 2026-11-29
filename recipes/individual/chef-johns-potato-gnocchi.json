@@ -17,7 +17,12 @@
     "Freshly grated Parmigiano-Reggiano cheese, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255020/chef-johns-potato-gnocchi/"
 }

@@ -17,7 +17,11 @@
     "1 (8 ounce) package processed cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9050/spicy-tomato-chicken/"
 }

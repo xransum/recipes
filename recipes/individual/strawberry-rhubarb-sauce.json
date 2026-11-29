@@ -13,7 +13,12 @@
     "5 drops red food coloring (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200454/strawberry-rhubarb-sauce/"
 }

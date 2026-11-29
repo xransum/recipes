@@ -12,7 +12,11 @@
     "1 (26.5 ounce) can roasted garlic flavored spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77918/tuscan-chicken/"
 }

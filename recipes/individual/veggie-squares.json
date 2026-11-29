@@ -20,7 +20,10 @@
     "1 (2.5 ounce) jar imitation bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14026/veggie-squares/"
 }

@@ -16,7 +16,12 @@
     "5 slices processed American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22156/beefy-cheesy-pasta/"
 }

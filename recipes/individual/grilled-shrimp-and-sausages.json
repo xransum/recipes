@@ -17,7 +17,12 @@
     "1 pound Italian sausage, split open"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238373/grilled-shrimp-and-sausages/"
 }

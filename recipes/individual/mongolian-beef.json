@@ -24,7 +24,11 @@
     "1/4 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81972/mongolian-beef/"
 }

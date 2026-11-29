@@ -23,7 +23,12 @@
     "22 whole peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215561/peanut-butter-bacon-cupcake/"
 }

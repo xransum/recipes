@@ -15,7 +15,12 @@
     "1 1/2 cups crushed round buttery crackers*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230699/southwestern-ham-and-cheese-party-pot/"
 }

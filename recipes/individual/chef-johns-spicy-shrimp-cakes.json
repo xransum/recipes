@@ -19,7 +19,10 @@
     "vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254277/chef-johns-spicy-shrimp-cakes/"
 }

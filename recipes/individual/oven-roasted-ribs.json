@@ -18,7 +18,10 @@
     "3 1/2 pounds country style pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234522/oven-roasted-ribs/"
 }

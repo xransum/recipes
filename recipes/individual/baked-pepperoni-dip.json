@@ -15,7 +15,13 @@
     "10 slices pepperoni sausage, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213195/baked-pepperoni-dip/"
 }

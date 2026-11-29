@@ -14,7 +14,10 @@
     "1 (8 ounce) container vanilla yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241540/fabulous-fruit-and-yogurt-salad/"
 }

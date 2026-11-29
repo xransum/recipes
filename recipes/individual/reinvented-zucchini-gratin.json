@@ -21,7 +21,12 @@
     "12 ounces Parmesan cheese powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254387/reinvented-zucchini-gratin/"
 }

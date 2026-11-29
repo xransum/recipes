@@ -13,7 +13,11 @@
     "1/4 cup Marzetti Thousand Island Dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230182/pretzel-reuben-sandwich/"
 }

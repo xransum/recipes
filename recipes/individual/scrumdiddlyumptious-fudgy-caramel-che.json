@@ -19,7 +19,10 @@
     "20 chocolate covered caramel candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11231/scrumdiddlyumptious-fudgy-caramel-che/"
 }

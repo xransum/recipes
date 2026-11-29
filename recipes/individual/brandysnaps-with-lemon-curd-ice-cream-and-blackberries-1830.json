@@ -25,24 +25,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Berry",
-    "Citrus",
-    "Dairy",
-    "Egg",
-    "Dessert",
-    "Bake",
-    "Freeze/Chill",
-    "Frozen Dessert",
-    "Blackberry",
-    "Lemon",
-    "Brandy",
-    "Summer",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "citrus",
+    "summer",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/brandysnaps-with-lemon-curd-ice-cream-and-blackberries-1830"

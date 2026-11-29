@@ -11,7 +11,10 @@
     "1 maraschino cherry with stem"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254465/pineapple-upside-down-yogurt-cup/"
 }

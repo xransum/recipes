@@ -10,7 +10,9 @@
     "6 cups fruit-flavored breakfast cereal (such as Post Fruity Pebbles)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214158/fruity-krispy-treats/"
 }

@@ -19,7 +19,10 @@
     "6 bananas, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23150/bananas-foster-pudding/"
 }

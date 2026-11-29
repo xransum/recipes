@@ -11,7 +11,11 @@
     "5 teaspoons sriracha hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246519/jans-homemade-sriracha-salt/"
 }

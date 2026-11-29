@@ -10,7 +10,11 @@
     "15 dates, pitted and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75169/rice-pudding-with-dates/"
 }

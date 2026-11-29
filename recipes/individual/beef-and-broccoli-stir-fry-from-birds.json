@@ -13,7 +13,10 @@
     "1 (10 ounce) bag Birds Eye Steamfresh Long Grain White Rice, cooked according to package directions*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233015/beef-and-broccoli-stir-fry-from-birds/"
 }

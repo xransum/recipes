@@ -18,7 +18,11 @@
     "1 (15 ounce) can black beans, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241286/hill-country-turkey-chili-with-beans/"
 }

@@ -19,7 +19,11 @@
     "1/2 teaspoon dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230248/pork-chops-over-rice/"
 }

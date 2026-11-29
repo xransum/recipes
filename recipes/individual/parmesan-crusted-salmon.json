@@ -18,7 +18,11 @@
     "2 pounds salmon steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36201/parmesan-crusted-salmon/"
 }

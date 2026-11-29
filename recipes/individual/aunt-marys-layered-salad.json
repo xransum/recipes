@@ -15,7 +15,10 @@
     "1 (16 ounce) package frozen green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13641/aunt-marys-layered-salad/"
 }

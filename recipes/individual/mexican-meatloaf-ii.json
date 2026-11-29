@@ -19,7 +19,10 @@
     "1 cup chunky salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128760/mexican-meatloaf-ii/"
 }

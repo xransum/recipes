@@ -32,7 +32,13 @@
     "1 teaspoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "holiday",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220765/special-italian-easter-pizza/"
 }

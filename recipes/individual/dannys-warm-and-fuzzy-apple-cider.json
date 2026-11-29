@@ -14,7 +14,12 @@
     "1/2 cup butterscotch schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162946/dannys-warm-and-fuzzy-apple-cider/"
 }

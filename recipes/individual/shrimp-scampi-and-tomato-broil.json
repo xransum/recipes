@@ -16,7 +16,11 @@
     "1 teaspoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179964/shrimp-scampi-and-tomato-broil/"
 }

@@ -21,7 +21,11 @@
     "1 1/2 cups red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-stew-with-chestnuts.html"
 }

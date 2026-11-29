@@ -16,7 +16,11 @@
     "2 small tomatoes, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241329/velveeta-easy-chicken-primavera/"
 }

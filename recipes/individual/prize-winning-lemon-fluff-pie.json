@@ -37,7 +37,11 @@
     "1/4 cup shaved sweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "citrus",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213751/prize-winning-lemon-fluff-pie/"
 }

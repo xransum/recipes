@@ -12,7 +12,11 @@
     "1 clove garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244935/pork-chop-tonkotsu-broth/"
 }

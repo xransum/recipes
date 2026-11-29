@@ -25,7 +25,11 @@
     "8 baby arugula leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215564/mediterranean-lamb-burgers/"
 }

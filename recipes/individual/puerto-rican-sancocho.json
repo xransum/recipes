@@ -32,7 +32,11 @@
     "⅓ cup chopped green bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257186/puerto-rican-sancocho/"
 }

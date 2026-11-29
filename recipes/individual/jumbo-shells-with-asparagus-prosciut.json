@@ -22,7 +22,12 @@
     "1 (24 ounce) jar Barilla Three Cheese Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236673/jumbo-shells-with-asparagus-prosciut/"
 }

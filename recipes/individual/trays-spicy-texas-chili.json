@@ -29,7 +29,11 @@
     "1 sleeve crackers (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233605/trays-spicy-texas-chili/"
 }

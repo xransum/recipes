@@ -21,7 +21,11 @@
     "1 (12 fluid ounce) can evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12214/gingersnap-pumpkin-pie/"
 }

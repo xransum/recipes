@@ -16,7 +16,13 @@
     "1 (8 ounce) jar salsa, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mexican",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241826/layered-taco-dip-with-meat/"
 }

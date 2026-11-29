@@ -20,7 +20,13 @@
     "1 lime, cut into 4 wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "grilled",
+    "indian",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161908/grilled-mussels-with-curry-butter/"
 }

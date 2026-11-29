@@ -15,7 +15,16 @@
     "4 slices Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "chicken",
+    "grilled",
+    "pork",
+    "potato",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255973/chicken-sausage-hash-brown-breakfas/"
 }

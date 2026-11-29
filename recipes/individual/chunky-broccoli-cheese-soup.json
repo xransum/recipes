@@ -16,7 +16,12 @@
     "4 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23623/chunky-broccoli-cheese-soup/"
 }

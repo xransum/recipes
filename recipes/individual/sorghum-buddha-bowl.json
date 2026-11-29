@@ -28,7 +28,13 @@
     "1 cup cooked black beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pumpkin",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256916/sorghum-buddha-bowl/"
 }

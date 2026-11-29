@@ -13,7 +13,13 @@
     "2 tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72823/blt-pasta-salad/"
 }

@@ -32,7 +32,9 @@
     "blue wedge-shaped candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233433/shark-cupcakes/"
 }

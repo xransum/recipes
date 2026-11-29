@@ -23,7 +23,10 @@
     "3 tablespoons mascarpone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222006/disneys-ratatouille/"
 }

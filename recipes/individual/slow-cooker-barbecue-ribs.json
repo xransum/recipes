@@ -18,7 +18,12 @@
     "1 dash hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "slow-cooker",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22230/slow-cooker-barbecue-ribs/"
 }

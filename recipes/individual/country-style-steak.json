@@ -16,7 +16,9 @@
     "2 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215620/country-style-steak/"
 }

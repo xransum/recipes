@@ -22,7 +22,12 @@
     "1 (8 ounce) package mozzarella cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22751/stuffed-shells-iv/"
 }

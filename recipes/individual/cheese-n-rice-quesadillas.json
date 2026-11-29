@@ -16,7 +16,11 @@
     "1 1/4 cups shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245962/cheese-n-rice-quesadillas/"
 }

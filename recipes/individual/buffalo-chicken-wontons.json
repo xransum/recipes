@@ -16,7 +16,10 @@
     "1 quart oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168997/buffalo-chicken-wontons/"
 }

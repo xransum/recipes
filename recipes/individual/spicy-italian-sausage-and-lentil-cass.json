@@ -20,7 +20,13 @@
     "1 (14 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "italian",
+    "mushroom",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231160/spicy-italian-sausage-and-lentil-cass/"
 }

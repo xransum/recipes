@@ -25,7 +25,10 @@
     "1 lemon, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23694/pork-with-clams/"
 }

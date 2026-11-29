@@ -18,7 +18,12 @@
     "3 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25596/lemon-pudding-cake-ii/"
 }

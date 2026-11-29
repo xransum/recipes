@@ -16,7 +16,11 @@
     "2 tablespoons curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25472/korean-beef-ribs/"
 }

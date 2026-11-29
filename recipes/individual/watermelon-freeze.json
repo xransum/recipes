@@ -11,7 +11,10 @@
     "1 tray ice cubes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235993/watermelon-freeze/"
 }

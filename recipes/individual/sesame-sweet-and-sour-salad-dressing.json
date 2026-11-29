@@ -16,7 +16,12 @@
     "1 cup canola oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237004/sesame-sweet-and-sour-salad-dressing/"
 }

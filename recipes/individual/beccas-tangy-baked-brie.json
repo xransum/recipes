@@ -13,7 +13,11 @@
     "1 tablespoon molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213121/beccas-tangy-baked-brie/"
 }

@@ -11,7 +11,11 @@
     "2 cups chopped salami"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26271/hawaiian-style-pasta/"
 }

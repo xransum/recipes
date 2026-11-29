@@ -23,7 +23,11 @@
     "1/2 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234698/sweet-and-spicy-lime-chicken/"
 }

@@ -12,7 +12,11 @@
     "1 cup miniature marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17150/microwavable-chocolate-fudge/"
 }

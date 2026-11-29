@@ -29,7 +29,10 @@
     "2 teaspoons pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31778/ukrainian-olhas-varenyky-perogies/"
 }

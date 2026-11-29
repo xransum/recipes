@@ -15,7 +15,10 @@
     "1 (3 pound) boneless top loin pork roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233620/dads-basic-moist-pork-roast/"
 }

@@ -16,7 +16,13 @@
     "1 (16 ounce) container lemon frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257209/super-moist-raspberry-lemon-cake/"
 }

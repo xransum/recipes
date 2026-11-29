@@ -12,7 +12,13 @@
     "1 (15.25 ounce) package cake mix with candy bits (such as Pillsbury Funfetti), or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244364/amazingly-easy-banana-cake/"
 }

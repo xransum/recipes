@@ -19,7 +19,9 @@
     "8 chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16582/caribbean-canadian-glazed-chicken/"
 }

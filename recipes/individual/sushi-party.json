@@ -43,7 +43,11 @@
     "8 large cooked shrimp, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "avocado",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234351/sushi-party/"
 }

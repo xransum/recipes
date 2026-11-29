@@ -19,7 +19,11 @@
     "1 tablespoon mustard powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239623/spicy-baked-beans/"
 }

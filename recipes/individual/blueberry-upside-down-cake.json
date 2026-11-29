@@ -21,7 +21,12 @@
     "1/2 cup slivered almonds, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25970/blueberry-upside-down-cake/"
 }

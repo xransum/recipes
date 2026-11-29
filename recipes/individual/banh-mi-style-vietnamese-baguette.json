@@ -30,7 +30,13 @@
     "2 (7 inch) French bread baguettes, split lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "bread",
+    "mushroom",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100893/banh-mi-style-vietnamese-baguette/"
 }

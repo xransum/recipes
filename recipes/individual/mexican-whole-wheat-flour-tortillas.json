@@ -14,7 +14,11 @@
     "all-purpose flour for rolling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46790/mexican-whole-wheat-flour-tortillas/"
 }

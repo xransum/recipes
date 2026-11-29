@@ -13,7 +13,11 @@
     "1 teaspoon cream of tartar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7877/yellow-angel-food-cake/"
 }

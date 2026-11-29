@@ -20,7 +20,12 @@
     "1 cup clam juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67146/scallop-and-chorizo-pasta/"
 }

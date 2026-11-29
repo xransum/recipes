@@ -9,7 +9,10 @@
     "1/2 (1.5 fluid ounce) jigger 151 proof rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32301/moose-river-hummers/"
 }

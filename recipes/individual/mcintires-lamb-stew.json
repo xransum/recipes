@@ -18,7 +18,12 @@
     "1 cup frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213427/mcintires-lamb-stew/"
 }

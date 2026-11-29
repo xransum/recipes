@@ -23,7 +23,12 @@
     "10 flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242345/slow-cooker-chicken-tacos-with-chipot/"
 }

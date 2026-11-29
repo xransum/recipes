@@ -12,7 +12,11 @@
     "2 (14 ounce) packages flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24968/ninety-six-hour-cake/"
 }

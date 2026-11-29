@@ -13,7 +13,11 @@
     "1 ounce salmon roe"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "grilled",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25547/smoked-salmon-mousse/"
 }

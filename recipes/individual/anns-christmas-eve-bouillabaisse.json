@@ -26,7 +26,12 @@
     "1 pound cooked lobster meat, cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "holiday",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216588/anns-christmas-eve-bouillabaisse/"
 }

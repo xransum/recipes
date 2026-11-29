@@ -14,7 +14,11 @@
     "1 (6 ounce) HONEY MAID Graham Pie Crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153329/banana-mallow-pie/"
 }

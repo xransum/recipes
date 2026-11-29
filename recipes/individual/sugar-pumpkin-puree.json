@@ -9,7 +9,11 @@
     "1  sugar pumpkin - cut into eighths, seeded, and pulp removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239390/sugar-pumpkin-puree/"
 }

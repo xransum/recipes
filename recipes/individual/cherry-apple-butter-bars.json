@@ -24,7 +24,11 @@
     "1/2 cup MUSSELMAN'S Apple Butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245201/cherry-apple-butter-bars/"
 }

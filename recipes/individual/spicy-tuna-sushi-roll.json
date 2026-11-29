@@ -20,7 +20,13 @@
     "1 avocado - peeled, pitted and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "avocado",
+    "bread",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190943/spicy-tuna-sushi-roll/"
 }

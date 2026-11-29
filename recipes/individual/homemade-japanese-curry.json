@@ -42,7 +42,13 @@
     "2 Gala apples, peeled and grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "chicken",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246746/homemade-japanese-curry/"
 }

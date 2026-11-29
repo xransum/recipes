@@ -24,7 +24,12 @@
     "1/2 lime, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "coconut",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246573/beef-rendang-curry/"
 }

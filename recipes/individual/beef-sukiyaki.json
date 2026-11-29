@@ -23,7 +23,10 @@
     "1 (14 ounce) package firm tofu, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231781/beef-sukiyaki/"
 }

@@ -23,7 +23,11 @@
     "1/2 teaspoon Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218628/three-meat-meatloaf/"
 }

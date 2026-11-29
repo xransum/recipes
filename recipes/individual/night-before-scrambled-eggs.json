@@ -19,7 +19,11 @@
     "6 slices cooked bacon, chopped*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229850/night-before-scrambled-eggs/"
 }

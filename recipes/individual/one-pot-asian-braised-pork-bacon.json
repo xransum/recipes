@@ -25,7 +25,12 @@
     "Cooked rice, warm"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245312/one-pot-asian-braised-pork-bacon/"
 }

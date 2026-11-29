@@ -16,7 +16,10 @@
     "1 tart apple - peeled, cored and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18209/cranberry-gelatin-salad-ii/"
 }

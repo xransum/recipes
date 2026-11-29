@@ -20,7 +20,11 @@
     "1 large head of iceberg lettuce, leaves separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223345/vegetarian-lettuce-wraps/"
 }

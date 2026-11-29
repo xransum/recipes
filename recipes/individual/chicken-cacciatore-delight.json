@@ -20,7 +20,10 @@
     "1/4 cup sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216725/chicken-cacciatore-delight/"
 }

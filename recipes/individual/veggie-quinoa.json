@@ -17,7 +17,11 @@
     "1 cup chopped fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142179/veggie-quinoa/"
 }

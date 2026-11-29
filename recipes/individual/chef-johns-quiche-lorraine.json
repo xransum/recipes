@@ -24,7 +24,11 @@
     "6 ounces shredded Gruyere cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223196/chef-johns-quiche-lorraine/"
 }

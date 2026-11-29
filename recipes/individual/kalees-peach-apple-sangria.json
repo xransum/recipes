@@ -13,7 +13,12 @@
     "1 liter ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246411/kalees-peach-apple-sangria/"
 }

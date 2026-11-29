@@ -9,7 +9,12 @@
     "1 peach, or to taste, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238986/summertime-almond-butter-and-peach-sa/"
 }

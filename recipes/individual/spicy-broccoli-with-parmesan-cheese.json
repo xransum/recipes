@@ -18,7 +18,12 @@
     "1 tablespoon lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244837/spicy-broccoli-with-parmesan-cheese/"
 }

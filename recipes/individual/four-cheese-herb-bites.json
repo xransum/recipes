@@ -13,7 +13,10 @@
     "16 Garlic Parmesan Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246601/four-cheese-herb-bites/"
 }

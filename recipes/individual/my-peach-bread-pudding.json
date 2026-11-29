@@ -30,7 +30,12 @@
     "3 cups stale bread cubes, crusts removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228990/my-peach-bread-pudding/"
 }

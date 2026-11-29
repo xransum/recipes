@@ -20,7 +20,11 @@
     "1 cup chopped, peeled apple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20663/zucchini-apple-bread/"
 }

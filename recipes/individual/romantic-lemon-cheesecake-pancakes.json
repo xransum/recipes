@@ -18,7 +18,13 @@
     "1/2 lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219977/romantic-lemon-cheesecake-pancakes/"
 }

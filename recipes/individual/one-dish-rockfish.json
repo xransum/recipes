@@ -20,7 +20,9 @@
     "1 teaspoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150162/one-dish-rockfish/"
 }

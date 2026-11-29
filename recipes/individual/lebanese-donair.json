@@ -35,7 +35,12 @@
     "7 (6 inch) pita bread rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88233/lebanese-donair/"
 }

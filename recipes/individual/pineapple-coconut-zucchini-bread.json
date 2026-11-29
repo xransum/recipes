@@ -23,7 +23,13 @@
     "1/2 cup shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112464/pineapple-coconut-zucchini-bread/"
 }

@@ -14,7 +14,10 @@
     "4 slices toast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239316/curried-eggs-over-toast/"
 }

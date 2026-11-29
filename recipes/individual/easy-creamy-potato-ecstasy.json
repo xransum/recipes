@@ -16,7 +16,12 @@
     "2 cubes chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17600/easy-creamy-potato-ecstasy/"
 }

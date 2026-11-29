@@ -20,7 +20,12 @@
     "1 (3 pound) chicken, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62892/spicy-bbq-chicken/"
 }

@@ -12,7 +12,9 @@
     "3 teaspoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213146/honey-milk-tea---hong-kong-style/"
 }

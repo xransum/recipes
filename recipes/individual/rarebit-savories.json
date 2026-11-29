@@ -15,7 +15,9 @@
     "60 slices sandwich bread, cut into rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139034/rarebit-savories/"
 }

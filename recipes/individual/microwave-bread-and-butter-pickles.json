@@ -15,7 +15,10 @@
     "1 large onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228244/microwave-bread-and-butter-pickles/"
 }

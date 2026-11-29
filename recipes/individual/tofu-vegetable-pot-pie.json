@@ -23,7 +23,11 @@
     "1 pastry for double-crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228486/tofu-vegetable-pot-pie/"
 }

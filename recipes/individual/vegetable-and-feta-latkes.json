@@ -19,7 +19,11 @@
     "1/4 cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16120/vegetable-and-feta-latkes/"
 }

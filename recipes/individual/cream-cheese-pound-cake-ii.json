@@ -18,7 +18,12 @@
     "7 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7597/cream-cheese-pound-cake-ii/"
 }

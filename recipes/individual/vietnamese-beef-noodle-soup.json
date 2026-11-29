@@ -22,7 +22,12 @@
     "oyster sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54052/vietnamese-beef-noodle-soup/"
 }

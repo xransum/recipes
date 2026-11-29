@@ -19,7 +19,12 @@
     "4 slices bread, 1/2 inch thick slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84069/jimmy-dean-6-layer-breakfast-casserol/"
 }

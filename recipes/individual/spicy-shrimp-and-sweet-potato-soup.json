@@ -20,7 +20,12 @@
     "4 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240670/spicy-shrimp-and-sweet-potato-soup/"
 }

@@ -17,7 +17,10 @@
     "3 cups salted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10680/bun-bars/"
 }

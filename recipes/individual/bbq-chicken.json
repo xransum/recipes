@@ -14,7 +14,11 @@
     "2 pounds cut up chicken pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8902/bbq-chicken/"
 }

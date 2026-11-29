@@ -22,7 +22,9 @@
     "1/2 cup fat-free milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138107/meatloaf-with-a-ranch-twist/"
 }

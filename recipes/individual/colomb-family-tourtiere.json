@@ -15,7 +15,9 @@
     "1 (15 ounce) package double crust ready-to-use pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132283/colomb-family-tourtiere/"
 }

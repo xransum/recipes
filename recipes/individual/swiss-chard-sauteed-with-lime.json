@@ -11,7 +11,11 @@
     "1/2 lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228311/swiss-chard-sauteed-with-lime/"
 }

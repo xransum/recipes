@@ -17,7 +17,10 @@
     "1 (8.5 ounce) package dry corn muffin mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18271/corn-casserole-i/"
 }

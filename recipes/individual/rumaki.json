@@ -16,7 +16,10 @@
     "5 slices bacon, cut in half crosswise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213013/rumaki/"
 }

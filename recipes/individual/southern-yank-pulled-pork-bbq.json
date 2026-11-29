@@ -19,7 +19,11 @@
     "1 (3 pound) pork shoulder roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216155/southern-yank-pulled-pork-bbq/"
 }

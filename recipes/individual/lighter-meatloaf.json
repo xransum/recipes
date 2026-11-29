@@ -20,7 +20,10 @@
     "½ teaspoon coarsely ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242039/lighter-meatloaf/"
 }

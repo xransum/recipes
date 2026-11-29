@@ -15,7 +15,10 @@
     "1 box wooden toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115035/robs-quacker-bites/"
 }

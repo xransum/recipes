@@ -16,7 +16,10 @@
     "canola oil for pan-frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143215/chicken-cordon-bleu-bites/"
 }

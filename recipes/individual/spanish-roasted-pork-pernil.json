@@ -24,7 +24,10 @@
     "2 (12 fluid ounce) cans or bottles beer (such as Budweiser)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254165/spanish-roasted-pork-pernil/"
 }

@@ -18,7 +18,11 @@
     "1/2 cup diced celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24369/daddys-apple-salad/"
 }

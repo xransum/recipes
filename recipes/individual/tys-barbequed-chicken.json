@@ -15,7 +15,9 @@
     "1 tablespoon soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14534/tys-barbequed-chicken/"
 }

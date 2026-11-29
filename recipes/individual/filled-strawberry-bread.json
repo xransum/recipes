@@ -19,7 +19,11 @@
     "1 (8 ounce) package cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16961/filled-strawberry-bread/"
 }

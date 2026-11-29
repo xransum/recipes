@@ -16,7 +16,11 @@
     "Favorite pasta (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236785/kicked-up-sausage-meat-sauce/"
 }

@@ -20,7 +20,13 @@
     "1 (12 fluid ounce) bottle dark beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99705/dark-beer-cheese-soup/"
 }

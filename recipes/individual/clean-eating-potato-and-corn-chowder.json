@@ -19,7 +19,12 @@
     "1 1/2 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246166/clean-eating-potato-and-corn-chowder/"
 }

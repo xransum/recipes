@@ -10,7 +10,10 @@
     "5 tablespoons brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236432/brown-sugar-ham-steak/"
 }

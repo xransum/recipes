@@ -23,7 +23,11 @@
     "1/2 (16 ounce) package fusilli (spiral) pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12909/venison-italian-soup/"
 }

@@ -16,7 +16,12 @@
     "1 orange bell pepper, julienned"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14433/penne-pasta-salad/"
 }

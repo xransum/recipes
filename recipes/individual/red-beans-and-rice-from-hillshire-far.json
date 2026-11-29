@@ -21,7 +21,11 @@
     "Chopped fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239103/red-beans-and-rice-from-hillshire-far/"
 }

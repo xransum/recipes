@@ -14,7 +14,10 @@
     "2 cups cornflake crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103959/apple-maple-stuffed-pork-chops/"
 }

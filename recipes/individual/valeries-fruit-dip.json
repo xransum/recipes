@@ -11,7 +11,10 @@
     "1 cup whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20653/valeries-fruit-dip/"
 }

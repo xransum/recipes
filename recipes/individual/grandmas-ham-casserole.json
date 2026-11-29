@@ -15,7 +15,12 @@
     "1 (10.75 ounce) can water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17737/grandmas-ham-casserole/"
 }

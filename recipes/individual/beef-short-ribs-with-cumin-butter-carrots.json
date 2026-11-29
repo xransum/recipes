@@ -34,7 +34,10 @@
     "Kosher salt, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-short-ribs-with-cumin-butter-carrots.html"
 }

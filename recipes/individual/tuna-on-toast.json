@@ -12,7 +12,9 @@
     "6 slices whole wheat bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21495/tuna-on-toast/"
 }

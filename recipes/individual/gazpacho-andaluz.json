@@ -18,7 +18,11 @@
     "1/8 tablespoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13253/gazpacho-andaluz/"
 }

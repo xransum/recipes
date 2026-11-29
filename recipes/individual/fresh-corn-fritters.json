@@ -14,7 +14,9 @@
     "Crisco Pure Vegetable Oil, for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238039/fresh-corn-fritters/"
 }

@@ -15,7 +15,11 @@
     "2 cups cherry tomato halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60616/green-beans-with-cherry-tomatoes/"
 }

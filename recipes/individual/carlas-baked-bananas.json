@@ -17,7 +17,10 @@
     "7 ripe bananas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86366/carlas-baked-bananas/"
 }

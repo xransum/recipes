@@ -12,7 +12,10 @@
     "1 cube chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246000/black-rice/"
 }

@@ -15,7 +15,10 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72098/bierox-casserole/"
 }

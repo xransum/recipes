@@ -24,7 +24,10 @@
     "1 pinch Sea salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112150/heavenly-lamb-shanks/"
 }

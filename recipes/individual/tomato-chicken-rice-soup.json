@@ -15,7 +15,12 @@
     "1 (10.5 ounce) can condensed chicken rice soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234036/tomato-chicken-rice-soup/"
 }

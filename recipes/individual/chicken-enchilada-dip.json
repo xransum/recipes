@@ -15,7 +15,13 @@
     "1 jalapeno pepper, finely diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mexican",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24643/chicken-enchilada-dip/"
 }

@@ -23,7 +23,11 @@
     "1 teaspoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "frosting",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237579/mushroom-meatloaf-with-glaze/"
 }

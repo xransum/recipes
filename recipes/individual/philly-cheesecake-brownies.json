@@ -16,7 +16,12 @@
     "1/4 cup flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214847/philly-cheesecake-brownies/"
 }

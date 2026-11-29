@@ -12,7 +12,13 @@
     "1 (18.25 ounce) package chocolate cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick",
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213272/unbelievably-easy-slow-cooker-black-f/"
 }

@@ -22,7 +22,12 @@
     "white pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213478/fried-rice-with-marmite/"
 }

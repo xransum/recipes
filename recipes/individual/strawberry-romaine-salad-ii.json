@@ -16,7 +16,11 @@
     "1/8 teaspoon lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16420/strawberry-romaine-salad-ii/"
 }

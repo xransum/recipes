@@ -28,7 +28,13 @@
     "3 frozen tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "pork",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256305/mexican-paella-with-cauliflower-rice/"
 }

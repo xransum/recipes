@@ -14,7 +14,11 @@
     "1 (14 ounce) can stewed tomatoes, with juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17816/pork-chops-with-stewed-tomatoes/"
 }

@@ -27,7 +27,11 @@
     "2 tablespoons heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22621/old-time-mincemeat-pie/"
 }

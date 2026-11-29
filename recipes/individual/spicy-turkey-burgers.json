@@ -21,7 +21,10 @@
     "1 dash Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72416/spicy-turkey-burgers/"
 }

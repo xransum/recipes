@@ -18,7 +18,10 @@
     "1 teaspoon garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33978/beef-tenderloin-stuffed-with-lobster/"
 }

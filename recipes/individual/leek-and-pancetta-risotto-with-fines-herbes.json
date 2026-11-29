@@ -23,7 +23,12 @@
     "1/2 cup grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "rice"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/leek-and-pancetta-risotto-with-fines-herbes.html"
 }

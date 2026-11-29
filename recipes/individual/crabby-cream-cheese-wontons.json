@@ -20,7 +20,10 @@
     "2 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24900/crabby-cream-cheese-wontons/"
 }

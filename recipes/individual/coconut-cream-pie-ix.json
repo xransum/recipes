@@ -15,7 +15,11 @@
     "1 (9 inch) pie shell, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23653/coconut-cream-pie-ix/"
 }

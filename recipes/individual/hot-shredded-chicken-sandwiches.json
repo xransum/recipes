@@ -11,7 +11,10 @@
     "12 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32209/hot-shredded-chicken-sandwiches/"
 }

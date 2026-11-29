@@ -21,7 +21,12 @@
     "1 (6.5 ounce) can chopped clams"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84135/matts-crab-clam-bisque/"
 }

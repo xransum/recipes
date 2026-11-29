@@ -14,7 +14,13 @@
     "2 cups beef gravy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "pork",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54989/true-lancashire-hot-pot/"
 }

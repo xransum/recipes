@@ -20,7 +20,10 @@
     "1 (14 ounce) can artichoke hearts, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8654/chicken-and-artichokes/"
 }

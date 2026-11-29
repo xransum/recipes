@@ -20,7 +20,12 @@
     "Milk or half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229715/sweet-apple-cinnamon-baked-oatmeal/"
 }

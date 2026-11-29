@@ -15,7 +15,12 @@
     "1 quart oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49729/egg-rolls-a-la-paye/"
 }

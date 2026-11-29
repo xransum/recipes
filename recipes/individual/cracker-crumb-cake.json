@@ -17,7 +17,11 @@
     "1 (8 ounce) tub frozen whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68344/cracker-crumb-cake/"
 }

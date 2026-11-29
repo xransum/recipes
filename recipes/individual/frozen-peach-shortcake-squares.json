@@ -15,7 +15,10 @@
     "12 raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129899/frozen-peach-shortcake-squares/"
 }

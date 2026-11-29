@@ -14,7 +14,9 @@
     "1 (8 ounce) package KRAFT Shredded Queso Quesadilla Cheese with a TOUCH OF PHILADELPHIA"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231146/bacon-and-chile-queso-fundido/"
 }

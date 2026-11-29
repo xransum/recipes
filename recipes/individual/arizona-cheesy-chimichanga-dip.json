@@ -17,7 +17,11 @@
     "2 6-inch tostada bowls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256773/arizona-cheesy-chimichanga-dip/"
 }

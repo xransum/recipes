@@ -14,7 +14,12 @@
     "4 salmon steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237795/bbq-salmon-in-butter-sauce/"
 }

@@ -22,7 +22,11 @@
     "2 cups vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246014/potato-leek-carrot-and-turmeric-sou/"
 }

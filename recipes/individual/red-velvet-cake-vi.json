@@ -23,7 +23,11 @@
     "1/2 cup toasted, chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24985/red-velvet-cake-vi/"
 }

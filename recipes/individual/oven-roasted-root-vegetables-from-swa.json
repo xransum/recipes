@@ -18,7 +18,12 @@
     "1 cup Swanson Vegetable Broth or Swanson Certified Organic Vegetable Broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244572/oven-roasted-root-vegetables-from-swa/"
 }

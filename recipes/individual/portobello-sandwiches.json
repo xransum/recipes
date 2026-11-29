@@ -22,7 +22,11 @@
     "4 leaves lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16408/portobello-sandwiches/"
 }

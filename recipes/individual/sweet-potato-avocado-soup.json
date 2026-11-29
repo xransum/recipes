@@ -20,7 +20,12 @@
     "1 small serrano pepper, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255015/sweet-potato-avocado-soup/"
 }

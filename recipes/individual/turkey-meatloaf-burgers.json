@@ -19,7 +19,10 @@
     "8 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219461/turkey-meatloaf-burgers/"
 }

@@ -23,7 +23,11 @@
     "1 pastry for a 10-inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131686/left-over-turkey-pot-pie/"
 }

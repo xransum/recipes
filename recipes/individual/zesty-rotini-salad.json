@@ -19,7 +19,10 @@
     "1 cup zesty Italian dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83658/zesty-rotini-salad/"
 }

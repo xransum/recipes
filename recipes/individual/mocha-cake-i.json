@@ -16,7 +16,12 @@
     "1 1/2 tablespoons coffee-flavored liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7786/mocha-cake-i/"
 }

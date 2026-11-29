@@ -25,7 +25,11 @@
     "1 (32 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11957/foglie-chef-doogies-dautunno-with-c/"
 }

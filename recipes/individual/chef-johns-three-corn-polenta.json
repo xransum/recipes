@@ -16,7 +16,9 @@
     "1/2 cup polenta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238036/chef-johns-three-corn-polenta/"
 }

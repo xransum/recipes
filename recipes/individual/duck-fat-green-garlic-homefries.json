@@ -12,7 +12,10 @@
     "1 cup chopped green garlic, light parts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222309/duck-fat-green-garlic-homefries/"
 }

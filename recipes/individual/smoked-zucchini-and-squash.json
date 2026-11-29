@@ -15,7 +15,12 @@
     "wood chips, soaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247277/smoked-zucchini-and-squash/"
 }

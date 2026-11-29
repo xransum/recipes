@@ -12,7 +12,11 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers (such as RO*TEL)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233431/6-can-chicken-tortilla-soup/"
 }

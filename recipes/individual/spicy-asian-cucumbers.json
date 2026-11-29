@@ -16,7 +16,12 @@
     "1/2 teaspoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228067/spicy-asian-cucumbers/"
 }

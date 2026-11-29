@@ -16,7 +16,11 @@
     "1/2 cup fresh chives, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40345/cheesy-chicken-and-chive-sauce/"
 }

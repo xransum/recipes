@@ -16,7 +16,11 @@
     "8 taco shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245960/mexican-rice-beef-tacos/"
 }

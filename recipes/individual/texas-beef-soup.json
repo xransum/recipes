@@ -16,7 +16,10 @@
     "1 (11.5 fl oz) can spicy vegetable juice cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52804/texas-beef-soup/"
 }

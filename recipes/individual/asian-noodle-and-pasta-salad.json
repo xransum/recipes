@@ -17,7 +17,14 @@
     "1 (3 ounce) package ramen noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "italian",
+    "pasta",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11965/asian-noodle-and-pasta-salad/"
 }

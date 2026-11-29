@@ -25,7 +25,11 @@
     "1 tablespoon sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11690/thai-noodles/"
 }

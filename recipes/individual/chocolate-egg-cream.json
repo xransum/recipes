@@ -10,7 +10,11 @@
     "2/3 cup carbonated water, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20203/chocolate-egg-cream/"
 }

@@ -15,7 +15,11 @@
     "8 ounces Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20920/zucchini-cornbread-casserole/"
 }

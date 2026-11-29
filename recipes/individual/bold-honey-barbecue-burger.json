@@ -23,7 +23,13 @@
     "Fresh lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255681/bold-honey-barbecue-burger/"
 }

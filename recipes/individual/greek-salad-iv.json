@@ -13,7 +13,11 @@
     "1/8 cup lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16170/greek-salad-iv/"
 }

@@ -23,7 +23,11 @@
     "1/2 (17.5 ounce) package frozen puff pastry, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231694/guinness-steak-pie/"
 }

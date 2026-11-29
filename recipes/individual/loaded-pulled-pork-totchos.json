@@ -27,7 +27,9 @@
     "1 teaspoon minced thyme (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256644/loaded-pulled-pork-totchos/"
 }

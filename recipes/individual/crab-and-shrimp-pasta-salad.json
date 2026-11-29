@@ -18,7 +18,12 @@
     "1 red bell pepper, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73578/crab-and-shrimp-pasta-salad/"
 }

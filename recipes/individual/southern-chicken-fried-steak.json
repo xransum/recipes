@@ -13,7 +13,11 @@
     "1/4 cup oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32222/southern-chicken-fried-steak/"
 }

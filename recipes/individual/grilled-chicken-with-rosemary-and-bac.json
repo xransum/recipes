@@ -13,7 +13,12 @@
     "4 thick slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217981/grilled-chicken-with-rosemary-and-bac/"
 }

@@ -21,7 +21,10 @@
     "1 1/2 cups wheat bran flakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239449/apple-bran-muffins-from-motts/"
 }

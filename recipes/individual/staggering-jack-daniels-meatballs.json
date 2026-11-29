@@ -16,7 +16,11 @@
     "20 ounces whiskey (such as Jack Daniel's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234086/staggering-jack-daniels-meatballs/"
 }

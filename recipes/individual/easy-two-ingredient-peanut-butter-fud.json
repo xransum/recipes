@@ -10,7 +10,13 @@
     "1 (12 ounce) container whipped cream cheese frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244434/easy-two-ingredient-peanut-butter-fud/"
 }

@@ -24,7 +24,14 @@
     "2 ounces blue cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "pork",
+    "salad",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240530/mini-cobb-salad-with-avocado-dressing/"
 }

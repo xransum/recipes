@@ -21,7 +21,13 @@
     "1 avocado - peeled, pitted, and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "grilled",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238683/bbq-chicken-chopped-salad/"
 }

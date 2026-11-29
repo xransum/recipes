@@ -19,7 +19,13 @@
     "1/2 cup beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "holiday",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67239/holiday-left-over-sweet-potato-cake/"
 }

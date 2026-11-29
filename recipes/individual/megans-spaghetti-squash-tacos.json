@@ -21,7 +21,12 @@
     "salsa (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230831/megans-spaghetti-squash-tacos/"
 }

@@ -16,7 +16,10 @@
     "2 garlic cloves, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240242/quick-and-easy-chicken-piquant/"
 }

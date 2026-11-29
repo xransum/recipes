@@ -12,7 +12,10 @@
     "1 (1 pound) loaf round pumpernickel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24914/pumpernickel-spinach-dip-ii/"
 }

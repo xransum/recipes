@@ -17,7 +17,13 @@
     "Cooked pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pork",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235004/contadina-quick-bolognese-sauce/"
 }

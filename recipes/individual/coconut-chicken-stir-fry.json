@@ -26,7 +26,12 @@
     "1 (14 ounce) can coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220149/coconut-chicken-stir-fry/"
 }

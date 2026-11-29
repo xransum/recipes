@@ -15,7 +15,10 @@
     "1 cup chopped garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147376/caribbean-style-sofrito/"
 }

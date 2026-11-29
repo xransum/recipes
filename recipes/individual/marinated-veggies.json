@@ -20,7 +20,11 @@
     "1/2 clove garlic, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14581/marinated-veggies/"
 }

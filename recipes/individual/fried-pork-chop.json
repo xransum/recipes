@@ -12,7 +12,10 @@
     "4 (3/4 inch) thick pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55593/fried-pork-chop/"
 }

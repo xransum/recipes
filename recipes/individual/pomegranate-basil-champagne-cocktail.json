@@ -9,7 +9,12 @@
     "4 fluid ounces champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223393/pomegranate-basil-champagne-cocktail/"
 }

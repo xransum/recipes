@@ -20,7 +20,12 @@
     "1 banana, sliced into 12 rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242358/marissas-gluten-free-strawberry-bana/"
 }

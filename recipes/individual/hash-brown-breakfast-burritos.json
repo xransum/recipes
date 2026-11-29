@@ -19,7 +19,10 @@
     "Salsa verde"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239330/hash-brown-breakfast-burritos/"
 }

@@ -26,7 +26,14 @@
     "4  hard-boiled eggs, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pork",
+    "rice",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255288/insalata-di-riso-italian-rice-salad/"
 }

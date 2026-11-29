@@ -17,7 +17,11 @@
     "1 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239631/classy-ham-casserole/"
 }

@@ -19,7 +19,12 @@
     "1/4 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mexican",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34357/smothered-mexican-lasagna/"
 }

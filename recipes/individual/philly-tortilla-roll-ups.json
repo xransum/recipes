@@ -13,7 +13,11 @@
     "4 small whole wheat tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239579/philly-tortilla-roll-ups/"
 }

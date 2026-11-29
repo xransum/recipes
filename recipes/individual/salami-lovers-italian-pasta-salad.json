@@ -16,7 +16,12 @@
     "1/2 red onion, julienned"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14451/salami-lovers-italian-pasta-salad/"
 }

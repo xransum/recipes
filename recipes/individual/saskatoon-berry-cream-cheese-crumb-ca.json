@@ -25,7 +25,13 @@
     "1 (4 ounce) package cream cheese, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236755/saskatoon-berry-cream-cheese-crumb-ca/"
 }

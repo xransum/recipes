@@ -16,7 +16,11 @@
     "1 head romaine lettuce, separated into individual leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242475/asian-chicken-and-rice-lettuce-wraps/"
 }

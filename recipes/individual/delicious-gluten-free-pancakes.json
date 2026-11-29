@@ -19,7 +19,10 @@
     "2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33176/delicious-gluten-free-pancakes/"
 }

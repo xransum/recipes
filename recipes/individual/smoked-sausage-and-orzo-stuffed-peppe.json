@@ -22,7 +22,11 @@
     "6 bell peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245924/smoked-sausage-and-orzo-stuffed-peppe/"
 }

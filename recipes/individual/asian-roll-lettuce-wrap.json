@@ -27,7 +27,12 @@
     "1 teaspoon sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "bread",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32202/asian-roll-lettuce-wrap/"
 }

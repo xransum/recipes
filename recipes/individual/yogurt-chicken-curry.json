@@ -12,7 +12,11 @@
     "1 teaspoon mild curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17268/yogurt-chicken-curry/"
 }

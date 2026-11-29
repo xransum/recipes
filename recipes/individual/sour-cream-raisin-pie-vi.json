@@ -14,7 +14,10 @@
     "1/2 cup chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18199/sour-cream-raisin-pie-vi/"
 }

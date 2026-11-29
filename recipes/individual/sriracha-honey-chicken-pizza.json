@@ -16,7 +16,12 @@
     "1 cup Colby Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pizza",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256633/sriracha-honey-chicken-pizza/"
 }

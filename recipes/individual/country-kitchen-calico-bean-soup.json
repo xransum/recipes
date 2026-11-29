@@ -23,7 +23,10 @@
     "1  bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241733/country-kitchen-calico-bean-soup/"
 }

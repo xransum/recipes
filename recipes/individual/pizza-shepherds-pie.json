@@ -14,7 +14,12 @@
     "3/4 pound frozen pizza dough, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241643/pizza-shepherds-pie/"
 }

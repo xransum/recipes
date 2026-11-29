@@ -15,7 +15,12 @@
     "3 medium green bell peppers, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34082/flip-flop-grilled-chicken/"
 }

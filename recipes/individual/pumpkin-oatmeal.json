@@ -12,7 +12,12 @@
     "1/2 teaspoon avocado honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "breakfast",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/198763/pumpkin-oatmeal/"
 }

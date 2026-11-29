@@ -20,7 +20,10 @@
     "crushed red pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24174/garys-stuffed-mushrooms/"
 }

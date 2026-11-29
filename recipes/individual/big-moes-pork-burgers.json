@@ -17,7 +17,10 @@
     "Coarse sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242376/big-moes-pork-burgers/"
 }

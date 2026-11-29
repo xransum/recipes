@@ -18,7 +18,12 @@
     "14 (3 inch) cinnamon stick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168521/watermelon-rind-candy/"
 }

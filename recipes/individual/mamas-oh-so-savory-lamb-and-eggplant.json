@@ -32,7 +32,11 @@
     "1 lemon, juiced, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217187/mamas-oh-so-savory-lamb-and-eggplant/"
 }

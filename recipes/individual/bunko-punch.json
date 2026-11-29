@@ -12,7 +12,11 @@
     "1 (2 liter) bottle grapefruit flavored soda, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217010/bunko-punch/"
 }

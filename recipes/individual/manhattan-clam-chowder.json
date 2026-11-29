@@ -15,7 +15,11 @@
     "1 (14.5 ounce) can Italian-style diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13175/manhattan-clam-chowder/"
 }

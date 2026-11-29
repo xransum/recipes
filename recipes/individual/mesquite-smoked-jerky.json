@@ -14,7 +14,10 @@
     "1/4 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40970/mesquite-smoked-jerky/"
 }

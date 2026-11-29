@@ -22,7 +22,12 @@
     "2 (6.5 ounce) cans small shrimp, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217383/shrimp-pizza/"
 }

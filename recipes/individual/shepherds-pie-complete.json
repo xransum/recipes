@@ -18,7 +18,10 @@
     "1/4 pound American cheese slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15102/shepherds-pie-complete/"
 }

@@ -14,7 +14,11 @@
     "1 cup fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139339/thai-ground-chicken-basil/"
 }

@@ -12,7 +12,9 @@
     "1 (12 ounce) jar honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231704/honey-ham/"
 }

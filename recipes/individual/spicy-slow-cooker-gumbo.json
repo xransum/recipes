@@ -31,7 +31,14 @@
     "Hot sauce such as Tabasco for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "slow-cooker",
+    "soup",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spicy-slow-cooker-gumbo.html"
 }

@@ -41,7 +41,12 @@
     "1/4 cup chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255318/jackies-lemongrass-ginger-chile-chic/"
 }

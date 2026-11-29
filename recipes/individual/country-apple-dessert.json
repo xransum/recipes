@@ -14,7 +14,11 @@
     "1/2 teaspoon cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66336/country-apple-dessert/"
 }

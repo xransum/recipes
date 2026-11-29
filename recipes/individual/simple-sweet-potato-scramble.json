@@ -10,7 +10,11 @@
     "1 large egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246865/simple-sweet-potato-scramble/"
 }

@@ -33,7 +33,12 @@
     "1/2 (7 ounce) package sweetened flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221109/aunt-connies-coconut-cake/"
 }

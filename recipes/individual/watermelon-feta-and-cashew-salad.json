@@ -15,7 +15,13 @@
     "Fresh mint or basil leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "nuts",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254563/watermelon-feta-and-cashew-salad/"
 }

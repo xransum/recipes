@@ -19,7 +19,9 @@
     "1 cup chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75464/happy-mountain/"
 }

@@ -23,7 +23,12 @@
     "1/2 cup toasted coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246589/ultimate-coconut-cake/"
 }

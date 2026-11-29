@@ -23,7 +23,12 @@
     "1 1/4 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23634/creamy-chicken-rice-and-veggie-bake/"
 }

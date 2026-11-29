@@ -22,7 +22,13 @@
     "2 chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "italian",
+    "mexican",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22172/mexican-pizza-ii/"
 }

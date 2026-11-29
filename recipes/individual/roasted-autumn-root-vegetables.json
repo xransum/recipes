@@ -25,7 +25,11 @@
     "1 (4 ounce) package goat cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220645/roasted-autumn-root-vegetables/"
 }

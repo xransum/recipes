@@ -14,7 +14,13 @@
     "1 head fresh broccoli, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25925/easy-cheesy-chicken-bake/"
 }

@@ -19,7 +19,16 @@
     "4 teaspoons thinly sliced fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256875/cheesy-sausage-lasagna-soup/"
 }

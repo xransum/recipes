@@ -13,7 +13,11 @@
     "8 mandarin orange segments"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12597/orange-pie-ii/"
 }

@@ -23,7 +23,10 @@
     "2 hard-cooked eggs, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13110/gazpacho-i/"
 }

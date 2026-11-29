@@ -15,7 +15,11 @@
     "1 pound bacon, cut in half crosswise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231767/bacon-jalapeno-pepper-chicken-bites/"
 }

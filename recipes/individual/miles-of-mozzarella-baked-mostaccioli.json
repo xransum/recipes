@@ -30,7 +30,11 @@
     "1 (8 ounce) package fresh mozzarella cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233311/miles-of-mozzarella-baked-mostaccioli/"
 }

@@ -12,7 +12,11 @@
     "1 tablespoon breast milk or formula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246987/egg-and-veggie-scramble/"
 }

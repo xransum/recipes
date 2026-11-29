@@ -15,7 +15,12 @@
     "1 lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85881/tangy-cucumber-and-avocado-salad/"
 }

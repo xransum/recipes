@@ -24,7 +24,13 @@
     "chopped roasted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "nuts",
+    "pork",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68542/thai-basil-rolls-with-hoisin-peanut-s/"
 }

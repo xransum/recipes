@@ -14,7 +14,11 @@
     "1 (9 inch) graham cracker crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36192/white-berry-pie/"
 }

@@ -18,7 +18,10 @@
     "3 hoagie rolls, split lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59030/hearty-meatball-sandwich/"
 }

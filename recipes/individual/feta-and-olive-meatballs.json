@@ -15,7 +15,10 @@
     "1 teaspoon Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53648/feta-and-olive-meatballs/"
 }

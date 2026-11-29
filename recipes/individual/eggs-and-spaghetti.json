@@ -15,7 +15,11 @@
     "1 tablespoon dried rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17274/eggs-and-spaghetti/"
 }

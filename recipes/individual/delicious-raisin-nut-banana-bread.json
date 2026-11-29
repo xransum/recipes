@@ -20,7 +20,12 @@
     "1 cup mashed banana"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20662/delicious-raisin-nut-banana-bread/"
 }

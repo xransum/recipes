@@ -20,7 +20,11 @@
     "1 tablespoon cracked black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229372/roasted-cauliflower-and-leek-soup/"
 }

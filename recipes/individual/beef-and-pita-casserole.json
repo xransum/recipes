@@ -13,7 +13,11 @@
     "1 (15 ounce) can tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25196/beef-and-pita-casserole/"
 }

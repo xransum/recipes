@@ -18,7 +18,12 @@
     "1 clove garlic, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73303/mexican-rice-iii/"
 }

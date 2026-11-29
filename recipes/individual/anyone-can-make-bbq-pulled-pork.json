@@ -20,7 +20,11 @@
     "12 sandwich buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234812/anyone-can-make-bbq-pulled-pork/"
 }

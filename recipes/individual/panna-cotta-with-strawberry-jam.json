@@ -16,7 +16,10 @@
     "6 tablespoons strawberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246287/panna-cotta-with-strawberry-jam/"
 }

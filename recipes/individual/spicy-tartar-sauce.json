@@ -12,7 +12,11 @@
     "1 teaspoon seasoned salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188057/spicy-tartar-sauce/"
 }

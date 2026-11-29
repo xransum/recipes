@@ -35,7 +35,14 @@
     "1 (16 ounce) package corn chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "chicken",
+    "mexican",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/185849/filet-mignon-with-bell-pepper-haystac/"
 }

@@ -21,7 +21,10 @@
     "4 slices orange"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24003/orange-braised-bourbon-chicken/"
 }

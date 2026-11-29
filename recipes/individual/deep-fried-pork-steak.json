@@ -21,7 +21,11 @@
     "4 pounds pork steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89830/deep-fried-pork-steak/"
 }

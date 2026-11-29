@@ -16,7 +16,11 @@
     "1 egg white"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/192394/piadina-romagnola-italian-flat-bread/"
 }

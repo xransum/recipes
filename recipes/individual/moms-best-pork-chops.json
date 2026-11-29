@@ -14,7 +14,9 @@
     "6 thin cut pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77543/moms-best-pork-chops/"
 }

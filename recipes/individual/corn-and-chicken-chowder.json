@@ -22,7 +22,12 @@
     "6 teaspoons all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13256/corn-and-chicken-chowder/"
 }

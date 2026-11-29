@@ -16,7 +16,11 @@
     "1 (26 ounce) can tomato soup (such as Campbell's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233228/easy-not-fast-one-pot-german-cabbage/"
 }

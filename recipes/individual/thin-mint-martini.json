@@ -11,7 +11,11 @@
     "2 fluid ounces half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231257/thin-mint-martini/"
 }

@@ -17,7 +17,11 @@
     "1 large watermelon, cubed and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125549/jungle-juice-for-a-crowd/"
 }

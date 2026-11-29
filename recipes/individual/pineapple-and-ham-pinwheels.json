@@ -10,7 +10,10 @@
     "3 green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245184/pineapple-and-ham-pinwheels/"
 }

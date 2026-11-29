@@ -13,7 +13,9 @@
     "8 hot dogs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231609/guinness-dogs/"
 }

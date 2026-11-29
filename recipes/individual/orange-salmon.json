@@ -12,7 +12,10 @@
     "1 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43033/orange-salmon/"
 }

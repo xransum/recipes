@@ -26,7 +26,12 @@
     "1 (14.5 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88115/anthonys-lime-chicken-with-pasta/"
 }

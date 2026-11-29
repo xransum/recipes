@@ -16,7 +16,11 @@
     "1 pinch dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244427/breakfast-nachos/"
 }

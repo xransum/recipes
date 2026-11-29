@@ -19,7 +19,11 @@
     "Hot cooked rice (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222827/barbecue-pork-chops-medley/"
 }

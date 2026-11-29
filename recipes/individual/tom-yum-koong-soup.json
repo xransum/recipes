@@ -22,7 +22,12 @@
     "1 tablespoon tom yum soup paste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13081/tom-yum-koong-soup/"
 }

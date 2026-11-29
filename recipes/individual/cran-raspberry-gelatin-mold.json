@@ -12,7 +12,9 @@
     "2 (3 ounce) packages raspberry flavored Jell-O mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17671/cran-raspberry-gelatin-mold/"
 }

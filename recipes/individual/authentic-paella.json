@@ -24,7 +24,12 @@
     "1 (2 ounce) can mussels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/137464/authentic-paella/"
 }

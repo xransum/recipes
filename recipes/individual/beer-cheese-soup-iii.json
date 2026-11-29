@@ -17,7 +17,12 @@
     "1 pound processed cheese food (eg. Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15930/beer-cheese-soup-iii/"
 }

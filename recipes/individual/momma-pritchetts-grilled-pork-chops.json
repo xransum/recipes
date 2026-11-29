@@ -25,7 +25,12 @@
     "4 Bartlett pears - peeled, cored, and cut into eighths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218073/momma-pritchetts-grilled-pork-chops/"
 }

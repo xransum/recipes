@@ -21,7 +21,13 @@
     "2 whole strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230827/angel-food-cake-and-strawberry-cream/"
 }

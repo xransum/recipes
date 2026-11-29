@@ -15,7 +15,10 @@
     "1 1/2 cups baby spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244854/lisas-1-skillet-chicken/"
 }

@@ -13,7 +13,10 @@
     "salt to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231812/spicy-chipotle-tuna/"
 }

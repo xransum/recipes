@@ -15,7 +15,10 @@
     "1 (1 pound) loaf cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57194/blue-cheese-and-onion/"
 }

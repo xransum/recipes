@@ -18,7 +18,10 @@
     "1 teaspoon crushed red pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22846/michelles-blonde-chicken-chili/"
 }

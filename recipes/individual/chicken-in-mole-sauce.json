@@ -23,7 +23,12 @@
     "1 (1 ounce) square semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "nuts",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190302/chicken-in-mole-sauce/"
 }

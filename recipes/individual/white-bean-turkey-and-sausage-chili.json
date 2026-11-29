@@ -26,7 +26,13 @@
     "2 whole jalapeno peppers (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229019/white-bean-turkey-and-sausage-chili/"
 }

@@ -15,7 +15,11 @@
     "1/4 cup soy milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229494/guilt-free-apple-cobbler/"
 }

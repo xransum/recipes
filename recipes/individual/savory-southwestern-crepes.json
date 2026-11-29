@@ -28,7 +28,10 @@
     "1 (16 ounce) jar salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21680/savory-southwestern-crepes/"
 }

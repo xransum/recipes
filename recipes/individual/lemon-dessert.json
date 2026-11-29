@@ -18,7 +18,10 @@
     "1 (12 fluid ounce) can evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232261/lemon-dessert/"
 }

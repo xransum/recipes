@@ -16,7 +16,11 @@
     "8 slices Texas-style cheese toast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238951/cheesy-chicken-toast-sandwich/"
 }

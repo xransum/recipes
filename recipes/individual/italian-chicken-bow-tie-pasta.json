@@ -11,7 +11,11 @@
     "1 tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8735/italian-chicken-bow-tie-pasta/"
 }

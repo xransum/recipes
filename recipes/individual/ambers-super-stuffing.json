@@ -16,7 +16,10 @@
     "1 tablespoon poultry seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9068/ambers-super-stuffing/"
 }

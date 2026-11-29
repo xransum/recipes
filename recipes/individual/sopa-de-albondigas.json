@@ -22,7 +22,11 @@
     "1/2 cup chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256858/sopa-de-albondigas/"
 }

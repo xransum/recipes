@@ -19,7 +19,13 @@
     "1/2 cup red decorator sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "cookies",
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10292/cream-cheese-christmas-cookies/"
 }

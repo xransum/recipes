@@ -29,7 +29,11 @@
     "1 teaspoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255320/carries-salmon-with-purple-pureed-po/"
 }

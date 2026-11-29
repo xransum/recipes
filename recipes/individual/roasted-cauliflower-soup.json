@@ -22,7 +22,11 @@
     "1 tablespoon dry sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142481/roasted-cauliflower-soup/"
 }

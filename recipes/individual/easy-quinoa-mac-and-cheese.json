@@ -15,7 +15,11 @@
     "1 cup Borden Sharp Cheddar Shredded Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255687/easy-quinoa-mac-and-cheese/"
 }

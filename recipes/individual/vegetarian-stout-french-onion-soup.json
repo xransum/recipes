@@ -31,7 +31,13 @@
     "1/2 cup shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "mushroom",
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237060/vegetarian-stout-french-onion-soup/"
 }

@@ -24,7 +24,11 @@
     "1 cup heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218355/surprise-inside-independence-cake/"
 }

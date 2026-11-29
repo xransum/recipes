@@ -20,7 +20,9 @@
     "1/2 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85452/homemade-black-bean-veggie-burgers/"
 }

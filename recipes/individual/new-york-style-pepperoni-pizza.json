@@ -15,7 +15,11 @@
     "1/4 lb. (125 g) Parmesan cheese, shaved with a vegetable peeler"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/new-york-style-pepperoni-pizza.html"
 }

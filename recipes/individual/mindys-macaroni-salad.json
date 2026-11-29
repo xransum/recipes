@@ -18,7 +18,11 @@
     "3 hard-cooked eggs, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85167/mindys-macaroni-salad/"
 }

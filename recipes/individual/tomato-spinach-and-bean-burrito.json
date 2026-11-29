@@ -21,7 +21,13 @@
     "4 tablespoons salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21153/tomato-spinach-and-bean-burrito/"
 }

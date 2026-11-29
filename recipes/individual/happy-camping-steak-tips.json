@@ -12,7 +12,9 @@
     "5 pounds beef sirloin tips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232172/happy-camping-steak-tips/"
 }

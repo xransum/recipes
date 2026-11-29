@@ -15,7 +15,10 @@
     "12 thin slices deli ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246754/ham-on-ciabatta-with-caramelized-mush/"
 }

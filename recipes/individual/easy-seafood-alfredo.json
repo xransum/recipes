@@ -19,7 +19,12 @@
     "2 (8 ounce) packages imitation crabmeat, flaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72949/easy-seafood-alfredo/"
 }

@@ -14,7 +14,10 @@
     "1/4 cup Swanson Chicken Stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177655/crunchy-no-fry-chicken/"
 }

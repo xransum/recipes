@@ -20,7 +20,10 @@
     "1/4 teaspoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238166/chicken-quinoa-salad/"
 }

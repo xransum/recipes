@@ -13,7 +13,10 @@
     "Assorted cut-up vegetables for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/253155/spinach-artichoke-lactaid-dip/"
 }

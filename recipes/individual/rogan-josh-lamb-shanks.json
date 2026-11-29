@@ -27,7 +27,12 @@
     "1/2 pound button mushrooms, quartered (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142456/rogan-josh-lamb-shanks/"
 }

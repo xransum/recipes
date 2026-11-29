@@ -15,7 +15,10 @@
     "1 tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232940/ahi-tuna-fish-soup/"
 }

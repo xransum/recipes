@@ -20,7 +20,9 @@
     "Sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238718/spinach-enchiladas/"
 }

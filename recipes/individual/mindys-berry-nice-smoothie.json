@@ -10,7 +10,11 @@
     "2 cups frozen mixed berries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32563/mindys-berry-nice-smoothie/"
 }

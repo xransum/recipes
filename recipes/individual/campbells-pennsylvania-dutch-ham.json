@@ -13,7 +13,11 @@
     "5 cups extra-wide egg noodles, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178983/campbells-pennsylvania-dutch-ham/"
 }

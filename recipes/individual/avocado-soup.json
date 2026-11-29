@@ -16,7 +16,11 @@
     "1 tomato - peeled, seeded and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20578/avocado-soup/"
 }

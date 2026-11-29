@@ -17,7 +17,11 @@
     "1 cup water, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55428/bangers-and-mash/"
 }

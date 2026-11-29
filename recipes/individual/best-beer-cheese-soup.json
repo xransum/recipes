@@ -21,7 +21,12 @@
     "2 teaspoons garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160826/best-beer-cheese-soup/"
 }

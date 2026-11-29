@@ -14,7 +14,10 @@
     "4 slices pickled jalapeno peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/98197/smoky-black-beans/"
 }

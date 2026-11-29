@@ -14,7 +14,14 @@
     "1 large English cucumber, seeded and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "fruit",
+    "indian",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105553/spicy-indian-chicken-and-mango-curry/"
 }

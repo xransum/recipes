@@ -12,7 +12,11 @@
     "1 (10.75 ounce) can condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68105/slow-cooker-chicken-with-leek-soup-mi/"
 }

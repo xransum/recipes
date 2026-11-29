@@ -20,7 +20,12 @@
     "1 (8 ounce) package milk chocolate candy kisses (such as Hershey's Kisses), unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240640/moms-peanut-butter-blossom-cookies/"
 }

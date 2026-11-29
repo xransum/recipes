@@ -26,7 +26,12 @@
     "1/2 cup sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chocolate",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100728/pot-roast-caribe/"
 }

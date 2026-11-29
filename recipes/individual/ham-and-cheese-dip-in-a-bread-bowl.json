@@ -17,7 +17,12 @@
     "1 loaf Italian bread, sliced into bite-size cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220968/ham-and-cheese-dip-in-a-bread-bowl/"
 }

@@ -19,7 +19,10 @@
     "1/2 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244382/pork-loin-with-chimichurri-sauce/"
 }

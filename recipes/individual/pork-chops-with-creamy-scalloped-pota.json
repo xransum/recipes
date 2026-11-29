@@ -21,7 +21,11 @@
     "1 cup shredded Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232458/pork-chops-with-creamy-scalloped-pota/"
 }

@@ -21,7 +21,12 @@
     "3 (14.75 ounce) cans cream style corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55610/get-a-husband-brunswick-stew/"
 }

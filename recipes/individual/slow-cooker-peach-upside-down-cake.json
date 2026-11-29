@@ -25,7 +25,13 @@
     "1 cup whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256823/slow-cooker-peach-upside-down-cake/"
 }

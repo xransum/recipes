@@ -15,7 +15,13 @@
     "3 ripe avocados"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76966/crab-avocado-salad-with-fruit-salsa/"
 }

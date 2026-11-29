@@ -17,7 +17,10 @@
     "Optional: Ice cream or lightly sweetened whipped cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76931/apple-cranberry-crostada/"
 }

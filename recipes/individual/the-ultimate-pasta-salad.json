@@ -19,7 +19,11 @@
     "Italian seasoning to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85933/the-ultimate-pasta-salad/"
 }

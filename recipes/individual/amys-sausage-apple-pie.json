@@ -12,7 +12,11 @@
     "1 (8 ounce) package shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25254/amys-sausage-apple-pie/"
 }

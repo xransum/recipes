@@ -17,7 +17,11 @@
     "1 1/4 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7644/large-white-birthday-cake/"
 }

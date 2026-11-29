@@ -18,7 +18,10 @@
     "6 small whole-wheat pocket pitas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217786/bacon-and-egg-pocket/"
 }

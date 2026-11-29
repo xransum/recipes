@@ -30,7 +30,11 @@
     "1/2 cup uncooked small shell pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216772/moms-best-ham-and-bean-soup/"
 }

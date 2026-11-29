@@ -22,7 +22,12 @@
     "1 large bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233549/dads-ultimate-pizza-sauce/"
 }

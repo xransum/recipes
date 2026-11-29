@@ -19,7 +19,11 @@
     "4 ounces frozen blue cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232395/chef-johns-creamy-blue-cheese-dressi/"
 }

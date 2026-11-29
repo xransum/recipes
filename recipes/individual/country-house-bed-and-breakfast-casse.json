@@ -15,7 +15,11 @@
     "1 cup cooked ham, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24143/country-house-bed-and-breakfast-casse/"
 }

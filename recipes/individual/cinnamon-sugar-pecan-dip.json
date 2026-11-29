@@ -13,7 +13,11 @@
     "1 (7.2 ounce) package Snack Factory Original Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247392/cinnamon-sugar-pecan-dip/"
 }

@@ -18,7 +18,11 @@
     "6 brioche or hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245921/saucy-smoked-sausage-sandwich/"
 }

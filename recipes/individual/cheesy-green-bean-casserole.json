@@ -15,7 +15,11 @@
     "1/2 pound processed cheese food (eg. Velveeta), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13701/cheesy-green-bean-casserole/"
 }

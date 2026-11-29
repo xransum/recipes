@@ -17,7 +17,11 @@
     "Creole seasoning to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13338/quick-and-easy-vegetable-soup/"
 }

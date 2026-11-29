@@ -17,7 +17,10 @@
     "1/2 cup instant mashed potato flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23409/cornbread-ii/"
 }

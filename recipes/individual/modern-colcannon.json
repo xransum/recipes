@@ -15,7 +15,11 @@
     "2 pounds cubed fully cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213338/modern-colcannon/"
 }

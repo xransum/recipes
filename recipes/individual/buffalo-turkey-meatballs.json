@@ -15,7 +15,10 @@
     "1 teaspoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247288/buffalo-turkey-meatballs/"
 }

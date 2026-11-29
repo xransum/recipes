@@ -19,7 +19,11 @@
     "2 cups hot cooked instant brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244707/pork-with-apples-and-mushrooms/"
 }

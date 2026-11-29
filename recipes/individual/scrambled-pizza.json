@@ -23,7 +23,11 @@
     "2 ounces thinly sliced salami"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27374/scrambled-pizza/"
 }

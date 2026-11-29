@@ -34,7 +34,12 @@
     "1 teaspoon almond extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242024/carrot-cake-cheesecake/"
 }

@@ -9,7 +9,11 @@
     "1 (10 ounce) package egg roll wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222814/crispy-chinese-noodles-restaurant-st/"
 }

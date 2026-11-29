@@ -20,7 +20,11 @@
     "1 pinch red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246528/stracciatella-soup/"
 }

@@ -15,7 +15,10 @@
     "1 lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221963/chef-johns-roasted-brussels-sprouts/"
 }

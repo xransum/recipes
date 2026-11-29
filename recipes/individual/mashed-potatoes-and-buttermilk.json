@@ -13,7 +13,10 @@
     "2 quarts buttermilk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76105/mashed-potatoes-and-buttermilk/"
 }

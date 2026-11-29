@@ -21,7 +21,10 @@
     "1 pear - peeled, cored, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234709/gingerbread-pear-muffins/"
 }

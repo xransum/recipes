@@ -30,7 +30,13 @@
     "Fresh berries for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cake",
+    "dessert",
+    "french",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/caramel-crepe-cake.html"
 }

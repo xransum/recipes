@@ -18,7 +18,12 @@
     "3 stalks celery, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "grilled",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221038/deviled-smoked-ham-spread/"
 }

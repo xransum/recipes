@@ -22,7 +22,10 @@
     "1 fresh pineapple - peeled, cored and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25483/sensational-sirloin-kabobs/"
 }

@@ -13,7 +13,9 @@
     "1 (10.75 ounce) can condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8915/chicken-angelo/"
 }

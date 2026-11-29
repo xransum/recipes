@@ -13,7 +13,11 @@
     "8 ounces toasted almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8979/easy-almond-chicken/"
 }

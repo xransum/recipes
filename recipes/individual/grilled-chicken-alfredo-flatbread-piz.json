@@ -17,7 +17,16 @@
     "3 slices bacon, cooked and crumbled (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "grilled",
+    "italian",
+    "mushroom",
+    "pizza",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256637/grilled-chicken-alfredo-flatbread-piz/"
 }

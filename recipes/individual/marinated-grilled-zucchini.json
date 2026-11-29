@@ -14,7 +14,11 @@
     "1 teaspoon chicken seasoning (such as McCormick Grill Mates Montreal Chicken)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254917/marinated-grilled-zucchini/"
 }

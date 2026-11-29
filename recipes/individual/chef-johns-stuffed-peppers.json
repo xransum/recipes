@@ -33,7 +33,11 @@
     "1 cup finely grated Parmigiano-Reggiano cheese, plus more for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222002/chef-johns-stuffed-peppers/"
 }

@@ -12,7 +12,11 @@
     "5 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216951/apple-slow-cooked-beef-ribs/"
 }

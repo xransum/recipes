@@ -19,7 +19,11 @@
     "1 (8 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54215/layered-chicken-and-black-bean-enchil/"
 }

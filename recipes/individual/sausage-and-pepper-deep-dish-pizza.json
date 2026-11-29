@@ -29,7 +29,12 @@
     "3 cups (24 fl. oz./750 ml) pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/sausage-and-pepper-deep-dish-pizza.html"
 }

@@ -21,7 +21,11 @@
     "1 rib celery, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247095/cider-braised-pork-cheeks/"
 }

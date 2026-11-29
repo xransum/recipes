@@ -23,7 +23,12 @@
     "ranch-flavored croutons (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245086/creamy-buffalo-chicken-noodle-soup/"
 }

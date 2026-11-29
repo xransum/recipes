@@ -25,7 +25,11 @@
     "1/2 cup pork stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219208/roasted-loin-of-pork-with-pan-gravy/"
 }

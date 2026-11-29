@@ -15,7 +15,9 @@
     "1/4 cup beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214820/beer-burgers/"
 }

@@ -22,7 +22,11 @@
     "1/4 cup brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81236/beer-beef-stew-ii/"
 }

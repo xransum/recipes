@@ -15,7 +15,11 @@
     "1 (15 ounce) can sweetened blueberries, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18524/blueberry-s-pie/"
 }

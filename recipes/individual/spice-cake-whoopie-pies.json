@@ -23,7 +23,11 @@
     "1 teaspoon vanilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255408/spice-cake-whoopie-pies/"
 }

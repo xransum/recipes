@@ -13,7 +13,13 @@
     "1 1/2 teaspoons herbes de Provence"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "italian",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255305/simple-chicken-mayo-with-parmesan-and/"
 }

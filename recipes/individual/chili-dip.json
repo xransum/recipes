@@ -10,7 +10,11 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24921/chili-dip/"
 }

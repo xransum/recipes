@@ -27,7 +27,12 @@
     "1 pinch dried Italian parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228939/italian-tomato-gravy/"
 }

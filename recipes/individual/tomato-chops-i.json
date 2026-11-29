@@ -15,7 +15,10 @@
     "3 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14771/tomato-chops-i/"
 }

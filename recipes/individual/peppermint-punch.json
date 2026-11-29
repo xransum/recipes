@@ -9,7 +9,10 @@
     "2 liters ginger ale, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22290/peppermint-punch/"
 }

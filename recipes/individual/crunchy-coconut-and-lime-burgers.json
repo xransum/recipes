@@ -25,7 +25,12 @@
     "4 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "coconut",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164553/crunchy-coconut-and-lime-burgers/"
 }

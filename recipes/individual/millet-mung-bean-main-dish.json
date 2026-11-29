@@ -29,7 +29,9 @@
     "2 cups shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244873/millet-mung-bean-main-dish/"
 }

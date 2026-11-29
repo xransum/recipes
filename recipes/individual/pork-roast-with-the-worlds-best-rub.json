@@ -21,7 +21,11 @@
     "1 (2 1/2 pound) boneless pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236114/pork-roast-with-the-worlds-best-rub/"
 }

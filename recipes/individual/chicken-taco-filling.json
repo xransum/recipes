@@ -12,7 +12,11 @@
     "1 pound skinless, boneless chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221256/chicken-taco-filling/"
 }

@@ -29,7 +29,11 @@
     "1 1/2 teaspoons cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257075/oven-roasted-lamb-ribs/"
 }

@@ -25,7 +25,11 @@
     "1 tablespoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17186/pecan-chicken-breasts-stuffed-with-cr/"
 }

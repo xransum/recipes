@@ -16,7 +16,10 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24406/swinks-chili/"
 }

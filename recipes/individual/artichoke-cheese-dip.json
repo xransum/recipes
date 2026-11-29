@@ -15,7 +15,11 @@
     "1/2 (14 ounce) can artichoke hearts, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9549/artichoke-cheese-dip/"
 }

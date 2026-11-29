@@ -18,7 +18,12 @@
     "1 tablespoon chopped fresh flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221140/broken-spaghetti-risotto/"
 }

@@ -28,7 +28,10 @@
     "1 tomato, cored, seeded and chopped medium"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219865/chicken-chilaquiles-casserole/"
 }

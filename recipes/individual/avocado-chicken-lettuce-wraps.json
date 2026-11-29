@@ -19,7 +19,10 @@
     "1 head romaine lettuce, leaves separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245861/avocado-chicken-lettuce-wraps/"
 }

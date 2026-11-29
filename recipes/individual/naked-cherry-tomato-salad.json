@@ -17,7 +17,13 @@
     "Coarse sea salt for finishing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255587/naked-cherry-tomato-salad/"
 }

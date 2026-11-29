@@ -12,7 +12,11 @@
     "1 (1 pound) loaf cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14914/spicy-rye-rounds/"
 }

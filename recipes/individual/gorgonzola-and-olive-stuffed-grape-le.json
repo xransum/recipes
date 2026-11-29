@@ -19,7 +19,11 @@
     "1 (8 ounce) jar grape leaves packed in brine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66459/gorgonzola-and-olive-stuffed-grape-le/"
 }

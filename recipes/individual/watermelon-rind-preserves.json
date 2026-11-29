@@ -17,7 +17,11 @@
     "1 dash red food coloring (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39358/watermelon-rind-preserves/"
 }

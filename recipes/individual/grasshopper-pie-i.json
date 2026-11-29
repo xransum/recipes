@@ -15,7 +15,10 @@
     "3 drops green food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12338/grasshopper-pie-i/"
 }

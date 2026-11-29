@@ -18,7 +18,12 @@
     "1 (6.5 ounce) jar marinated artichoke hearts, undrained and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "lamb",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17306/portofino-lamb-and-artichoke-risotto/"
 }

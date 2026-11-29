@@ -13,7 +13,11 @@
     "4 ounces mozzarella cheese, cut into 1/3-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231852/baked-plantain-with-cheese/"
 }

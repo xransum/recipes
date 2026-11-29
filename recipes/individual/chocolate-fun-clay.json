@@ -10,7 +10,11 @@
     "1 tablespoon candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/101167/chocolate-fun-clay/"
 }

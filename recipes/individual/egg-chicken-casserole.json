@@ -16,7 +16,11 @@
     "2 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8981/egg-chicken-casserole/"
 }

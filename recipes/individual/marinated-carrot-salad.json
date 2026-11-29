@@ -17,7 +17,11 @@
     "1 green bell pepper, seeded and cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24870/marinated-carrot-salad/"
 }

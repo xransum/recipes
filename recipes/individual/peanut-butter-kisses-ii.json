@@ -12,7 +12,10 @@
     "48 milk chocolate candy kisses, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10741/peanut-butter-kisses-ii/"
 }

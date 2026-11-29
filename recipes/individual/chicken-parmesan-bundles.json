@@ -16,7 +16,12 @@
     "1 1/2 cups spaghetti sauce, heated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/181130/chicken-parmesan-bundles/"
 }

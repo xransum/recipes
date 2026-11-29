@@ -28,7 +28,13 @@
     "1 tablespoon parsley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256268/ham-and-scalloped-potato-chip-lasagna/"
 }

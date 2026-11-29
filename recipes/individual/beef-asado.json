@@ -26,7 +26,10 @@
     "1 teaspoon water (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212913/beef-asado/"
 }

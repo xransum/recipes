@@ -25,7 +25,13 @@
     "1/4 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17542/cream-cake-with-bing-cherry-sauce/"
 }

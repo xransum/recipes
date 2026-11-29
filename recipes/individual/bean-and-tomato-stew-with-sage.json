@@ -18,7 +18,12 @@
     "salt and pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77902/bean-and-tomato-stew-with-sage/"
 }

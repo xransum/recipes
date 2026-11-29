@@ -19,7 +19,12 @@
     "4 ounces crumbled feta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132927/baked-shrimp-with-feta-and-tomato/"
 }

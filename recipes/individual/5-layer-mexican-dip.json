@@ -13,7 +13,11 @@
     "2 tomatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234587/5-layer-mexican-dip/"
 }

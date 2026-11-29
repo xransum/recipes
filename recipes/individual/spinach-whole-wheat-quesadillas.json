@@ -13,7 +13,9 @@
     "1/2 teaspoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178054/spinach-whole-wheat-quesadillas/"
 }

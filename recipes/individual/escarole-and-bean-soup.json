@@ -13,7 +13,10 @@
     "4 cups chopped escarole"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13422/escarole-and-bean-soup/"
 }

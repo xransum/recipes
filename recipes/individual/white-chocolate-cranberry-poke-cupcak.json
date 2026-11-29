@@ -18,7 +18,10 @@
     "1/2 cup dried cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239975/white-chocolate-cranberry-poke-cupcak/"
 }

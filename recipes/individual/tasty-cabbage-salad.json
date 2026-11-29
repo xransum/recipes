@@ -16,7 +16,10 @@
     "2 (3 ounce) packages ramen noodles, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17276/tasty-cabbage-salad/"
 }

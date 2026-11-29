@@ -32,7 +32,10 @@
     "1/4 cup toasted almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256727/moroccan-chicken-tagine-with-preserve/"
 }

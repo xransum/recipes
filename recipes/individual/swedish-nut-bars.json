@@ -12,7 +12,11 @@
     "3 teaspoons almond extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10634/swedish-nut-bars/"
 }

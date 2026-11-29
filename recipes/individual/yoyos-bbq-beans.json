@@ -19,7 +19,12 @@
     "1 1/2 cups honey garlic barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143135/yoyos-bbq-beans/"
 }

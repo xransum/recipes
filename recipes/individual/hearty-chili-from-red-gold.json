@@ -19,7 +19,12 @@
     "1 (15 ounce) can RED GOLD Crushed Tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240359/hearty-chili-from-red-gold/"
 }

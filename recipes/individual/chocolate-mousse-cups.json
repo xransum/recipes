@@ -14,7 +14,12 @@
     "Chocolate cups for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230728/chocolate-mousse-cups/"
 }

@@ -23,7 +23,12 @@
     "6 leaves basil, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "sauce",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237098/roasted-broccoli-in-tangy-tomato-herb/"
 }

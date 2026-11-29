@@ -26,7 +26,11 @@
     "1 teaspoon Spice Islands Italian Herb Seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235211/pizza-margherita-from-fleischmannsr/"
 }

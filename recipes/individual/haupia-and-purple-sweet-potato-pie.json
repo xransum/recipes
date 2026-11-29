@@ -30,7 +30,12 @@
     "2 cups shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257081/haupia-and-purple-sweet-potato-pie/"
 }

@@ -15,7 +15,12 @@
     "1 tablespoon chopped fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244659/loaded-mash-potatoes/"
 }

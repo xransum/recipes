@@ -8,7 +8,9 @@
     "1/2 (1.5 fluid ounce) jigger jagermeister liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68331/barenmeister/"
 }

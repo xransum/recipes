@@ -25,7 +25,11 @@
     "1/3 cup finely chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236411/indian-style-chicken-and-onions/"
 }

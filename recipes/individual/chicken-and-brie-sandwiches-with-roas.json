@@ -29,7 +29,13 @@
     "1 loaf French bread, halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit",
+    "roasted",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254875/chicken-and-brie-sandwiches-with-roas/"
 }

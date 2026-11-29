@@ -19,7 +19,10 @@
     "1 cup cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220929/grandmas-corn-flake-coconut-macaroon/"
 }

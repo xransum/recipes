@@ -26,7 +26,10 @@
     "chopped rosemary, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/bacon-cheddar-muffins-51256440"
 }

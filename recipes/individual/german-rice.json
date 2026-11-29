@@ -18,7 +18,10 @@
     "1/4 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219325/german-rice/"
 }

@@ -12,7 +12,10 @@
     "Juice of half a lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218673/maille-honey-dijon-chicken/"
 }

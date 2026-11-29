@@ -17,7 +17,11 @@
     "12 hoagie rolls, torn into pieces for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23938/hoagie-dip/"
 }

@@ -13,7 +13,10 @@
     "1 (6 ounce) HONEY MAID Graham Pie Crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/194365/sweet-as-kisses-pie/"
 }

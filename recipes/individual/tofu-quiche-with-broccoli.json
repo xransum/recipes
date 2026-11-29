@@ -24,7 +24,11 @@
     "⅛ cup Parmesan flavor soy cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25320/tofu-quiche-with-broccoli/"
 }

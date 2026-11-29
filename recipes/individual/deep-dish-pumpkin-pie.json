@@ -21,7 +21,11 @@
     "1 (9 inch) deep dish pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13780/deep-dish-pumpkin-pie/"
 }

@@ -12,7 +12,10 @@
     "toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100056/jalapeno-poppers-of-champions/"
 }

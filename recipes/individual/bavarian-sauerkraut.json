@@ -15,7 +15,10 @@
     "1/2 cup cooking sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228631/bavarian-sauerkraut/"
 }

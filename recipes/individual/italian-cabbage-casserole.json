@@ -21,7 +21,12 @@
     "1 sweet apple, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241936/italian-cabbage-casserole/"
 }

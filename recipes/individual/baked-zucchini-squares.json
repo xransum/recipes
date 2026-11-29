@@ -20,7 +20,10 @@
     "1/2 cup chopped pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222656/baked-zucchini-squares/"
 }

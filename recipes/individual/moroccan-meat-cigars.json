@@ -18,7 +18,10 @@
     "cooking oil spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169523/moroccan-meat-cigars/"
 }

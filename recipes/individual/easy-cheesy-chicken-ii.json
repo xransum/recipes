@@ -10,7 +10,11 @@
     "3 cups crushed cheese flavored butter crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8786/easy-cheesy-chicken-ii/"
 }

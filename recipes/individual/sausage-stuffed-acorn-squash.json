@@ -27,7 +27,10 @@
     "1 teaspoon diced fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257071/sausage-stuffed-acorn-squash/"
 }

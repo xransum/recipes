@@ -12,7 +12,11 @@
     "3 apples, peeled and cored"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "slow-cooker",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236619/slow-cooker-knockwurst-with-sauerkrau/"
 }

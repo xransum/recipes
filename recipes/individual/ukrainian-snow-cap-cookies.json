@@ -19,7 +19,11 @@
     "1 cup flaked coconut,"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48814/ukrainian-snow-cap-cookies/"
 }

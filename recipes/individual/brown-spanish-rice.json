@@ -10,7 +10,10 @@
     "1 cup brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222050/brown-spanish-rice/"
 }

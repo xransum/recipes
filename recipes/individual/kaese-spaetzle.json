@@ -17,7 +17,9 @@
     "1 1/2 cups shredded Emmentaler cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55224/kaese-spaetzle/"
 }

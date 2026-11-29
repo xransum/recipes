@@ -19,7 +19,13 @@
     "1/3 cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "quick",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100481/spicy-cheese-quick-bread/"
 }

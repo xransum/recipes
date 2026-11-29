@@ -16,7 +16,11 @@
     "8  hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24535/hot-ham-and-cheese-sandwiches/"
 }

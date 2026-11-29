@@ -15,7 +15,10 @@
     "3 (8 ounce) packages mixed candied fruit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18047/festive-fruitcake-ii/"
 }

@@ -17,7 +17,11 @@
     "2 cups mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236393/russian-potato-and-beef-salad-olivie/"
 }

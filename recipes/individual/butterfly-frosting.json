@@ -13,7 +13,10 @@
     "3 drops red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7660/butterfly-frosting/"
 }

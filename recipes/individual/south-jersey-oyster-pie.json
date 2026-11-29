@@ -19,7 +19,11 @@
     "1/2 teaspoon seafood seasoning (such as Old Bay), or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206032/south-jersey-oyster-pie/"
 }

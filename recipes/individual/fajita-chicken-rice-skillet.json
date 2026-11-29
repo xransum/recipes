@@ -15,7 +15,11 @@
     "1 (5.7 ounce) package Knorr Rice Sides™ - Cheddar Broccoli"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245976/fajita-chicken-rice-skillet/"
 }

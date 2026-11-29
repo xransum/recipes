@@ -12,7 +12,11 @@
     "4 slices whole wheat bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83569/tuna-egg-sandwich/"
 }

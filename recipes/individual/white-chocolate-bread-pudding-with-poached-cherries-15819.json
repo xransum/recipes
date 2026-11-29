@@ -26,23 +26,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Chocolate",
-    "Dairy",
-    "Egg",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Vegetarian",
-    "Cherry",
-    "White Wine",
-    "Winter",
-    "Gourmet",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "bread",
+    "chocolate",
+    "dessert",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/white-chocolate-bread-pudding-with-poached-cherries-15819"

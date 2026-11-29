@@ -29,7 +29,12 @@
     "1 teaspoon instant coffee granules (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23393/vibration-spaghetti-sauce/"
 }

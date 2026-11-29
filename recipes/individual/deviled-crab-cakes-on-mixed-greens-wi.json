@@ -36,7 +36,14 @@
     "2 avocados - peeled, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "citrus",
+    "eggs",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216766/deviled-crab-cakes-on-mixed-greens-wi/"
 }

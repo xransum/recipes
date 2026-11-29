@@ -15,7 +15,10 @@
     "water, if needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81550/terrys-texas-pinto-beans/"
 }

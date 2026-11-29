@@ -18,7 +18,10 @@
     "2 cups pumpkin puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9182/pumpkin-biscuits/"
 }

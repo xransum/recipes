@@ -21,7 +21,10 @@
     "1 (10 ounce) package sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218649/my-moms-chicken-cacciatore/"
 }

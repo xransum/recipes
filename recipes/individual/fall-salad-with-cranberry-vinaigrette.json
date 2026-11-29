@@ -20,7 +20,12 @@
     "1/2 cup crumbled Gorgonzola cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13791/fall-salad-with-cranberry-vinaigrette/"
 }

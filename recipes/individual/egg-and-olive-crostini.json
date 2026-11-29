@@ -19,7 +19,10 @@
     "paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20736/egg-and-olive-crostini/"
 }

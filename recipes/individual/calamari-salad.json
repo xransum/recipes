@@ -24,7 +24,11 @@
     "1 jalapeno pepper, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16434/calamari-salad/"
 }

@@ -17,7 +17,11 @@
     "1 bunch mustard greens or chard, stemmed and chopped*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238771/hawaiian-ginger-chicken-stew/"
 }

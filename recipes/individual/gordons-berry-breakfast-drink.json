@@ -12,7 +12,12 @@
     "1/2 banana, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143378/gordons-berry-breakfast-drink/"
 }

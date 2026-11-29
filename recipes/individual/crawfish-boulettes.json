@@ -23,7 +23,9 @@
     "1 tablespoon Cajun seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/197908/crawfish-boulettes/"
 }

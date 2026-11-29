@@ -14,7 +14,11 @@
     "1/2 teaspoon peppermint extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245532/chocolate-peppermint-bark/"
 }

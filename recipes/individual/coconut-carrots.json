@@ -8,7 +8,10 @@
     "1 (10 ounce) can cream of coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25252/coconut-carrots/"
 }

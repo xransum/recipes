@@ -15,7 +15,10 @@
     "6 small tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12852/doriss-shrimp-salad/"
 }

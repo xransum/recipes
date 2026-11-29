@@ -10,7 +10,11 @@
     "1 teaspoon xanthan gum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237249/gluten-free-all-purpose-flour-mixture/"
 }

@@ -19,7 +19,12 @@
     "6 limes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244564/chilapachole-spicy-tomato-crab-soup/"
 }

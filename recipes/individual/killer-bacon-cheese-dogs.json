@@ -15,7 +15,11 @@
     "1 small red onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143850/killer-bacon-cheese-dogs/"
 }

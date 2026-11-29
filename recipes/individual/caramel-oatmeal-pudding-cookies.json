@@ -12,7 +12,12 @@
     "2 1/2 cups quick cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11307/caramel-oatmeal-pudding-cookies/"
 }

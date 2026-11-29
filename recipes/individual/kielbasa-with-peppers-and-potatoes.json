@@ -12,7 +12,10 @@
     "1 yellow bell pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85127/kielbasa-with-peppers-and-potatoes/"
 }

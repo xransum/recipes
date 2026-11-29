@@ -31,7 +31,11 @@
     "5 bacon slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129433/venison-and-barbequed-bean-bake/"
 }

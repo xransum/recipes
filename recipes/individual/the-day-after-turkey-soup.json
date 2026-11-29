@@ -16,7 +16,10 @@
     "6 cups turkey stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239890/the-day-after-turkey-soup/"
 }

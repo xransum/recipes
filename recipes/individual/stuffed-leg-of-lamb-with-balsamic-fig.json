@@ -31,7 +31,11 @@
     "6 leaves basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "lamb",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112260/stuffed-leg-of-lamb-with-balsamic-fig/"
 }

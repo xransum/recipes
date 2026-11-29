@@ -16,7 +16,11 @@
     "1/2 cup pineapple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69660/pineapple-pork-chops/"
 }

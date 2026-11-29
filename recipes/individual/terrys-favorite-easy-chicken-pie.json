@@ -14,7 +14,11 @@
     "3 cups cooked, diced chicken meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15699/terrys-favorite-easy-chicken-pie/"
 }

@@ -21,7 +21,13 @@
     "1 tablespoon finely shredded Asiago cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "mushroom",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230822/quiche-with-leeks-mushrooms-and-swee/"
 }

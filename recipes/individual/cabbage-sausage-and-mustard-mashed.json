@@ -21,7 +21,11 @@
     "2 tablespoons stone ground mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234784/cabbage-sausage-and-mustard-mashed/"
 }

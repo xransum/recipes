@@ -19,7 +19,11 @@
     "1/4 cup chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232431/autumn-stuffed-acorn-squash/"
 }

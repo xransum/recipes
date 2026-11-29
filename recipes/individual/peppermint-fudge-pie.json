@@ -15,7 +15,11 @@
     "1/2 cup crushed peppermint hard candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12105/peppermint-fudge-pie/"
 }

@@ -13,7 +13,12 @@
     "1 teaspoon chocolate sauce, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239822/chocolate-covered-cherry-martini/"
 }

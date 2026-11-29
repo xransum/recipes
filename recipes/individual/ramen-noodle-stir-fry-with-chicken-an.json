@@ -22,7 +22,13 @@
     "1 roma tomato, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta",
+    "soup",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232243/ramen-noodle-stir-fry-with-chicken-an/"
 }

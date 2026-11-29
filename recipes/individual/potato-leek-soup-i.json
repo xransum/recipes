@@ -16,7 +16,11 @@
     "1/4 teaspoon freshly ground white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13011/potato-leek-soup-i/"
 }

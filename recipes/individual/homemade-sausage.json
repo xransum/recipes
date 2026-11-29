@@ -14,7 +14,10 @@
     "1 pound ground turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230018/homemade-sausage/"
 }

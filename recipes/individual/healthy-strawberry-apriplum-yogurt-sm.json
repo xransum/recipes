@@ -12,7 +12,12 @@
     "1 1/2 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255204/healthy-strawberry-apriplum-yogurt-sm/"
 }

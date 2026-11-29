@@ -16,7 +16,10 @@
     "3 (3 ounce) packages gummy worms candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229107/mud-pudding-cones/"
 }

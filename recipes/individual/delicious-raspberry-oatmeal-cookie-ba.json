@@ -15,7 +15,13 @@
     "3/4 cup seedless raspberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11314/delicious-raspberry-oatmeal-cookie-ba/"
 }

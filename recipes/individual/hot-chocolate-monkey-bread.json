@@ -15,7 +15,12 @@
     "Reddi-wip Original Dairy Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254290/hot-chocolate-monkey-bread/"
 }

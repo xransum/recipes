@@ -22,7 +22,12 @@
     "4 large eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237498/chef-johns-spanish-garlic-soup-sopa/"
 }

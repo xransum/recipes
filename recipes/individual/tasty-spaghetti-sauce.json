@@ -19,7 +19,11 @@
     "1 teaspoon crushed bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46678/tasty-spaghetti-sauce/"
 }

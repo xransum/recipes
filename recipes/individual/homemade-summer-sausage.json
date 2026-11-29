@@ -14,7 +14,11 @@
     "1 tablespoon mustard seed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44071/homemade-summer-sausage/"
 }

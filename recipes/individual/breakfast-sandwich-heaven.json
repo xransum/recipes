@@ -16,7 +16,11 @@
     "1 slice American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231165/breakfast-sandwich-heaven/"
 }

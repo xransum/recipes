@@ -21,7 +21,10 @@
     "1/2 cup chopped green onion, green portions only"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/steak-tartare.html"
 }

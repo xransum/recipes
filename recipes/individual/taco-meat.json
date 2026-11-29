@@ -13,7 +13,11 @@
     "1 (8 ounce) can tomato sauce, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239930/taco-meat/"
 }

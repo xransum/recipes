@@ -16,7 +16,12 @@
     "5 apples - peeled, cored, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232412/delicious-apple-cake/"
 }

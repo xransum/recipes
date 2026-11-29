@@ -19,7 +19,11 @@
     "1 cup dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230214/cheese-stuffed-pork-tenderloin/"
 }

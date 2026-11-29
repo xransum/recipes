@@ -14,7 +14,11 @@
     "1 (1.24 ounce) package OLD BAY Crab Cake Classic Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256803/delaware-scrapple-dip/"
 }

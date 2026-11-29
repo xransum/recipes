@@ -23,7 +23,9 @@
     "yellow food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218044/rainbow-cupcakes/"
 }

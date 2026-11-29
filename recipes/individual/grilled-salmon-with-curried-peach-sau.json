@@ -13,7 +13,13 @@
     "2 salmon steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165059/grilled-salmon-with-curried-peach-sau/"
 }

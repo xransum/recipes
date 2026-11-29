@@ -13,7 +13,12 @@
     "1 (4 ounce) package blue cheese crumbles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219899/easy-buffalo-chicken-dip/"
 }

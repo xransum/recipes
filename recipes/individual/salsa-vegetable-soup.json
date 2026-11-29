@@ -25,7 +25,14 @@
     "1/2 cup frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "potato",
+    "sauce",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231557/salsa-vegetable-soup/"
 }

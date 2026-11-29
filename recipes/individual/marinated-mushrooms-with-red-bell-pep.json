@@ -18,7 +18,11 @@
     "1/2 red bell pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152946/marinated-mushrooms-with-red-bell-pep/"
 }

@@ -13,7 +13,11 @@
     "8 ounces flaked smoked salmon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212783/smoked-salmon-spread/"
 }

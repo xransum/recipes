@@ -17,7 +17,11 @@
     "1/2 lemon, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255619/farmhouse-roasted-potatoes/"
 }

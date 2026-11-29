@@ -13,7 +13,11 @@
     "1 lime, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140378/knock-your-socks-off-sangria/"
 }

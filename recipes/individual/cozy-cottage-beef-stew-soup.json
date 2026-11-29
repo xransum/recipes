@@ -24,7 +24,13 @@
     "2 (10.5 ounce) cans beef consomme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25652/cozy-cottage-beef-stew-soup/"
 }

@@ -25,7 +25,11 @@
     "1 cup lemon-lime soda, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141934/sheilas-perfect-sangria/"
 }

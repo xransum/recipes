@@ -21,7 +21,11 @@
     "1 ounce crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205679/savory-filled-cottage-cheese-pancakes/"
 }

@@ -17,7 +17,12 @@
     "9 ounces broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231806/chicken-tortellini-soup-with-broccoli/"
 }

@@ -22,7 +22,10 @@
     "1/2 teaspoon Old Bay Seasoning TM"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21491/seafood-salad-supreme/"
 }

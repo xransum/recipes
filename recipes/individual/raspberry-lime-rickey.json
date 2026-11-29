@@ -9,7 +9,12 @@
     "1 (1.5 fluid ounce) jigger raspberry syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40092/raspberry-lime-rickey/"
 }

@@ -16,7 +16,11 @@
     "1/4 cup shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24254/chicken-salad-with-toasted-almonds/"
 }

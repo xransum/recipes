@@ -19,7 +19,11 @@
     "1 cup frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244700/beef-and-vegetable-soup/"
 }

@@ -10,7 +10,11 @@
     "1 (14.4 ounce) package graham cracker, crushed into fine crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215663/graham-cracker-fudge/"
 }

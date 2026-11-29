@@ -18,7 +18,11 @@
     "1 recipe pastry for a 9 inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13622/aunt-carols-apple-pie/"
 }

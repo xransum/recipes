@@ -18,7 +18,10 @@
     "15 popsicle sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11530/chocolate-chip-monster-pops/"
 }

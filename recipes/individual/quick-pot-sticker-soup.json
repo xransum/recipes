@@ -16,7 +16,11 @@
     "1 (12 ounce) package frozen stir-fry vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166290/quick-pot-sticker-soup/"
 }

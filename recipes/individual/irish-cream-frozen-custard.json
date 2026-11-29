@@ -20,7 +20,10 @@
     "1 vanilla bean"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233148/irish-cream-frozen-custard/"
 }

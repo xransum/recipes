@@ -15,7 +15,10 @@
     "1 tablespoon white vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232989/buffalo-style-chicken-wings/"
 }

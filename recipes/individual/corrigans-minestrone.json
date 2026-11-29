@@ -21,7 +21,13 @@
     "2 cups uncooked elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100218/corrigans-minestrone/"
 }

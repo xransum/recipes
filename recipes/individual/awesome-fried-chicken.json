@@ -18,7 +18,10 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46729/awesome-fried-chicken/"
 }

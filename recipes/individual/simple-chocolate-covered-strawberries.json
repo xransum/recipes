@@ -12,7 +12,11 @@
     "2 (16 ounce) packages large strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255244/simple-chocolate-covered-strawberries/"
 }

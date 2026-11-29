@@ -14,7 +14,10 @@
     "2 eggplants, peeled and sliced into fries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50875/chinese-eggplant-fries/"
 }

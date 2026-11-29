@@ -17,7 +17,10 @@
     "1/4 cup chopped peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11835/peanut-butter-noodles/"
 }

@@ -11,7 +11,11 @@
     "4 canning jars"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256682/homemade-tortilla-bowl/"
 }

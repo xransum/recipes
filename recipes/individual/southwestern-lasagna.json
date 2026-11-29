@@ -22,7 +22,12 @@
     "1 (8 ounce) package no-cook lasagna noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215267/southwestern-lasagna/"
 }

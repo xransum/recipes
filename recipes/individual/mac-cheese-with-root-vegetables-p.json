@@ -20,7 +20,10 @@
     "1/2 cup Horizon Organic Shreds shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241901/mac-cheese-with-root-vegetables-p/"
 }

@@ -13,7 +13,11 @@
     "1 (16 ounce) package process cheese food (such as Velveeta), cut into small cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214474/stupid-hot-dog-thing/"
 }

@@ -18,7 +18,11 @@
     "1 cup CRACKER BARREL Shredded Old Cheddar Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246108/chipotle-and-chorizo-chili/"
 }

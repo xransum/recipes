@@ -13,7 +13,11 @@
     "1 (10.75 ounce) can condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8692/chicken-eugene/"
 }

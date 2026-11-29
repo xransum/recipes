@@ -23,25 +23,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Food Processor",
-    "Cheese",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Christmas",
-    "Thanksgiving",
-    "Cheddar",
-    "Apple",
-    "Fall",
-    "Winter",
-    "Party",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cheese",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/apple-crostata-with-cheddar-cheese-106136"

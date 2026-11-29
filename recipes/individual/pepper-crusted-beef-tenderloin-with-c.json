@@ -18,7 +18,11 @@
     "1/2 (1 ounce) square bittersweet chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chocolate",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148655/pepper-crusted-beef-tenderloin-with-c/"
 }

@@ -18,7 +18,11 @@
     "1 pinch paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255213/dill-infused-deviled-eggs-with-bacon/"
 }

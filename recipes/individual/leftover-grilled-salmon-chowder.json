@@ -23,7 +23,13 @@
     "1  green onion, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "potato",
+    "seafood",
+    "soup",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236461/leftover-grilled-salmon-chowder/"
 }

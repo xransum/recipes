@@ -18,7 +18,12 @@
     "8 ounces cooked small shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159352/byrdhouse-spinach-soup/"
 }

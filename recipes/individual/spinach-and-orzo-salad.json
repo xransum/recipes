@@ -15,7 +15,11 @@
     "1/2 cup balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26301/spinach-and-orzo-salad/"
 }

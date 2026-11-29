@@ -21,7 +21,12 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "slow-cooker",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82768/lauras-quick-slow-cooker-turkey-chil/"
 }

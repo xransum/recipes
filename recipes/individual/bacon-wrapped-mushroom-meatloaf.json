@@ -21,7 +21,12 @@
     "1 pound bacon strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233647/bacon-wrapped-mushroom-meatloaf/"
 }

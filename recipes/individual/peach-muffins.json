@@ -16,7 +16,10 @@
     "2 cups peeled, pitted, and chopped peaches"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74658/peach-muffins/"
 }

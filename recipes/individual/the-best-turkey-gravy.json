@@ -16,7 +16,11 @@
     "1/2 cup milk (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215325/the-best-turkey-gravy/"
 }

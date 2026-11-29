@@ -9,7 +9,11 @@
     "5 (1 gram) packets low calorie granulated sugar substitute (such as Sweet 'n Low)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230604/milk-banana-smoothie/"
 }

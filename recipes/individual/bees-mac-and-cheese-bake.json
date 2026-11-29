@@ -14,7 +14,11 @@
     "4 ounces soda crackers, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213720/bees-mac-and-cheese-bake/"
 }

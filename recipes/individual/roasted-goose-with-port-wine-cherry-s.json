@@ -22,7 +22,12 @@
     "1/2 cup chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213374/roasted-goose-with-port-wine-cherry-s/"
 }

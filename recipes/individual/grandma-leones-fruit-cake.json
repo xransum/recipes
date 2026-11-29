@@ -23,7 +23,11 @@
     "3 cups candied fruit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233503/grandma-leones-fruit-cake/"
 }

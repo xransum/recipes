@@ -12,7 +12,14 @@
     "8 ounces cheese spread with bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15165/easy-cheesy-bacon-potato-soup/"
 }

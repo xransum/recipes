@@ -18,7 +18,11 @@
     "1 teaspoon fish sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223080/beet-greens-and-noodles/"
 }

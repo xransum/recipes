@@ -15,7 +15,12 @@
     "6 ounces blue cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143422/blue-cheese-bacon-and-pear-brunch-sa/"
 }

@@ -11,7 +11,11 @@
     "1 (8 ounce) package shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23147/dannys-macaroni-and-cheese/"
 }

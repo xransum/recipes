@@ -22,7 +22,11 @@
     "1 teaspoon cold butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237928/chef-johns-chicken-marsala/"
 }

@@ -20,7 +20,11 @@
     "1 1/2 cups shredded sharp Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169702/robins-cheesy-chipotle-grits/"
 }

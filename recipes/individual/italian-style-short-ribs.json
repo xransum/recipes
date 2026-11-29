@@ -18,7 +18,11 @@
     "1/8 teaspoon dried oregano, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26613/italian-style-short-ribs/"
 }

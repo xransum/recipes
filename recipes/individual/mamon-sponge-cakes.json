@@ -22,7 +22,9 @@
     "1/2 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212973/mamon-sponge-cakes/"
 }

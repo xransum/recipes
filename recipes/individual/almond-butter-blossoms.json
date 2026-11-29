@@ -25,7 +25,10 @@
     "48 milk chocolate candy kisses with almond, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230521/almond-butter-blossoms/"
 }

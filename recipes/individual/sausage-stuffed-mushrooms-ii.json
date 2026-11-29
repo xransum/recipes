@@ -12,7 +12,10 @@
     "1 (8 ounce) package fresh mushrooms, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24886/sausage-stuffed-mushrooms-ii/"
 }

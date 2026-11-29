@@ -17,7 +17,12 @@
     "1 tablespoon grated Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16723/pesto-chicken-florentine/"
 }

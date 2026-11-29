@@ -12,7 +12,11 @@
     "1 slice lemon (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216533/french-75/"
 }

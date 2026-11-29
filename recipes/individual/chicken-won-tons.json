@@ -11,7 +11,9 @@
     "1 pound shredded, cooked chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17159/chicken-won-tons/"
 }

@@ -16,7 +16,10 @@
     "3/4 cup chocolate syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219024/best-mud-pie/"
 }

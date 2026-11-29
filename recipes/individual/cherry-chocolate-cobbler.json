@@ -18,7 +18,12 @@
     "1 (21 ounce) can cherry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70620/cherry-chocolate-cobbler/"
 }

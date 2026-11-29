@@ -25,7 +25,10 @@
     "1 pound shredded white and yellow cheeses such as mozzarella and cheddar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228887/creepy-mini-pizzas/"
 }

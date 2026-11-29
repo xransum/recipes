@@ -23,7 +23,10 @@
     "6 (6-inch) pita breads"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106852/eggplant-roasted-pepper-and-chicken/"
 }

@@ -14,7 +14,9 @@
     "4 salmon fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233932/poached-salmon-in-the-microwave/"
 }

@@ -29,7 +29,13 @@
     "Lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "soup",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256294/fire-roasted-tomato-and-pepper-soup/"
 }

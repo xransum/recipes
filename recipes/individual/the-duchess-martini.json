@@ -10,7 +10,11 @@
     "1 fluid ounce raspberry-flavored liqueur (such as Chambord)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237651/the-duchess-martini/"
 }

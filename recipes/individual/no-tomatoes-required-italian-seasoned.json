@@ -18,7 +18,14 @@
     "1/4 cup Italian salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "italian",
+    "mushroom",
+    "stir-fry",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152906/no-tomatoes-required-italian-seasoned/"
 }

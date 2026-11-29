@@ -13,7 +13,12 @@
     "2 teaspoons chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240363/quick-veggie-chili/"
 }

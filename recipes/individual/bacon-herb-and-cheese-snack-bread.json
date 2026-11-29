@@ -17,7 +17,11 @@
     "6 slices cooked bacon, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228885/bacon-herb-and-cheese-snack-bread/"
 }

@@ -19,7 +19,11 @@
     "8 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81098/sonnys-tater-tot-casserole/"
 }

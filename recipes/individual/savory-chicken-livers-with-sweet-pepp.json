@@ -16,7 +16,9 @@
     "1 teaspoon soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141076/savory-chicken-livers-with-sweet-pepp/"
 }

@@ -9,7 +9,10 @@
     "3/4 cup chocolate ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32479/georgia-shake/"
 }

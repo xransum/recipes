@@ -16,7 +16,10 @@
     "1 1/2 pounds beef flank steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38046/teriyaki-flank-steak/"
 }

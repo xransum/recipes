@@ -25,7 +25,9 @@
     "6 maraschino cherries, quartered (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220809/boston-creme-mini-cupcakes/"
 }

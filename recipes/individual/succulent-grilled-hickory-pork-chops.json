@@ -18,7 +18,11 @@
     "Hickory wood chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90324/succulent-grilled-hickory-pork-chops/"
 }

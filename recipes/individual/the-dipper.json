@@ -23,7 +23,10 @@
     "12 slices Swiss cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229855/the-dipper/"
 }

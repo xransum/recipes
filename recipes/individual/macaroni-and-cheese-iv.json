@@ -15,7 +15,11 @@
     "1 onion, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12032/macaroni-and-cheese-iv/"
 }

@@ -15,7 +15,11 @@
     "1 dash salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69331/swedish-sweet-soup/"
 }

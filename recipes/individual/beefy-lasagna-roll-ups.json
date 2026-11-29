@@ -23,7 +23,13 @@
     "1 (8 ounce) package light cream cheese, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230270/beefy-lasagna-roll-ups/"
 }

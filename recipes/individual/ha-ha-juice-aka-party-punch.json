@@ -11,7 +11,11 @@
     "2 (46 fluid ounce) cans unsweetened pineapple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203093/ha-ha-juice-aka-party-punch/"
 }

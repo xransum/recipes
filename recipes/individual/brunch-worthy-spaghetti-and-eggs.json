@@ -21,7 +21,12 @@
     "3/4 cup freshly shaved Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254841/brunch-worthy-spaghetti-and-eggs/"
 }

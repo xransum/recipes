@@ -26,7 +26,13 @@
     "GOYA Snack Crackers, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "mexican",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254396/homemade-hummus-with-olive-salsa/"
 }

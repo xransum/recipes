@@ -23,7 +23,11 @@
     "1 tablespoon shaved dark chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256242/chocolate-coconut-trifle/"
 }

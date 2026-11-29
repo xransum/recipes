@@ -17,7 +17,13 @@
     "1 tablespoon diced jalapeno peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mexican",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242186/mexican-cheese-and-hamburger-dip/"
 }

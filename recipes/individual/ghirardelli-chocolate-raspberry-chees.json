@@ -31,7 +31,14 @@
     "8 ounces white chocolate, melted for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216680/ghirardelli-chocolate-raspberry-chees/"
 }

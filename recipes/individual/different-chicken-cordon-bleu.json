@@ -20,7 +20,10 @@
     "1 (6 ounce) package herb-seasoned dry bread stuffing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17120/different-chicken-cordon-bleu/"
 }

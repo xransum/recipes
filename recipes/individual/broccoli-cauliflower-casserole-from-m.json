@@ -22,7 +22,11 @@
     "4 ounces cream cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241569/broccoli-cauliflower-casserole-from-m/"
 }

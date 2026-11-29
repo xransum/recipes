@@ -22,7 +22,12 @@
     "Parmesan cheese for shaving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "sauce",
+    "seafood"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/chicken-caesar-with-creamy-lemon-vinaigrette.html"
 }

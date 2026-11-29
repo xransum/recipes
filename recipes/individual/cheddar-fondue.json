@@ -12,7 +12,10 @@
     "1/4 teaspoon dry mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234653/cheddar-fondue/"
 }

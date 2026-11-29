@@ -17,7 +17,10 @@
     "1 teaspoon Morton Coarse Sea Salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234274/sea-salt-caramel-brownies/"
 }

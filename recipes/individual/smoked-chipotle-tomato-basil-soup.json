@@ -17,7 +17,13 @@
     "1 cup half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "soup",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230277/smoked-chipotle-tomato-basil-soup/"
 }

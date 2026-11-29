@@ -18,7 +18,12 @@
     "1 cup coarsely chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246011/fudge-walnut-brownies/"
 }

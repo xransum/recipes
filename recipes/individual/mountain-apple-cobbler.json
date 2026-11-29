@@ -15,7 +15,11 @@
     "1 (12 fluid ounce) can or bottle caffeinated citrus-flavored soda (such as Mountain Dew)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200135/mountain-apple-cobbler/"
 }

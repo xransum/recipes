@@ -12,7 +12,12 @@
     "1 (5 pound) beef rump roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "roasted",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64136/dads-bbq-roast/"
 }

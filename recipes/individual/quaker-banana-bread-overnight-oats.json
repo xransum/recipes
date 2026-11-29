@@ -18,7 +18,12 @@
     "Plain or vanilla non-fat yogurt (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "make-ahead",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255475/quaker-banana-bread-overnight-oats/"
 }

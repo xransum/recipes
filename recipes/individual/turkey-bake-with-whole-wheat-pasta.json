@@ -18,7 +18,13 @@
     "1 (13.5 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "italian",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204947/turkey-bake-with-whole-wheat-pasta/"
 }

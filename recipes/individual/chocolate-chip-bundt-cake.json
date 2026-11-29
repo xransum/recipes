@@ -27,7 +27,12 @@
     "2 tiny pinches salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219083/chocolate-chip-bundt-cake/"
 }

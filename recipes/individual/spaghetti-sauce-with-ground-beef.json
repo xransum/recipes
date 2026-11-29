@@ -18,7 +18,11 @@
     "½ teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158140/spaghetti-sauce-with-ground-beef/"
 }

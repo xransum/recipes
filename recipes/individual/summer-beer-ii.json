@@ -10,7 +10,11 @@
     "1 (12 fluid ounce) can or bottle beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20402/summer-beer-ii/"
 }

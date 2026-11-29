@@ -22,7 +22,10 @@
     "8 hot dog buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232947/not-so-sloppy-hot-dogs/"
 }

@@ -17,7 +17,10 @@
     "3 cups marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240158/candied-yams-and-marshmallows/"
 }

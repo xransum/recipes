@@ -25,7 +25,13 @@
     "10 oz. sharp cheddar cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/stuffed-barbecue-burgers-with-beer-cheddar-fondue.html"
 }

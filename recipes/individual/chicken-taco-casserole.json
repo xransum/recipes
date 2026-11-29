@@ -20,7 +20,12 @@
     "Chopped fresh cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235584/chicken-taco-casserole/"
 }

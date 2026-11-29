@@ -16,7 +16,13 @@
     "1 (.7 ounce) package dry Italian-style salad dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169350/aztec-salsa/"
 }

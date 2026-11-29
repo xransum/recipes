@@ -19,7 +19,11 @@
     "1 (2.8 ounce) can French-fried onion rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75840/luscious-chicken-casserole/"
 }

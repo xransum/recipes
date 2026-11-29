@@ -32,7 +32,11 @@
     "1 teaspoon cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256469/cinnamon-apple-beignets-with-caramel/"
 }

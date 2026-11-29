@@ -14,7 +14,10 @@
     "5 pounds chicken wings, cut into thirds and tips discarded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230873/amazing-and-easy-chicken-wings/"
 }

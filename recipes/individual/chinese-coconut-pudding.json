@@ -14,7 +14,11 @@
     "2 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27126/chinese-coconut-pudding/"
 }

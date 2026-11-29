@@ -19,7 +19,12 @@
     "3 potatoes, cut into 1/4 inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201085/molasses-beef-curry/"
 }

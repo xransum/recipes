@@ -19,7 +19,12 @@
     "6 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141125/easy-bacon-onion-and-cheese-stuffed/"
 }

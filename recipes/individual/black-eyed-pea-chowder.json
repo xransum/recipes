@@ -14,7 +14,11 @@
     "1 (29 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15916/black-eyed-pea-chowder/"
 }

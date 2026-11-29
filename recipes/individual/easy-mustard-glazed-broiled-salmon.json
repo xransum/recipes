@@ -15,7 +15,10 @@
     "2 (5 ounce) salmon fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239061/easy-mustard-glazed-broiled-salmon/"
 }

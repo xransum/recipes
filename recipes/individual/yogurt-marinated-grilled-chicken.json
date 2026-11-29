@@ -18,7 +18,11 @@
     "3 1/2 pounds chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255993/yogurt-marinated-grilled-chicken/"
 }

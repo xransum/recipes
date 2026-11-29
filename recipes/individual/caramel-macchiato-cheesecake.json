@@ -22,7 +22,12 @@
     "caramel ice cream topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112239/caramel-macchiato-cheesecake/"
 }

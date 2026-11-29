@@ -19,7 +19,9 @@
     "paprika to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50801/russian-eggplant/"
 }

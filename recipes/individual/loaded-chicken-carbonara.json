@@ -22,7 +22,12 @@
     "2 cups frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232865/loaded-chicken-carbonara/"
 }

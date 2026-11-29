@@ -13,7 +13,11 @@
     "3 tablespoons canola oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219191/turkey-sausage-patties/"
 }

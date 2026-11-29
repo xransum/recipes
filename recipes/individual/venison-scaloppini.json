@@ -21,7 +21,9 @@
     "1/2 cup venison broth, beef broth, or water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92648/venison-scaloppini/"
 }

@@ -24,22 +24,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Bread",
-    "Milk/Cream",
-    "Egg",
-    "Breakfast",
-    "Brunch",
-    "Bake",
-    "Oat",
-    "Honey",
-    "Whole Wheat",
-    "Gourmet",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "bread",
+    "breakfast",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/oatmeal-wheat-bread-232825"

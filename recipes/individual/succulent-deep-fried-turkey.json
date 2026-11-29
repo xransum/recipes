@@ -26,7 +26,11 @@
     "2 gallons Crisco Pure Peanut Oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239367/succulent-deep-fried-turkey/"
 }

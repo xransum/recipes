@@ -15,7 +15,11 @@
     "1/2 cup crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68281/red-pepper-soup-with-feta-cheese/"
 }

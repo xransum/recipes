@@ -12,7 +12,12 @@
     "1 cup cooked macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20412/easy-breezy-casserole/"
 }

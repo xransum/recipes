@@ -26,7 +26,11 @@
     "8 marrons glaces (candied chestnuts)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7301/marron-layer-cake/"
 }

@@ -11,7 +11,11 @@
     "2 cups crushed tortilla chip crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15594/taco-chip-chicken-wings/"
 }

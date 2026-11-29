@@ -26,7 +26,10 @@
     "1 pinch dried parsley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238017/cajun-turkey-gravy/"
 }

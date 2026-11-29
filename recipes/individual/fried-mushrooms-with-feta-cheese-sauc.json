@@ -17,7 +17,13 @@
     "water, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "mushroom",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232489/fried-mushrooms-with-feta-cheese-sauc/"
 }

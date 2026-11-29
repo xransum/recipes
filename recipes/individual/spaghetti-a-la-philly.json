@@ -13,7 +13,11 @@
     "2 tablespoons KRAFT Grated Parmesan Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212496/spaghetti-a-la-philly/"
 }

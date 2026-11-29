@@ -16,7 +16,11 @@
     "1/4 cup chopped fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236535/greek-cream-cheese-stuffed-chicken/"
 }

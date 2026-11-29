@@ -16,7 +16,10 @@
     "1 tablespoon thinly sliced fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246447/glazed-peas-and-potatoes-with-mint/"
 }

@@ -11,7 +11,10 @@
     "8 slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104804/curried-egg-sandwiches/"
 }

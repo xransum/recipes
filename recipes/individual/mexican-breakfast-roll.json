@@ -23,7 +23,13 @@
     "1  avocado - peeled, pitted and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "bread",
+    "breakfast",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242491/mexican-breakfast-roll/"
 }

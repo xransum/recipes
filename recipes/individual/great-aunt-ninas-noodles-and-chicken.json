@@ -23,7 +23,9 @@
     "2 quarts low salt chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93240/great-aunt-ninas-noodles-and-chicken/"
 }

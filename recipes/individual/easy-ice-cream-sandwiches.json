@@ -15,7 +15,11 @@
     "1/2 gallon vanilla ice cream, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90365/easy-ice-cream-sandwiches/"
 }

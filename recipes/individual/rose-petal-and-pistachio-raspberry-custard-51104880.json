@@ -18,24 +18,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Berry",
-    "Dairy",
-    "Fruit",
-    "Nut",
-    "Dessert",
-    "Raspberry",
-    "Tree Nut",
-    "Pistachio",
-    "Summer",
-    "Shower",
-    "Chill",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/rose-petal-and-pistachio-raspberry-custard-51104880"

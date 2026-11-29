@@ -18,7 +18,10 @@
     "3 cups yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241740/breakfast-granola-cups/"
 }

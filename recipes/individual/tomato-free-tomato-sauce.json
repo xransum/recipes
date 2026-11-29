@@ -23,7 +23,11 @@
     "1 teaspoon tamarind paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256929/tomato-free-tomato-sauce/"
 }

@@ -22,7 +22,10 @@
     "2 cups fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "tomato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/tenderloin-and-heirloom-tomato-canapes.html"
 }

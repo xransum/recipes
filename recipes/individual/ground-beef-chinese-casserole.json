@@ -21,7 +21,13 @@
     "1 (5 ounce) can chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "casserole",
+    "mushroom",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236244/ground-beef-chinese-casserole/"
 }

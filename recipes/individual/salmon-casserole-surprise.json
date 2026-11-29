@@ -21,7 +21,11 @@
     "1 teaspoon prepared mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236639/salmon-casserole-surprise/"
 }

@@ -11,7 +11,11 @@
     "4 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44935/hot-dog-a-la-potato/"
 }

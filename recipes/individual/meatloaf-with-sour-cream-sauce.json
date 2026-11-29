@@ -19,7 +19,10 @@
     "1 (10.75 ounce) can cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58614/meatloaf-with-sour-cream-sauce/"
 }

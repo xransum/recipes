@@ -15,7 +15,11 @@
     "1 bunch green onions (scallions), minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234472/chinese-scallion-pancakes/"
 }

@@ -13,7 +13,9 @@
     "2 (4 pound) whole chickens, each cut into 8 pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17343/festival-chicken/"
 }

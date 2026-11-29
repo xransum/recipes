@@ -17,7 +17,11 @@
     "2 tablespoons chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22288/cheesy-confetti-rice/"
 }

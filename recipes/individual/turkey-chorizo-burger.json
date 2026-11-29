@@ -21,7 +21,12 @@
     "1 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247282/turkey-chorizo-burger/"
 }

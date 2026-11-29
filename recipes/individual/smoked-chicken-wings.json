@@ -16,7 +16,10 @@
     "1 (8 ounce) bottle blue cheese salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247275/smoked-chicken-wings/"
 }

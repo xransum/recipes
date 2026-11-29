@@ -20,7 +20,11 @@
     "1/2 cup sliced radishes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16886/rice-and-ham-salad/"
 }

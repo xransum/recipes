@@ -25,7 +25,11 @@
     "Freshly ground pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spaghetti-carbonara-with-black-kale.html"
 }

@@ -12,7 +12,10 @@
     "12 chicken drumsticks, skin removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20080/chili-chicken/"
 }

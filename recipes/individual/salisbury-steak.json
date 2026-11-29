@@ -16,7 +16,10 @@
     "1 1/2 teaspoons black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40429/salisbury-steak/"
 }

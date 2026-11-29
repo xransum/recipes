@@ -15,7 +15,10 @@
     "1/2 cup red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220546/onion-jam/"
 }

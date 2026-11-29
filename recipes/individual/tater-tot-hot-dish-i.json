@@ -15,7 +15,10 @@
     "1 (32 ounce) package tater tots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23067/tater-tot-hot-dish-i/"
 }

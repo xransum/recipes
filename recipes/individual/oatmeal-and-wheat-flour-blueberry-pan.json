@@ -19,7 +19,11 @@
     "1/2 cup frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33116/oatmeal-and-wheat-flour-blueberry-pan/"
 }

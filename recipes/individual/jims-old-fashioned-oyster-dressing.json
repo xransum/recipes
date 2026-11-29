@@ -14,7 +14,10 @@
     "4 pints shucked oysters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218908/jims-old-fashioned-oyster-dressing/"
 }

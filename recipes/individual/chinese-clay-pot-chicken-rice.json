@@ -25,7 +25,13 @@
     "1 cup shredded iceberg lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57978/chinese-clay-pot-chicken-rice/"
 }

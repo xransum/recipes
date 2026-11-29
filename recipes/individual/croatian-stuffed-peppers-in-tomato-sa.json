@@ -23,7 +23,11 @@
     "1 teaspoon all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254684/croatian-stuffed-peppers-in-tomato-sa/"
 }

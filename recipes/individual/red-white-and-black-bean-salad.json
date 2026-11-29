@@ -22,7 +22,10 @@
     "1 1/2 cups chopped red bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217076/red-white-and-black-bean-salad/"
 }

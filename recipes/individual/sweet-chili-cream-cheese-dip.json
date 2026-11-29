@@ -8,7 +8,12 @@
     "1 cup Frank's RedHot Sweet Chili Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236065/sweet-chili-cream-cheese-dip/"
 }

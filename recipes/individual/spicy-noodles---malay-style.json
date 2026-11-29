@@ -21,7 +21,10 @@
     "1/2 cup green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69769/spicy-noodles---malay-style/"
 }

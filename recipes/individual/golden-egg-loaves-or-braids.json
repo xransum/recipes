@@ -21,7 +21,10 @@
     "1 tablespoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233931/golden-egg-loaves-or-braids/"
 }

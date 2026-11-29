@@ -9,7 +9,9 @@
     "1 dash barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23677/honey-mustard-blend/"
 }

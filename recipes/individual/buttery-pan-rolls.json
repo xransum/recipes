@@ -19,7 +19,9 @@
     "5/8 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9087/buttery-pan-rolls/"
 }

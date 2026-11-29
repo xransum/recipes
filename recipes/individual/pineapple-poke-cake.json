@@ -21,7 +21,11 @@
     "1 (8 ounce) container whipped topping (such as Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232880/pineapple-poke-cake/"
 }

@@ -15,7 +15,12 @@
     "1 (1 ounce) packet taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247139/taco-chili-from-publix/"
 }

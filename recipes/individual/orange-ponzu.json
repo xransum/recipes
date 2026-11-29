@@ -12,7 +12,10 @@
     "1 orange, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99218/orange-ponzu/"
 }

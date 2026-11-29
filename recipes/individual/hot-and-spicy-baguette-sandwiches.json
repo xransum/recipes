@@ -18,7 +18,11 @@
     "1 baguette"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21363/hot-and-spicy-baguette-sandwiches/"
 }

@@ -12,7 +12,11 @@
     "1 green onion, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241154/quick-and-easy-salmon-salad/"
 }

@@ -10,7 +10,12 @@
     "1 1/2 cups mini candy-coated chocolate pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22979/christmas-bark-candy/"
 }

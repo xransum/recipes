@@ -11,7 +11,11 @@
     "3 pounds chicken pieces (legs, thighs, breast halves)*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237746/teriyaki-thai-chicken-marinade/"
 }

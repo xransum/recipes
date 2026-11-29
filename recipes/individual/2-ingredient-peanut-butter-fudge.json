@@ -10,7 +10,12 @@
     "1 (18 ounce) jar peanut butter (such as Jif)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228786/2-ingredient-peanut-butter-fudge/"
 }

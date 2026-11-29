@@ -15,7 +15,9 @@
     "1 dash salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35636/graham-cracker-crunch-topping/"
 }

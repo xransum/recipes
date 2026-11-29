@@ -27,7 +27,14 @@
     "1/4 avocado, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "citrus",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228981/sashimi-tuna-salad-with-mint-lime-cil/"
 }

@@ -15,7 +15,9 @@
     "1 1/2 pounds fresh green beans, trimmed and snapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200356/green-beans-with-almonds-and-carameli/"
 }

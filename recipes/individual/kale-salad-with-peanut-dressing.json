@@ -27,7 +27,12 @@
     "10 fresh mint leaves, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239915/kale-salad-with-peanut-dressing/"
 }

@@ -23,7 +23,10 @@
     "1/4 cup crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/135645/russian-chicken-with-feta-cheese/"
 }

@@ -15,7 +15,11 @@
     "1 gallon ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218627/creamy-greek-dressing/"
 }

@@ -15,7 +15,12 @@
     "1 cup shredded Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72489/hearty-tomato-rice-soup/"
 }

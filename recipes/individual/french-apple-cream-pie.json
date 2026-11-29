@@ -18,7 +18,12 @@
     "1/4 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "french",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15996/french-apple-cream-pie/"
 }

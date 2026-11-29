@@ -11,7 +11,11 @@
     "1/2 cup dry red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26632/no-peek-beef-stew/"
 }

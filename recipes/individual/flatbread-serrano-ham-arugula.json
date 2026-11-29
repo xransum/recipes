@@ -17,7 +17,11 @@
     "Petit Basque cheese, shaved with a vegetable peeler, for\n  garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/flatbread-serrano-ham-arugula.html"
 }

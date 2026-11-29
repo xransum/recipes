@@ -22,7 +22,12 @@
     "4 medium red or green bell peppers, halved lengthwise and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256219/stuffed-peppers-from-green-giant/"
 }

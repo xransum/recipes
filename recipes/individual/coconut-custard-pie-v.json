@@ -18,7 +18,11 @@
     "2 (9 inch)  pie shells, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24098/coconut-custard-pie-v/"
 }

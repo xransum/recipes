@@ -20,7 +20,14 @@
     "1 cup shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "chicken",
+    "mexican",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239634/mexican-turkey-corn-bread-casserole/"
 }

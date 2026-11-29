@@ -19,7 +19,11 @@
     "1 sprig fresh cilantro (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221930/mamacitas-mexican-rice/"
 }

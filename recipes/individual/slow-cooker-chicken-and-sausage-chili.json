@@ -23,7 +23,13 @@
     "1 (15 ounce) can kidney beans, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154468/slow-cooker-chicken-and-sausage-chili/"
 }

@@ -12,7 +12,9 @@
     "1/2 cup plain kefir"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238732/kefir-yogurt-sana/"
 }

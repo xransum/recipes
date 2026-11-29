@@ -20,7 +20,15 @@
     "1 avocado - peeled, pitted, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "bread",
+    "breakfast",
+    "italian",
+    "mushroom",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245260/breakfast-pita-pizza/"
 }

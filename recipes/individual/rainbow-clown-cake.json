@@ -20,7 +20,11 @@
     "purple paste food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213752/rainbow-clown-cake/"
 }

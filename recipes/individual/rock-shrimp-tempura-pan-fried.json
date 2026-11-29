@@ -22,7 +22,11 @@
     "1 pound rock shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256263/rock-shrimp-tempura-pan-fried/"
 }

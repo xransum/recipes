@@ -14,7 +14,10 @@
     "4 slices white bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179911/chicken-and-red-bell-pepper-salad-san/"
 }

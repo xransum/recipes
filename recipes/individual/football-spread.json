@@ -13,7 +13,12 @@
     "1/2 (7 ounce) bottle hot sauce (such as Pico Paca)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236116/football-spread/"
 }

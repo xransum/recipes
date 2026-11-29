@@ -14,7 +14,12 @@
     "1 pound ahi tuna steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/199112/grilled-jalapeno-tuna-steaks/"
 }

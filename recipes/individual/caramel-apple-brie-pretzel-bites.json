@@ -16,7 +16,12 @@
     "1 (7.2 ounce) package Original Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247397/caramel-apple-brie-pretzel-bites/"
 }

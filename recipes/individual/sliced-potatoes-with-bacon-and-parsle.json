@@ -18,7 +18,11 @@
     "1/2 cup chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18328/sliced-potatoes-with-bacon-and-parsle/"
 }

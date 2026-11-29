@@ -17,7 +17,10 @@
     "Snipped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256428/prune-and-brie-stuffed-chicken/"
 }

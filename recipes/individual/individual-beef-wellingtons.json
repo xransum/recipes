@@ -16,7 +16,10 @@
     "1 (17.5 ounce) package frozen puff pastry, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15336/individual-beef-wellingtons/"
 }

@@ -12,7 +12,11 @@
     "1 (8 ounce) loaf French bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254977/garlic-bread-molho-de-alho/"
 }

@@ -18,7 +18,12 @@
     "Tortilla or corn chips for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/chipotle-black-bean-dip.html"
 }

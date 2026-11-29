@@ -24,7 +24,11 @@
     "taco sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71632/layered-nacho-bake/"
 }

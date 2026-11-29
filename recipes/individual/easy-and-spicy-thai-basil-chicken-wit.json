@@ -19,7 +19,13 @@
     "14 leaves Thai basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "eggs",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242244/easy-and-spicy-thai-basil-chicken-wit/"
 }

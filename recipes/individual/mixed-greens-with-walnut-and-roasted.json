@@ -17,7 +17,12 @@
     "1/2 red onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14418/mixed-greens-with-walnut-and-roasted/"
 }

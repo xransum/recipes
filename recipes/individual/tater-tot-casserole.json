@@ -14,7 +14,10 @@
     "3 cups frozen Tater Tots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178993/tater-tot-casserole/"
 }

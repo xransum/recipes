@@ -20,7 +20,10 @@
     "3 cups grated Mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158162/venison-mostaccioli-casserole/"
 }

@@ -11,7 +11,10 @@
     "10 cherries with stems"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24637/chocolate-covered-cherries-iii/"
 }

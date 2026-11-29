@@ -21,7 +21,11 @@
     "sea salt and ground white pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256360/gourmet-cream-of-wild-mushroom-soup/"
 }

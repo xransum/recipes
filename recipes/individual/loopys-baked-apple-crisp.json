@@ -21,7 +21,12 @@
     "1/4 cup granola"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234668/loopys-baked-apple-crisp/"
 }

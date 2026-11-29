@@ -14,7 +14,12 @@
     "hot pepper sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37651/west-indian-curried-chicken/"
 }

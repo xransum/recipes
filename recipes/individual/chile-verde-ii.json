@@ -20,7 +20,11 @@
     "1 bunch cilantro leaves, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36196/chile-verde-ii/"
 }

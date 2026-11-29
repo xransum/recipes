@@ -15,7 +15,11 @@
     "1/2 cup balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237793/mini-turkey-loaves-with-feta-basil/"
 }

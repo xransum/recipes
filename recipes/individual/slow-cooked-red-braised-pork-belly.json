@@ -22,7 +22,10 @@
     "6 hard-boiled eggs, peeled (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246481/slow-cooked-red-braised-pork-belly/"
 }

@@ -16,7 +16,12 @@
     "12 leaves lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213034/thai-curry-pork-lettuce-wraps-nam-pr/"
 }

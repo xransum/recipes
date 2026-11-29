@@ -28,7 +28,12 @@
     "1/2 cup almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13699/apricot-brandy-and-peach-schnapps-pou/"
 }

@@ -22,7 +22,10 @@
     "2 tablespoons chopped cooked bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234876/bacon-bourbon-apple-pancakes/"
 }

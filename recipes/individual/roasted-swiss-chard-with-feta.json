@@ -15,7 +15,11 @@
     "4 ounces feta cheese, broken into 1/2 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218597/roasted-swiss-chard-with-feta/"
 }

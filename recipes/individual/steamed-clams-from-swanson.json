@@ -16,7 +16,9 @@
     "1 loaf Italian or French bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244591/steamed-clams-from-swanson/"
 }

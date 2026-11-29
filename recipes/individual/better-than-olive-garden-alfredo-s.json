@@ -16,7 +16,12 @@
     "1 (12 ounce) package angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237995/better-than-olive-garden-alfredo-s/"
 }

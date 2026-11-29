@@ -20,7 +20,10 @@
     "3 tablespoons poppy seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7178/bread-machine-bagels/"
 }

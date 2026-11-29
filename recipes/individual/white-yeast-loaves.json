@@ -18,7 +18,9 @@
     "7 cups bread flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20441/white-yeast-loaves/"
 }

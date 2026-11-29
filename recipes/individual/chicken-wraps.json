@@ -12,7 +12,10 @@
     "18 fluid ounces teriyaki sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14881/chicken-wraps/"
 }

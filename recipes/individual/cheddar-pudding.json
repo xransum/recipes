@@ -20,7 +20,11 @@
     "1 (8 ounce) package grated Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148169/cheddar-pudding/"
 }

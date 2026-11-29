@@ -17,7 +17,10 @@
     "Corn fritters for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/bourbon-and-black-pepper-braised-short-ribs.html"
 }

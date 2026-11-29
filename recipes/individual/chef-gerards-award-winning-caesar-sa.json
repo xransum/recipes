@@ -18,7 +18,12 @@
     "1 (8 ounce) can stewed tomatoes, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228352/chef-gerards-award-winning-caesar-sa/"
 }

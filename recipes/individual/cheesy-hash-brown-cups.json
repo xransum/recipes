@@ -17,7 +17,12 @@
     "1/2 cup Crystal Farms Finely Shredded Cheddar Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160490/cheesy-hash-brown-cups/"
 }

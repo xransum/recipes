@@ -17,7 +17,9 @@
     "1 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216713/new-york-chicken/"
 }

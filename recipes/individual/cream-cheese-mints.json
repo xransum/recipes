@@ -12,7 +12,10 @@
     "any color food coloring paste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9441/cream-cheese-mints/"
 }

@@ -20,7 +20,10 @@
     "1/4 cup corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8188/butter-tart-muffins/"
 }

@@ -28,7 +28,12 @@
     "1 (18.25 ounce) package white cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219813/hawaiian-pineapple-upside-down-cake/"
 }

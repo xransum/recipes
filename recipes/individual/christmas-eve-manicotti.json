@@ -31,7 +31,11 @@
     "1 cup shredded mozzarella cheese, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230438/christmas-eve-manicotti/"
 }

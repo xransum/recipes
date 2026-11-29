@@ -26,7 +26,11 @@
     "1 small green onion, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238405/cranberry-lentil-and-quinoa-salad/"
 }

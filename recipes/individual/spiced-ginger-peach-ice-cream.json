@@ -19,7 +19,11 @@
     "4 fresh peach slices, diced, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238005/spiced-ginger-peach-ice-cream/"
 }

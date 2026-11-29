@@ -15,7 +15,10 @@
     "2 pounds pork tenderloin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176359/easy-marinated-pork-tenderloin/"
 }

@@ -17,7 +17,11 @@
     "2 slices lime (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233841/spicy-tomato-cooler/"
 }

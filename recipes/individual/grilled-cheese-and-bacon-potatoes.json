@@ -12,7 +12,14 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "potato",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20982/grilled-cheese-and-bacon-potatoes/"
 }

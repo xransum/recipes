@@ -19,7 +19,11 @@
     "1 cup walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214745/almond-raisin-bread/"
 }

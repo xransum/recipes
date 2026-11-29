@@ -11,7 +11,11 @@
     "12 chocolate candy squares (like Hershey's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247403/mini-ice-cream-pretzel-sandwiches/"
 }

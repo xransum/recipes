@@ -10,7 +10,11 @@
     "1 fluid ounce peach schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223220/alcoholic-sweet-peach-tea/"
 }

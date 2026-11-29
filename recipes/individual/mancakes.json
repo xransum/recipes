@@ -26,7 +26,10 @@
     "1 teaspoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238130/mancakes/"
 }

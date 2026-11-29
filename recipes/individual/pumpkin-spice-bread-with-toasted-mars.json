@@ -19,7 +19,11 @@
     "3 cups mini marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239363/pumpkin-spice-bread-with-toasted-mars/"
 }

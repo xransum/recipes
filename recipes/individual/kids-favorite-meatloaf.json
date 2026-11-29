@@ -20,7 +20,9 @@
     "1 1/2 pounds ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16883/kids-favorite-meatloaf/"
 }

@@ -19,7 +19,10 @@
     "1 turkey-size oven roasting bag"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74101/lemon-herb-turkey/"
 }

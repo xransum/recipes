@@ -23,7 +23,14 @@
     "1/2 cup sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mediterranean",
+    "nuts",
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17358/ham-stir-fry-with-couscous/"
 }

@@ -14,7 +14,10 @@
     "water to cover"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231161/easy-collard-greens/"
 }

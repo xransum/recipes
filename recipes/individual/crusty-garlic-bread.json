@@ -13,7 +13,11 @@
     "1 loaf French bread, halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242090/crusty-garlic-bread/"
 }

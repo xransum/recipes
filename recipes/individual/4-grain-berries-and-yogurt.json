@@ -11,7 +11,9 @@
     "1 cup Greek-style honey-flavored yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233833/4-grain-berries-and-yogurt/"
 }

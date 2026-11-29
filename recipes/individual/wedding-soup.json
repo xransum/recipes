@@ -23,7 +23,12 @@
     "1 cup grated Parmesan cheese for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21022/wedding-soup/"
 }

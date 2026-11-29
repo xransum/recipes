@@ -16,7 +16,12 @@
     "1 ounce shredded Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237921/prosciutto-and-onion-omelette/"
 }

@@ -27,7 +27,11 @@
     "1 pinch dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230904/hearty-barley-turkey-soup/"
 }

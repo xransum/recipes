@@ -23,7 +23,11 @@
     "4 ounces Spanish chorizo sausage, casing removed, sliced 1/4-inch thick (see note)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134281/spanish-style-chicken-stew/"
 }

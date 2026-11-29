@@ -12,7 +12,11 @@
     "salt and black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213551/french-canadian-gorton-pork-spread/"
 }

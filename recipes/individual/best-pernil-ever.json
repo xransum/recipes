@@ -20,7 +20,9 @@
     "1 (1.5 liter) bottle red table wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254167/best-pernil-ever/"
 }

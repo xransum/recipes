@@ -22,7 +22,10 @@
     "2 (8 ounce) cans tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159600/super-easy-polish-cabbage-rolls/"
 }

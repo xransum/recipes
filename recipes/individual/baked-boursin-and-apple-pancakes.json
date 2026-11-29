@@ -19,7 +19,11 @@
     "1/2 (5.2 ounce) package garlic and herb cheese spread (such as Boursin), crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240385/baked-boursin-and-apple-pancakes/"
 }

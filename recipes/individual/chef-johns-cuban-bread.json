@@ -24,7 +24,9 @@
     "Water to spray tops of loaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256967/chef-johns-cuban-bread/"
 }

@@ -16,7 +16,9 @@
     "5 cabbage leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244424/chicken-cabbage-wraps/"
 }

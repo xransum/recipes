@@ -13,7 +13,10 @@
     "2 pounds candy-coated chocolate pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151092/raisin-the-dead-snack-mix/"
 }

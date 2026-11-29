@@ -10,7 +10,10 @@
     "1 (1.5 fluid ounce) jigger Irish whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115717/luckys-lucky-corned-beef-and-cabbage/"
 }

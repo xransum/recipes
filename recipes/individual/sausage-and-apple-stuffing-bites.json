@@ -26,7 +26,11 @@
     "2 tablespoons chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245217/sausage-and-apple-stuffing-bites/"
 }

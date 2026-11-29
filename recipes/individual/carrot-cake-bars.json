@@ -16,7 +16,11 @@
     "3 (4 ounce) jars carrot baby food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17460/carrot-cake-bars/"
 }

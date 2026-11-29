@@ -14,7 +14,11 @@
     "2 cups spaghetti, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8629/wild-rice-spaghetti-chicken/"
 }

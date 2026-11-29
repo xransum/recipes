@@ -17,7 +17,11 @@
     "1 cup halved seedless red grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24860/cranberry-grape-salad/"
 }

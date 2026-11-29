@@ -12,7 +12,9 @@
     "6 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130244/bacon-wrapped-tater-tots/"
 }

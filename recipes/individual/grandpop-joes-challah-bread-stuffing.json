@@ -13,7 +13,10 @@
     "2 eggs, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215106/grandpop-joes-challah-bread-stuffing/"
 }

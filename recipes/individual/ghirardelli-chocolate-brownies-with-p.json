@@ -20,7 +20,11 @@
     "18 squares Ghirardelli Peppermint Bark, broken into large chunks (about 8 pieces per square) (for the finishing)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219089/ghirardelli-chocolate-brownies-with-p/"
 }

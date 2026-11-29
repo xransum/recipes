@@ -27,7 +27,15 @@
     "1/2 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "citrus",
+    "dessert",
+    "fruit",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256449/gluten-free-lemon-raspberry-cheesecak/"
 }

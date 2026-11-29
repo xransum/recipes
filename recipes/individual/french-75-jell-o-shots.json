@@ -16,7 +16,9 @@
     "1 drop red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246200/french-75-jell-o-shots/"
 }

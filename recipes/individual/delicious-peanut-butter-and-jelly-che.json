@@ -23,7 +23,13 @@
     "1 (18 ounce) jar blackberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254413/delicious-peanut-butter-and-jelly-che/"
 }

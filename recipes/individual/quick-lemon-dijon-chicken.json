@@ -12,7 +12,12 @@
     "Creole-style seasoning to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "french",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87079/quick-lemon-dijon-chicken/"
 }

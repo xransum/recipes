@@ -31,7 +31,10 @@
     "1 large bunch of fully grown arugula leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234537/chef-johns-pork-and-beans-and-greens/"
 }

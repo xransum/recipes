@@ -15,7 +15,11 @@
     "5 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214862/fathers-day-casserole/"
 }

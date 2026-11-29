@@ -28,7 +28,11 @@
     "2 1/2 ounces dark chocolate candy bar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/102998/big-game-day-chili/"
 }

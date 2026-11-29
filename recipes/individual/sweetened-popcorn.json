@@ -11,7 +11,9 @@
     "6 cups popped butter flavor popcorn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22214/sweetened-popcorn/"
 }

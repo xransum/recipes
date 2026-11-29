@@ -16,7 +16,11 @@
     "1 (15 ounce) can corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17782/country-chicken-casserole/"
 }

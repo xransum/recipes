@@ -11,7 +11,11 @@
     "2 pints fresh strawberries, rinsed and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22987/red-white-and-blue-strawberry-shortc/"
 }

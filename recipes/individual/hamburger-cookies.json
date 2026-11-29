@@ -15,7 +15,13 @@
     "1 tablespoon sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cookies",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10119/hamburger-cookies/"
 }

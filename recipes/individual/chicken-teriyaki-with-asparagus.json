@@ -15,7 +15,10 @@
     "4 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70103/chicken-teriyaki-with-asparagus/"
 }

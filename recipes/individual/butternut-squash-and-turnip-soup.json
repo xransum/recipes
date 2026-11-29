@@ -22,7 +22,11 @@
     "salt to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216700/butternut-squash-and-turnip-soup/"
 }

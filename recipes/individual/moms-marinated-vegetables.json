@@ -22,7 +22,10 @@
     "1 (10.75 ounce) can  condensed tomato soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38754/moms-marinated-vegetables/"
 }

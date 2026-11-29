@@ -17,7 +17,11 @@
     "3 red potatoes, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220555/stout-slow-cooker-corned-beef-and-veg/"
 }

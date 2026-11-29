@@ -12,7 +12,11 @@
     "1 clove garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242128/olive-and-parsley-pesto/"
 }

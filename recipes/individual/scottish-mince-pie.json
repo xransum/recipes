@@ -19,7 +19,10 @@
     "1 recipe pastry for a 9 inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12554/scottish-mince-pie/"
 }

@@ -9,7 +9,9 @@
     "1 (64 fluid ounce) bottle fruit punch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32553/cold-duck-punch/"
 }

@@ -9,7 +9,9 @@
     "4 cups cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22780/butterscotch-drops/"
 }

@@ -17,7 +17,12 @@
     "1 lime, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241538/easy-cilantro-lime-rice/"
 }

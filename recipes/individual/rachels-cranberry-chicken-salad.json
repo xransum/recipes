@@ -15,7 +15,11 @@
     "1/4 teaspoon dried dill weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214230/rachels-cranberry-chicken-salad/"
 }

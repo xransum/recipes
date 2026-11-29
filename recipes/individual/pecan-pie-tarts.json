@@ -18,7 +18,11 @@
     "1 3/4 cups chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15862/pecan-pie-tarts/"
 }

@@ -25,22 +25,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Bread",
-    "Beer",
-    "Egg",
-    "Breakfast",
-    "Brunch",
-    "Quick & Easy",
-    "Lunch",
-    "Cheddar",
-    "Pan-Fry",
-    "Watercress",
-    "Gourmet",
-    "Vegetarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cheese",
+    "eggs",
+    "fried",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/stout-and-cheddar-rarebit-with-fried-eggs-350220"

@@ -13,7 +13,10 @@
     "3 bananas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14188/momma-lambs-famous-fruit-salad/"
 }

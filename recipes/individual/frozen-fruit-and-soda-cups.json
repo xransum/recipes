@@ -13,7 +13,11 @@
     "3 cups lemon-lime flavored carbonated beverage, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107234/frozen-fruit-and-soda-cups/"
 }

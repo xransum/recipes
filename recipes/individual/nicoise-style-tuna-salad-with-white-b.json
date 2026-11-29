@@ -19,7 +19,11 @@
     "4 large hard-cooked eggs, peeled and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76934/nicoise-style-tuna-salad-with-white-b/"
 }

@@ -14,7 +14,12 @@
     "1 leaf lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190813/turkey-bacon-avocado-sandwich/"
 }

@@ -16,7 +16,13 @@
     "1 teaspoon red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161211/crispy-oven-roasted-rosemary-chicken/"
 }

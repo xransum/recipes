@@ -23,7 +23,12 @@
     "1 cup elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234042/hearty-vegetable-and-macaroni-soup/"
 }

@@ -21,7 +21,10 @@
     "1 cup shredded Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233401/cream-of-fiddlehead-soup/"
 }

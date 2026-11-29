@@ -12,7 +12,10 @@
     "1 cup apricot preserves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8559/apricot-chicken-i/"
 }

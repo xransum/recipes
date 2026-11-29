@@ -20,7 +20,10 @@
     "1/2 cup grated carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239724/zucchini-carrot-bread/"
 }

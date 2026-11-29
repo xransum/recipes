@@ -13,7 +13,9 @@
     "1 dash Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24804/sausage-sos-on-a-shingle/"
 }

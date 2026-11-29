@@ -12,7 +12,11 @@
     "12 ounces water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215006/strawberry-sauza-rita/"
 }

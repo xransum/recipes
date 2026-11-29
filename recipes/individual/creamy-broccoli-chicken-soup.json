@@ -20,7 +20,11 @@
     "2 (6 ounce) packages Tyson Grilled & Ready Refrigerated Diced Chicken Breast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236050/creamy-broccoli-chicken-soup/"
 }

@@ -16,7 +16,9 @@
     "2 (3/4 pound) pork tenderloins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14495/marinated-pork-tenderloin/"
 }

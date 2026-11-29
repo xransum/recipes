@@ -11,7 +11,10 @@
     "1 cup orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18933/danas-tropical-fruit-smoothie/"
 }

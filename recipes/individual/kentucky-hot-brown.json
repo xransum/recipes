@@ -21,7 +21,12 @@
     "8 slices bacon, cooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43272/kentucky-hot-brown/"
 }

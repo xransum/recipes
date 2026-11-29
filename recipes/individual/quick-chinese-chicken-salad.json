@@ -16,7 +16,12 @@
     "2 medium-size cooked chicken breast halves, skinned, boned and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "quick",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86404/quick-chinese-chicken-salad/"
 }

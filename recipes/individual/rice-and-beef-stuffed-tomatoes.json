@@ -21,7 +21,11 @@
     "1 (6 fluid ounce) can tomato juice (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231721/rice-and-beef-stuffed-tomatoes/"
 }

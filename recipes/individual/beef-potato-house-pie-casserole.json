@@ -17,7 +17,12 @@
     "1 (8 ounce) package processed American cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31870/beef-potato-house-pie-casserole/"
 }

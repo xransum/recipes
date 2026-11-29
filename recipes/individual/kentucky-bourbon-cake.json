@@ -28,7 +28,11 @@
     "1 cup bourbon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8245/kentucky-bourbon-cake/"
 }

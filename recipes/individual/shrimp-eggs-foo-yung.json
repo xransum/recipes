@@ -17,7 +17,10 @@
     "1 slice fresh ginger root, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246088/shrimp-eggs-foo-yung/"
 }

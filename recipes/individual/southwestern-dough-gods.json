@@ -18,7 +18,9 @@
     "1 1/2 cups Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23821/southwestern-dough-gods/"
 }

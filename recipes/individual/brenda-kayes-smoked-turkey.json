@@ -21,7 +21,10 @@
     "2 bags charcoal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245444/brenda-kayes-smoked-turkey/"
 }

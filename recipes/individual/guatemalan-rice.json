@@ -15,7 +15,10 @@
     "2 teaspoons chicken bouillon granules"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255831/guatemalan-rice/"
 }

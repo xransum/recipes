@@ -14,7 +14,11 @@
     "1 (8 ounce) package sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223375/grandmaw-cains-beef-tips-and-rice/"
 }

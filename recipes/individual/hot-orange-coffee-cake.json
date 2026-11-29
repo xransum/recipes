@@ -22,7 +22,13 @@
     "2 eggs, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69980/hot-orange-coffee-cake/"
 }

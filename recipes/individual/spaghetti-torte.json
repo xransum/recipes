@@ -18,7 +18,11 @@
     "4 slices provolone cheese, cut into fourths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13891/spaghetti-torte/"
 }

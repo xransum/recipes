@@ -14,7 +14,11 @@
     "1 1/2 cups crumbled gorgonzola cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16204/gorgonzola-and-apple-pork-chops/"
 }

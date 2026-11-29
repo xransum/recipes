@@ -19,7 +19,10 @@
     "1 tablespoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220582/mashed-potatoes-and-apples/"
 }

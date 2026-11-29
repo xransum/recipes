@@ -11,7 +11,10 @@
     "1 teaspoon pumpkin pie spice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240089/clean-eating-pumpkin-spice-coffee-cre/"
 }

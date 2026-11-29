@@ -26,7 +26,11 @@
     "2 cubes beef bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234396/slow-cooker-philly-steak-sandwich-mea/"
 }

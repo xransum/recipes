@@ -13,7 +13,11 @@
     "1 (14 ounce) bakery baguette"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247168/tomato-bruschetta-from-target/"
 }

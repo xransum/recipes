@@ -24,7 +24,12 @@
     "1/2 cup currants"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6941/zucchini-coconut-loaf/"
 }

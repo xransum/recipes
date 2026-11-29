@@ -23,7 +23,14 @@
     "3 cups cooked jasmine rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "fruit",
+    "indian",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241475/thai-pineapple-shrimp-curry/"
 }

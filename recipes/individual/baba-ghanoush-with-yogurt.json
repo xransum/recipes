@@ -15,7 +15,9 @@
     "1 clove crushed garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14002/baba-ghanoush-with-yogurt/"
 }

@@ -12,7 +12,13 @@
     "3 ounces Thousand Island salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "quick",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236815/quick-reuben-pasta-salad/"
 }

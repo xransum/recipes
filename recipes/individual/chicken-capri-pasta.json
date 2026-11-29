@@ -15,7 +15,12 @@
     "1/4 cup KRAFT 100% Parmesan Shredded Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220693/chicken-capri-pasta/"
 }

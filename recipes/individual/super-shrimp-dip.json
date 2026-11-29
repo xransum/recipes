@@ -19,7 +19,12 @@
     "1 large green bell pepper, cored and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256965/super-shrimp-dip/"
 }

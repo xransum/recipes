@@ -21,7 +21,11 @@
     "1 cup basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220623/chile-beef-stir-fry/"
 }

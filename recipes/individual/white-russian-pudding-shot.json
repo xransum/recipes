@@ -11,7 +11,10 @@
     "1 (8 ounce) container frozen whipped topping (such as Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242065/white-russian-pudding-shot/"
 }

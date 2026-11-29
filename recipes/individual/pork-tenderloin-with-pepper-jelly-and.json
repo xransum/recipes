@@ -25,7 +25,11 @@
     "1 1/4 cups crumbled Gorgonzola cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/144499/pork-tenderloin-with-pepper-jelly-and/"
 }

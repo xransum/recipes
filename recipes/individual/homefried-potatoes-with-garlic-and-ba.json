@@ -10,7 +10,11 @@
     "1/2 yellow onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86575/homefried-potatoes-with-garlic-and-ba/"
 }

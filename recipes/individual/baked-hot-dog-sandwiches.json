@@ -15,7 +15,11 @@
     "8 hot dog buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214373/baked-hot-dog-sandwiches/"
 }

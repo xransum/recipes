@@ -16,7 +16,12 @@
     "1/2 cup long-grain rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "soup",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39545/french-tomato-soup/"
 }

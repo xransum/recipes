@@ -38,7 +38,11 @@
     "1/2 cup crumbled queso fresco"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223260/chicken-enchiladas-with-mole-sauce/"
 }

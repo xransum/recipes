@@ -23,7 +23,10 @@
     "4 long metal skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244632/turkish-chicken-kebabs/"
 }

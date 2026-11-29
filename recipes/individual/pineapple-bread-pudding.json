@@ -15,7 +15,12 @@
     "1/2 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237274/pineapple-bread-pudding/"
 }

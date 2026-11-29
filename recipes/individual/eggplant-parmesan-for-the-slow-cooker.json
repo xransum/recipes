@@ -19,7 +19,12 @@
     "1 (16 ounce) package mozzarella cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223360/eggplant-parmesan-for-the-slow-cooker/"
 }

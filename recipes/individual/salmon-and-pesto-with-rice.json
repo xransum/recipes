@@ -15,7 +15,12 @@
     "2/3 cup dry white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "rice",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34646/salmon-and-pesto-with-rice/"
 }

@@ -22,7 +22,9 @@
     "3 small bread loaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256986/crawfish-pirogue/"
 }

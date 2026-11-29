@@ -21,7 +21,12 @@
     "2 ounces BAKER'S White Chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239583/tuxedo-cheesecake/"
 }

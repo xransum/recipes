@@ -11,7 +11,10 @@
     "1 (9 inch) pie shell, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23348/creamy-lemon-pie-ii/"
 }

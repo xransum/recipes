@@ -23,7 +23,10 @@
     "1 teaspoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31772/sharons-awesome-chicago-chili/"
 }

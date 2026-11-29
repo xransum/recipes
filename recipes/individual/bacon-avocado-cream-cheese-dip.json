@@ -12,7 +12,12 @@
     "1/2 avocado - peeled, pitted, and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232561/bacon-avocado-cream-cheese-dip/"
 }

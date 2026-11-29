@@ -16,7 +16,11 @@
     "4 ounces dry Chinese noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13393/long-soup/"
 }

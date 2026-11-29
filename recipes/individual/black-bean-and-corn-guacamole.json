@@ -12,7 +12,12 @@
     "1 cup chopped tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256774/black-bean-and-corn-guacamole/"
 }

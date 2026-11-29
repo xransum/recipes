@@ -10,7 +10,10 @@
     "1 (12 ounce) jar cocktail sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24649/chilled-crab-dip/"
 }

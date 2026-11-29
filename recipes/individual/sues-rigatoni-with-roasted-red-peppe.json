@@ -22,7 +22,12 @@
     "2 (5 ounce) packages arugula - rinsed, dried and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26302/sues-rigatoni-with-roasted-red-peppe/"
 }

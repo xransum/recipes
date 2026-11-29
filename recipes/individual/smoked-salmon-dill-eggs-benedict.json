@@ -21,7 +21,12 @@
     "4 small fresh dill sprigs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "grilled",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222399/smoked-salmon-dill-eggs-benedict/"
 }

@@ -15,7 +15,10 @@
     "4 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150637/better-baked-beans/"
 }

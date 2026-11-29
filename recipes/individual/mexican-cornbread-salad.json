@@ -18,7 +18,12 @@
     "1 green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "mexican",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17182/mexican-cornbread-salad/"
 }

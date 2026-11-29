@@ -18,7 +18,10 @@
     "Salt and freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77006/tuna-hash-with-dill/"
 }

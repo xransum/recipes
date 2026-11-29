@@ -24,7 +24,12 @@
     "2 tomatoes, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "mushroom",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107561/scyros-pita-sandwich/"
 }

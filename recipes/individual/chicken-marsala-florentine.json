@@ -18,7 +18,11 @@
     "1 cup Marsala wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47688/chicken-marsala-florentine/"
 }

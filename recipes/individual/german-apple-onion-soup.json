@@ -16,7 +16,12 @@
     "1 Granny Smith apple - peeled, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fruit",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165234/german-apple-onion-soup/"
 }

@@ -16,7 +16,9 @@
     "1 (9 ounce) package frozen green beans and carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233456/egyptian-green-beans-with-carrots/"
 }

@@ -16,7 +16,9 @@
     "2 pints fresh blueberries, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218361/all-american-trifle/"
 }

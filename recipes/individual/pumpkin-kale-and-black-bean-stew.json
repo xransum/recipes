@@ -21,7 +21,12 @@
     "1 tablespoon thinly sliced sorrel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213624/pumpkin-kale-and-black-bean-stew/"
 }

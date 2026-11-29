@@ -10,7 +10,11 @@
     "1/2 cup peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153848/peanut-butter-stuffed-jalapenos/"
 }

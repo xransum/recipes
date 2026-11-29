@@ -12,7 +12,10 @@
     "4 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34700/tastes-like-beef-turkey-burgers/"
 }

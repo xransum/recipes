@@ -27,7 +27,11 @@
     "Salt and freshly ground pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/herbed-pizzas-with-prosciutto-basil-and-goat-cheese.html"
 }

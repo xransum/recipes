@@ -17,7 +17,12 @@
     "1 (10 ounce) package frozen chopped spinach, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25741/florentine-tomato-soup/"
 }

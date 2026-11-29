@@ -20,7 +20,13 @@
     "1 cup blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "coconut",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240047/college-kid-oatmeal-cookies/"
 }

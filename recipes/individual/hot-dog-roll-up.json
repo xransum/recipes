@@ -13,7 +13,11 @@
     "4 slices processed American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164992/hot-dog-roll-up/"
 }

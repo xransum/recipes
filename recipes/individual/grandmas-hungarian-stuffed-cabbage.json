@@ -20,7 +20,11 @@
     "1 (32 ounce) can tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256610/grandmas-hungarian-stuffed-cabbage/"
 }

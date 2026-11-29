@@ -15,7 +15,14 @@
     "1/2 gallon peppermint ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "cookies",
+    "dessert",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214659/cookies-and-peppermint-ice-cream-cake/"
 }

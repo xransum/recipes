@@ -16,7 +16,13 @@
     "1 (9 inch) vegan pie shell (such as Wholly Wholesome)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "gluten-free",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255507/vegan-pumpkin-pie/"
 }

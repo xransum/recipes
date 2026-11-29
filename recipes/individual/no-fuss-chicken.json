@@ -14,7 +14,9 @@
     "1 cup crushed cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16819/no-fuss-chicken/"
 }

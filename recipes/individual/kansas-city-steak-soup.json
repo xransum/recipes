@@ -20,7 +20,10 @@
     "2 tablespoons margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12954/kansas-city-steak-soup/"
 }

@@ -20,7 +20,12 @@
     "1/4 cup chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cheese",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75256/indian-matar-paneer-cottage-cheese-a/"
 }

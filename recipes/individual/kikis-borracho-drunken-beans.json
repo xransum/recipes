@@ -21,7 +21,10 @@
     "1 1/2 cups chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75633/kikis-borracho-drunken-beans/"
 }

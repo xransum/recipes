@@ -16,7 +16,10 @@
     "16 slices black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223494/southern-deviled-eggs/"
 }

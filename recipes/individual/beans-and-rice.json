@@ -21,7 +21,10 @@
     "¼ teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84720/beans-and-rice/"
 }

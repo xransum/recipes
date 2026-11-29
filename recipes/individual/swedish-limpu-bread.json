@@ -21,7 +21,10 @@
     "2 cups rye flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6975/swedish-limpu-bread/"
 }

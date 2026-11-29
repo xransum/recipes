@@ -22,7 +22,11 @@
     "1 cup cooked crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220177/crab-and-asparagus-soup/"
 }

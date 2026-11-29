@@ -14,7 +14,11 @@
     "4 cups white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233375/blueberry-and-raisin-jam/"
 }

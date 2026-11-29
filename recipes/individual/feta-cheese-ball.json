@@ -14,7 +14,10 @@
     "1 teaspoon cracked black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53450/feta-cheese-ball/"
 }

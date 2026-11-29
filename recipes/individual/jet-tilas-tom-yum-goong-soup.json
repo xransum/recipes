@@ -17,7 +17,12 @@
     "6 sprigs fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166696/jet-tilas-tom-yum-goong-soup/"
 }

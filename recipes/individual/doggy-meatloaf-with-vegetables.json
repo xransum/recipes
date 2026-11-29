@@ -21,7 +21,10 @@
     "1 stalk celery, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140483/doggy-meatloaf-with-vegetables/"
 }

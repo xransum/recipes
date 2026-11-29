@@ -16,7 +16,11 @@
     "1 3/4 cups apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8412/pie-snacking-cake/"
 }

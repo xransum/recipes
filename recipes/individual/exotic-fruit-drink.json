@@ -11,7 +11,11 @@
     "1 (32 fluid ounce) bottle carbonated water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20699/exotic-fruit-drink/"
 }

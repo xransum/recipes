@@ -24,7 +24,10 @@
     "hot sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83580/chickpea-and-eggplant-stew/"
 }

@@ -18,7 +18,11 @@
     "1 (4 ounce) can sliced mushrooms, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84609/putzwutz/"
 }

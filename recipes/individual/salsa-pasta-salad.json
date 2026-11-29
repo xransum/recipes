@@ -22,7 +22,15 @@
     "1 tablespoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mexican",
+    "pasta",
+    "salad",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12042/salsa-pasta-salad/"
 }

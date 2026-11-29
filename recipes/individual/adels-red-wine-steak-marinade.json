@@ -19,7 +19,11 @@
     "1/2 cup canola oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160865/adels-red-wine-steak-marinade/"
 }

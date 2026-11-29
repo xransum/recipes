@@ -18,7 +18,10 @@
     "1 cube chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236360/lovely-lemon-chicken/"
 }

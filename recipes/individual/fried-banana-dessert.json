@@ -15,7 +15,12 @@
     "1 cup toasted sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fried",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139694/fried-banana-dessert/"
 }

@@ -15,7 +15,11 @@
     "1 cup low-sodium beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141124/rosemary-and-garlic-simmered-pork-cho/"
 }

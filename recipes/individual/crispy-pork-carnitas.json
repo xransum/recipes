@@ -22,7 +22,11 @@
     "1/2 teaspoon Chinese 5-spice powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239786/crispy-pork-carnitas/"
 }

@@ -15,7 +15,11 @@
     "24 glazed donut holes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235072/strawberry-kiwi-holiday-trifle/"
 }

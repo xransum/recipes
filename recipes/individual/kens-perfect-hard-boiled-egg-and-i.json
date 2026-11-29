@@ -11,7 +11,10 @@
     "8 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213737/kens-perfect-hard-boiled-egg-and-i/"
 }

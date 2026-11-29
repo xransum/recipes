@@ -25,7 +25,11 @@
     "Salt and freshly ground pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/hearty-beef-and-vegetable-soup.html"
 }

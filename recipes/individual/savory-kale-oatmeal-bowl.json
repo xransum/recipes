@@ -16,7 +16,10 @@
     "1 tablespoon harissa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245869/savory-kale-oatmeal-bowl/"
 }

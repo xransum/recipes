@@ -20,7 +20,13 @@
     "1 1/2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216470/pesto-chicken-penne-casserole/"
 }

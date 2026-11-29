@@ -22,7 +22,10 @@
     "1/2 cup skim milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218864/chicken-saagwala/"
 }

@@ -18,7 +18,12 @@
     "1  avocado - peeled, pitted, and mashed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223189/avocado-rosemary-lime-bars/"
 }

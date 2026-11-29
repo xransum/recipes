@@ -10,7 +10,12 @@
     "14 ounces ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "quick",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8759/embarrassingly-easy-barbecue-chicken/"
 }

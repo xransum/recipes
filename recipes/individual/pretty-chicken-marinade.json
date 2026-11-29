@@ -16,7 +16,10 @@
     "4 skinless, boneless chicken breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83793/pretty-chicken-marinade/"
 }

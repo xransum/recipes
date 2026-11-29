@@ -20,7 +20,12 @@
     "1 (4.5 ounce) can mushrooms, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "rice",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15360/soy-sauce-chicken-and-rice/"
 }

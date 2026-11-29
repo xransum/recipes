@@ -20,7 +20,13 @@
     "1/2 teaspoon pumpkin pie spice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23578/baked-plum-pudding-dessert/"
 }

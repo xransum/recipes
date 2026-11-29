@@ -31,7 +31,13 @@
     "Shredded romaine lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233884/bison-fajitas-with-guacamole-salad/"
 }

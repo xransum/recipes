@@ -10,7 +10,13 @@
     "1/4 teaspoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "salad",
+    "sandwich",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221916/emilys-dressing-for-taco-salad/"
 }

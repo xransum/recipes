@@ -14,7 +14,10 @@
     "2 tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22931/smoked-sausage-and-zucchini-saute/"
 }

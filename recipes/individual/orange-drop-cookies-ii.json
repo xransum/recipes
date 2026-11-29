@@ -23,7 +23,12 @@
     "1 teaspoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11420/orange-drop-cookies-ii/"
 }

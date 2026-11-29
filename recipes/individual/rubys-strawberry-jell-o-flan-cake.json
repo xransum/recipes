@@ -24,7 +24,11 @@
     "1 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241742/rubys-strawberry-jell-o-flan-cake/"
 }

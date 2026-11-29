@@ -24,7 +24,13 @@
     "2 (13.75 ounce) cans chicken broth, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "fruit",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149276/sausage-bacon-apple-and-cornbread-s/"
 }

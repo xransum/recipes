@@ -15,7 +15,12 @@
     "1 cup uncooked medium egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25656/turkey-noodle-soup-mix/"
 }

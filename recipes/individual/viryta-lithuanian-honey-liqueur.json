@@ -20,7 +20,9 @@
     "2 pints 190 proof grain alcohol"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236298/viryta-lithuanian-honey-liqueur/"
 }

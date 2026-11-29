@@ -23,7 +23,10 @@
     "2 (1 ounce) squares semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11146/nanaimo-bars-ii/"
 }

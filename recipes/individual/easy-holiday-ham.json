@@ -12,7 +12,11 @@
     "1 (10 pound) fully-cooked, bone-in ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240609/easy-holiday-ham/"
 }

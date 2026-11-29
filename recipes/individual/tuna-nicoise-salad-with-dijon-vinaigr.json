@@ -23,7 +23,13 @@
     "2 hard-cooked eggs, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "potato",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245875/tuna-nicoise-salad-with-dijon-vinaigr/"
 }

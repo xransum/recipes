@@ -12,7 +12,11 @@
     "1 twist orange peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231332/el-presidente-cocktail/"
 }

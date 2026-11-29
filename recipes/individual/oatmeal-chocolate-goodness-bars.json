@@ -19,7 +19,12 @@
     "2 cups semisweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25773/oatmeal-chocolate-goodness-bars/"
 }

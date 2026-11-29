@@ -15,7 +15,10 @@
     "6 ounces tomato paste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11847/goulash-supreme/"
 }

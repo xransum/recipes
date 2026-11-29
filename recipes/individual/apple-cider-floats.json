@@ -8,7 +8,11 @@
     "2 cups fresh apple cider"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174738/apple-cider-floats/"
 }

@@ -28,7 +28,12 @@
     "2 Tbs. chopped fresh basil (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/meatballs-in-tomato-sauce.html"
 }

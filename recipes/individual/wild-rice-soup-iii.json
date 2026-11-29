@@ -18,7 +18,11 @@
     "2 cups diced chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16894/wild-rice-soup-iii/"
 }

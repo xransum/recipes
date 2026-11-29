@@ -11,7 +11,11 @@
     "1 pinch cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216165/mayan-hot-chocolate/"
 }

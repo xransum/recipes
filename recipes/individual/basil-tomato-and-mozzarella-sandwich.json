@@ -13,7 +13,12 @@
     "½ cup balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74430/basil-tomato-and-mozzarella-sandwich/"
 }

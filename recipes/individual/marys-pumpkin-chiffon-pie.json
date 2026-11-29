@@ -24,7 +24,10 @@
     "3 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216397/marys-pumpkin-chiffon-pie/"
 }

@@ -22,7 +22,11 @@
     "2 tablespoons yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223250/grannys-italian-zucchini-pie/"
 }

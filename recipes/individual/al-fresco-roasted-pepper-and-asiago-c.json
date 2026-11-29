@@ -19,7 +19,14 @@
     "1 teaspoon Tabasco sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "chicken",
+    "eggs",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216650/al-fresco-roasted-pepper-and-asiago-c/"
 }

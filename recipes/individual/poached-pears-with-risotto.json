@@ -17,7 +17,11 @@
     "2 pears, peeled, quartered and cored"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165515/poached-pears-with-risotto/"
 }

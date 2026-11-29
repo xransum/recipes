@@ -21,7 +21,10 @@
     "1/4 cup ketchup (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219697/momma-sheas-best-ever-meatloaf/"
 }

@@ -11,7 +11,11 @@
     "1 cup dark brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30644/bourbon-street-new-york-strip-steak/"
 }

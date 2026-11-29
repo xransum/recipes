@@ -17,7 +17,11 @@
     "Sweetened whipped cream or ice cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239552/nestle-toll-house-chocolate-chi/"
 }

@@ -12,7 +12,12 @@
     "2 apples - peeled, cored and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22373/apple-and-pecan-stuffing/"
 }

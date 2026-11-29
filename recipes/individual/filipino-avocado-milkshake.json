@@ -12,7 +12,11 @@
     "1 scoop vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139425/filipino-avocado-milkshake/"
 }

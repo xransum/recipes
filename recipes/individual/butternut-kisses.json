@@ -18,7 +18,10 @@
     "60 milk chocolate candy kisses, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9561/butternut-kisses/"
 }

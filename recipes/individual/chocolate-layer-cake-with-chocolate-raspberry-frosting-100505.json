@@ -27,21 +27,12 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Coffee",
-    "Milk/Cream",
-    "Chocolate",
-    "Egg",
-    "Dessert",
-    "Bake",
-    "Raspberry",
-    "Jam or Jelly",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cake",
+    "chocolate",
+    "dessert",
+    "frosting",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/chocolate-layer-cake-with-chocolate-raspberry-frosting-100505"

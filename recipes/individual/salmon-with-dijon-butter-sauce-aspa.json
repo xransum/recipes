@@ -27,7 +27,13 @@
     "1/2 lemon, halved (juice only)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "italian",
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220316/salmon-with-dijon-butter-sauce-aspa/"
 }

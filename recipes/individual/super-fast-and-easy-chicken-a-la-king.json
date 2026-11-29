@@ -11,7 +11,10 @@
     "1 pound boneless chicken breast halves, cooked and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9054/super-fast-and-easy-chicken-a-la-king/"
 }

@@ -21,7 +21,11 @@
     "1/2 cup chopped maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235224/cherry-pineapple-banana-bread/"
 }

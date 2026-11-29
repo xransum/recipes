@@ -12,7 +12,12 @@
     "4 small fresh mozzarella balls (bocconcini), thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244636/cheesy-crust-skillet-pizza/"
 }

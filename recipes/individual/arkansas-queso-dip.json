@@ -12,7 +12,10 @@
     "1 (1.12 ounce) package McCormick Cheesy Taco Seasoning Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256798/arkansas-queso-dip/"
 }

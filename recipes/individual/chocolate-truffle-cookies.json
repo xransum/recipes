@@ -19,7 +19,13 @@
     "1 cup semisweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25808/chocolate-truffle-cookies/"
 }

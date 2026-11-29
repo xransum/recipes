@@ -29,7 +29,9 @@
     "1/2 green bell pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220114/kimmys-favorite-sweet-and-sour-chick/"
 }

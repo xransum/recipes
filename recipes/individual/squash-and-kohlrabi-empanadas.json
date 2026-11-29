@@ -22,7 +22,10 @@
     "1 (15 ounce) package pastry for a 9 inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214911/squash-and-kohlrabi-empanadas/"
 }

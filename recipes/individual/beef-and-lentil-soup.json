@@ -22,7 +22,11 @@
     "1/2 cup grated Parmesan cheese, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165843/beef-and-lentil-soup/"
 }

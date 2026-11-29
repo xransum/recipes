@@ -22,7 +22,13 @@
     "1/2 cup diced red bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35408/chinese-chicken-rice-salad/"
 }

@@ -15,7 +15,10 @@
     "1 cup sunflower seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21224/broccoli-coleslaw/"
 }

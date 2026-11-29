@@ -14,7 +14,12 @@
     "1 pound processed cheese food (eg. Velveeta), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9049/spicy-tomato-chicken-casserole/"
 }

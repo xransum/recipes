@@ -23,7 +23,11 @@
     "1 cup mayonnaise or salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73875/amish-potato-salad/"
 }

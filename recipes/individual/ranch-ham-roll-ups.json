@@ -14,7 +14,11 @@
     "22 slices thinly sliced ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222642/ranch-ham-roll-ups/"
 }

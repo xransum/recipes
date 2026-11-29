@@ -16,7 +16,12 @@
     "1 (18 ounce) package corn tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26667/taco-bake-ii/"
 }

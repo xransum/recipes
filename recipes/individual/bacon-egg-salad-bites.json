@@ -17,7 +17,11 @@
     "36 Garlic Parmesan Snack Factory Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246600/bacon-egg-salad-bites/"
 }

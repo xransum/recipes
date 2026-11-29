@@ -14,7 +14,10 @@
     "3/4 pound pork tenderloin, cut into 1 inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20980/fiery-pork-skewers/"
 }

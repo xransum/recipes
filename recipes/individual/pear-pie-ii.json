@@ -15,7 +15,11 @@
     "3 pears - peeled, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23767/pear-pie-ii/"
 }

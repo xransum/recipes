@@ -15,7 +15,9 @@
     "1 cup lemon yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13502/cranberry-apple-gelatin-mold/"
 }

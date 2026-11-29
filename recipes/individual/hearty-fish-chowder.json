@@ -16,7 +16,11 @@
     "3 pounds cod fillets, cut into 2-inch chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222201/hearty-fish-chowder/"
 }

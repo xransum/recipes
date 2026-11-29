@@ -23,7 +23,13 @@
     "24 small dried red chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "frosting",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218220/cinco-de-chili-chocolate-cupcakes-wit/"
 }

@@ -23,7 +23,11 @@
     "grated Romano or Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138117/rossis-sausage-gnocchi/"
 }

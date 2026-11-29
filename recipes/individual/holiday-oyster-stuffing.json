@@ -19,7 +19,13 @@
     "salt and ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday",
+    "pork",
+    "seafood",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218910/holiday-oyster-stuffing/"
 }

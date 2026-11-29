@@ -12,7 +12,10 @@
     "1/2 cup sliced onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36764/sticky-beef-sandwich/"
 }

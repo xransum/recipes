@@ -21,7 +21,9 @@
     "1 (32 ounce) container crushed tomatoes (such as Hunt's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244848/beef-and-cabbage-lazy-golumpki/"
 }

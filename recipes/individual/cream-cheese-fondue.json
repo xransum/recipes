@@ -13,7 +13,10 @@
     "1 pinch ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222711/cream-cheese-fondue/"
 }

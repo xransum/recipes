@@ -12,7 +12,11 @@
     "Lemon Wedge"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217806/night-lemon-sauza-rita/"
 }

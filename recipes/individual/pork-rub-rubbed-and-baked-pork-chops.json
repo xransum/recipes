@@ -16,7 +16,10 @@
     "6 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241609/pork-rub-rubbed-and-baked-pork-chops/"
 }

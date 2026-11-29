@@ -15,7 +15,9 @@
     "1 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21322/pan-seared-salmon-ii/"
 }

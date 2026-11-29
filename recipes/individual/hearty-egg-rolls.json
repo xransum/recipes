@@ -19,7 +19,11 @@
     "1 (14 ounce) package egg roll wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "eggs",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25485/hearty-egg-rolls/"
 }

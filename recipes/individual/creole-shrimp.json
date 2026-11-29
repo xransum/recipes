@@ -18,7 +18,10 @@
     "7 ounces frozen, peeled and deveined shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12836/creole-shrimp/"
 }

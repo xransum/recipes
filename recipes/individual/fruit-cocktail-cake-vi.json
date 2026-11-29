@@ -21,7 +21,12 @@
     "1 (7 ounce) package flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25579/fruit-cocktail-cake-vi/"
 }

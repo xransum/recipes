@@ -17,7 +17,12 @@
     "1/2 cup toasted almond slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7526/mocha-cake-ii/"
 }

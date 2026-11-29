@@ -11,7 +11,12 @@
     "1/4 green bell pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25488/easy-chicken-taco-filling/"
 }

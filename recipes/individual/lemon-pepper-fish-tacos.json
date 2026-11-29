@@ -18,7 +18,10 @@
     "Sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230637/lemon-pepper-fish-tacos/"
 }

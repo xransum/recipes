@@ -10,7 +10,11 @@
     "2 tablespoons breast milk or formula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246863/easy-scrambled-eggs/"
 }

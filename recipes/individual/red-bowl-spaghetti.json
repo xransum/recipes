@@ -22,7 +22,10 @@
     "1 (6 ounce) can tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12004/red-bowl-spaghetti/"
 }

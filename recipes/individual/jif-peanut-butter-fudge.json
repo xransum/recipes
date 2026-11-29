@@ -18,7 +18,12 @@
     "1 teaspoon vanilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151530/jif-peanut-butter-fudge/"
 }

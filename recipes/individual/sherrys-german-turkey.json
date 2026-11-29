@@ -21,7 +21,10 @@
     "1 turkey sized oven bag"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91696/sherrys-german-turkey/"
 }

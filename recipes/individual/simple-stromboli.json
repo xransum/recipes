@@ -17,7 +17,11 @@
     "1 egg white, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pizza",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222746/simple-stromboli/"
 }

@@ -25,7 +25,10 @@
     "1/4 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14045/tofu-tacos-i/"
 }

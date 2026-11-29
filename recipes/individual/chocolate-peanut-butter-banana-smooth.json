@@ -13,7 +13,12 @@
     "Reddi-wip Chocolate Dairy Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254284/chocolate-peanut-butter-banana-smooth/"
 }

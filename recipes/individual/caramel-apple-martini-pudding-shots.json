@@ -12,7 +12,12 @@
     "1 (8 ounce) container frozen whipped topping (such as Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239027/caramel-apple-martini-pudding-shots/"
 }

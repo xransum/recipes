@@ -10,7 +10,12 @@
     "12 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229667/sugar-free-frozen-daiquiri/"
 }

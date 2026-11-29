@@ -23,7 +23,12 @@
     "tamari soy sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219052/killer-chicken-with-mushroom-asparag/"
 }

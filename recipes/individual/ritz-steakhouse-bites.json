@@ -27,7 +27,9 @@
     "3 ounces thinly sliced, cooked beef tenderloin, but into bite-sized pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235909/ritz-steakhouse-bites/"
 }

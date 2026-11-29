@@ -16,7 +16,10 @@
     "2 (10 ounce) cans diced tomatoes with green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17308/casablanca-chili/"
 }

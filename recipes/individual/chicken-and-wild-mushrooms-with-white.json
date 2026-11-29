@@ -21,7 +21,10 @@
     "1/2 cup cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245094/chicken-and-wild-mushrooms-with-white/"
 }

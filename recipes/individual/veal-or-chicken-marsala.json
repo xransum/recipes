@@ -15,7 +15,11 @@
     "1/4 teaspoon rosemary (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231913/veal-or-chicken-marsala/"
 }

@@ -12,7 +12,11 @@
     "3 pounds small meatballs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25527/sweet-and-sour-meatballs-iii/"
 }

@@ -13,7 +13,11 @@
     "2 pounds ground turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239852/homemade-turkey-breakfast-sausage/"
 }

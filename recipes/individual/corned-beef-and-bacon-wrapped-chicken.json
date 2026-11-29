@@ -18,7 +18,11 @@
     "1 head broccoli, broken into florets (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220558/corned-beef-and-bacon-wrapped-chicken/"
 }

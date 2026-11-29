@@ -18,7 +18,12 @@
     "1 cup chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219210/sister-schuberts-meatball-cassero/"
 }

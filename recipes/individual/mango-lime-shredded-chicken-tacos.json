@@ -27,7 +27,12 @@
     "16  corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "fruit",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244276/mango-lime-shredded-chicken-tacos/"
 }

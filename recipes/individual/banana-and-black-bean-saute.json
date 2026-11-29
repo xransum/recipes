@@ -13,7 +13,11 @@
     "1 (14 ounce) can coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214220/banana-and-black-bean-saute/"
 }

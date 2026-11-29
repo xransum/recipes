@@ -32,7 +32,9 @@
     "2 green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143090/hong-kong-sweet-and-sour-pork/"
 }

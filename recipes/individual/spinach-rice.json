@@ -21,7 +21,11 @@
     "4 ounces processed cheese food, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72500/spinach-rice/"
 }

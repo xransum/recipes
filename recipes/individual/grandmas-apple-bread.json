@@ -20,7 +20,11 @@
     "1/2 cup applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17680/grandmas-apple-bread/"
 }

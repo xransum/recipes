@@ -13,7 +13,11 @@
     "butter to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110645/cheesy-cauliflower-couscous/"
 }

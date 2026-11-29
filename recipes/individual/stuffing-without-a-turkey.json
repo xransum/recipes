@@ -23,7 +23,11 @@
     "1/4 cup dill pickles, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21547/stuffing-without-a-turkey/"
 }

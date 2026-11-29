@@ -21,7 +21,11 @@
     "4 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "pumpkin",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76761/caribbean-callaloo-and-crab/"
 }

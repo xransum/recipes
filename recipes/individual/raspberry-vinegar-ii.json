@@ -10,7 +10,11 @@
     "2/3 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20224/raspberry-vinegar-ii/"
 }

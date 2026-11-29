@@ -15,7 +15,12 @@
     "8 slices deli turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132350/grilled-turkey-reubens/"
 }

@@ -16,7 +16,12 @@
     "3 cups quick cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9824/one-and-a-half-minute-cookies/"
 }

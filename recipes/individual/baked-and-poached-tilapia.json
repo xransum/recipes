@@ -14,7 +14,10 @@
     "1 roma (plum) tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153031/baked-and-poached-tilapia/"
 }

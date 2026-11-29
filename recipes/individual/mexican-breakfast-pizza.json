@@ -20,7 +20,14 @@
     "1 cup shredded Mexican cheese blend, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "italian",
+    "mexican",
+    "pizza",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239853/mexican-breakfast-pizza/"
 }

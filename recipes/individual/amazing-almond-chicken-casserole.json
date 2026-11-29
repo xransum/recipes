@@ -23,7 +23,11 @@
     "1 cup shredded Colby cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88590/amazing-almond-chicken-casserole/"
 }

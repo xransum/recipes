@@ -18,7 +18,12 @@
     "2 apples - peeled, cored and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72575/apple-breakfast-bread/"
 }

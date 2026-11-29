@@ -16,7 +16,12 @@
     "1 large avocado - peeled, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "quick",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71600/easy-arugula-salad/"
 }

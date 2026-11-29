@@ -31,7 +31,12 @@
     "1/2 cup sweet chili sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "nuts",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202709/turkey-lettuce-wraps-with-shiitake-mu/"
 }

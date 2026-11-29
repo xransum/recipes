@@ -20,7 +20,12 @@
     "2 (32 fluid ounce) containers beef broth (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230576/kroppkakor---swedish-potato-dumplings/"
 }

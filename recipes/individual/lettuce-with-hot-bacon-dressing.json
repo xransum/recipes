@@ -18,7 +18,11 @@
     "8 radishes, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16584/lettuce-with-hot-bacon-dressing/"
 }

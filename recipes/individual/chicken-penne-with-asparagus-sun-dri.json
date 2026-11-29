@@ -21,7 +21,12 @@
     "1 tablespoon grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pasta",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213650/chicken-penne-with-asparagus-sun-dri/"
 }

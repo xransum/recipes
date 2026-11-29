@@ -16,7 +16,12 @@
     "2 (8 ounce) packages shredded mild Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231573/mandas-taco-casserole/"
 }

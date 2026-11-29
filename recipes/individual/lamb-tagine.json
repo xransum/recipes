@@ -32,7 +32,12 @@
     "1 tablespoon water (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105044/lamb-tagine/"
 }

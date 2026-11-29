@@ -14,7 +14,9 @@
     "10 hoagie rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14524/wisconsin-bratwurst/"
 }

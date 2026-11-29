@@ -14,7 +14,10 @@
     "6 skinless chicken thighs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254940/honey-garlic-chicken-with-rosemary/"
 }

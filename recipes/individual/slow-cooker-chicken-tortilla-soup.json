@@ -26,7 +26,12 @@
     "vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89539/slow-cooker-chicken-tortilla-soup/"
 }

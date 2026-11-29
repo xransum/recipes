@@ -16,7 +16,12 @@
     "1 pastry for a 9-inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237514/amazing-blueberry-rhubarb-pie/"
 }

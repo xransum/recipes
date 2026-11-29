@@ -24,7 +24,11 @@
     "Chopped fresh Italian parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255936/chicken-sausage-peppers-and-potato/"
 }

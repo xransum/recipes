@@ -10,7 +10,9 @@
     "12 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93633/bacon-wrapped-pork-chops/"
 }

@@ -11,7 +11,11 @@
     "5 1/2 pounds pot roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16066/awesome-slow-cooker-pot-roast/"
 }

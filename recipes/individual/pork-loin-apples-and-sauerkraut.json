@@ -22,7 +22,9 @@
     "1 (5 pound) boneless pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240488/pork-loin-apples-and-sauerkraut/"
 }

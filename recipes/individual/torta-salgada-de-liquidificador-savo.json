@@ -25,7 +25,11 @@
     "1 cup cubed Brie cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247386/torta-salgada-de-liquidificador-savo/"
 }

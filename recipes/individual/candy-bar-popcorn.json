@@ -8,7 +8,11 @@
     "1 king size bar chocolate-coated caramel-peanut nougat candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88547/candy-bar-popcorn/"
 }

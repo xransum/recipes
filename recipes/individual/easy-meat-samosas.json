@@ -28,7 +28,11 @@
     "¼ teaspoon curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237074/easy-meat-samosas/"
 }

@@ -15,7 +15,10 @@
     "3 tablespoons extra-virgin olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228093/primal-chicken-cordon-bleu/"
 }

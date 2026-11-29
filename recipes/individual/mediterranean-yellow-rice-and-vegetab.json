@@ -27,7 +27,12 @@
     "1/2 fresh pineapple - peeled, cored and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130265/mediterranean-yellow-rice-and-vegetab/"
 }

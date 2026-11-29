@@ -11,7 +11,11 @@
     "2 tablespoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254652/blueberry-vinaigrette-dressing/"
 }

@@ -16,7 +16,10 @@
     "salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235262/pomegranate-marinated-pork-chops/"
 }

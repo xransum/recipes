@@ -22,7 +22,12 @@
     "2 tablespoons fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83324/best-wild-rice-soup-ever/"
 }

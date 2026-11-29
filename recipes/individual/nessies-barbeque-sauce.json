@@ -12,7 +12,11 @@
     "6 fluid ounces cola-flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20397/nessies-barbeque-sauce/"
 }

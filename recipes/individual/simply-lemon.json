@@ -17,7 +17,10 @@
     "1 (10 ounce) jar lemon curd"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21457/simply-lemon/"
 }

@@ -14,7 +14,11 @@
     "2 Roma tomatoes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240005/lazy-girl-pizza-margherita/"
 }

@@ -16,7 +16,10 @@
     "3/4 cup crushed pretzels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14819/pretzel-chicken-chunks/"
 }

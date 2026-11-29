@@ -20,7 +20,9 @@
     "6 slices American cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233730/sloppy-joe-with-ground-turkey/"
 }

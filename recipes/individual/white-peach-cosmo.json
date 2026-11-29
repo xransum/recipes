@@ -15,7 +15,11 @@
     "1/2 fluid ounce simple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229572/white-peach-cosmo/"
 }

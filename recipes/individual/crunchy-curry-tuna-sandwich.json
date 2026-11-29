@@ -20,7 +20,13 @@
     "4 slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "indian",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223089/crunchy-curry-tuna-sandwich/"
 }

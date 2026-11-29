@@ -11,7 +11,12 @@
     "1 tablespoon taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241543/easy-cheesy-bean-dip/"
 }

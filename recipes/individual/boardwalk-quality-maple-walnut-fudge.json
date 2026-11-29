@@ -12,7 +12,12 @@
     "1 1/2 cups broken walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218790/boardwalk-quality-maple-walnut-fudge/"
 }

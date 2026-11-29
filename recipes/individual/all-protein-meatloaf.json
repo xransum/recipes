@@ -16,7 +16,10 @@
     "1 tablespoon garlic pepper seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44172/all-protein-meatloaf/"
 }

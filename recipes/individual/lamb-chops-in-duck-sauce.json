@@ -15,7 +15,10 @@
     "1 1/2 cups duck sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42243/lamb-chops-in-duck-sauce/"
 }

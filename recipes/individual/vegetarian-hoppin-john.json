@@ -13,7 +13,10 @@
     "1/2 teaspoon Cajun seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240514/vegetarian-hoppin-john/"
 }

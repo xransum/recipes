@@ -24,7 +24,14 @@
     "Optional garnish: Toasted or candied pecans (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "pumpkin",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76951/perfectly-simple-pumpkin-cheesecake/"
 }

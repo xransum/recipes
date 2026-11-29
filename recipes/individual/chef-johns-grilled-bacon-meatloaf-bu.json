@@ -22,7 +22,12 @@
     "1 pound ground chuck beef (85% lean)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255278/chef-johns-grilled-bacon-meatloaf-bu/"
 }

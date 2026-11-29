@@ -22,7 +22,11 @@
     "5 ounces shredded Italian three-cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220265/creamy-asparagus-and-peas-pasta/"
 }

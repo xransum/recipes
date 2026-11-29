@@ -15,7 +15,13 @@
     "Reddi-wip Original Dairy Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254296/no-bake-peanut-butter-iceberg-pie/"
 }

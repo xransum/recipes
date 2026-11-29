@@ -21,7 +21,10 @@
     "1/2 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13067/the-ultimate-chili/"
 }

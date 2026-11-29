@@ -23,7 +23,11 @@
     "3 tablespoons cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230336/hearty-slow-cooked-beef-stew/"
 }

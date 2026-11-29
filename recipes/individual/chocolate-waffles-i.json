@@ -20,7 +20,10 @@
     "1 teaspoon milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24141/chocolate-waffles-i/"
 }

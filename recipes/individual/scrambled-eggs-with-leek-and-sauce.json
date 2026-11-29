@@ -12,7 +12,11 @@
     "3 tablespoons tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24344/scrambled-eggs-with-leek-and-sauce/"
 }

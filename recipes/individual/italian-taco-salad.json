@@ -13,7 +13,14 @@
     "1 (8 ounce) bottle zesty Italian dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mexican",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24362/italian-taco-salad/"
 }

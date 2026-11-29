@@ -23,7 +23,11 @@
     "1 beaten egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216489/mexican-pumpkin-empanadas/"
 }

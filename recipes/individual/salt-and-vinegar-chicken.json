@@ -15,7 +15,9 @@
     "8 boneless chicken thighs, with skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69882/salt-and-vinegar-chicken/"
 }

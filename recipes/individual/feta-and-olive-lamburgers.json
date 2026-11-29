@@ -15,7 +15,11 @@
     "4 whole-wheat hamburger buns, toasted if desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170295/feta-and-olive-lamburgers/"
 }

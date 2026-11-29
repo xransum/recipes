@@ -20,7 +20,10 @@
     "1 (16 ounce) package egg roll wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87219/meat-and-potatoes-lumpia/"
 }

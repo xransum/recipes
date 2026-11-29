@@ -38,7 +38,11 @@
     "Freshly ground black pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "roasted"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-tenderloin-mushroom-ragout.html"
 }

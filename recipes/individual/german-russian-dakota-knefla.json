@@ -16,7 +16,10 @@
     "3 potatoes, peeled and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190705/german-russian-dakota-knefla/"
 }

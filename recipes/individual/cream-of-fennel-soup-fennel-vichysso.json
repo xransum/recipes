@@ -17,7 +17,12 @@
     "salt and white pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246293/cream-of-fennel-soup-fennel-vichysso/"
 }

@@ -22,7 +22,11 @@
     "2 fresh tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50708/mussels-provencal/"
 }

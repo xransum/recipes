@@ -24,7 +24,13 @@
     "3 (28 ounce) cans peeled and diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21326/lots-oveggies-sausage-spaghetti-sauc/"
 }

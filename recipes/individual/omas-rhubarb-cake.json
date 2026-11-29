@@ -19,7 +19,11 @@
     "ground cinnamon, for dusting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161436/omas-rhubarb-cake/"
 }

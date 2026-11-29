@@ -21,7 +21,10 @@
     "2 (4 ounce) cans chopped green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86794/green-chile-and-egg-grits/"
 }

@@ -23,7 +23,11 @@
     "4 (15.5 ounce) cans pinto or kidney beans, rinsed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76929/chili-with-pulled-beef-pork-for-a-c/"
 }

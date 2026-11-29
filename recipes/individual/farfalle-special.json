@@ -17,7 +17,11 @@
     "18 ounces farfalle (bow tie) pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23975/farfalle-special/"
 }

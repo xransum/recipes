@@ -17,7 +17,12 @@
     "1 cup pizza sauce, purchased or homemade, heated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247394/fancy-pants-pretzel-pizzas/"
 }

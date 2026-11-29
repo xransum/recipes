@@ -21,7 +21,14 @@
     "2 eggs, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "mushroom",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58429/chinese-sausage-fried-rice/"
 }

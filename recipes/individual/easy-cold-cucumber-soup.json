@@ -13,7 +13,11 @@
     "1/2 cup chopped fresh dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233369/easy-cold-cucumber-soup/"
 }

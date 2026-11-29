@@ -23,7 +23,12 @@
     "1 (4 ounce) container crumbled Gorgonzola cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218461/no-soup-for-you-french-tomato-soup/"
 }

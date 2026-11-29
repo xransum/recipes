@@ -11,7 +11,10 @@
     "1/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21400/butterscotch-pudding-ii/"
 }

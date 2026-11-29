@@ -12,7 +12,12 @@
     "20 fresh basil leaves, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161118/basil-lime-sorbet/"
 }

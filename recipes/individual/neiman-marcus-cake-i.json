@@ -16,7 +16,11 @@
     "1 (8 ounce) package cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7804/neiman-marcus-cake-i/"
 }

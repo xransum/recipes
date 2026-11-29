@@ -17,7 +17,9 @@
     "1 (1.5 pound) salmon fillet, skin removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221263/cedar-planked-salmon-with-dill/"
 }

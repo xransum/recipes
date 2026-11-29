@@ -21,7 +21,11 @@
     "1 pound kale, leaves removed from stems and cut into thin ribbons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234968/caldo-verde-variation/"
 }

@@ -23,7 +23,11 @@
     "1/4 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "pumpkin",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254207/succulent-sausage-squash-salad/"
 }

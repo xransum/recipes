@@ -16,7 +16,11 @@
     "12 ounces medium shrimp - peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88128/spicy-shrimp-and-red-bean-soup/"
 }

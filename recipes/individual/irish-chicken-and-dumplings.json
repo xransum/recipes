@@ -22,7 +22,11 @@
     "1 ⅓ cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11843/irish-chicken-and-dumplings/"
 }

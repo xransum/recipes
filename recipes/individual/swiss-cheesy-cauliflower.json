@@ -15,7 +15,10 @@
     "4 ounces Swiss cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46547/swiss-cheesy-cauliflower/"
 }

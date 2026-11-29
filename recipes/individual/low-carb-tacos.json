@@ -17,7 +17,12 @@
     "1 avocado - peeled, pitted, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "low-carb",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239831/low-carb-tacos/"
 }

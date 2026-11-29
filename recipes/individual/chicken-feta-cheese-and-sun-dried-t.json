@@ -17,7 +17,11 @@
     "1/4 cup sun-dried tomato dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73649/chicken-feta-cheese-and-sun-dried-t/"
 }

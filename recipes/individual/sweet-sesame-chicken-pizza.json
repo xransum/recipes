@@ -20,7 +20,11 @@
     "2 tablespoons Dole Green Onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232614/sweet-sesame-chicken-pizza/"
 }

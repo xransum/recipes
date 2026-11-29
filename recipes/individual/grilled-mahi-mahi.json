@@ -17,7 +17,11 @@
     "8 ounces shredded pepperjack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81140/grilled-mahi-mahi/"
 }

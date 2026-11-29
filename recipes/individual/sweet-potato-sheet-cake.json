@@ -22,7 +22,12 @@
     "3 cups orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233496/sweet-potato-sheet-cake/"
 }

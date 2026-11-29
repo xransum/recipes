@@ -19,7 +19,9 @@
     "1 teaspoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189015/grandma-georgies-cardamom-rolls/"
 }

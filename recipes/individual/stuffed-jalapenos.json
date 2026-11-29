@@ -13,7 +13,10 @@
     "1 (5.5 ounce) package spicy seasoning coating mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15510/stuffed-jalapenos/"
 }

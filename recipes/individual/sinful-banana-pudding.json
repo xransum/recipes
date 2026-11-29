@@ -16,7 +16,11 @@
     "8 ounces vanilla wafer cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24055/sinful-banana-pudding/"
 }

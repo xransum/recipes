@@ -18,7 +18,12 @@
     "1 pinch ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9405/baked-rice-pudding/"
 }

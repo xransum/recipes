@@ -20,7 +20,11 @@
     "10 ounces ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24168/new-york-system-hot-wiener-sauce-i/"
 }

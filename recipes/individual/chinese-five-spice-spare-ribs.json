@@ -16,7 +16,10 @@
     "2 pounds pork short spareribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204890/chinese-five-spice-spare-ribs/"
 }

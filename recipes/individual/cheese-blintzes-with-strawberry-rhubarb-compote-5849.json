@@ -35,24 +35,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cheese",
-    "Fruit",
-    "Breakfast",
-    "Brunch",
-    "Dessert",
-    "Cream Cheese",
-    "Strawberry",
-    "Spring",
-    "Pan-Fry",
-    "Honey",
-    "Rhubarb",
-    "Shavuot",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cheese",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/cheese-blintzes-with-strawberry-rhubarb-compote-5849"

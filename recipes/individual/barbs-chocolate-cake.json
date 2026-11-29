@@ -28,7 +28,12 @@
     "1 tablespoon strong brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7365/barbs-chocolate-cake/"
 }

@@ -24,7 +24,10 @@
     "1 dash Marsala wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214227/easy-chicken-cutlets-with-apples/"
 }

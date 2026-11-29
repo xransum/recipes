@@ -8,7 +8,11 @@
     "10 (1 ounce) squares semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14976/hard-chocolate-glaze/"
 }

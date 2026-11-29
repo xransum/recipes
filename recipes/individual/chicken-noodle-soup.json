@@ -20,7 +20,11 @@
     "1 tablespoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8562/chicken-noodle-soup/"
 }

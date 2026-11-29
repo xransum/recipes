@@ -16,7 +16,10 @@
     "4 pounds chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229163/halloween-black-bat-wings/"
 }

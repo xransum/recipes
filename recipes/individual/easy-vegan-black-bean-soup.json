@@ -16,7 +16,12 @@
     "1 teaspoon cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240113/easy-vegan-black-bean-soup/"
 }

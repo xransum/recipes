@@ -21,7 +21,9 @@
     "36 oysters on the half shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230746/chef-johns-oysters-rockefeller/"
 }

@@ -25,7 +25,11 @@
     "1/4 teaspoon almond extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7570/battenburg-cake/"
 }

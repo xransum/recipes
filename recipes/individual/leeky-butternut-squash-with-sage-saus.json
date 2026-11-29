@@ -14,7 +14,10 @@
     "1/2 (16 ounce) package pork sage sausage (such as Jimmy Dean)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255726/leeky-butternut-squash-with-sage-saus/"
 }

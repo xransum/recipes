@@ -25,7 +25,10 @@
     "1 center-cut beef tenderloin, about 3 lb. (1.5 kg), trimmed and tied"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/rosemary-garlic-rubbed-beef-tenderloin-with-red-wine-rosemary-bu.html"
 }

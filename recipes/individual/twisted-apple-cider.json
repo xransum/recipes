@@ -10,7 +10,12 @@
     "4 cubes  ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129018/twisted-apple-cider/"
 }

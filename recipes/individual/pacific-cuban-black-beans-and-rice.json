@@ -29,7 +29,11 @@
     "1 pinch red pepper flakes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236781/pacific-cuban-black-beans-and-rice/"
 }

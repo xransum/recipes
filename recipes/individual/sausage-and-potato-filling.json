@@ -18,7 +18,10 @@
     "2 (1 pound) loaves bread, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239152/sausage-and-potato-filling/"
 }

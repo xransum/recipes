@@ -11,7 +11,12 @@
     "1 cup mashed banana"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37672/amazing-banana-sorbet/"
 }

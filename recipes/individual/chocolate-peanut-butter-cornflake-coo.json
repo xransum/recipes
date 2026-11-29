@@ -10,7 +10,13 @@
     "3 cups cornflakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254850/chocolate-peanut-butter-cornflake-coo/"
 }

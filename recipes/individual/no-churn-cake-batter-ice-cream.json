@@ -10,7 +10,12 @@
     "1 1/4 cups cake mix with candy bits (such as Pillsbury Funfetti), or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241862/no-churn-cake-batter-ice-cream/"
 }

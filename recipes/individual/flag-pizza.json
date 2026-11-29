@@ -20,7 +20,11 @@
     "5 mini mozzarella balls, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237493/flag-pizza/"
 }

@@ -13,7 +13,11 @@
     "1 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15001/sweet-and-spicy-baked-chicken/"
 }

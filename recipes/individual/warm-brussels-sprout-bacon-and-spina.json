@@ -15,7 +15,10 @@
     "1/2 pound spinach - chopped, washed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14424/warm-brussels-sprout-bacon-and-spina/"
 }

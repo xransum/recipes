@@ -35,7 +35,11 @@
     "2 tablespoons chopped Italian parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229450/lamb-and-rice-stuffed-cabbage-rolls/"
 }

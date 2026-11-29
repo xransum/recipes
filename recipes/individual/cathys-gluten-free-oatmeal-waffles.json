@@ -18,7 +18,11 @@
     "1 teaspoon baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256559/cathys-gluten-free-oatmeal-waffles/"
 }

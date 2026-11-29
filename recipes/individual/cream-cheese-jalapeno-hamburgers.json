@@ -12,7 +12,11 @@
     "8 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52501/cream-cheese-jalapeno-hamburgers/"
 }

@@ -19,7 +19,11 @@
     "1/4 cup chopped sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245328/streusel-topped-cranberry-pear-tart/"
 }

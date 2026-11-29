@@ -18,7 +18,12 @@
     "1 2/3 cups quick cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17331/raisin-oatmeal-cookies/"
 }

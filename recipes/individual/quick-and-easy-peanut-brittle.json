@@ -12,7 +12,11 @@
     "1 cup shelled peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240165/quick-and-easy-peanut-brittle/"
 }

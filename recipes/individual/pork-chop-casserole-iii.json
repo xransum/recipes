@@ -15,7 +15,10 @@
     "5 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22417/pork-chop-casserole-iii/"
 }

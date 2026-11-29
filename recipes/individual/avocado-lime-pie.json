@@ -14,7 +14,12 @@
     "1 recipe pastry for a 9 inch single crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12329/avocado-lime-pie/"
 }

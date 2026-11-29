@@ -21,7 +21,10 @@
     "1 (15 ounce) can cut green beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215914/one-pot-hamburger-adobo-dinner/"
 }

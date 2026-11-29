@@ -33,7 +33,13 @@
     "2 zucchini, sliced lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pumpkin",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214121/turkey-lasagna-with-butternut-squash/"
 }

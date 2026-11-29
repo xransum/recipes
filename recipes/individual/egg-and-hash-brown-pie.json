@@ -15,7 +15,12 @@
     "1 1/2 cups shredded Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "eggs",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20917/egg-and-hash-brown-pie/"
 }

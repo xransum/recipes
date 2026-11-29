@@ -15,7 +15,11 @@
     "1 head romaine lettuce, torn into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93361/macaroni-caesar-salad/"
 }

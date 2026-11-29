@@ -26,7 +26,13 @@
     "1 (8 ounce) package crumbled aged feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "grilled",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257010/my-mans-cheesy-smoked-meatloaf/"
 }

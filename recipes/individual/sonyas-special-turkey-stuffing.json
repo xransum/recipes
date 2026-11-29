@@ -16,7 +16,11 @@
     "3 tablespoons salt-free herb and spice blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21409/sonyas-special-turkey-stuffing/"
 }

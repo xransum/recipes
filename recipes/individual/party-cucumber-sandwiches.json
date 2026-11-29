@@ -13,7 +13,9 @@
     "6 tablespoons mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24273/party-cucumber-sandwiches/"
 }

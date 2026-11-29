@@ -18,7 +18,9 @@
     "4 (4 ounce) fillets red drum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21215/cajun-blackened-redfish/"
 }

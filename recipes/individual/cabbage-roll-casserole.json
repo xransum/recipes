@@ -15,7 +15,11 @@
     "2 (14 ounce) cans beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14690/cabbage-roll-casserole/"
 }

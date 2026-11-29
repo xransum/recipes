@@ -21,7 +21,10 @@
     "2 cups shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23593/andies-stuffed-mushrooms/"
 }

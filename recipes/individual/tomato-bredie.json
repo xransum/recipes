@@ -22,7 +22,12 @@
     "2 medium potatoes, quartered (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "potato",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68735/tomato-bredie/"
 }

@@ -27,7 +27,12 @@
     "1 tablespoon file powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239612/gluten-free-chicken-and-sausage-gumbo/"
 }

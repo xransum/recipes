@@ -26,7 +26,10 @@
     "10 corn tortillas, cut into quarters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236805/king-ranch-chicken-casserole/"
 }

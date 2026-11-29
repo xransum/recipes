@@ -19,7 +19,11 @@
     "2 large egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/classic-chocolate-mousse-51143870"
 }

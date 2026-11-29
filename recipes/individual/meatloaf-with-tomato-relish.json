@@ -39,7 +39,12 @@
     "Shavings of Parmesan cheese, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/meatloaf-with-tomato-relish.html"
 }

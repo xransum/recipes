@@ -15,7 +15,11 @@
     "1 (3 pound) boneless fully cooked ham, halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220964/ham-and-cheesy-potato-dinner/"
 }

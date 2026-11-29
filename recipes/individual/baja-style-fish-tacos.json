@@ -35,7 +35,10 @@
     "9 corn or flour tortilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79414/baja-style-fish-tacos/"
 }

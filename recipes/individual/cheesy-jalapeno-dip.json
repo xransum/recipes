@@ -18,7 +18,12 @@
     "1 jalapeno pepper, sliced into rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234690/cheesy-jalapeno-dip/"
 }

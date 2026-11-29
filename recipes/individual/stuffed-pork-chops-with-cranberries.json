@@ -29,7 +29,10 @@
     "2 tablespoons toasted pine nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216452/stuffed-pork-chops-with-cranberries/"
 }

@@ -15,7 +15,10 @@
     "2 tablespoons cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16676/beths-chess-pie/"
 }

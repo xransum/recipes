@@ -16,7 +16,12 @@
     "4 lamb chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "grilled",
+    "lamb",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47822/grilled-lamb-with-brown-sugar-glaze/"
 }

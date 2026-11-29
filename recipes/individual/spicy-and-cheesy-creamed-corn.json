@@ -15,7 +15,11 @@
     "1 (4 ounce) can chopped jalapeno peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233775/spicy-and-cheesy-creamed-corn/"
 }

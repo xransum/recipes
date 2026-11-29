@@ -12,7 +12,13 @@
     "2 (2 liter) bottles chilled ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240944/orange-almond-punch/"
 }

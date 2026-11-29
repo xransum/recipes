@@ -14,7 +14,11 @@
     "1 1/2 cups chopped deli rotisserie chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228702/easy-weeknight-chicken-pot-pie/"
 }

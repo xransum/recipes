@@ -10,7 +10,12 @@
     "4 potatoes, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15026/salsa-chicken-and-potato-packets/"
 }

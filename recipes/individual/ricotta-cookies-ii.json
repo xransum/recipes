@@ -21,7 +21,12 @@
     "1/4 cup colored candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11067/ricotta-cookies-ii/"
 }

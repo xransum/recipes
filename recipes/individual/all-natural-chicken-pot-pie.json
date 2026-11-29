@@ -34,7 +34,11 @@
     "1/2 teaspoon chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212894/all-natural-chicken-pot-pie/"
 }

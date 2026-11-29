@@ -40,7 +40,14 @@
     "1 firm green pear, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "frosting",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218605/savory-blue-cheese-cheesecake-with-ch/"
 }

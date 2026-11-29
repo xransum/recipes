@@ -20,7 +20,11 @@
     "6 slices whole grain bread, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241950/easy-breakfast-strata/"
 }

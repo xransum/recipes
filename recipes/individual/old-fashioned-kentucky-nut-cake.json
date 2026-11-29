@@ -17,7 +17,12 @@
     "1 1/3 cups chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8190/old-fashioned-kentucky-nut-cake/"
 }

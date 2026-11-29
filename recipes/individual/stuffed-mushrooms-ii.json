@@ -13,7 +13,10 @@
     "10 3/4 fluid ounces milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13868/stuffed-mushrooms-ii/"
 }

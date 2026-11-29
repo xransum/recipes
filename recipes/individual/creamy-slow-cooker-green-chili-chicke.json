@@ -25,7 +25,11 @@
     "1 (10.75 ounce) can cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234712/creamy-slow-cooker-green-chili-chicke/"
 }

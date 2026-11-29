@@ -13,7 +13,11 @@
     "1/8 cup chicken rice soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17231/easy-chicken-and-rice/"
 }

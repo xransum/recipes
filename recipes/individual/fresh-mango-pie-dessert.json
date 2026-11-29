@@ -25,7 +25,10 @@
     "5 cups diced mango"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234372/fresh-mango-pie-dessert/"
 }

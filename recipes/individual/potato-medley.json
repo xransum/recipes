@@ -14,7 +14,11 @@
     "3 cubes vegetable bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25914/potato-medley/"
 }

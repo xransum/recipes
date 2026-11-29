@@ -17,7 +17,14 @@
     "2 (2.16 ounce) bars chocolate-coated caramel-peanut nougat candy, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15041/chocolate-caramel-nut-cheesecake/"
 }

@@ -19,7 +19,11 @@
     "1 cube beef bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30826/chicken-fried-steak-iii/"
 }

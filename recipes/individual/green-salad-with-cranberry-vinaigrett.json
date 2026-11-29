@@ -20,7 +20,12 @@
     "1 pound mixed salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24380/green-salad-with-cranberry-vinaigrett/"
 }

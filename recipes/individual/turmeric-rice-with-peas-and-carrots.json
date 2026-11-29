@@ -13,7 +13,10 @@
     "1 cup white rice, rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246965/turmeric-rice-with-peas-and-carrots/"
 }

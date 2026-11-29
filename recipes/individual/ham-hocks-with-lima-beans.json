@@ -18,7 +18,9 @@
     "1 bunch fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212990/ham-hocks-with-lima-beans/"
 }

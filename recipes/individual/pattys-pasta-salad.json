@@ -16,7 +16,12 @@
     "1 (16 ounce) bottle zesty Italian dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14443/pattys-pasta-salad/"
 }

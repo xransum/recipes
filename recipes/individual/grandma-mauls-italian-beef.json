@@ -17,7 +17,10 @@
     "1 large green bell pepper, julienned"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208395/grandma-mauls-italian-beef/"
 }

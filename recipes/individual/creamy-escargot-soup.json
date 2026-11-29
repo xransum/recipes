@@ -18,7 +18,10 @@
     "1 (7 ounce) can escargots, cut in half, save the liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159379/creamy-escargot-soup/"
 }

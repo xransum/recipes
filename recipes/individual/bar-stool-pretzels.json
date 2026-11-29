@@ -14,7 +14,9 @@
     "20 ounces sourdough pretzels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/94731/bar-stool-pretzels/"
 }

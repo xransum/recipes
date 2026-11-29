@@ -13,7 +13,11 @@
     "12  chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236418/easy-lemon-pepper-chicken-wings/"
 }

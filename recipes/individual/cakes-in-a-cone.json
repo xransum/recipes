@@ -12,7 +12,9 @@
     "1 ounce colored candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8045/cakes-in-a-cone/"
 }

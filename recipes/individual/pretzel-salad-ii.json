@@ -22,7 +22,11 @@
     "1 (16 ounce) package frozen strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22660/pretzel-salad-ii/"
 }

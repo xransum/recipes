@@ -16,7 +16,12 @@
     "1 cup creamy cucumber salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "quick",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50359/simple-german-potato-salad/"
 }

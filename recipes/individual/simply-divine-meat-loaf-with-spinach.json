@@ -17,7 +17,11 @@
     "1 cup chopped fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74225/simply-divine-meat-loaf-with-spinach/"
 }

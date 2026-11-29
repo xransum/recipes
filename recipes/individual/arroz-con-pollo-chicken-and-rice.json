@@ -21,7 +21,10 @@
     "1/2 cup Goya Frozen Peas, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215219/arroz-con-pollo-chicken-and-rice/"
 }

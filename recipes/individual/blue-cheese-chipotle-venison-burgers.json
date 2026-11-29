@@ -17,7 +17,10 @@
     "6 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233439/blue-cheese-chipotle-venison-burgers/"
 }

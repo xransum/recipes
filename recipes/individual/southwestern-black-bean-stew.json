@@ -15,7 +15,10 @@
     "2 (8 ounce) packages shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15601/southwestern-black-bean-stew/"
 }

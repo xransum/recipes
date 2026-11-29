@@ -30,7 +30,13 @@
     "1 lb. baby arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "pork",
+    "roasted",
+    "salad"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/roasted-beef-arugula-and-tangerine-salad.html"
 }

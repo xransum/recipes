@@ -23,7 +23,12 @@
     "Garnish: chopped roasted pistachios"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77936/creamy-carrot-with-curry-soup/"
 }

@@ -13,7 +13,10 @@
     "4 slices sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53646/bacon-asparagus-and-cheese-sandwich/"
 }

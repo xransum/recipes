@@ -23,7 +23,13 @@
     "1/2 (10 ounce) package frozen green peas, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25675/rocky-mountain-stew/"
 }

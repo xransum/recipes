@@ -15,7 +15,13 @@
     "1 (17 ounce) package nacho-flavor tortilla chips, crushed into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "quick",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223008/easy-dorito-taco-salad/"
 }

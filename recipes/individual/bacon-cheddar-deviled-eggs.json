@@ -13,7 +13,11 @@
     "1 tablespoon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69084/bacon-cheddar-deviled-eggs/"
 }

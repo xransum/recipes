@@ -31,7 +31,14 @@
     "1 pinch paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese",
+    "eggs",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12018/layered-egg-noodle-bake/"
 }

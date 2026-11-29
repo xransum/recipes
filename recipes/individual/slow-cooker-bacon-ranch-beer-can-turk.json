@@ -16,7 +16,11 @@
     "1 cup light-colored beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "slow-cooker",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235015/slow-cooker-bacon-ranch-beer-can-turk/"
 }

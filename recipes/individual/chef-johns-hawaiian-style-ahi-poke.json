@@ -20,7 +20,10 @@
     "Lemon juice, lime juice, or seasoned rice vinegar (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254946/chef-johns-hawaiian-style-ahi-poke/"
 }

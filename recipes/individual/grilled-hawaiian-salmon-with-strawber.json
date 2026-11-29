@@ -26,7 +26,15 @@
     "1 tablespoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fruit",
+    "grilled",
+    "mexican",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257181/grilled-hawaiian-salmon-with-strawber/"
 }

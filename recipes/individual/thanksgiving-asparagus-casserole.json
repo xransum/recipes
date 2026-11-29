@@ -17,7 +17,11 @@
     "1 (2.25 ounce) package blanched slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/181655/thanksgiving-asparagus-casserole/"
 }

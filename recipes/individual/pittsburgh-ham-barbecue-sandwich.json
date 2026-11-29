@@ -15,7 +15,12 @@
     "8 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216685/pittsburgh-ham-barbecue-sandwich/"
 }

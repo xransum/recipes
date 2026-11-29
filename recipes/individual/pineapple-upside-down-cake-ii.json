@@ -22,7 +22,12 @@
     "3/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7879/pineapple-upside-down-cake-ii/"
 }

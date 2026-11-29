@@ -18,7 +18,12 @@
     "1 1/2 cups diced apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20658/apple-pie-bread/"
 }

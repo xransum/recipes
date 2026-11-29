@@ -13,7 +13,11 @@
     "1/2 pound cooked crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26968/spicy-crab-and-shrimp-dip/"
 }

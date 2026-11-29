@@ -20,7 +20,11 @@
     "1 quart vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/94757/lumpia---filipino-shrimp-and-pork-egg/"
 }

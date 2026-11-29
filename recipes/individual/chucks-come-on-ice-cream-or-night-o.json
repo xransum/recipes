@@ -34,7 +34,13 @@
     "2 scoops ice cream, any flavor"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23883/chucks-come-on-ice-cream-or-night-o/"
 }

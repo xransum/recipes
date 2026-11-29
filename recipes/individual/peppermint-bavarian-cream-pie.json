@@ -27,7 +27,9 @@
     "1/2 (1 ounce) square bittersweet chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236777/peppermint-bavarian-cream-pie/"
 }

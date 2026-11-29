@@ -22,7 +22,11 @@
     "1 slice bread, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24226/baked-beef-stew/"
 }

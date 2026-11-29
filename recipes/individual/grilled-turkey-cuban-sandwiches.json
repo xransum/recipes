@@ -25,7 +25,12 @@
     "12 sandwich-style dill pickle slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233785/grilled-turkey-cuban-sandwiches/"
 }

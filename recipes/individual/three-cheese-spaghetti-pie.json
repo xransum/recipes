@@ -20,7 +20,12 @@
     "1 (9 inch) pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "dessert",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11878/three-cheese-spaghetti-pie/"
 }

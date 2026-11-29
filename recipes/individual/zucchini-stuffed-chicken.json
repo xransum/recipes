@@ -20,7 +20,9 @@
     "1/8 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205768/zucchini-stuffed-chicken/"
 }

@@ -12,7 +12,13 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24628/spicy-melted-cheese-dip/"
 }

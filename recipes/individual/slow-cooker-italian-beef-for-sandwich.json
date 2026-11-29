@@ -19,7 +19,11 @@
     "1 (5 pound) rump roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16427/slow-cooker-italian-beef-for-sandwich/"
 }

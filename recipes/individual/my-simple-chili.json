@@ -18,7 +18,11 @@
     "1 (15 ounce) can kidney beans with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240594/my-simple-chili/"
 }

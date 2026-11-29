@@ -16,7 +16,10 @@
     "1 (1 pound) loaf round, crusty Italian bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12799/crab-dip/"
 }

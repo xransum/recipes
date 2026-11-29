@@ -33,7 +33,10 @@
     "1 1/2 cups shredded Cheddar cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79286/turkey-cream-cheese-enchiladas/"
 }

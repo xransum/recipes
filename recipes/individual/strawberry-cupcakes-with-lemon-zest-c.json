@@ -29,7 +29,13 @@
     "1/2 teaspoon lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "citrus",
+    "frosting",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231109/strawberry-cupcakes-with-lemon-zest-c/"
 }

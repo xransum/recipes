@@ -24,7 +24,12 @@
     "2 apples, cored and quartered (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70802/honey-curried-roasted-chicken-and-veg/"
 }

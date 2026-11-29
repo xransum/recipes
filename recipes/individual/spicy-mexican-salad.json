@@ -14,7 +14,12 @@
     "1 (16 ounce) bottle Catalina salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "salad",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16122/spicy-mexican-salad/"
 }

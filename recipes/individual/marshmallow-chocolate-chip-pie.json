@@ -15,7 +15,11 @@
     "1/2 (1 ounce) square semisweet chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12108/marshmallow-chocolate-chip-pie/"
 }

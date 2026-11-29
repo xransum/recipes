@@ -15,7 +15,11 @@
     "1 (10 ounce) package miniature marshmallows (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77886/grandmas-red-hot-southern-sweet-pota/"
 }

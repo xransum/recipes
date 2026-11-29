@@ -21,7 +21,11 @@
     "4 teaspoons sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233185/asian-veggie-packets/"
 }

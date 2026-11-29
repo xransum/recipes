@@ -21,7 +21,12 @@
     "1 cup instant mashed potatoes (such as Idahoan Buttery Homestyle)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255605/green-tomato-soup/"
 }

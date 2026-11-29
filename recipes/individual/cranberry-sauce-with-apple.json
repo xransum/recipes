@@ -12,7 +12,12 @@
     "1 dash ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240484/cranberry-sauce-with-apple/"
 }

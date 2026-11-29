@@ -12,7 +12,10 @@
     "12 corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217858/easy-chicken-taquitos/"
 }

@@ -14,7 +14,11 @@
     "1 tablespoon wasabi paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229368/spicy-bacon-deviled-eggs/"
 }

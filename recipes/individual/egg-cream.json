@@ -9,7 +9,10 @@
     "chocolate syrup, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/167351/egg-cream/"
 }

@@ -13,7 +13,12 @@
     "1 pound fresh sea bass"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20874/sea-bass-barbecue/"
 }

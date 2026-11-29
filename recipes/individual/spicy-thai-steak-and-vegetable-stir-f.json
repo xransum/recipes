@@ -25,7 +25,13 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom",
+    "spicy",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217126/spicy-thai-steak-and-vegetable-stir-f/"
 }

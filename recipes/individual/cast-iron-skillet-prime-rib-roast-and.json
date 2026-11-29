@@ -20,7 +20,11 @@
     "4 sprigs fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230192/cast-iron-skillet-prime-rib-roast-and/"
 }

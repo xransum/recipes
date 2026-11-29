@@ -17,7 +17,10 @@
     "1 small head cabbage, cut into eighths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236601/chef-johns-corned-beef-and-cabbage/"
 }

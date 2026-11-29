@@ -20,7 +20,12 @@
     "12 black olives, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174255/rigatoni-with-eggplant-peppers-and/"
 }

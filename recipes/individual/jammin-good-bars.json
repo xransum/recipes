@@ -16,7 +16,10 @@
     "1 (10 ounce) jar raspberry preserves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25090/jammin-good-bars/"
 }

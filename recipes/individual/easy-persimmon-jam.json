@@ -12,7 +12,12 @@
     "3/4 ounce lemon zest, finely sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256073/easy-persimmon-jam/"
 }

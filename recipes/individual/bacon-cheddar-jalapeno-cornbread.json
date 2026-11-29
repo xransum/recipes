@@ -22,7 +22,12 @@
     "3 jalapeno peppers, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230998/bacon-cheddar-jalapeno-cornbread/"
 }

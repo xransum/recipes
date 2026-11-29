@@ -18,7 +18,12 @@
     "1/2 (8 ounce) package cream cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "grilled",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71928/smoked-salmon-frittata/"
 }

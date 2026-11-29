@@ -8,7 +8,11 @@
     "1 (12 fluid ounce) can or bottle beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236101/easy-beer-batter/"
 }

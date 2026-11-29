@@ -19,7 +19,15 @@
     "2 kaiser rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mushroom",
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222357/portobello-mushroom-burger-with-brusc/"
 }

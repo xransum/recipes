@@ -30,7 +30,11 @@
     "1 (10 ounce) package frozen Brussels sprouts, thawed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131168/five-star-venison-stew/"
 }

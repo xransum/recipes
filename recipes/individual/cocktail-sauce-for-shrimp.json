@@ -11,7 +11,11 @@
     "3 drops hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21254/cocktail-sauce-for-shrimp/"
 }

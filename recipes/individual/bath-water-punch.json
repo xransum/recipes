@@ -14,7 +14,11 @@
     "4 cups pineapple-flavored soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229137/bath-water-punch/"
 }

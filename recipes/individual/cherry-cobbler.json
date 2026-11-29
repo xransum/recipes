@@ -12,7 +12,11 @@
     "1/2 cup butter, cut in small pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233118/cherry-cobbler/"
 }

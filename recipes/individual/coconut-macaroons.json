@@ -13,7 +13,10 @@
     "1 (14 ounce) package flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77331/coconut-macaroons/"
 }

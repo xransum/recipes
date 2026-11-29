@@ -21,7 +21,11 @@
     "1 tablespoon adobo seasoning (rojo adobo) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232083/toris-beanless-chili/"
 }

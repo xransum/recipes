@@ -21,7 +21,11 @@
     "1 (12 ounce) package cooked and peeled whole crawfish tails"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221991/courtneys-crawfish-chowder/"
 }

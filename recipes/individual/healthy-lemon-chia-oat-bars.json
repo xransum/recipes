@@ -22,7 +22,12 @@
     "1 lemon, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237208/healthy-lemon-chia-oat-bars/"
 }

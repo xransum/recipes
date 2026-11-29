@@ -22,7 +22,10 @@
     "1 cup uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24409/jambalaya-ii/"
 }

@@ -22,7 +22,12 @@
     "1/4 cup evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8439/pineapple-upside-down-cake-vi/"
 }

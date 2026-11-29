@@ -12,7 +12,9 @@
     "1 (16 ounce) bottle Catalina salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8891/cindys-tasty-wings/"
 }

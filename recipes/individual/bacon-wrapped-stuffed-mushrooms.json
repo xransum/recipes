@@ -12,7 +12,10 @@
     "1 pound sliced bacon, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54795/bacon-wrapped-stuffed-mushrooms/"
 }

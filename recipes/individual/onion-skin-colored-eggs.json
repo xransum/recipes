@@ -10,7 +10,10 @@
     "12  eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139228/onion-skin-colored-eggs/"
 }

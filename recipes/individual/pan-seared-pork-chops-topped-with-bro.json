@@ -25,7 +25,10 @@
     "salt to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244814/pan-seared-pork-chops-topped-with-bro/"
 }

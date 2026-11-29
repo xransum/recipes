@@ -30,7 +30,11 @@
     "2 tablespoons finely chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236705/chicken-a-la-pizza/"
 }

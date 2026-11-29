@@ -20,7 +20,10 @@
     "1 egg, beaten (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89376/delicious-rosemary-bread/"
 }

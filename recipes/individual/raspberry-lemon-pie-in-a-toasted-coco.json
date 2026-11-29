@@ -18,7 +18,13 @@
     "1 1/2 pints fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217025/raspberry-lemon-pie-in-a-toasted-coco/"
 }

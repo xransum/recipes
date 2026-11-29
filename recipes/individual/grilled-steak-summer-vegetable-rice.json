@@ -13,7 +13,12 @@
     "1 (5.7 ounce) package Knorr Rice Sides™ - Cheddar Broccoli"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "rice",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245974/grilled-steak-summer-vegetable-rice/"
 }

@@ -16,7 +16,12 @@
     "1 (8 ounce) container reduced fat sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44989/quick-and-easy-green-chile-chicken-en/"
 }

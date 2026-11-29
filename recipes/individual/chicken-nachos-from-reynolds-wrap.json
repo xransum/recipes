@@ -22,7 +22,11 @@
     "Reynolds Wrap Non Stick Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245834/chicken-nachos-from-reynolds-wrap/"
 }

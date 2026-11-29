@@ -19,7 +19,12 @@
     "1/2 pound fresh spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213005/mongo-guisado-mung-bean-soup/"
 }

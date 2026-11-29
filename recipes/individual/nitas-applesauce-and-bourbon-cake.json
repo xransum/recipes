@@ -23,7 +23,11 @@
     "1 cup bourbon whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25000/nitas-applesauce-and-bourbon-cake/"
 }

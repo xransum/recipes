@@ -23,7 +23,10 @@
     "hot pepper sauce (e.g. Tabasco™), or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78592/spicy-and-tangy-hot-wings/"
 }

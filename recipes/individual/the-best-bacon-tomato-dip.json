@@ -13,7 +13,12 @@
     "6 slices bacon - cooked, drained, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140579/the-best-bacon-tomato-dip/"
 }

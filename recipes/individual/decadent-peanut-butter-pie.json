@@ -15,7 +15,11 @@
     "2 tablespoons Jif Creamy Peanut Butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151521/decadent-peanut-butter-pie/"
 }

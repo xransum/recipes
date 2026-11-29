@@ -13,7 +13,11 @@
     "1 1/2 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218222/slow-cooker-sauerkraut-pork-loin/"
 }

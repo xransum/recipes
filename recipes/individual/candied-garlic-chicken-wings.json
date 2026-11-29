@@ -12,7 +12,10 @@
     "2 pounds chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8639/candied-garlic-chicken-wings/"
 }

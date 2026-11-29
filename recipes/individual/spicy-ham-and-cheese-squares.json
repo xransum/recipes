@@ -22,7 +22,11 @@
     "1 (8 ounce) package refrigerated crescent rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221202/spicy-ham-and-cheese-squares/"
 }

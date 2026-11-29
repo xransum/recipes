@@ -20,7 +20,10 @@
     "1 bunch fresh parsley, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232884/chicken-broth/"
 }

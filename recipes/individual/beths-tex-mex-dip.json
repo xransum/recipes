@@ -10,7 +10,10 @@
     "1 (1 ounce) package taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22969/beths-tex-mex-dip/"
 }

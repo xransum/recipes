@@ -16,7 +16,11 @@
     "1 (4 ounce) jar maraschino cherries, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22762/pineapple-cobbler/"
 }

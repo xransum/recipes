@@ -15,7 +15,10 @@
     "1 1/2 cups chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246732/butterscotch-bars/"
 }

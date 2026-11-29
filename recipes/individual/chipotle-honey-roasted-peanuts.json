@@ -16,7 +16,11 @@
     "1 pound skinless peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148073/chipotle-honey-roasted-peanuts/"
 }

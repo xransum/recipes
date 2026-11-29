@@ -15,7 +15,10 @@
     "1 (4 pound) leg of lamb, butterflied"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50407/lime-glazed-leg-of-lamb/"
 }

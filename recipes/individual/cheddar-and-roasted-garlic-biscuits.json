@@ -11,7 +11,12 @@
     "1 (14 ounce) can Swanson Seasoned Chicken Broth with Roasted Garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "garlic",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177503/cheddar-and-roasted-garlic-biscuits/"
 }

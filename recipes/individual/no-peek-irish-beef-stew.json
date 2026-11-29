@@ -15,7 +15,12 @@
     "1 cup tomato-vegetable juice cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "gluten-free",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16782/no-peek-irish-beef-stew/"
 }

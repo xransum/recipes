@@ -19,7 +19,13 @@
     "1 (12 ounce) package fresh green beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "citrus",
+    "mediterranean",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242402/greek-lemon-chicken-and-potato-bake/"
 }

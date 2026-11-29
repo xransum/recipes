@@ -12,7 +12,11 @@
     "1 tablespoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215025/chipotle-dry-rub/"
 }

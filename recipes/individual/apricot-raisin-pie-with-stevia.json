@@ -20,7 +20,11 @@
     "1  double crust ready-to-use pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143614/apricot-raisin-pie-with-stevia/"
 }

@@ -30,7 +30,9 @@
     "Cowtown barbecue sauce for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/kansas-city-burgers.html"
 }

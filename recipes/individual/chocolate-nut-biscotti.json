@@ -20,7 +20,13 @@
     "1 cup chopped hazelnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10170/chocolate-nut-biscotti/"
 }

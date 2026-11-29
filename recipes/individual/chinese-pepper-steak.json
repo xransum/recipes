@@ -18,7 +18,10 @@
     "2 tomatoes, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172704/chinese-pepper-steak/"
 }

@@ -19,7 +19,12 @@
     "1/4 cup melted butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18835/heavenly-potatoes-and-ham/"
 }

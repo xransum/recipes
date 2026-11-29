@@ -27,7 +27,11 @@
     "1 teaspoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12373/reveillon-tourtiere/"
 }

@@ -24,7 +24,11 @@
     "1/2 bunch fresh tarragon, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216661/sunchoke-jerusalem-artichoke-and-le/"
 }

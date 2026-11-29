@@ -22,7 +22,14 @@
     "Coarse crystals sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229718/apple-cheesecake-bars-with-sea-salt-c/"
 }

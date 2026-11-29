@@ -13,7 +13,11 @@
     "Pinch ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230185/warm-herb-garlic-bread/"
 }

@@ -23,7 +23,11 @@
     "2 teaspoons chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17696/shrimp-creole-bake/"
 }

@@ -23,7 +23,12 @@
     "2 pounds shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223107/shrimp-primavera/"
 }

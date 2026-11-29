@@ -20,7 +20,11 @@
     "Sliced avocado"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244393/fish-tacos-from-reynolds-wrap/"
 }

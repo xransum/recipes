@@ -24,7 +24,12 @@
     "4 small (4 inch) pita breads"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "lamb",
+    "mediterranean",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87308/greek-lamb-feta-burgers-with-cucumber/"
 }

@@ -10,7 +10,10 @@
     "1 fluid ounce rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17441/banana-colada/"
 }

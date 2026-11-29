@@ -20,7 +20,9 @@
     "1/2 cup honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159466/roxies-bran-muffins/"
 }

@@ -17,7 +17,10 @@
     "1/2 orange, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230041/aunt-margies-sweet-potato-pone/"
 }

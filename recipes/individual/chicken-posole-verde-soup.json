@@ -27,7 +27,10 @@
     "1 (15.5 ounce) can white hominy, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245278/chicken-posole-verde-soup/"
 }

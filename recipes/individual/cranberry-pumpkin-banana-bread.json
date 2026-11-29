@@ -19,7 +19,12 @@
     "1 banana, mashed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212769/cranberry-pumpkin-banana-bread/"
 }

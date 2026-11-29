@@ -18,7 +18,10 @@
     "36 teddy bear-shaped graham snacks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244236/teddy-bear-hot-tub-smores/"
 }

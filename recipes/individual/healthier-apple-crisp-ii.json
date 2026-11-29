@@ -21,7 +21,11 @@
     "1/2 cup butter, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219433/healthier-apple-crisp-ii/"
 }

@@ -23,7 +23,11 @@
     "1 tablespoon chopped fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245045/borscht-braised-beef-short-ribs/"
 }

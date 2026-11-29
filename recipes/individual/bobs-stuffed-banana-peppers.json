@@ -27,7 +27,10 @@
     "1 1/2 cups bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23074/bobs-stuffed-banana-peppers/"
 }

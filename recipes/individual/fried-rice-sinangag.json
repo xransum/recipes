@@ -14,7 +14,12 @@
     "1/4 pound diced cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212952/fried-rice-sinangag/"
 }

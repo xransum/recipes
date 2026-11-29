@@ -23,7 +23,11 @@
     "Chopped green onions and/or sesame seeds (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238407/asian-style-pot-roast/"
 }

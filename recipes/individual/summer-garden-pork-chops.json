@@ -25,7 +25,10 @@
     "4 fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22280/summer-garden-pork-chops/"
 }

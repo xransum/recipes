@@ -15,7 +15,10 @@
     "Mexican salsa or pico de gallo, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255900/traditional-mexican-molletes/"
 }

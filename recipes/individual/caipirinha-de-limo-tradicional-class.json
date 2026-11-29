@@ -11,7 +11,11 @@
     "2 fluid ounces cachaca (Brazilian rum)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254724/caipirinha-de-limo-tradicional-class/"
 }

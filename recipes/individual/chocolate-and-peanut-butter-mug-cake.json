@@ -21,7 +21,14 @@
     "chopped toasted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "eggs",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245383/chocolate-and-peanut-butter-mug-cake/"
 }

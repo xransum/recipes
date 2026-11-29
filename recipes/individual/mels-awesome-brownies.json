@@ -22,7 +22,11 @@
     "1/2 cup butter, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25079/mels-awesome-brownies/"
 }

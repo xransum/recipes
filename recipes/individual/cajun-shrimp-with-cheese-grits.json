@@ -34,7 +34,13 @@
     "1 tablespoon chopped fresh chives (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220901/cajun-shrimp-with-cheese-grits/"
 }

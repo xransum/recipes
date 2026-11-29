@@ -13,7 +13,12 @@
     "1 (.7 ounce) package dry Italian-style salad dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14333/tortellini-pasta-salad/"
 }

@@ -20,7 +20,9 @@
     "1 cup hot water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9289/favorite-old-fashioned-gingerbread/"
 }

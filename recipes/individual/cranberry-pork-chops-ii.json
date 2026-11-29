@@ -13,7 +13,10 @@
     "water as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22402/cranberry-pork-chops-ii/"
 }

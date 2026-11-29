@@ -13,7 +13,11 @@
     "1/2 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12761/stephans-broiled-salmon-pesto/"
 }

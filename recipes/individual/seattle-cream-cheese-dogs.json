@@ -16,7 +16,10 @@
     "sauerkraut (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140716/seattle-cream-cheese-dogs/"
 }

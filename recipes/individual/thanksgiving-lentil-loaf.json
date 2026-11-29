@@ -24,7 +24,12 @@
     "3/4 cup fresh cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240328/thanksgiving-lentil-loaf/"
 }

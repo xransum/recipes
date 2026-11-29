@@ -31,7 +31,11 @@
     "1 cup chopped lettuce, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222013/wet-burrito/"
 }

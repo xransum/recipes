@@ -17,7 +17,11 @@
     "4 ounces Cheddar cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17525/hamburger-pie-ii/"
 }

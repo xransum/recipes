@@ -13,7 +13,9 @@
     "8 popsicle sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143168/fresh-fruit-and-yogurt-ice-pops/"
 }

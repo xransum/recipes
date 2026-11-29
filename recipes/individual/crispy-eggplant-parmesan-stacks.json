@@ -21,7 +21,12 @@
     "1 cup grated parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236787/crispy-eggplant-parmesan-stacks/"
 }

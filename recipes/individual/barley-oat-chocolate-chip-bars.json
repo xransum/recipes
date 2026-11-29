@@ -27,7 +27,12 @@
     "1 cup shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242241/barley-oat-chocolate-chip-bars/"
 }

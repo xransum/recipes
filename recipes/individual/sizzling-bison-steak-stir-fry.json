@@ -24,7 +24,11 @@
     "Toasted sesame seeds (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233871/sizzling-bison-steak-stir-fry/"
 }

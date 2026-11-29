@@ -22,7 +22,11 @@
     "2 tablespoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12120/blackberry-and-blueberry-pie/"
 }

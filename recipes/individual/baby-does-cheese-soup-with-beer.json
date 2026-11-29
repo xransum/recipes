@@ -16,7 +16,11 @@
     "1 (16 ounce) jar processed cheese sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13066/baby-does-cheese-soup-with-beer/"
 }

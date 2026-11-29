@@ -19,7 +19,10 @@
     "2 (15 ounce) cans ranch-style beans, undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46704/texas-jambalaya/"
 }

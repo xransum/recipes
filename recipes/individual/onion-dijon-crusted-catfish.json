@@ -13,7 +13,10 @@
     "dried parsley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91978/onion-dijon-crusted-catfish/"
 }

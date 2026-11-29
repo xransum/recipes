@@ -19,7 +19,11 @@
     "1 onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247205/pesaru-pappu-thick-indian-lentil-dis/"
 }

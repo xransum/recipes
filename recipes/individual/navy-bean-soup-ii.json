@@ -10,7 +10,10 @@
     "2 ham hocks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13056/navy-bean-soup-ii/"
 }

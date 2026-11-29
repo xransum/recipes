@@ -14,7 +14,12 @@
     "1/2 (8 ounce) bottle creamy Caesar salad dressing, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240471/chicken-caesar-pasta-salad/"
 }

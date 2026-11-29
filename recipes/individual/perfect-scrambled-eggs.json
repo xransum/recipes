@@ -13,7 +13,10 @@
     "1 1/2 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104815/perfect-scrambled-eggs/"
 }

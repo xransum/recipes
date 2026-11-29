@@ -19,7 +19,12 @@
     "2/3 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177708/campbells-slow-cooker-chicken-and/"
 }

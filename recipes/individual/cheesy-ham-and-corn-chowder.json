@@ -26,7 +26,13 @@
     "1 cup diced cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240583/cheesy-ham-and-corn-chowder/"
 }

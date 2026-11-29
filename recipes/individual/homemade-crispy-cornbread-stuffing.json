@@ -21,7 +21,12 @@
     "7 fluid ounces chicken broth, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254891/homemade-crispy-cornbread-stuffing/"
 }

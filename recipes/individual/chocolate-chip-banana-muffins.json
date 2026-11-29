@@ -19,7 +19,11 @@
     "1 cup semisweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15073/chocolate-chip-banana-muffins/"
 }

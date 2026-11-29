@@ -10,7 +10,11 @@
     "2 (2 liter) bottles lemon-lime flavored carbonated beverage, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32429/champagne-punch-iv/"
 }

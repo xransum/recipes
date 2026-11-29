@@ -12,7 +12,11 @@
     "3 slices American Cheese, cut diagonally into halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257163/skillet-chili-n-eggs/"
 }

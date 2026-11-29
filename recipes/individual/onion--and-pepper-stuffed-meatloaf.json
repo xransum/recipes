@@ -27,7 +27,10 @@
     "1/4 cup ketchup, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241461/onion--and-pepper-stuffed-meatloaf/"
 }

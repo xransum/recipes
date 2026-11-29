@@ -17,7 +17,11 @@
     "1 cup beef stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162690/simple-beef-short-ribs/"
 }

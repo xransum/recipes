@@ -13,7 +13,12 @@
     "2 tablespoons chopped peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9357/best-ever-cheese-fudge/"
 }

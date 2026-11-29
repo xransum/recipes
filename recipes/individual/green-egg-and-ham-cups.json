@@ -19,7 +19,11 @@
     "2 tablespoons heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159453/green-egg-and-ham-cups/"
 }

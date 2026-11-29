@@ -17,7 +17,11 @@
     "1 dash garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21323/saras-special-red-potato-salad/"
 }

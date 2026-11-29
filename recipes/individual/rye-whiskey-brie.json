@@ -13,7 +13,10 @@
     "1 tablespoon rye whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200360/rye-whiskey-brie/"
 }

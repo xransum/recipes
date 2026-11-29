@@ -38,7 +38,12 @@
     "2 green chile peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246558/hyderabad-dum-biryani/"
 }

@@ -13,7 +13,9 @@
     "1 (2.9 ounce) bag microwave popcorn, popped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238104/sweet-and-sassy-popcorn/"
 }

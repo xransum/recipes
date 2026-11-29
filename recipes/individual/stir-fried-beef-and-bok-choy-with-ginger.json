@@ -20,7 +20,11 @@
     "1 lb. (500 g) flank steak, thinly sliced across the grain"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "fried"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/stir-fried-beef-and-bok-choy-with-ginger.html"
 }

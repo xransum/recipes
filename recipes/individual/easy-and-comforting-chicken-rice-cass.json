@@ -14,7 +14,12 @@
     "1 (10 ounce) package frozen peas and carrots, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230887/easy-and-comforting-chicken-rice-cass/"
 }

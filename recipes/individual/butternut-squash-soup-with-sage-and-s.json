@@ -22,7 +22,13 @@
     "4 teaspoons sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229034/butternut-squash-soup-with-sage-and-s/"
 }

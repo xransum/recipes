@@ -25,7 +25,10 @@
     "10 HERSHEY'S HUGS Chocolates, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36355/hersheys-white-chocolate-cinnamon/"
 }

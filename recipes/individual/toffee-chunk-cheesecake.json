@@ -23,7 +23,12 @@
     "3 (1.4 ounce) bars chocolate covered toffee, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15339/toffee-chunk-cheesecake/"
 }

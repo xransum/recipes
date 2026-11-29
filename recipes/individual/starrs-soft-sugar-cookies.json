@@ -26,7 +26,11 @@
     "1/2 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10006/starrs-soft-sugar-cookies/"
 }

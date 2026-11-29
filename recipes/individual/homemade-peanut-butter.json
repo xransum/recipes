@@ -8,7 +8,10 @@
     "2 pounds honey roasted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203349/homemade-peanut-butter/"
 }

@@ -13,7 +13,11 @@
     "1 (12 ounce) jar turkey gravy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "quick",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234273/easy-turkey-stuffing-roll-ups/"
 }

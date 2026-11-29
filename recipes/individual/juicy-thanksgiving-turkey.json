@@ -21,7 +21,11 @@
     "1 (750 milliliter) bottle champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166160/juicy-thanksgiving-turkey/"
 }

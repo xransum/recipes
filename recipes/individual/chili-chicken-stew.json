@@ -17,7 +17,10 @@
     "1 (16 ounce) package frozen mixed vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13296/chili-chicken-stew/"
 }

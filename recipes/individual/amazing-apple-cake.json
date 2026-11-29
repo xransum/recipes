@@ -17,7 +17,12 @@
     "5 1/2 cups chopped apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14984/amazing-apple-cake/"
 }

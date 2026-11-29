@@ -15,7 +15,10 @@
     "1 (10.75 ounce) can condensed tomato soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14593/grandma-flos-shipwreck/"
 }

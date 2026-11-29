@@ -27,7 +27,10 @@
     "1 1/2 ounces bittersweet chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19893/mocha-cigars-with-coffee-cream/"
 }

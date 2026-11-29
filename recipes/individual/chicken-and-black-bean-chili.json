@@ -25,7 +25,11 @@
     "1 bunch fresh cilantro, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84085/chicken-and-black-bean-chili/"
 }

@@ -19,7 +19,11 @@
     "1 cup bean sprouts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255336/easy-homemade-pad-thai/"
 }

@@ -16,7 +16,11 @@
     "1 cup plums, pitted and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215139/banana-plum-bread/"
 }

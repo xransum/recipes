@@ -25,7 +25,11 @@
     "2 tablespoons pico de gallo, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241546/chicken-enchilada-nachos/"
 }

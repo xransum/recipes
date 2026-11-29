@@ -23,7 +23,11 @@
     "8 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216684/pittsburgh-sandwich/"
 }

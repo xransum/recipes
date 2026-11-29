@@ -20,7 +20,12 @@
     "1 1/2 cups shredded Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172774/zucchini-dutch-cheese-casserole/"
 }

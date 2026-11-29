@@ -22,7 +22,13 @@
     "Hot sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242446/sweet-and-spicy-barbecue-meatballs/"
 }

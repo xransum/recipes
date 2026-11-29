@@ -15,7 +15,12 @@
     "1/4 cup sliced black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15924/kids-favorite-passover-pizza/"
 }

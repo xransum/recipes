@@ -17,7 +17,12 @@
     "6 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163956/grilled-hawaiian-chicken-and-pineappl/"
 }

@@ -12,7 +12,11 @@
     "1 (10.5 ounce) can beef broth (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76447/leftover-roast-brunswick-stew/"
 }

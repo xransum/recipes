@@ -14,7 +14,11 @@
     "1 (1 ounce) package dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239851/french-onion-chicken/"
 }

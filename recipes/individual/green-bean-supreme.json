@@ -21,7 +21,9 @@
     "1 (2.8 ounce) can French-fried onion rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16301/green-bean-supreme/"
 }

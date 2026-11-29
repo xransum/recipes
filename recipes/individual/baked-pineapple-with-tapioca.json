@@ -13,7 +13,11 @@
     "1 tablespoon quick-cooking tapioca"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70471/baked-pineapple-with-tapioca/"
 }

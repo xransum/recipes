@@ -22,7 +22,12 @@
     "3 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71809/lucky-new-years-black-eyed-pea-stew/"
 }

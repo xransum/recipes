@@ -22,7 +22,9 @@
     "Chopped fresh chives or green onion tops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239906/no-yolks-beef-goulash/"
 }

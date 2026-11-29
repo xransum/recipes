@@ -16,7 +16,11 @@
     "2 tablespoons KRAFT Grated Parmesan Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212504/creamy-rice-chicken-and-spinach-dinn/"
 }

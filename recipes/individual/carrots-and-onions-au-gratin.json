@@ -20,7 +20,11 @@
     "1 cup fine dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46445/carrots-and-onions-au-gratin/"
 }

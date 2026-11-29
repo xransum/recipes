@@ -16,7 +16,9 @@
     "16 cubes  ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147804/rum-spiked-horchata/"
 }

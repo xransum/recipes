@@ -22,7 +22,10 @@
     "2 tablespoons hickory flavored barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214399/smokey-chipotle-meatloaf/"
 }

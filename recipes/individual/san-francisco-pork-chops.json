@@ -18,7 +18,10 @@
     "2 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230995/san-francisco-pork-chops/"
 }

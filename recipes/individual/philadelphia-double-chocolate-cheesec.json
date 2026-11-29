@@ -19,7 +19,13 @@
     "1/2 cup blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/194346/philadelphia-double-chocolate-cheesec/"
 }

@@ -13,7 +13,10 @@
     "12 bratwurst buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246358/johnsonville-brat-hot-tub/"
 }

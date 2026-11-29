@@ -20,7 +20,11 @@
     "2 (4.5 ounce) cans sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21719/chicken-chile-spaghetti/"
 }

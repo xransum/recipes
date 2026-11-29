@@ -21,7 +21,9 @@
     "1/2 (.13 ounce) envelope unsweetened soft drink mix, any flavor (such as KOOL-AID)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218578/county-fair-style-kool-aid-drop-do/"
 }

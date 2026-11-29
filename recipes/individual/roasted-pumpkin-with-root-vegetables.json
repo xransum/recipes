@@ -24,7 +24,12 @@
     "1/2 teaspoon sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "pumpkin",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235026/roasted-pumpkin-with-root-vegetables/"
 }

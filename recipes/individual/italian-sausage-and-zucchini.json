@@ -12,7 +12,10 @@
     "1 (14.5 ounce) can stewed tomatoes, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38475/italian-sausage-and-zucchini/"
 }

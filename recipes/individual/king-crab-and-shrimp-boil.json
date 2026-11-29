@@ -18,7 +18,11 @@
     "2 pounds unpeeled shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241996/king-crab-and-shrimp-boil/"
 }

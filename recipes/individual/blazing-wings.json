@@ -24,7 +24,10 @@
     "1 (8 ounce) can crushed pineapple, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219882/blazing-wings/"
 }

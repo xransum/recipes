@@ -15,7 +15,11 @@
     "1 teaspoon taco seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231063/sweet-and-spicy-ham-steak/"
 }

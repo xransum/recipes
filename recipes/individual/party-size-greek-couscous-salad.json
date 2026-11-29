@@ -15,7 +15,11 @@
     "1/2 cup Greek vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85003/party-size-greek-couscous-salad/"
 }

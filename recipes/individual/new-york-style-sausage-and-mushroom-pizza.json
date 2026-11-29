@@ -23,7 +23,12 @@
     "4 Tbs. Parmigiano-Reggiano cheese, freshly grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/new-york-style-sausage-and-mushroom-pizza.html"
 }

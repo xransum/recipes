@@ -16,7 +16,11 @@
     "1 small head cabbage, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24827/jack-wilsons-slaw-dressing/"
 }

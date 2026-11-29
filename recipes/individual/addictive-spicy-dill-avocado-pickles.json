@@ -19,7 +19,12 @@
     "2 underripe avocados, peeled and sliced into eighths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255380/addictive-spicy-dill-avocado-pickles/"
 }

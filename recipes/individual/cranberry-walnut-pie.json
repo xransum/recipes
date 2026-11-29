@@ -18,7 +18,12 @@
     "1 (9 inch) prepared pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255954/cranberry-walnut-pie/"
 }

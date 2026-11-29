@@ -21,7 +21,10 @@
     "1 recipe pastry for a 9 inch single crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12197/spinach-pie-i/"
 }

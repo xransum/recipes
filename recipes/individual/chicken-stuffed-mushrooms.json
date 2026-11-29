@@ -20,7 +20,11 @@
     "finely shredded mozzarella or Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239038/chicken-stuffed-mushrooms/"
 }

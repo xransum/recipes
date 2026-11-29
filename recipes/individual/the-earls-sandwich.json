@@ -10,7 +10,10 @@
     "2 tablespoons Russian salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/144944/the-earls-sandwich/"
 }

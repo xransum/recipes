@@ -21,7 +21,13 @@
     "1 (16 ounce) package instant lasagna noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11918/missys-lasagna/"
 }

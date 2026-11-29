@@ -20,7 +20,13 @@
     "1 avocado - peeled, pitted and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "rice",
+    "salad",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24897/santa-fe-rice-salad/"
 }

@@ -20,7 +20,10 @@
     "8 slices rye bread, toasted and cut into triangles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13156/reuben-soup/"
 }

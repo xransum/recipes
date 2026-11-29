@@ -13,7 +13,9 @@
     "1 cup coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11402/honey-nutters/"
 }

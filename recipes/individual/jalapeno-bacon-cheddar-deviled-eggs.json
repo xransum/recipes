@@ -18,7 +18,12 @@
     "1 pinch paprika, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236517/jalapeno-bacon-cheddar-deviled-eggs/"
 }

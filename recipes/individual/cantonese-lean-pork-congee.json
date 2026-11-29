@@ -20,7 +20,12 @@
     "soy sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "healthy",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20741/cantonese-lean-pork-congee/"
 }

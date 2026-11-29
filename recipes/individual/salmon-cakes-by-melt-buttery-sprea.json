@@ -25,7 +25,10 @@
     "Canola oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220539/salmon-cakes-by-melt-buttery-sprea/"
 }

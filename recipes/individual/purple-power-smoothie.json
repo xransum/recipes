@@ -13,7 +13,10 @@
     "2 dates, pitted, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256440/purple-power-smoothie/"
 }

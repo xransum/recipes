@@ -16,7 +16,11 @@
     "8 ounces penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11698/goat-cheese-and-arugula-over-penne/"
 }

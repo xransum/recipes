@@ -12,7 +12,11 @@
     "1/2 packet dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17576/easy-cranberry-chicken/"
 }

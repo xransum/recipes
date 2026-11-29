@@ -17,7 +17,11 @@
     "1 (16 ounce) jar cheese sauce (such as Ragu Double Cheddar)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228554/super-cheesy-potatoes/"
 }

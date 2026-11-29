@@ -27,7 +27,9 @@
     "1 tablespoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228072/beer-can-chicken-texas-style/"
 }

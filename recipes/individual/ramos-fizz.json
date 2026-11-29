@@ -16,7 +16,9 @@
     "nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69706/ramos-fizz/"
 }

@@ -10,7 +10,10 @@
     "2 cups turkey pan drippings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215344/special-turkey-gravy/"
 }

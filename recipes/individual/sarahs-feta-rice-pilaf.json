@@ -15,7 +15,12 @@
     "1/2 cup chopped Bulgarian feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232844/sarahs-feta-rice-pilaf/"
 }

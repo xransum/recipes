@@ -13,7 +13,11 @@
     "2 teaspoons balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143662/elegant-fig-appetizers-with-goat-chee/"
 }

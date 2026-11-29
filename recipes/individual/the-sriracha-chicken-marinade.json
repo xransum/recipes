@@ -10,7 +10,11 @@
     "1/2 teaspoon ghost pepper hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256357/the-sriracha-chicken-marinade/"
 }

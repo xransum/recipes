@@ -19,7 +19,12 @@
     "1 apple, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82385/grape-and-apple-glazed-pork-chops/"
 }

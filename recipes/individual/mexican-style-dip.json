@@ -16,7 +16,12 @@
     "2 cups shredded Mexican-style cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16967/mexican-style-dip/"
 }

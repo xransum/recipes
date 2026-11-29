@@ -15,7 +15,13 @@
     "5 red potatoes, cut into 1-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "potato",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233908/dijon-roasted-potatoes/"
 }

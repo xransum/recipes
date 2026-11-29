@@ -24,7 +24,10 @@
     "1 cup crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206610/feta-and-turkey-stuffed-green-peppers/"
 }

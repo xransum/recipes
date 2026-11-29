@@ -15,7 +15,11 @@
     "2 (1.4 ounce) bars chocolate covered English toffee, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9505/tiramisu-toffee-dessert/"
 }

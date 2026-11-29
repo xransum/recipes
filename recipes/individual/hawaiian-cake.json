@@ -19,7 +19,11 @@
     "1 (16 ounce) package graham crackers, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7726/hawaiian-cake/"
 }

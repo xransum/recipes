@@ -19,7 +19,13 @@
     "1/4 cup chocolate hazelnut spread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "italian",
+    "nuts",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241577/chocolate-hazelnut-pizza-with-strawbe/"
 }

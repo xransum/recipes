@@ -17,7 +17,10 @@
     "1 cup margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74906/cream-of-celery-soup/"
 }

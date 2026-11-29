@@ -15,7 +15,10 @@
     "1/2 cup uncooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220176/cajun-kale-and-rice/"
 }

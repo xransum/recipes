@@ -19,7 +19,15 @@
     "4 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255449/bacon-tomato-triple-cheese-grilled/"
 }

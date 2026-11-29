@@ -22,7 +22,13 @@
     "1/2 pound fresh shelled green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217289/easy-peasy-chicken-bake/"
 }

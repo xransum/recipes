@@ -13,7 +13,12 @@
     "1 (8 ounce) package cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241774/creamy-baked-spaghetti/"
 }

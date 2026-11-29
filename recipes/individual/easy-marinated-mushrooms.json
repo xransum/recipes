@@ -12,7 +12,11 @@
     "4 (8 ounce) packages fresh mushrooms, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25514/easy-marinated-mushrooms/"
 }

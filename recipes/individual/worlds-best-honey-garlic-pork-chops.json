@@ -13,7 +13,10 @@
     "6 (4 ounce) (1-inch thick) pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235158/worlds-best-honey-garlic-pork-chops/"
 }

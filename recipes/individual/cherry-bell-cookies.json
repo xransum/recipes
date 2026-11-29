@@ -25,7 +25,12 @@
     "60 maraschino cherries, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10215/cherry-bell-cookies/"
 }

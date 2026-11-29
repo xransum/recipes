@@ -15,7 +15,11 @@
     "1 dash garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68933/creamed-broccoli-and-mushroom-soup/"
 }

@@ -14,7 +14,10 @@
     "24 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100439/bacon-wrapped-delights/"
 }

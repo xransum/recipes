@@ -25,7 +25,10 @@
     "1 (16 ounce) package semisweet chocolate chips, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/182679/chocolate-cinnamon-crescents/"
 }

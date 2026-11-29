@@ -17,7 +17,13 @@
     "12 slices bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "nuts",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47397/cashew-avocado-chicken-salad/"
 }

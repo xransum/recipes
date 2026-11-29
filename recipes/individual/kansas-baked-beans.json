@@ -23,7 +23,11 @@
     "2 (16 ounce) cans pork and beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218516/kansas-baked-beans/"
 }

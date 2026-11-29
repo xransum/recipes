@@ -13,7 +13,9 @@
     "1 (1 pound) loaf cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14917/rye-rounds/"
 }

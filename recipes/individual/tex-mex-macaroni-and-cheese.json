@@ -12,7 +12,11 @@
     "1/4 cup milk, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14963/tex-mex-macaroni-and-cheese/"
 }

@@ -27,7 +27,11 @@
     "1/8 cup chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221960/pressure-cooker-beef-chili/"
 }

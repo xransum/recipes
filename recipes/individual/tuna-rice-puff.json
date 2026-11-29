@@ -24,7 +24,10 @@
     "2 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213731/tuna-rice-puff/"
 }

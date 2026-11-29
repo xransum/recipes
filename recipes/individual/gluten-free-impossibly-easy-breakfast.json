@@ -17,7 +17,14 @@
     "6 eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "gluten-free",
+    "pork",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238826/gluten-free-impossibly-easy-breakfast/"
 }

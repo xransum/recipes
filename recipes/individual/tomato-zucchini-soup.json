@@ -12,7 +12,11 @@
     "4 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234125/tomato-zucchini-soup/"
 }

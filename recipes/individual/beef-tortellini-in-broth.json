@@ -29,7 +29,13 @@
     "8 cups beef or chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-tortellini-in-broth.html"
 }

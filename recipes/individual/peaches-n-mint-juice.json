@@ -10,7 +10,11 @@
     "2 sprigs fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107753/peaches-n-mint-juice/"
 }

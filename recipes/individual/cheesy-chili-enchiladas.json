@@ -15,7 +15,11 @@
     "1 (8 ounce) package processed cheese, cubed, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89196/cheesy-chili-enchiladas/"
 }

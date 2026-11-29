@@ -42,7 +42,10 @@
     "1 pint shucked oysters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16987/seafood-file-gumbo/"
 }

@@ -12,7 +12,11 @@
     "Grated nutmeg (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76975/holiday-milk-punch-the-new-eggnog/"
 }

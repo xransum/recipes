@@ -20,7 +20,9 @@
     "4 hard-boiled eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246340/doro-wat-ethiopian-chicken-dish/"
 }

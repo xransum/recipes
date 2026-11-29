@@ -17,7 +17,10 @@
     "5 eggs, well beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26868/moms-sausage-roll/"
 }

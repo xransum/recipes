@@ -22,7 +22,12 @@
     "1 tablespoon molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10774/cape-cod-oatmeal-cookies/"
 }

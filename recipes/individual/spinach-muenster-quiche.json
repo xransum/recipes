@@ -16,7 +16,12 @@
     "4 ounces Muenster cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24521/spinach-muenster-quiche/"
 }

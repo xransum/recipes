@@ -16,7 +16,10 @@
     "3/4 cup apple cider"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239482/sweet-and-tangy-apple-pork-chops/"
 }

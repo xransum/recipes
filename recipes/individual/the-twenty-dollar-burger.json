@@ -24,7 +24,11 @@
     "2 pounds lean ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146943/the-twenty-dollar-burger/"
 }

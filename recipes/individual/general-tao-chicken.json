@@ -27,7 +27,10 @@
     "1/4 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146579/general-tao-chicken/"
 }

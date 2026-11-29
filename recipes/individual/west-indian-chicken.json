@@ -15,7 +15,12 @@
     "1 (4 pound) whole chicken, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28023/west-indian-chicken/"
 }

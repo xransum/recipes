@@ -13,7 +13,11 @@
     "2 ounces beef jerky, shredded or cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256796/wyoming-beef-jerky-dip/"
 }

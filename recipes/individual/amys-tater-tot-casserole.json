@@ -23,7 +23,10 @@
     "1 (32 ounce) package frozen bite-size potato nuggets (such as Tater Tots)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223221/amys-tater-tot-casserole/"
 }

@@ -22,7 +22,12 @@
     "1  avocado - peeled, pitted and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170833/juicy-and-spicy-ceviche/"
 }

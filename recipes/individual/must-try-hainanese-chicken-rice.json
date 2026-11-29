@@ -43,7 +43,11 @@
     "1/8 teaspoon salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246922/must-try-hainanese-chicken-rice/"
 }

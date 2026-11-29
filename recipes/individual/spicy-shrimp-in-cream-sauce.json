@@ -14,7 +14,11 @@
     "1 French baguette, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69034/spicy-shrimp-in-cream-sauce/"
 }

@@ -15,7 +15,10 @@
     "Applesauce or sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230700/simply-traditional-potato-pancakes/"
 }

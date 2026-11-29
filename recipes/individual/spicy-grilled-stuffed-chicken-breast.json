@@ -20,7 +20,14 @@
     "4 Kaiser rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "grilled",
+    "sandwich",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236686/spicy-grilled-stuffed-chicken-breast/"
 }

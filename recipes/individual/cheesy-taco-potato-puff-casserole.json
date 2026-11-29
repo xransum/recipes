@@ -13,7 +13,14 @@
     "1 cup shredded Mexican blend cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mexican",
+    "potato",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245523/cheesy-taco-potato-puff-casserole/"
 }

@@ -17,7 +17,12 @@
     "1 (24 ounce) package Simply Potatoes Mashed Potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160136/simply-potatoes-easy-shepherds-pi/"
 }

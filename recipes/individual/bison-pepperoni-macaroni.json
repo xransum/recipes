@@ -19,7 +19,11 @@
     "4 ounces bison sausage with pepperoni seasoning, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233885/bison-pepperoni-macaroni/"
 }

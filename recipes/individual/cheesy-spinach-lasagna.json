@@ -18,7 +18,12 @@
     "2 (10 ounce) packages frozen chopped spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24078/cheesy-spinach-lasagna/"
 }

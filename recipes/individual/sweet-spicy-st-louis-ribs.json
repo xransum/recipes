@@ -25,7 +25,10 @@
     "2 cups your favorite barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242385/sweet-spicy-st-louis-ribs/"
 }

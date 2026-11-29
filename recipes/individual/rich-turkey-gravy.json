@@ -10,7 +10,11 @@
     "2 chicken bouillon cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215345/rich-turkey-gravy/"
 }

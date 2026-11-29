@@ -18,7 +18,10 @@
     "1 (.75 ounce) packet dry brown gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234185/meatloaf-for-tomato-haters/"
 }

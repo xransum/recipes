@@ -23,7 +23,10 @@
     "6 leaves fresh basil, torn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45187/flounder-mediterranean/"
 }

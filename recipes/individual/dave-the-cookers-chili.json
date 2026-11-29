@@ -32,7 +32,12 @@
     "1 (15 ounce) can chili beans, drained and rinsed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238214/dave-the-cookers-chili/"
 }

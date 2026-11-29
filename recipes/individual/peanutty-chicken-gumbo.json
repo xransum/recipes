@@ -22,7 +22,11 @@
     "1 teaspoon dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244858/peanutty-chicken-gumbo/"
 }

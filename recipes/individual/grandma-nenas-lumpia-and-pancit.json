@@ -25,7 +25,11 @@
     "4 cloves chopped garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46302/grandma-nenas-lumpia-and-pancit/"
 }

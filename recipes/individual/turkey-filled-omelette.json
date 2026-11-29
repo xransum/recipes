@@ -21,7 +21,12 @@
     "1 tablespoon creme fraiche"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218298/turkey-filled-omelette/"
 }

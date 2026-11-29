@@ -21,7 +21,11 @@
     "1 bunch fresh mint sprigs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38021/thornehedge-peach-slaw/"
 }

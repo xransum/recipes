@@ -23,7 +23,14 @@
     "Salt and pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "italian",
+    "pasta",
+    "pumpkin",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215607/turkey-scallopini-and-squash-ravioli/"
 }

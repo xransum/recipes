@@ -26,7 +26,10 @@
     "vegetable oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149514/spinach-arancini/"
 }

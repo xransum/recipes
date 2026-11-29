@@ -23,7 +23,14 @@
     "2 limes, thinly sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "cheese",
+    "dessert",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19846/daiquiri-chiffon-cheesecake-with-pret/"
 }

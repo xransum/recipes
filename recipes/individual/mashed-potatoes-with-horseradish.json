@@ -13,7 +13,10 @@
     "2 teaspoons minced parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22658/mashed-potatoes-with-horseradish/"
 }

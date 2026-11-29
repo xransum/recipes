@@ -19,7 +19,12 @@
     "Pico de gallo and/or hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255099/steak-and-potato-tacos-with-poblano-c/"
 }

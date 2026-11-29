@@ -9,7 +9,11 @@
     "2 teaspoons pureed chipotle peppers in adobo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73352/chipotle-sauce/"
 }

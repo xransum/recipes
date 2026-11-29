@@ -22,7 +22,10 @@
     "9 pounds crown pork roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15307/stuffed-crown-roast-of-pork/"
 }

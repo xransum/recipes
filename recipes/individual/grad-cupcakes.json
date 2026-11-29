@@ -28,7 +28,9 @@
     "24 candy-coated milk chocolate pieces (such as M&M's) in school colors"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221147/grad-cupcakes/"
 }

@@ -15,7 +15,10 @@
     "1 (16 ounce) package kielbasa sausage, cut into 1 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31796/polish-meat-and-potatoes/"
 }

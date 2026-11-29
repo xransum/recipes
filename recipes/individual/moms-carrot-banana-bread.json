@@ -18,7 +18,11 @@
     "1 cup walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240750/moms-carrot-banana-bread/"
 }

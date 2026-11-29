@@ -19,7 +19,11 @@
     "1 tablespoon chicken bouillon granules"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213706/mexican-white-rice/"
 }

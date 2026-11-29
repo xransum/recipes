@@ -16,7 +16,12 @@
     "2 cups mango chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256274/mango-matcha-chia-seed-pudding/"
 }

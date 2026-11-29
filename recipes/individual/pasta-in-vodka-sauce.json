@@ -22,7 +22,12 @@
     "1 pound penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11668/pasta-in-vodka-sauce/"
 }

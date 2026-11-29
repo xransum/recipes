@@ -24,7 +24,12 @@
     "Roasted shredded seaweed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "gluten-free",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245447/japanese-sweet-savory-potato-bites/"
 }

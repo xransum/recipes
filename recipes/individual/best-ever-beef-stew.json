@@ -16,7 +16,11 @@
     "1 cup chopped cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26364/best-ever-beef-stew/"
 }

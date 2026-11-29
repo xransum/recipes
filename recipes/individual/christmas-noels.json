@@ -9,7 +9,11 @@
     "2 fluid ounces cranberry juice, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235935/christmas-noels/"
 }

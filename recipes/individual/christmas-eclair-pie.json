@@ -25,7 +25,11 @@
     "1 cup chopped walnuts (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22798/christmas-eclair-pie/"
 }

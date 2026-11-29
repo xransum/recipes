@@ -8,7 +8,11 @@
     "1 (12 fluid ounce) can or bottle wheat beer (Hefeweizen)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49659/johns-tasty-german-cherry-beer/"
 }

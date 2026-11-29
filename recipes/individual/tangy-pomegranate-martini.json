@@ -13,7 +13,12 @@
     "1 1/2 fluid ounces simple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160565/tangy-pomegranate-martini/"
 }

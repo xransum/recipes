@@ -24,7 +24,13 @@
     "1 (12 ounce) package egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mushroom",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14642/italian-style-pot-roast/"
 }

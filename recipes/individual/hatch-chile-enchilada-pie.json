@@ -27,7 +27,11 @@
     "1 (8 ounce) package shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234515/hatch-chile-enchilada-pie/"
 }

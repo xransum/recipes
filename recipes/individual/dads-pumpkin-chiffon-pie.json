@@ -21,7 +21,10 @@
     "1 (16 ounce) package gingersnap cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13452/dads-pumpkin-chiffon-pie/"
 }

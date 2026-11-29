@@ -10,7 +10,14 @@
     "1 banana, cut into 1/4-inch-thick slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "mexican",
+    "pizza",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240832/banana-nutella-tortilla-pizza/"
 }

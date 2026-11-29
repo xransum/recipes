@@ -28,7 +28,11 @@
     "8 ounces shredded Pepper Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216458/jerk-chicken-chili/"
 }

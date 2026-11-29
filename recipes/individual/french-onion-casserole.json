@@ -15,7 +15,11 @@
     "1/2 cup chopped green bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18794/french-onion-casserole/"
 }

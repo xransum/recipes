@@ -23,7 +23,11 @@
     "Light whipped topping (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229475/pumpkin-pie-with-truvia-natural-sw/"
 }

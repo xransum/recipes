@@ -18,7 +18,12 @@
     "24 slices turkey pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247084/baked-chicken-pepperoni/"
 }

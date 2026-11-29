@@ -23,7 +23,11 @@
     "48 milk chocolate candy kisses, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11140/cyclops-cookies/"
 }

@@ -16,25 +16,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Fruit",
-    "Herb",
-    "Potato",
-    "Side",
-    "Bake",
-    "Christmas",
-    "Thanksgiving",
-    "Casserole/Gratin",
-    "Apple",
-    "Fall",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "No Sugar Added",
-    "Kosher"
+    "fruit",
+    "potato",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/yukon-gold-potato-and-fuji-apple-gratins-108585"

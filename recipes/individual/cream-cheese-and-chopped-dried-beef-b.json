@@ -15,7 +15,10 @@
     "1 (4 ounce) jar dried beef, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9504/cream-cheese-and-chopped-dried-beef-b/"
 }

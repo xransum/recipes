@@ -31,7 +31,9 @@
     "1 tablespoon sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245029/easy-peking-duck-lettuce-cups/"
 }

@@ -11,7 +11,10 @@
     "1/4 pound salami"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222575/stuffed-banana-peppers/"
 }

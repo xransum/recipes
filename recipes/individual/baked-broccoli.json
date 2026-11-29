@@ -18,7 +18,11 @@
     "1 pound broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215676/baked-broccoli/"
 }

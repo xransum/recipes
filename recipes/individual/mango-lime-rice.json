@@ -12,7 +12,13 @@
     "1 mango, peeled, pitted, and cut into 1/2 inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200971/mango-lime-rice/"
 }

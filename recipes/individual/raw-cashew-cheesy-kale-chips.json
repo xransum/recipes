@@ -23,7 +23,13 @@
     "2 bunches curly kale, stemmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "nuts",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256934/raw-cashew-cheesy-kale-chips/"
 }

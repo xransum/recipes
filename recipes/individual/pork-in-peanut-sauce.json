@@ -18,7 +18,12 @@
     "2 cups frozen mixed stir-fry vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86860/pork-in-peanut-sauce/"
 }

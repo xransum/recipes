@@ -18,7 +18,11 @@
     "1 (6 ounce) can tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14957/meaty-cuban-black-bean-soup/"
 }

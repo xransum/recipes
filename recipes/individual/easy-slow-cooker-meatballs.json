@@ -16,7 +16,12 @@
     "1 (14.25 ounce) can tomato puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "quick",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57981/easy-slow-cooker-meatballs/"
 }

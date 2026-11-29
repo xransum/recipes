@@ -10,7 +10,12 @@
     "2 fluid ounces cranberry juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155872/candy-apple-on-the-rocks/"
 }

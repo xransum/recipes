@@ -27,7 +27,12 @@
     "16 chocolate curls (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189657/raspberry-fudge-brownies/"
 }

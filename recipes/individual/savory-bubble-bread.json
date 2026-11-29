@@ -24,7 +24,10 @@
     "1/2 teaspoon dried tarragon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16244/savory-bubble-bread/"
 }

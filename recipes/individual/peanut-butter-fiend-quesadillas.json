@@ -12,7 +12,10 @@
     "1 apple - peeled, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143070/peanut-butter-fiend-quesadillas/"
 }

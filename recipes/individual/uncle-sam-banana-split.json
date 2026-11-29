@@ -16,7 +16,10 @@
     "2 sparkler fireworks (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222999/uncle-sam-banana-split/"
 }

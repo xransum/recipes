@@ -15,7 +15,11 @@
     "3 tablespoons chopped nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239945/nutty-caramel-apple-pops/"
 }

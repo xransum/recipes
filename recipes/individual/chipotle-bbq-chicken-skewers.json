@@ -14,7 +14,13 @@
     "2 chipotle peppers (from a can of chipotle peppers in adobo sauce)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245006/chipotle-bbq-chicken-skewers/"
 }

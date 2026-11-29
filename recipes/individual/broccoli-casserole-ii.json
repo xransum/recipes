@@ -17,7 +17,11 @@
     "1 (8 ounce) jar processed cheese spread with jalapeno"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20240/broccoli-casserole-ii/"
 }

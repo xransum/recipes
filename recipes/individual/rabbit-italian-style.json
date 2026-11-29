@@ -11,7 +11,10 @@
     "1 (750 milliliter) bottle sweet sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45521/rabbit-italian-style/"
 }

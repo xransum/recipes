@@ -12,7 +12,11 @@
     "1 pickled jalapeno pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18309/jalapeno-corn-casserole/"
 }

@@ -10,7 +10,10 @@
     "1 (16 ounce) package kluski noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246178/easy-polish-noodles/"
 }

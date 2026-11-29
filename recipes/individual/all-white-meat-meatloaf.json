@@ -25,7 +25,12 @@
     "1 tablespoon prepared yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202860/all-white-meat-meatloaf/"
 }

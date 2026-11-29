@@ -20,7 +20,12 @@
     "1 cup half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242505/easy-salmon-and-asparagus-quiche/"
 }

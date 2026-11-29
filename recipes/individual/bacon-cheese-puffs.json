@@ -14,7 +14,10 @@
     "1 pound sliced pumpernickel party bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16504/bacon-cheese-puffs/"
 }

@@ -35,7 +35,12 @@
     "25 4-inch toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254209/bbq-meatballs-with-pepper-and-cheese/"
 }

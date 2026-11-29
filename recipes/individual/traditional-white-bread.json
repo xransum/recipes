@@ -16,7 +16,9 @@
     "6 1/2 cups bread flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20066/traditional-white-bread/"
 }

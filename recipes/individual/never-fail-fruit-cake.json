@@ -15,7 +15,11 @@
     "2 (14 ounce) cans sweetened condensed milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9475/never-fail-fruit-cake/"
 }

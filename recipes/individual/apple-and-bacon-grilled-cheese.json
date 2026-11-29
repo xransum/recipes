@@ -12,7 +12,14 @@
     "2 cooked bacon strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237278/apple-and-bacon-grilled-cheese/"
 }

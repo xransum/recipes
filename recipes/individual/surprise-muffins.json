@@ -18,7 +18,9 @@
     "1/4 cup any flavor fruit jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21689/surprise-muffins/"
 }

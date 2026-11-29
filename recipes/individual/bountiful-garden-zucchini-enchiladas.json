@@ -26,7 +26,9 @@
     "1 1/2 cups chopped tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202885/bountiful-garden-zucchini-enchiladas/"
 }

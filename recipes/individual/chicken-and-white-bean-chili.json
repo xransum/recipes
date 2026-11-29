@@ -24,7 +24,11 @@
     "1/4 cup fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239780/chicken-and-white-bean-chili/"
 }

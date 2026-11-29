@@ -19,7 +19,12 @@
     "1 (8 ounce) bottle Ranch-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14415/cobb-salad/"
 }

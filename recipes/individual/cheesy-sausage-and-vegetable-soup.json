@@ -19,7 +19,13 @@
     "1 1/2 cups Borden Finely Shredded Mild Cheddar Cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255685/cheesy-sausage-and-vegetable-soup/"
 }

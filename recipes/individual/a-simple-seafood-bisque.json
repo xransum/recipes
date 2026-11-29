@@ -18,7 +18,12 @@
     "2 green onions, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "quick",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77790/a-simple-seafood-bisque/"
 }

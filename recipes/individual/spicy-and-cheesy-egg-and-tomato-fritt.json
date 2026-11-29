@@ -12,7 +12,14 @@
     "1 (14.5 ounce) can diced tomatoes with green chilies, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "eggs",
+    "spicy",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203804/spicy-and-cheesy-egg-and-tomato-fritt/"
 }

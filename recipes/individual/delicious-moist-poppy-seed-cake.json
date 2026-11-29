@@ -19,7 +19,11 @@
     "3/4 cup lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14969/delicious-moist-poppy-seed-cake/"
 }

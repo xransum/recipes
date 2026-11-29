@@ -25,7 +25,11 @@
     "1/2 cup apple brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13675/maple-roast-turkey/"
 }

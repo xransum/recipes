@@ -15,7 +15,11 @@
     "8 ounces cubed processed cheese food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12016/mac-and-cheese-ii/"
 }

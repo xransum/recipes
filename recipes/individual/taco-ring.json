@@ -16,7 +16,11 @@
     "2 (8 ounce) packages refrigerated crescent rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244302/taco-ring/"
 }

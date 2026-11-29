@@ -12,7 +12,12 @@
     "15 graham crackers, broken into small pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16637/graham-cookies/"
 }

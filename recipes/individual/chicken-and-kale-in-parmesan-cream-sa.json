@@ -16,7 +16,12 @@
     "1 (3 ounce) package grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222865/chicken-and-kale-in-parmesan-cream-sa/"
 }

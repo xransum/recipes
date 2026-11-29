@@ -11,7 +11,10 @@
     "1/2 cup chocolate syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231826/jersey-shore-ice-cream-sandwiches/"
 }

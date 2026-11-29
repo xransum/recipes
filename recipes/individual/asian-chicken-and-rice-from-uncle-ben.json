@@ -19,7 +19,11 @@
     "3 cups assorted Asian vegetables such as bok choy, pea pods, red peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218946/asian-chicken-and-rice-from-uncle-ben/"
 }

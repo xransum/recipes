@@ -21,7 +21,11 @@
     "½ teaspoon whole black peppercorns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254275/chef-johns-cheater-demi-glace/"
 }

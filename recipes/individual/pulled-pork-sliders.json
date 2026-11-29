@@ -38,7 +38,10 @@
     "36 Parker House rolls, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pulled-pork-sliders.html"
 }

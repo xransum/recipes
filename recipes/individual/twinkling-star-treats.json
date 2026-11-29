@@ -13,7 +13,9 @@
     "Assorted candies or multi-colored sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213970/twinkling-star-treats/"
 }

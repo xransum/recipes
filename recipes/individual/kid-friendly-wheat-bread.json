@@ -19,7 +19,10 @@
     "1/2 cup milk, room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54981/kid-friendly-wheat-bread/"
 }

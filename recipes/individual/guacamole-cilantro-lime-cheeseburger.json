@@ -26,7 +26,13 @@
     "6 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "citrus",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90248/guacamole-cilantro-lime-cheeseburger/"
 }

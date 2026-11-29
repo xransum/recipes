@@ -24,7 +24,13 @@
     "1 (16 ounce) jar Alfredo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221084/chicken-alfredo-pasta-salad/"
 }

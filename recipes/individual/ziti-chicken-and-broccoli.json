@@ -20,7 +20,9 @@
     "6 breaded and fried skinless, boneless chicken breast halves, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8959/ziti-chicken-and-broccoli/"
 }

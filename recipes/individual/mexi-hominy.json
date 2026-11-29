@@ -14,7 +14,9 @@
     "shredded Monterey Jack cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86817/mexi-hominy/"
 }

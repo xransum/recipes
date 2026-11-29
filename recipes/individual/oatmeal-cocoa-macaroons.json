@@ -13,7 +13,11 @@
     "1/2 cup unsweetened cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11048/oatmeal-cocoa-macaroons/"
 }

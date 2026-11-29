@@ -10,7 +10,11 @@
     "1 banana (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233045/creamy-strawberry-pineapple-smoothie/"
 }

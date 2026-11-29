@@ -19,7 +19,14 @@
     "1 (4.5 ounce) can sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "quick",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11715/easy-spaghetti-with-tomato-sauce/"
 }

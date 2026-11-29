@@ -19,7 +19,10 @@
     "1 cup warm chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216750/jeffs-recipe-for-oysters-in-a-pan/"
 }

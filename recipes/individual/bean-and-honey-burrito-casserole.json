@@ -26,7 +26,13 @@
     "1 tablespoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203299/bean-and-honey-burrito-casserole/"
 }

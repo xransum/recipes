@@ -14,7 +14,10 @@
     "3 whole cloves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8971/grannys-smothered-chicken/"
 }

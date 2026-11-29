@@ -18,7 +18,13 @@
     "1/2 cup Greek Goddess salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mediterranean",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220006/greek-salad-with-spinach-feta-chick/"
 }

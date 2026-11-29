@@ -19,7 +19,11 @@
     "1 (10 ounce) bag fresh spinach, torn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80825/spinach-lentil-soup/"
 }

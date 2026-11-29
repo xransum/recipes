@@ -13,7 +13,11 @@
     "4 cups cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240555/cranberry-sauce-with-honey-and-pears/"
 }

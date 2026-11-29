@@ -19,7 +19,12 @@
     "1/3 cup ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228500/amarillo-cheese-fries/"
 }

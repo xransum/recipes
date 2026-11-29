@@ -12,7 +12,10 @@
     "4 slices pepperjack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77396/buffalo-jack-chicken/"
 }

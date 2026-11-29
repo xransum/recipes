@@ -23,7 +23,11 @@
     "1 red bell pepper, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31272/green-tomato-pickles/"
 }

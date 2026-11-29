@@ -33,22 +33,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Milk/Cream",
-    "Chocolate",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Strawberry",
-    "Lemon",
-    "Summer",
-    "Birthday",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/poppy-seed-layer-cake-with-strawberries-and-white-chocolate-cream-5910"

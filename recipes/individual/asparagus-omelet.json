@@ -16,7 +16,12 @@
     "2 slices Provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "breakfast",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254786/asparagus-omelet/"
 }

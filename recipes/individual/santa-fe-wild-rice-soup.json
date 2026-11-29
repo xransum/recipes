@@ -19,7 +19,11 @@
     "1 tablespoon chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13306/santa-fe-wild-rice-soup/"
 }

@@ -16,7 +16,13 @@
     "1/2 teaspoon dried basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212498/easy-chicken-and-broccoli-alfredo/"
 }

@@ -13,7 +13,12 @@
     "8 ounces dry fettuccine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19404/scims-fettucine-alfredo-with-shrimp/"
 }

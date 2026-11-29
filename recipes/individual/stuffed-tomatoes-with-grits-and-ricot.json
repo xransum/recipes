@@ -23,7 +23,11 @@
     "8 tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186558/stuffed-tomatoes-with-grits-and-ricot/"
 }

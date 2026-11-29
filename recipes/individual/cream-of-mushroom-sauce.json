@@ -14,7 +14,11 @@
     "1/2 (10.75 ounce) can  milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216427/cream-of-mushroom-sauce/"
 }

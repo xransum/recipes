@@ -18,7 +18,12 @@
     "2 cups quick cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11578/grandmas-oatmeal-cookies/"
 }

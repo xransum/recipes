@@ -25,7 +25,10 @@
     "1 tablespoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228384/chicken-delirious-and-buttered-rice/"
 }

@@ -28,7 +28,9 @@
     "1 cup Ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92480/schwarma/"
 }

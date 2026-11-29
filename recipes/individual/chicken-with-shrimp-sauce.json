@@ -22,7 +22,11 @@
     "2 ounces small, cooked shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86171/chicken-with-shrimp-sauce/"
 }

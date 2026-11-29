@@ -15,7 +15,10 @@
     "1 teaspoon coconut extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15712/tropical-chicken-salad/"
 }

@@ -19,7 +19,12 @@
     "4 sprigs fresh sage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "potato",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91894/winter-vegetable-hash/"
 }

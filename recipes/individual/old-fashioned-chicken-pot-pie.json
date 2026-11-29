@@ -17,7 +17,10 @@
     "1 recipe pastry for a 9 inch double crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24093/old-fashioned-chicken-pot-pie/"
 }

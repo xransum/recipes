@@ -16,7 +16,12 @@
     "1/2 cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173060/chef-scotts-pico-de-gallo/"
 }

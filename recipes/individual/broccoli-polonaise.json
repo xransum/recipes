@@ -12,7 +12,9 @@
     "1 hard-boiled egg, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216674/broccoli-polonaise/"
 }

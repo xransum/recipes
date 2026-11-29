@@ -30,7 +30,12 @@
     "1/2 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245093/creole-pork-shanks-with-sweet-potato/"
 }

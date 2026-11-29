@@ -21,7 +21,9 @@
     "2 cups tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11304/homemade-dog-biscuits/"
 }

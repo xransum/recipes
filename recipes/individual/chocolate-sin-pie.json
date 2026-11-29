@@ -24,7 +24,11 @@
     "1 (12 ounce) container frozen whipped topping (such as Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238835/chocolate-sin-pie/"
 }

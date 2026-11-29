@@ -15,7 +15,11 @@
     "1 (21 ounce) can LUCKY LEAF Premium Apricot Fruit Filling & Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245207/apricot-shortbread/"
 }

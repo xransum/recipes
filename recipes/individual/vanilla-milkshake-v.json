@@ -10,7 +10,10 @@
     "2 teaspoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35254/vanilla-milkshake-v/"
 }

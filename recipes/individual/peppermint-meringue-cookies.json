@@ -13,7 +13,11 @@
     "3 peppermint candy canes, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26208/peppermint-meringue-cookies/"
 }

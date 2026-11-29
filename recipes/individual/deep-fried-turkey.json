@@ -13,7 +13,10 @@
     "1 white onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13824/deep-fried-turkey/"
 }

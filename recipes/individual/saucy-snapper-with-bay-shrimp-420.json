@@ -20,7 +20,9 @@
     "1/4 pound cooked bay shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/saucy-snapper-with-bay-shrimp-420"
 }

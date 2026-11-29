@@ -22,7 +22,12 @@
     "1/2 cup European cookie spread (such as Biscoff)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239751/european-cookie-butter-chocolate-chip/"
 }

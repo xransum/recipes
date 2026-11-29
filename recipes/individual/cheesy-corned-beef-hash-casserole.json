@@ -16,7 +16,11 @@
     "1/4 pound processed cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20457/cheesy-corned-beef-hash-casserole/"
 }

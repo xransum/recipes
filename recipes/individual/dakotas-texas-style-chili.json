@@ -20,7 +20,12 @@
     "2 tablespoons cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139165/dakotas-texas-style-chili/"
 }

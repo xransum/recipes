@@ -16,7 +16,12 @@
     "1 (9 inch) pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12666/chocolate-chip-cookie-pie/"
 }

@@ -23,7 +23,11 @@
     "1 (12 ounce) package frozen mixed vegetables (carrots, green beans, red bell peppers)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256704/shrimp-and-scallops-in-goat-milk-sauc/"
 }

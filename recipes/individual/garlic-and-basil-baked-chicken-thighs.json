@@ -16,7 +16,11 @@
     "3 cups diced carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235089/garlic-and-basil-baked-chicken-thighs/"
 }

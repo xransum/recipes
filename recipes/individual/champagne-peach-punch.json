@@ -13,7 +13,12 @@
     "3 (750 milliliter) bottles champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20693/champagne-peach-punch/"
 }

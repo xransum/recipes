@@ -24,7 +24,12 @@
     "1/2 teaspoon freshly ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "nuts",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22531/almond-sauce-chicken-breasts/"
 }

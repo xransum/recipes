@@ -16,7 +16,10 @@
     "1 (12 ounce) package crispy corn and rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14950/caramel-snack-mix/"
 }

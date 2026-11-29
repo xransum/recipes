@@ -19,7 +19,12 @@
     "10 ounces chocolate chunks (such as Ghirardelli Bittersweet Chocolate)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234376/peanut-butter-chocolate-chunk-bars/"
 }

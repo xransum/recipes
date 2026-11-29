@@ -21,7 +21,10 @@
     "1 (6 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142489/hawaiian-belly-buster-burgers/"
 }

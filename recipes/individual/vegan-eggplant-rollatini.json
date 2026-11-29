@@ -31,7 +31,11 @@
     "2 cups marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256933/vegan-eggplant-rollatini/"
 }

@@ -10,7 +10,11 @@
     "1/2 medium head cabbage, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21478/smoked-sausage-stew/"
 }

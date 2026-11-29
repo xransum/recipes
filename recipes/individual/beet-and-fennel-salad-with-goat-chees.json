@@ -18,7 +18,12 @@
     "Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "lamb",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245227/beet-and-fennel-salad-with-goat-chees/"
 }

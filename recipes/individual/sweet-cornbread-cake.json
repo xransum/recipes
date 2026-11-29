@@ -18,7 +18,12 @@
     "2 1/2 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146572/sweet-cornbread-cake/"
 }

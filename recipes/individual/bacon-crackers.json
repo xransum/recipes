@@ -11,7 +11,9 @@
     "1 pound brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23947/bacon-crackers/"
 }

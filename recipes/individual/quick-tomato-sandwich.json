@@ -14,7 +14,13 @@
     "1 tomato, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "sandwich",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16714/quick-tomato-sandwich/"
 }

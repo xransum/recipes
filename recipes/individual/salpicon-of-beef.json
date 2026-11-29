@@ -25,7 +25,11 @@
     "1 firm but ripe Haas avocado, pitted, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/salpicon-of-beef.html"
 }

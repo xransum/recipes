@@ -28,7 +28,11 @@
     "1/4 cup chicken broth, slightly chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255257/mommas-best-chicken-and-dumplings/"
 }

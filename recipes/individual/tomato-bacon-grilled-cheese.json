@@ -12,7 +12,14 @@
     "8 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61648/tomato-bacon-grilled-cheese/"
 }

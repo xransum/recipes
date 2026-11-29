@@ -19,7 +19,11 @@
     "1/2 tablespoon freshly squeezed lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255446/originals-oven-roasted-chicken-salad/"
 }

@@ -20,7 +20,10 @@
     "1 tablespoon poultry seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230121/very-moist-and-flavorful-roast-turkey/"
 }

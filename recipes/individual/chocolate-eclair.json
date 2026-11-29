@@ -14,7 +14,11 @@
     "1 (16 ounce) container chocolate frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16871/chocolate-eclair/"
 }

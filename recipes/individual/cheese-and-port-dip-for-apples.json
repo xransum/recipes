@@ -9,7 +9,11 @@
     "1/4 cup port wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/108221/cheese-and-port-dip-for-apples/"
 }

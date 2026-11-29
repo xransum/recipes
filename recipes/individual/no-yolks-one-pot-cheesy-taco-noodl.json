@@ -14,7 +14,13 @@
     "2 cups shredded Tex Mex cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mexican",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240719/no-yolks-one-pot-cheesy-taco-noodl/"
 }

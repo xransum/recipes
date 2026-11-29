@@ -13,7 +13,12 @@
     "1 (15 ounce) jar nacho cheese dip"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84383/bachelors-flamin-hot-mexican-bean-di/"
 }

@@ -25,7 +25,11 @@
     "2 1/2 tablespoons orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25060/frosted-orange-date-bars/"
 }

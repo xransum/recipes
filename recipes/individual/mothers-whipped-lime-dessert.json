@@ -12,7 +12,11 @@
     "1 (12 ounce) package vanilla wafers, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162039/mothers-whipped-lime-dessert/"
 }

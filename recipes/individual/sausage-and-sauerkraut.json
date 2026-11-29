@@ -16,7 +16,9 @@
     "1 1/2 pounds kielbasa sausage, cut into 1-inch thick slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216081/sausage-and-sauerkraut/"
 }

@@ -24,7 +24,11 @@
     "1 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37336/carne-asada-tacos/"
 }

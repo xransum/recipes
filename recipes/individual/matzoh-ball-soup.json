@@ -23,7 +23,10 @@
     "¼ cup vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13147/matzoh-ball-soup/"
 }

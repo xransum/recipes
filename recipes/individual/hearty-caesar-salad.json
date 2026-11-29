@@ -20,7 +20,11 @@
     "1 (6 ounce) package croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231633/hearty-caesar-salad/"
 }

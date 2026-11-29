@@ -18,7 +18,12 @@
     "1 cup torn fresh baby spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229213/croissant-mini-quiche/"
 }

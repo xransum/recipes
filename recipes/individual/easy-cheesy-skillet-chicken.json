@@ -10,7 +10,11 @@
     "6 slices American processed  cheese, cut into 1-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8936/easy-cheesy-skillet-chicken/"
 }

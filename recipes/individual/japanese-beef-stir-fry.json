@@ -22,7 +22,12 @@
     "Hot cooked regular long-grain white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212636/japanese-beef-stir-fry/"
 }

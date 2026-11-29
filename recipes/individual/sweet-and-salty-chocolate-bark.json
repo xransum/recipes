@@ -16,7 +16,10 @@
     "chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230467/sweet-and-salty-chocolate-bark/"
 }

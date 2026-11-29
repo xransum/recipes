@@ -20,7 +20,9 @@
     "1 (16 ounce) package shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125713/johnny-marzzetti-with-ground-venison/"
 }

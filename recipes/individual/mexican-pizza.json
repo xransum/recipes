@@ -15,7 +15,12 @@
     "1 cup shredded pepper Jack or Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mexican",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109542/mexican-pizza/"
 }

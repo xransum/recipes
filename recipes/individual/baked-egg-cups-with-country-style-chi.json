@@ -16,7 +16,12 @@
     "Butter-flavored cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231410/baked-egg-cups-with-country-style-chi/"
 }

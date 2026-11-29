@@ -17,7 +17,11 @@
     "1 fresh peach, pitted and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228989/spicy-peach-pork-tenderloin/"
 }

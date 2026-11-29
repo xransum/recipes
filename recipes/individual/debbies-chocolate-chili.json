@@ -27,7 +27,12 @@
     "1 cup masa flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chocolate",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239489/debbies-chocolate-chili/"
 }

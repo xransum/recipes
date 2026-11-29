@@ -22,7 +22,9 @@
     "1 teaspoon lime juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/108257/duck-with-honey-soy-and-ginger/"
 }

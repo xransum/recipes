@@ -15,7 +15,10 @@
     "1 (16 ounce) can chili without beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13369/moms-goulash/"
 }

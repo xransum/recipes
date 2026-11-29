@@ -15,7 +15,11 @@
     "4 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "citrus",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40352/baked-soy-lemon-chops/"
 }

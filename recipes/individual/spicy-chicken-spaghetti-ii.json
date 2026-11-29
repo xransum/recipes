@@ -16,7 +16,11 @@
     "1 whole cooked chicken, deboned and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46733/spicy-chicken-spaghetti-ii/"
 }

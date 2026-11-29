@@ -15,7 +15,10 @@
     "2 pork tenderloins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237619/pork-tenderloin-gluten-free/"
 }

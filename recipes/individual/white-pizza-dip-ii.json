@@ -17,7 +17,12 @@
     "1 loaf Italian bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220026/white-pizza-dip-ii/"
 }

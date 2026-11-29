@@ -15,7 +15,10 @@
     "Chives for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78025/ginger-carrot-soup-by-jean-carper/"
 }

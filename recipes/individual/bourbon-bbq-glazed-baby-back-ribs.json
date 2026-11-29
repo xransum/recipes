@@ -38,7 +38,11 @@
     "1 pinch sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247440/bourbon-bbq-glazed-baby-back-ribs/"
 }

@@ -21,7 +21,13 @@
     "3 roma (plum) tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40186/pesto-cream-sauce/"
 }

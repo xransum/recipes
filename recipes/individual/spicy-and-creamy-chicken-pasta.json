@@ -20,7 +20,12 @@
     "1 (8 ounce) package egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222196/spicy-and-creamy-chicken-pasta/"
 }

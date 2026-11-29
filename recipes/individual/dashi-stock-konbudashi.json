@@ -11,7 +11,10 @@
     "1/2 cup bonito flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175594/dashi-stock-konbudashi/"
 }

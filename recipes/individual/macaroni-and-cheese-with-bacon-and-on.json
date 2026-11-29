@@ -11,7 +11,11 @@
     "1/2 teaspoon dried thyme leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87869/macaroni-and-cheese-with-bacon-and-on/"
 }

@@ -15,7 +15,11 @@
     "Special equipment: A spice mill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/ras-el-hanout-367771"
 }

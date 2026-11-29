@@ -10,7 +10,12 @@
     "6 oatmeal cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26428/honeydew-blueberry-soup/"
 }

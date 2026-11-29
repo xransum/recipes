@@ -14,7 +14,11 @@
     "1/2 teaspoon Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "tomato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228876/turkey-and-sun-dried-tomato-panini/"
 }

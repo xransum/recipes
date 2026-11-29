@@ -27,7 +27,10 @@
     "1 (9 inch) baked pastry shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179535/pumpkin-bavarian-cream-tart/"
 }

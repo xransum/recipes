@@ -26,7 +26,10 @@
     "1 pound shucked oysters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214948/mobile-bay-seafood-gumbo/"
 }

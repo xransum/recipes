@@ -15,7 +15,12 @@
     "2 cups Sargento  Shredded Reduced Fat 4 Cheese Mexican Cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213912/chili-mac/"
 }

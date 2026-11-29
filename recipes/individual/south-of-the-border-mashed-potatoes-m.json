@@ -25,7 +25,12 @@
     "Avocados, sliced for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234795/south-of-the-border-mashed-potatoes-m/"
 }

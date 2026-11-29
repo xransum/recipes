@@ -33,7 +33,12 @@
     "1/2 cup chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220124/joes-fusion-chicken-pad-thai/"
 }

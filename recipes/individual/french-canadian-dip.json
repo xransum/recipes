@@ -18,7 +18,12 @@
     "10 (7 inch) baguettes, slit lengthwise but still attached"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233671/french-canadian-dip/"
 }

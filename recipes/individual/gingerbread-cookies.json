@@ -21,7 +21,12 @@
     "1 (16 ounce) package chocolate frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9481/gingerbread-cookies/"
 }

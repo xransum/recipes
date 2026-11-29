@@ -16,7 +16,11 @@
     "2 pounds chicken leg quarters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85482/jennys-cuban-style-slow-cooker-chick/"
 }

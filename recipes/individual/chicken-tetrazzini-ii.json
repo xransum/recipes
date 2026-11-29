@@ -20,7 +20,10 @@
     "3/4 (12 ounce) package egg noodles, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11851/chicken-tetrazzini-ii/"
 }

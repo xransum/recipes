@@ -9,7 +9,13 @@
     "2 cups lemonade (such as Minute Maid)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203236/k-dubs-raspberry-lemonade/"
 }

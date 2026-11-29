@@ -17,7 +17,11 @@
     "1 link Johnsonville Smoked or Three-Cheese Italian Style Premium Cooking Sausage, quartered and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240697/protein-packed-mac-cheese/"
 }

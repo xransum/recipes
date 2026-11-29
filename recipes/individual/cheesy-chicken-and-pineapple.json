@@ -12,7 +12,11 @@
     "1 (8 ounce) package Monterey Jack cheese, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232585/cheesy-chicken-and-pineapple/"
 }

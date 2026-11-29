@@ -17,7 +17,11 @@
     "2 slices bacon, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244355/grilled-cabbage-with-bacon/"
 }

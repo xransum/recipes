@@ -23,7 +23,11 @@
     "2 slices thick sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133105/elegant-stuffed-chicken-and-asparagus/"
 }

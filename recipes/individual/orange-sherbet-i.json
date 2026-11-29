@@ -20,7 +20,9 @@
     "1 egg white"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24064/orange-sherbet-i/"
 }

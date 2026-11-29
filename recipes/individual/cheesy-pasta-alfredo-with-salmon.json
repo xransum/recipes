@@ -18,7 +18,12 @@
     "1 (6 ounce) package shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52130/cheesy-pasta-alfredo-with-salmon/"
 }

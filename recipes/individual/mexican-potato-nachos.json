@@ -27,7 +27,11 @@
     "1/4 cup guacamole"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219884/mexican-potato-nachos/"
 }

@@ -15,7 +15,11 @@
     "3 slices OSCAR MAYER Center Cut Bacon, cooked, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217193/cheddar-bacon-mac-and-cheese/"
 }

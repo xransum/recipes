@@ -18,7 +18,11 @@
     "1 head romaine lettuce, rinsed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24253/best-wild-rice-salad/"
 }

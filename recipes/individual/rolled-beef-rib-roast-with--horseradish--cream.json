@@ -26,7 +26,10 @@
     "4 fresh thyme sprigs plus 1 tsp. chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/rolled-beef-rib-roast-with--horseradish--cream.html"
 }

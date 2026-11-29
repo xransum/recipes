@@ -22,7 +22,12 @@
     "1 sprig cilantro leaves with stems"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81562/chicken-biryani-hyderabadi-style/"
 }

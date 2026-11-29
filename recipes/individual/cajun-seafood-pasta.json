@@ -23,7 +23,11 @@
     "1 pound dry fettuccine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11688/cajun-seafood-pasta/"
 }

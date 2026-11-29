@@ -11,7 +11,10 @@
     "1/2 cup chopped frozen pineapple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237594/banana-pineapple-green-blend/"
 }

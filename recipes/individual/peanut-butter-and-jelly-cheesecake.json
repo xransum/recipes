@@ -18,7 +18,13 @@
     "1/2 cup any flavor fruit jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26039/peanut-butter-and-jelly-cheesecake/"
 }

@@ -18,7 +18,10 @@
     "1 (1 ounce) square semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11068/chocolate-pinwheels/"
 }

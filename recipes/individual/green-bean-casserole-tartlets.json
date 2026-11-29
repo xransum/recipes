@@ -27,7 +27,10 @@
     "1/2 cup canned French fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254908/green-bean-casserole-tartlets/"
 }

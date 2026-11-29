@@ -13,7 +13,11 @@
     "1/8 teaspoon ground cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214053/mexican-style-deviled-eggs/"
 }

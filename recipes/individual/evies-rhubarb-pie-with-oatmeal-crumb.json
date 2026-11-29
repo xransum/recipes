@@ -19,7 +19,11 @@
     "1 pinch ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171415/evies-rhubarb-pie-with-oatmeal-crumb/"
 }

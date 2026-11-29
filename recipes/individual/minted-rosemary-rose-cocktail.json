@@ -20,7 +20,11 @@
     "3 drops rosewater"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236888/minted-rosemary-rose-cocktail/"
 }

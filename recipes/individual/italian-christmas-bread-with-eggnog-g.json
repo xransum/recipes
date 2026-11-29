@@ -26,7 +26,13 @@
     "1 tablespoon eggnog"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "frosting",
+    "holiday",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212787/italian-christmas-bread-with-eggnog-g/"
 }

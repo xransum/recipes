@@ -25,7 +25,9 @@
     "1 pint whole strawberries, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221268/chef-johns-pavlova-with-strawberries/"
 }

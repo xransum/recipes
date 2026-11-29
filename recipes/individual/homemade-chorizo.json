@@ -13,7 +13,9 @@
     "2 1/2 pounds ground pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21184/homemade-chorizo/"
 }

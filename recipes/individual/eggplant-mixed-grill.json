@@ -22,7 +22,11 @@
     "1 yellow bell pepper, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73297/eggplant-mixed-grill/"
 }

@@ -13,7 +13,11 @@
     "1 (16 ounce) jar picante sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26730/cheese-dip-ii/"
 }

@@ -14,7 +14,10 @@
     "1 1/2 cups candy-coated chocolate-covered peanut candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239990/honey-peanut-school-fuel/"
 }

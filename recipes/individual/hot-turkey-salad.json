@@ -17,7 +17,11 @@
     "1 cup potato chips, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130610/hot-turkey-salad/"
 }

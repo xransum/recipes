@@ -17,7 +17,11 @@
     "4 ounces Swiss cheese, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15356/bratwurst-potato-and-cabbage-soup/"
 }

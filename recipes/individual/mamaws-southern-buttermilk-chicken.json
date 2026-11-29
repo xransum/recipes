@@ -22,7 +22,9 @@
     "1 tablespoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216422/mamaws-southern-buttermilk-chicken/"
 }

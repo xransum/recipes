@@ -17,7 +17,11 @@
     "6  egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25977/buttermilk-pound-cake-iii/"
 }

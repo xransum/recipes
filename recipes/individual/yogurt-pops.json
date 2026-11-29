@@ -9,7 +9,9 @@
     "1 1/2 (6 ounce) containers strawberry cheesecake-flavored yogurt, such as Yoplait"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24040/yogurt-pops/"
 }

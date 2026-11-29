@@ -26,7 +26,11 @@
     "1 pound mixed salad greens, rinsed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17353/bbq-salmon-over-mixed-greens/"
 }

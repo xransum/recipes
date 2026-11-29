@@ -29,7 +29,9 @@
     "1/2 pint fresh berries, such as raspberries or strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/buttermilk-tartlets-berries.html"
 }

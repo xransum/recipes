@@ -18,7 +18,14 @@
     "1 avocado - peeled, pitted and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "fruit",
+    "salad",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166622/jicama-and-pineapple-salad-in-a-cilan/"
 }

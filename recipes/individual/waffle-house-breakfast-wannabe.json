@@ -18,7 +18,14 @@
     "1/2 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "pork",
+    "potato",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256441/waffle-house-breakfast-wannabe/"
 }

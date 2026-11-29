@@ -16,7 +16,10 @@
     "1 (28 ounce) can whole peeled tomatoes, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17391/tomato-pork-chops-ii/"
 }

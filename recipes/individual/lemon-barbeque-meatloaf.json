@@ -21,7 +21,10 @@
     "6 slices lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69721/lemon-barbeque-meatloaf/"
 }

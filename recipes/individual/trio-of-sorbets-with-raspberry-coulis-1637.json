@@ -34,24 +34,8 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Food Processor",
-    "Ice Cream Machine",
-    "Dessert",
-    "Freeze/Chill",
-    "Frozen Dessert",
-    "Raspberry",
-    "Apricot",
-    "Banana",
-    "Kiwi",
-    "Summer",
-    "Vegetarian",
-    "Pescatarian",
-    "Dairy Free",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/trio-of-sorbets-with-raspberry-coulis-1637"

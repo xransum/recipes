@@ -24,7 +24,10 @@
     "2 cups chopped cooked chicken breast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214161/chicken-salad-puffs-ii/"
 }

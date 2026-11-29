@@ -33,7 +33,13 @@
     "2 tablespoons smoky barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246344/delicious-lentil-loaf/"
 }

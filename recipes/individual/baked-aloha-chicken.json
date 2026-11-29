@@ -16,7 +16,10 @@
     "10 chicken leg quarters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/116113/baked-aloha-chicken/"
 }

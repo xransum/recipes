@@ -25,7 +25,10 @@
     "1/4 cup sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9543/apple-bavarian-torte/"
 }

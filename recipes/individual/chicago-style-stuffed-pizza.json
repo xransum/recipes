@@ -27,7 +27,12 @@
     "1/2 cup tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18875/chicago-style-stuffed-pizza/"
 }

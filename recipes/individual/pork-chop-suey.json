@@ -22,7 +22,11 @@
     "1/2 teaspoon ground ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22331/pork-chop-suey/"
 }

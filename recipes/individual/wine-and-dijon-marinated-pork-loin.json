@@ -25,7 +25,11 @@
     "3 tablespoons fresh lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143105/wine-and-dijon-marinated-pork-loin/"
 }

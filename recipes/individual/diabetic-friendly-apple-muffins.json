@@ -19,7 +19,10 @@
     "1 cup minced apple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242001/diabetic-friendly-apple-muffins/"
 }

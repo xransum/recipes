@@ -17,7 +17,11 @@
     "6 carrots, peeled and cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131931/stove-top-pot-roast/"
 }

@@ -11,7 +11,11 @@
     "20 chocolate wafers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19047/chocolate-wafer-roll/"
 }

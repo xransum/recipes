@@ -20,7 +20,11 @@
     "1 tablespoon cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220129/no-knead-beer-bread/"
 }

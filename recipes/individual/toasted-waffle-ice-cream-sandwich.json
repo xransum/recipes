@@ -10,7 +10,13 @@
     "1 tablespoon maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110600/toasted-waffle-ice-cream-sandwich/"
 }

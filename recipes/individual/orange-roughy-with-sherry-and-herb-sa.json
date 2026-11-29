@@ -20,7 +20,11 @@
     "3 tomatoes, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46604/orange-roughy-with-sherry-and-herb-sa/"
 }

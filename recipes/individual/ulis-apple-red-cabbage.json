@@ -21,7 +21,11 @@
     "2 1/4 pounds shredded red cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221947/ulis-apple-red-cabbage/"
 }

@@ -22,7 +22,12 @@
     "9 sprigs fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256343/spicy-shrimp-gumbo/"
 }

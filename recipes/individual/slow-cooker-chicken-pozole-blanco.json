@@ -20,7 +20,13 @@
     "Lime wedges, diced avocado, cilantro, radish slices, finely shredded cabbage, minced chiles, fried corn tortilla strips or tostadas, sour cream and crumbled or shredded Mexican cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "mexican",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239257/slow-cooker-chicken-pozole-blanco/"
 }

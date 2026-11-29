@@ -24,7 +24,10 @@
     "1 (16 ounce) package uncooked spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85635/jenns-out-of-this-world-spaghetti-an/"
 }

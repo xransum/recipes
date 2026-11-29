@@ -17,7 +17,11 @@
     "ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69411/pork-chops-stuffed-with-smoked-gouda/"
 }

@@ -18,7 +18,11 @@
     "1 teaspoon seasoned salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212932/filipino-chicken-salad/"
 }

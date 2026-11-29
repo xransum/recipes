@@ -16,7 +16,10 @@
     "6 cups cut fresh green beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228058/jules-braised-beans/"
 }

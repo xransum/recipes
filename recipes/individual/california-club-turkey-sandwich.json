@@ -13,7 +13,11 @@
     "3 slices smoked turkey, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236195/california-club-turkey-sandwich/"
 }

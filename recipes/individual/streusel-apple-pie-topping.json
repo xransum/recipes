@@ -12,7 +12,11 @@
     "1/4 cup chopped dried apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149646/streusel-apple-pie-topping/"
 }

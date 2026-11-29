@@ -15,7 +15,10 @@
     "⅔ cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7083/irish-soda-bread-iii/"
 }

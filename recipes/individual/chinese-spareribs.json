@@ -19,7 +19,10 @@
     "1 pound pork spareribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77408/chinese-spareribs/"
 }

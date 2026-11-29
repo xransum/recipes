@@ -16,7 +16,9 @@
     "8 boneless pork chops, 1/2 inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203248/chesapeake-bay-pork-chops/"
 }

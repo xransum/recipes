@@ -15,7 +15,12 @@
     "Corn chips, black olives and diced onions, if desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240381/chili-pizza-from-hormel/"
 }

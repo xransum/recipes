@@ -12,7 +12,11 @@
     "2 teaspoons prepared Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14900/prosciutto-and-parmesan-pinwheels/"
 }

@@ -16,7 +16,11 @@
     "1 quart chicken broth (carton or can)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76963/sausage-white-bean-soup/"
 }

@@ -16,7 +16,10 @@
     "1 cup cooked brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232078/orange-chicken-with-asparagus/"
 }

@@ -22,7 +22,13 @@
     "1/2 cup brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "frosting",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73751/apple-harvest-pound-cake-with-caramel/"
 }

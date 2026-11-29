@@ -16,7 +16,11 @@
     "12 fresh blackberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216904/venison-with-blackberry-wine-sauce/"
 }

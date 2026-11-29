@@ -14,7 +14,12 @@
     "1 quart heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143067/easy-cheese-and-ham-scalloped-potatoe/"
 }

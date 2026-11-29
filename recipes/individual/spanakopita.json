@@ -21,7 +21,10 @@
     "1 (16 ounce) package phyllo dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21496/spanakopita/"
 }

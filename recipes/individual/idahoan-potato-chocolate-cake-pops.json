@@ -27,7 +27,13 @@
     "4 eggs, slightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231895/idahoan-potato-chocolate-cake-pops/"
 }

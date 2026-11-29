@@ -16,7 +16,10 @@
     "1 1/2 teaspoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24939/apple-slices-brown-betty/"
 }

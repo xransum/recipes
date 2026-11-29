@@ -23,7 +23,10 @@
     "1 bunch green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88112/turkey-nacho-bake/"
 }

@@ -20,7 +20,9 @@
     "1/2 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83706/a-drama-queens-pavlova/"
 }

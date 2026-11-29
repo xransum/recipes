@@ -13,7 +13,9 @@
     "2 eggs, separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22183/waffles-ii/"
 }

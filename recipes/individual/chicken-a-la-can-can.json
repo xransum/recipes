@@ -17,7 +17,11 @@
     "1 (6 ounce) can French fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8682/chicken-a-la-can-can/"
 }

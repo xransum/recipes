@@ -22,7 +22,10 @@
     "5 fluid ounces whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60368/whiskey-crab-soup-for-a-big-party/"
 }

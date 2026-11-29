@@ -24,7 +24,12 @@
     "4 ounces lump crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103104/asparagus-and-yukon-gold-potato-soup/"
 }

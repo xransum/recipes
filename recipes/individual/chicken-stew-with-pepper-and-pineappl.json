@@ -18,7 +18,11 @@
     "1 red bell pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13181/chicken-stew-with-pepper-and-pineappl/"
 }

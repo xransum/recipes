@@ -12,7 +12,9 @@
     "1 maraschino cherry (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152922/vodka-paralyzer/"
 }

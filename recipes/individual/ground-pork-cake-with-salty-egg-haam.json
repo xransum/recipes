@@ -18,7 +18,12 @@
     "1/2 head broccoli, cut into florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99381/ground-pork-cake-with-salty-egg-haam/"
 }

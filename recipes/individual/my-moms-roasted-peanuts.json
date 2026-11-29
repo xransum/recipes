@@ -8,7 +8,11 @@
     "1 pound raw peanuts, in shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68315/my-moms-roasted-peanuts/"
 }

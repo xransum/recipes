@@ -16,7 +16,11 @@
     "2 1/2 cups frozen egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17794/beef-noodle-soup/"
 }

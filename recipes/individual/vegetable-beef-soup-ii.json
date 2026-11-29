@@ -18,7 +18,10 @@
     "1/4 teaspoon dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13377/vegetable-beef-soup-ii/"
 }

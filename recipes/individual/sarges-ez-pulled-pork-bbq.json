@@ -12,7 +12,12 @@
     "1/4 cup brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25147/sarges-ez-pulled-pork-bbq/"
 }

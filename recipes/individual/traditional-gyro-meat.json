@@ -20,7 +20,11 @@
     "1/4 teaspoon sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173420/traditional-gyro-meat/"
 }

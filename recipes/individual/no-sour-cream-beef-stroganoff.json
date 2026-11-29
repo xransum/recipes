@@ -18,7 +18,10 @@
     "Worcestershire sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87524/no-sour-cream-beef-stroganoff/"
 }

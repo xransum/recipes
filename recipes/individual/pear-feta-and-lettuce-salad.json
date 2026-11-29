@@ -11,7 +11,12 @@
     "1/2 cup balsamic vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104678/pear-feta-and-lettuce-salad/"
 }

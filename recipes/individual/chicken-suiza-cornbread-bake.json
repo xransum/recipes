@@ -26,7 +26,12 @@
     "1 (8 ounce) package Monterey Jack cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38094/chicken-suiza-cornbread-bake/"
 }

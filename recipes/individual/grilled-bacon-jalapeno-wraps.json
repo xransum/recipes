@@ -11,7 +11,12 @@
     "12 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87076/grilled-bacon-jalapeno-wraps/"
 }

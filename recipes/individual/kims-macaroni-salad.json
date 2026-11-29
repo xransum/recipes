@@ -15,7 +15,13 @@
     "2 jalapeno peppers, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54688/kims-macaroni-salad/"
 }

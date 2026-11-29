@@ -17,7 +17,14 @@
     "1 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "potato",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228787/easy-sweet-potato-fries-with-curry-ke/"
 }

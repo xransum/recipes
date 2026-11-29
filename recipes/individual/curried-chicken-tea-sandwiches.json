@@ -18,7 +18,9 @@
     "12 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222604/curried-chicken-tea-sandwiches/"
 }

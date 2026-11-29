@@ -12,7 +12,13 @@
     "4 avocados, halved and pitted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "grilled",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238173/grilled-avocados/"
 }

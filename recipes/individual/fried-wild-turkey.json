@@ -9,7 +9,10 @@
     "1 (1.5 fluid ounce) jigger hazelnut liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20212/fried-wild-turkey/"
 }

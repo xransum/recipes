@@ -26,7 +26,11 @@
     "1 (12 ounce) can whole kernel corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223418/spicy-catfish-chowder/"
 }

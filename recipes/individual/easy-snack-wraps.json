@@ -12,7 +12,10 @@
     "2 cups minced tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20735/easy-snack-wraps/"
 }

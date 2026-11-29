@@ -23,7 +23,11 @@
     "1 wedge lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145374/spicy-red-snapper-bloody-mary-with-g/"
 }

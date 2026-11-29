@@ -16,7 +16,10 @@
     "1 (8 pound) bone-in smoked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221000/always-juicy-baked-ham/"
 }

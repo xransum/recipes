@@ -18,7 +18,10 @@
     "4 pounds chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234413/asian-chicken-wings/"
 }

@@ -33,7 +33,11 @@
     "1/2 cup shredded mozzarella cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232315/turkey-meat-loaf-almost-as-good-as-m/"
 }

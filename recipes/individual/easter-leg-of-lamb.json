@@ -25,7 +25,10 @@
     "1 1/2 lemons, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214026/easter-leg-of-lamb/"
 }

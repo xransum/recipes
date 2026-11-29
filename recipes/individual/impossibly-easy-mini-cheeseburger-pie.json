@@ -24,7 +24,10 @@
     "Mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238819/impossibly-easy-mini-cheeseburger-pie/"
 }

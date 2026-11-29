@@ -24,7 +24,11 @@
     "1 teaspoon chopped fresh dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73933/bennys-potato-salad/"
 }

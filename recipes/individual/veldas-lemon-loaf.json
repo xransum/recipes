@@ -13,7 +13,12 @@
     "1 (3.4 ounce) package instant lemon pudding mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246837/veldas-lemon-loaf/"
 }

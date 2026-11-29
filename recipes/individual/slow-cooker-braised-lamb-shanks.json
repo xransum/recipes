@@ -22,7 +22,11 @@
     "1 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "slow-cooker"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/slow-cooker-braised-lamb-shanks.html"
 }

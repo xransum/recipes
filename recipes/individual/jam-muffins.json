@@ -16,7 +16,9 @@
     "1 cup any flavor fruit jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7237/jam-muffins/"
 }

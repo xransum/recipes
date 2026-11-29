@@ -15,7 +15,12 @@
     "1 clove garlic, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232093/orzo-and-zucchini-salad/"
 }

@@ -18,7 +18,12 @@
     "powdered gold leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16057/ultimate-valentines-day-chocolate-tr/"
 }

@@ -15,7 +15,10 @@
     "6  Kaiser rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46568/mommys-surprise/"
 }

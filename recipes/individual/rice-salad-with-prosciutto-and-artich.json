@@ -18,7 +18,12 @@
     "pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139158/rice-salad-with-prosciutto-and-artich/"
 }

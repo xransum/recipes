@@ -13,7 +13,10 @@
     "3 cups beef gravy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234114/poutine-style-scalloped-potatoes/"
 }

@@ -11,7 +11,11 @@
     "1 tablespoon soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105601/asian-crab-and-cuke-salad/"
 }

@@ -26,7 +26,12 @@
     "1 orange, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "potato",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236493/black-gill-rockfish-in-orange-cream-s/"
 }

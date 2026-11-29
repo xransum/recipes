@@ -13,7 +13,9 @@
     "3 pounds pork tenderloin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21815/pork-tenderloin-in-bourbon/"
 }

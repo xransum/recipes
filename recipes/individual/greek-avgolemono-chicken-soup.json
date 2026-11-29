@@ -14,7 +14,11 @@
     "2 lemons, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152227/greek-avgolemono-chicken-soup/"
 }

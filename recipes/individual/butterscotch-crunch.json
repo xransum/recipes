@@ -8,7 +8,10 @@
     "1 (5 ounce) can chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16572/butterscotch-crunch/"
 }

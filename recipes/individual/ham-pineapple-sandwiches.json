@@ -15,7 +15,10 @@
     "60 thin slices  deli ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154022/ham-pineapple-sandwiches/"
 }

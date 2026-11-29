@@ -19,7 +19,12 @@
     "2 pounds beef chuck steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231443/grilled-blood-orange-chuck-steak/"
 }

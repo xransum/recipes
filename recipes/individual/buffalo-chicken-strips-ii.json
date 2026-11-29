@@ -18,7 +18,10 @@
     "1 tablespoon hot pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20932/buffalo-chicken-strips-ii/"
 }

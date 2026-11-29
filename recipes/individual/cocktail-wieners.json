@@ -10,7 +10,11 @@
     "2 (16 ounce) packages cocktail sausages (such as Lit'l Smokies)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240515/cocktail-wieners/"
 }

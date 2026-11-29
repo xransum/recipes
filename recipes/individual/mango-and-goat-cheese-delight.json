@@ -14,7 +14,11 @@
     "1 (10.5 ounce) package herbed goat cheese, sliced into 1/4 inch thick pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47534/mango-and-goat-cheese-delight/"
 }

@@ -30,7 +30,12 @@
     "Burger trimmings as desired, including lettuce, tomato, onion and pickles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256910/bacon-mushroom-swiss-burger/"
 }

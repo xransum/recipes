@@ -14,7 +14,10 @@
     "1 (20 ounce) can pineapple chunks, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88807/easy-hawaiian-chicken-packets/"
 }

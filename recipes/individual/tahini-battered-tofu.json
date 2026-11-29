@@ -15,7 +15,9 @@
     "1 (16 ounce) package firm tofu, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29944/tahini-battered-tofu/"
 }

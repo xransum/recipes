@@ -25,7 +25,13 @@
     "1 1/2 tablespoons real maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "frosting",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218926/bacon-oatmeal-breakfast-cookies-with/"
 }

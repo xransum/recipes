@@ -17,7 +17,11 @@
     "5 ounces shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26780/easy-ham-and-cheese-appetizer-sandwic/"
 }

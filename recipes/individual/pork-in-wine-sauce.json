@@ -18,7 +18,11 @@
     "2 tablespoons red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81274/pork-in-wine-sauce/"
 }

@@ -20,7 +20,11 @@
     "1/4 cup lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15918/chicken-with-portobello-mushrooms-and/"
 }

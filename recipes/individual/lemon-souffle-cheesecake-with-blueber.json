@@ -28,7 +28,14 @@
     "1 teaspoon fresh lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "citrus",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143546/lemon-souffle-cheesecake-with-blueber/"
 }

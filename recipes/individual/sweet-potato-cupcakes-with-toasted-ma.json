@@ -36,7 +36,11 @@
     "1/2 cup marshmallow creme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229952/sweet-potato-cupcakes-with-toasted-ma/"
 }

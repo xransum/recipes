@@ -22,7 +22,11 @@
     "1/2 cup milk, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238975/jasons-whole-wheat-blackberry-cobble/"
 }

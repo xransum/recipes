@@ -19,7 +19,11 @@
     "1 dash powdered red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213186/italian-capezzoli-di-venere-chocolat/"
 }

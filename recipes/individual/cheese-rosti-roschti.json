@@ -19,7 +19,12 @@
     "8 ounces grated Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240675/cheese-rosti-roschti/"
 }

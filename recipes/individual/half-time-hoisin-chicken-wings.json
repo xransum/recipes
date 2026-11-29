@@ -19,7 +19,9 @@
     "3 pounds chicken wings, cut apart at joints, wing tips discarded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220399/half-time-hoisin-chicken-wings/"
 }

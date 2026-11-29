@@ -20,7 +20,10 @@
     "2 teaspoons brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26598/divine-meatloaf/"
 }

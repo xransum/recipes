@@ -13,7 +13,11 @@
     "1 cup peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21244/debs-millionaire-cake/"
 }

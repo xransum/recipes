@@ -18,7 +18,12 @@
     "white pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/144149/red-bliss-potato-salad-with-gorgonzol/"
 }

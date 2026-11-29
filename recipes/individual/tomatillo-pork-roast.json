@@ -21,7 +21,11 @@
     "1 (16 ounce) jar salsa verde (green salsa) with tomatillo"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256064/tomatillo-pork-roast/"
 }

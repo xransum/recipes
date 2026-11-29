@@ -19,7 +19,11 @@
     "2 cups cheese curds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231540/perfect-baked-poutine/"
 }

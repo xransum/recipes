@@ -15,7 +15,11 @@
     "4 lemon slices, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255063/blackberry-pomegranate-quinoa-parfait/"
 }

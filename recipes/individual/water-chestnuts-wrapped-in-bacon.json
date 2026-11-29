@@ -12,7 +12,9 @@
     "1 pound sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22646/water-chestnuts-wrapped-in-bacon/"
 }

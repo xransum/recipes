@@ -14,7 +14,11 @@
     "1 pint heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22702/penne-with-pink-vodka-sauce/"
 }

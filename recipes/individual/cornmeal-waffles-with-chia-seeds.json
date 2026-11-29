@@ -20,7 +20,9 @@
     "2 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234680/cornmeal-waffles-with-chia-seeds/"
 }

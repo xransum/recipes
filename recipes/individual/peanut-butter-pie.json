@@ -13,7 +13,11 @@
     "12 miniature peanut butter cups"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13500/peanut-butter-pie/"
 }

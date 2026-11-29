@@ -26,7 +26,10 @@
     "8 fresh tarragon leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235471/how-to-make-coquilles-saint-jacques/"
 }

@@ -15,7 +15,12 @@
     "6 small potatoes, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75993/black-eyed-pea-and-bacon-soup/"
 }

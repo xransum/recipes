@@ -13,7 +13,9 @@
     "1 tablespoon red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17711/marinated-ranch-broiled-chicken/"
 }

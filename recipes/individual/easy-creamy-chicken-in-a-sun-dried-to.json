@@ -28,7 +28,13 @@
     "1/2 teaspoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "quick",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255420/easy-creamy-chicken-in-a-sun-dried-to/"
 }

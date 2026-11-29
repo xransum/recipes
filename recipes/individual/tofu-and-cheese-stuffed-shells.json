@@ -29,7 +29,10 @@
     "1 teaspoon minced garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24711/tofu-and-cheese-stuffed-shells/"
 }

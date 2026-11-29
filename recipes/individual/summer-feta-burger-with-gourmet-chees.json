@@ -28,7 +28,14 @@
     "8 Kaiser rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "sandwich",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141912/summer-feta-burger-with-gourmet-chees/"
 }

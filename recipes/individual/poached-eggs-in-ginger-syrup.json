@@ -11,7 +11,10 @@
     "4 small eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213948/poached-eggs-in-ginger-syrup/"
 }

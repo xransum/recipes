@@ -15,7 +15,12 @@
     "3/4 cup sweetened flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143761/coconut-apple-cobbler/"
 }

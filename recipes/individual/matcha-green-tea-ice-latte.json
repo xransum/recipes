@@ -10,7 +10,9 @@
     "4 teaspoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206730/matcha-green-tea-ice-latte/"
 }

@@ -16,7 +16,9 @@
     "ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245398/brads-killer-eggnog/"
 }

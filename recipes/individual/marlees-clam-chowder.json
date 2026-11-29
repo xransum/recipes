@@ -13,7 +13,11 @@
     "2 (6.5 ounce) cans minced clams"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25684/marlees-clam-chowder/"
 }

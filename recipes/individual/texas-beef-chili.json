@@ -27,7 +27,11 @@
     "Shredded Cheddar cheese, chopped red onions, sour cream and minced jalapeño chiles for serving (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/texas-beef-chili.html"
 }

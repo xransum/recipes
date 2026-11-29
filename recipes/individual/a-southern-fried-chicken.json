@@ -20,7 +20,11 @@
     "2 cups oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57676/a-southern-fried-chicken/"
 }

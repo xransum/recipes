@@ -14,7 +14,12 @@
     "1/2 pound salmon fillet, skin on"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229972/grilled-salmon-with-dill-sauce/"
 }

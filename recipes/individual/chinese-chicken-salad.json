@@ -19,7 +19,11 @@
     "1/2 cup peanut oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8914/chinese-chicken-salad/"
 }

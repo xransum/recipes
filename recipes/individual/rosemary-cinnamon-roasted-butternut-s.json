@@ -19,7 +19,12 @@
     "2 cups Swanson Unsalted Chicken Broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245110/rosemary-cinnamon-roasted-butternut-s/"
 }

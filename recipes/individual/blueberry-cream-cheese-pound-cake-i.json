@@ -15,7 +15,13 @@
     "1 1/4 cups blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25967/blueberry-cream-cheese-pound-cake-i/"
 }

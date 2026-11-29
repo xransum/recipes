@@ -19,7 +19,11 @@
     "1 cup hot water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12885/yummy-beef-or-venison-stew/"
 }

@@ -27,7 +27,11 @@
     "butter-flavored cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223400/old-school-mac-n-cheese/"
 }

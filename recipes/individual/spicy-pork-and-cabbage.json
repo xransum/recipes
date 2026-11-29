@@ -18,7 +18,10 @@
     "1 (6 ounce) can tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14795/spicy-pork-and-cabbage/"
 }

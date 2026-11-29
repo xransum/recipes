@@ -31,7 +31,11 @@
     "2 1/2 ounces milk chocolate candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219020/oktoberfest-chili/"
 }

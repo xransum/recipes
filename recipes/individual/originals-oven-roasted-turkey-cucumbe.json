@@ -15,7 +15,11 @@
     "4 ounces ranch veggie dip"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255444/originals-oven-roasted-turkey-cucumbe/"
 }

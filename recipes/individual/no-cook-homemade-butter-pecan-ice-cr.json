@@ -20,7 +20,11 @@
     "1 pound pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244388/no-cook-homemade-butter-pecan-ice-cr/"
 }

@@ -27,7 +27,10 @@
     "1/2 graham cracker, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215756/homemade-mince-pie-with-crumbly-toppi/"
 }

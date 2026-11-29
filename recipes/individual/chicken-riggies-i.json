@@ -19,7 +19,11 @@
     "2 cups Alfredo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17039/chicken-riggies-i/"
 }

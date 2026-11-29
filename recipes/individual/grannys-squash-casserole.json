@@ -20,7 +20,11 @@
     "1 (.7 ounce) package dry Italian-style salad dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19542/grannys-squash-casserole/"
 }

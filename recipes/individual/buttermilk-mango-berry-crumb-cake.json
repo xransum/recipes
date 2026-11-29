@@ -28,7 +28,12 @@
     "1 cup raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214974/buttermilk-mango-berry-crumb-cake/"
 }

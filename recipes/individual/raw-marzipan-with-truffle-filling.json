@@ -15,7 +15,14 @@
     "1 tablespoon cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "gluten-free",
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245815/raw-marzipan-with-truffle-filling/"
 }

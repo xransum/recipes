@@ -27,7 +27,12 @@
     "1 stalk celery, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228840/turkey-pot-pie-a-la-kat/"
 }

@@ -18,7 +18,10 @@
     "Green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234608/asian-chicken-sliders/"
 }

@@ -20,7 +20,10 @@
     "1 tablespoon red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213426/irish-lassies-liver-and-onions/"
 }

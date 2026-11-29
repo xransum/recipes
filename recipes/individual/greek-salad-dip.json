@@ -11,7 +11,12 @@
     "1/2 cup Caesar salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53820/greek-salad-dip/"
 }

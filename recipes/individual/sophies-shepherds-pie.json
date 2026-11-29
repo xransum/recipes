@@ -22,7 +22,13 @@
     "1 (15 ounce) can carrots, drained (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "lamb",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158440/sophies-shepherds-pie/"
 }

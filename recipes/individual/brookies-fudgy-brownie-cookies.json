@@ -15,7 +15,12 @@
     "30 milk chocolate candy kisses (such as Hershey's Kisses), unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238690/brookies-fudgy-brownie-cookies/"
 }

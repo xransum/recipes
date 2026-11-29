@@ -19,7 +19,11 @@
     "2 slices bacon, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12646/cheese-and-garden-vegetable-pie/"
 }

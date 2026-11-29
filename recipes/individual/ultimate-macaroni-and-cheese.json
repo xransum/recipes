@@ -19,7 +19,11 @@
     "1 teaspoon McCormick Paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235413/ultimate-macaroni-and-cheese/"
 }

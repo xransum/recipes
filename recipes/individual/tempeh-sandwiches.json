@@ -18,7 +18,10 @@
     "4 thin slices  Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128969/tempeh-sandwiches/"
 }

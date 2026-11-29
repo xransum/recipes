@@ -13,7 +13,9 @@
     "1 (10 ounce) package corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51156/spinach-enchiladas-verde/"
 }

@@ -18,7 +18,11 @@
     "1 lemon, zested and juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240631/roasted-balsamic-chicken-with-baby-to/"
 }

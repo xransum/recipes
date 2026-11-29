@@ -22,7 +22,10 @@
     "1 (1 pound) ham steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237110/hawaiian-marinated-ham-steak/"
 }

@@ -14,7 +14,11 @@
     "1 (1 ounce) square sweet chocolate baking bar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247398/pretzel-crisps-strawberry-fluff-bi/"
 }

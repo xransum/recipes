@@ -13,7 +13,11 @@
     "1 (16 ounce) bottle Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20661/mississippi-hot-caviar/"
 }

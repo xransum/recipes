@@ -11,7 +11,13 @@
     "1 (4 ounce) bar milk chocolate candy bar (such as Hershey's), chopped into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "nuts",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238240/peanut-butter-and-banana-frozen-yogur/"
 }

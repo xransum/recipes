@@ -21,7 +21,10 @@
     "12 ounces linguine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "seafood"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/linguine-and-clams-with-almonds-and-herbs-51231650"
 }

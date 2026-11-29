@@ -18,7 +18,10 @@
     "2 cups white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161618/corn-and-rice/"
 }

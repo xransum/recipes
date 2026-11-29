@@ -26,7 +26,11 @@
     "1 teaspoon ground mace"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23637/grandmas-pumpkin-tea-bread/"
 }

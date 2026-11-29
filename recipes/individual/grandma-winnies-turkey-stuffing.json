@@ -16,7 +16,11 @@
     "1 cup chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13647/grandma-winnies-turkey-stuffing/"
 }

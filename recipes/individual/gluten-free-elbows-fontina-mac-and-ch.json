@@ -18,7 +18,11 @@
     "1/2 cup cooked, crumbled bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "gluten-free",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245669/gluten-free-elbows-fontina-mac-and-ch/"
 }

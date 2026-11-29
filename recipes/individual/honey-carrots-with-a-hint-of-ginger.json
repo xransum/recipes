@@ -11,7 +11,9 @@
     "2 pounds baby carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139629/honey-carrots-with-a-hint-of-ginger/"
 }

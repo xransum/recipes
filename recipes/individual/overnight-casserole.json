@@ -16,7 +16,11 @@
     "1 1/2 pounds dried beef, torn in pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "make-ahead"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18833/overnight-casserole/"
 }

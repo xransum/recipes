@@ -23,7 +23,9 @@
     "4 pounds cubed lamb stew meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220502/paddys-chile-verde/"
 }

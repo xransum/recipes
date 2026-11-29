@@ -22,7 +22,15 @@
     "1 cup peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "cookies",
+    "dessert",
+    "italian",
+    "nuts",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10591/cookie-pizza/"
 }

@@ -20,7 +20,10 @@
     "1 (8 ounce) package cream cheese, cold"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56776/marinated-cheese/"
 }

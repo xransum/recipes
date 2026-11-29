@@ -15,7 +15,11 @@
     "4 medium potatoes, peeled and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69377/southern-style-beef-stew/"
 }

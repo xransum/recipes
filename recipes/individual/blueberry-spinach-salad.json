@@ -15,7 +15,11 @@
     "4 ounces candied pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222749/blueberry-spinach-salad/"
 }

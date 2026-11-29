@@ -20,7 +20,13 @@
     "2 tablespoons chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "mexican",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257006/cheesy-chicken-enchilada-pasta/"
 }

@@ -15,7 +15,12 @@
     "1 (5.7 ounce) package Knorr Rice Sides™ - Cheddar Broccoli, prepared according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "rice",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245975/grilled-chicken-veggies-over-rice/"
 }

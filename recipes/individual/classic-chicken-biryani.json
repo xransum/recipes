@@ -33,7 +33,12 @@
     "1 1/2 teaspoons chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221818/classic-chicken-biryani/"
 }

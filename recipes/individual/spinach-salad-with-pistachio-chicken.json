@@ -20,7 +20,12 @@
     "bottled balsamic salad dressing, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "nuts",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88573/spinach-salad-with-pistachio-chicken/"
 }

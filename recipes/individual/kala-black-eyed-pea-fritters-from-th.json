@@ -14,7 +14,9 @@
     "vegetable oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142864/kala-black-eyed-pea-fritters-from-th/"
 }

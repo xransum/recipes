@@ -13,7 +13,11 @@
     "1 (15 ounce) can baked beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69757/bratwurst-sauerkraut-and-bean-casser/"
 }

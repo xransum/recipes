@@ -16,7 +16,11 @@
     "1 tablespoon brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172626/pork-chops-with-a-riesling-peach-sauc/"
 }

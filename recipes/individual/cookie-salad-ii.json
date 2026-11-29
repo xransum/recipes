@@ -11,7 +11,13 @@
     "1 (20 ounce) package chocolate sandwich cookies, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24545/cookie-salad-ii/"
 }

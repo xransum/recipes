@@ -12,7 +12,10 @@
     "2 pounds beef top sirloin, cut into large cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55022/persian-kabob/"
 }

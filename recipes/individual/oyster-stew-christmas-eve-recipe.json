@@ -19,7 +19,11 @@
     "2 dashes Louisiana-style hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220238/oyster-stew-christmas-eve-recipe/"
 }

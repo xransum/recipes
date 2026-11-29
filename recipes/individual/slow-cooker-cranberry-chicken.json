@@ -11,7 +11,11 @@
     "1 envelope onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216715/slow-cooker-cranberry-chicken/"
 }

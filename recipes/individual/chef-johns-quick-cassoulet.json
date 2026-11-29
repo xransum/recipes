@@ -28,7 +28,12 @@
     "1/2 cup finely grated Parmigiano-Reggiano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220322/chef-johns-quick-cassoulet/"
 }

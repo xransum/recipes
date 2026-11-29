@@ -18,7 +18,10 @@
     "7 ounces sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16565/chicken-casserole-mississippi/"
 }

@@ -12,7 +12,10 @@
     "4 bakery sub rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244340/pulled-pork-pub-subs/"
 }

@@ -12,7 +12,13 @@
     "1/2 teaspoon margarine or butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cheese",
+    "eggs",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130921/curry-cheddar-scrambled-eggs/"
 }

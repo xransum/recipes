@@ -12,7 +12,11 @@
     "6 basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244625/strawberry-surprise-shake/"
 }

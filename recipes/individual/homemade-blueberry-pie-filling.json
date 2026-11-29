@@ -13,7 +13,11 @@
     "1 pint fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223281/homemade-blueberry-pie-filling/"
 }

@@ -21,7 +21,10 @@
     "6 ounces tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34546/southwest-chicken-salad-i/"
 }

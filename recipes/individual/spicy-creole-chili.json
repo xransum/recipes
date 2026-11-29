@@ -22,7 +22,12 @@
     "Sour cream and chopped parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256053/spicy-creole-chili/"
 }

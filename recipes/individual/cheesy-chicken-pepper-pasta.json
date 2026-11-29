@@ -20,7 +20,12 @@
     "1 pound linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17155/cheesy-chicken-pepper-pasta/"
 }

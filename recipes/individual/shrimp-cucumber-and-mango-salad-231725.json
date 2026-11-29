@@ -18,24 +18,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Salad",
-    "Fruit",
-    "Vegetable",
-    "Appetizer",
-    "Quick & Easy",
-    "Lunch",
-    "Mango",
-    "Seafood",
-    "Shrimp",
-    "Cucumber",
-    "Summer",
-    "Shower",
-    "Pescatarian",
-    "Dairy Free",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free"
+    "fruit",
+    "salad",
+    "seafood"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/shrimp-cucumber-and-mango-salad-231725"

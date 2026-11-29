@@ -25,7 +25,11 @@
     "3 tablespoons cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178839/sarahs-tofu-noodle-soup/"
 }

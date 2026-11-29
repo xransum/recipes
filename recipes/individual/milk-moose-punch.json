@@ -11,7 +11,10 @@
     "6 quarts eggnog"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213552/milk-moose-punch/"
 }

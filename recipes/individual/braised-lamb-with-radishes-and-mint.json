@@ -26,7 +26,11 @@
     "1 tablespoon cold butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244203/braised-lamb-with-radishes-and-mint/"
 }

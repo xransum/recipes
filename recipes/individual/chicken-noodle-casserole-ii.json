@@ -20,7 +20,11 @@
     "4 slices soft white bread, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16612/chicken-noodle-casserole-ii/"
 }

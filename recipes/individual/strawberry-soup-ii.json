@@ -18,7 +18,11 @@
     "12 sprigs fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13242/strawberry-soup-ii/"
 }

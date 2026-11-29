@@ -19,7 +19,11 @@
     "1 teaspoon lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12365/lemon-chess-pie-ii/"
 }

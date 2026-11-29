@@ -25,7 +25,12 @@
     "4 leaves lettuce, shredded, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246298/chicken-cheese-steak/"
 }

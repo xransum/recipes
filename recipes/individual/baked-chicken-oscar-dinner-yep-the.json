@@ -36,7 +36,11 @@
     "1/4 teaspoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220419/baked-chicken-oscar-dinner-yep-the/"
 }

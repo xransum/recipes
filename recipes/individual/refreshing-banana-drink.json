@@ -11,7 +11,11 @@
     "1 dash vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244477/refreshing-banana-drink/"
 }

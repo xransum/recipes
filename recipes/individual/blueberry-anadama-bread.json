@@ -19,7 +19,11 @@
     "2 cups frozen blueberries, dry pack"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6899/blueberry-anadama-bread/"
 }

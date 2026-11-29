@@ -18,7 +18,11 @@
     "8  skinless, boneless chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8711/island-chicken-with-fruit-salsa/"
 }

@@ -21,7 +21,10 @@
     "1/2 cup crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217968/buffalo-chicken-sloppy-joes/"
 }

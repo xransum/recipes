@@ -20,7 +20,11 @@
     "2 pounds fresh green beans, trimmed and snapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27224/green-beans-with-herb-dressing/"
 }

@@ -18,7 +18,10 @@
     "2 2/3 cups hot cooked long-grain brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219842/southwest-chicken-bake/"
 }

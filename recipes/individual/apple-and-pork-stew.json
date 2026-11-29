@@ -24,7 +24,13 @@
     "1 large Granny Smith apple - peeled, cored and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151100/apple-and-pork-stew/"
 }

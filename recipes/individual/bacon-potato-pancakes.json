@@ -17,7 +17,10 @@
     "vegetable oil for frying, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220613/bacon-potato-pancakes/"
 }

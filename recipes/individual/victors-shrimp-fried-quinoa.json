@@ -18,7 +18,11 @@
     "1/2 cup chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228802/victors-shrimp-fried-quinoa/"
 }

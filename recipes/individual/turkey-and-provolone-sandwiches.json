@@ -17,7 +17,11 @@
     "6 leaves iceberg lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18883/turkey-and-provolone-sandwiches/"
 }

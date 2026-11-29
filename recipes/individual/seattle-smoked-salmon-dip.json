@@ -15,7 +15,12 @@
     "1 (1 ounce) package McCormick Guacamole Seasoning Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256790/seattle-smoked-salmon-dip/"
 }

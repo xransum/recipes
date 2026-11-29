@@ -22,7 +22,9 @@
     "Ketchup, mayonnaise, mustard or other  &nbsp condiments of your choice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/the-perfect-hamburger.html"
 }

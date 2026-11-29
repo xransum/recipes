@@ -19,7 +19,12 @@
     "4 cups torn fresh spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85531/sesame-chicken-pasta-salad/"
 }

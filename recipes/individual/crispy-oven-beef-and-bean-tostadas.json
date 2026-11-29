@@ -30,7 +30,10 @@
     "1 tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241674/crispy-oven-beef-and-bean-tostadas/"
 }

@@ -23,7 +23,10 @@
     "2 cups half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149198/beef-stroganoff-with-white-wine/"
 }

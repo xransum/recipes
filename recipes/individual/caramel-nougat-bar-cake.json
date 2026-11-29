@@ -19,7 +19,11 @@
     "1 (16 ounce) package milk chocolate frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8345/caramel-nougat-bar-cake/"
 }

@@ -16,7 +16,9 @@
     "1 1/2 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85501/goat-shoulder-braised-with-prunes-and/"
 }

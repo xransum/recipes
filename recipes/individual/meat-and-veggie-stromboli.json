@@ -30,7 +30,13 @@
     "1/4 teaspoon Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pizza",
+    "pork",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231290/meat-and-veggie-stromboli/"
 }

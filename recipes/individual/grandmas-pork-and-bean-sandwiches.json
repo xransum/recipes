@@ -12,7 +12,9 @@
     "1 (15 ounce) can baked beans with pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57882/grandmas-pork-and-bean-sandwiches/"
 }

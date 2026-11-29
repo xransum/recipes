@@ -21,7 +21,9 @@
     "4  whole wheat hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/65637/tofu-fish-fillet-sandwiches/"
 }

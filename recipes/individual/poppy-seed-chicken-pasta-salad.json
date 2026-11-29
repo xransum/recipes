@@ -14,7 +14,12 @@
     "1/2 cup poppy seed salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231105/poppy-seed-chicken-pasta-salad/"
 }

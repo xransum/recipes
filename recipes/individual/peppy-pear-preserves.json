@@ -15,7 +15,11 @@
     "1 teaspoon lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228622/peppy-pear-preserves/"
 }

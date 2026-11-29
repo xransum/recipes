@@ -19,7 +19,11 @@
     "3/4 (1 pound) loaf Italian bread, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27229/oyster-dressing-ii/"
 }

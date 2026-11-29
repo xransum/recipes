@@ -15,7 +15,12 @@
     "1/2 (6 ounce) package chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73047/yummy-bok-choy-salad/"
 }

@@ -26,7 +26,12 @@
     "1 onion, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "healthy",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241929/light-herb-pork-loin/"
 }

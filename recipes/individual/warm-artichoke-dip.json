@@ -12,7 +12,10 @@
     "1 clove garlic, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20985/warm-artichoke-dip/"
 }

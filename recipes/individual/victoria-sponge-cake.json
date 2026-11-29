@@ -17,7 +17,11 @@
     "1/2 cup milk, room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141783/victoria-sponge-cake/"
 }

@@ -10,7 +10,11 @@
     "1 clove garlic, peeled and crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24627/beer-cheese-dip-i/"
 }

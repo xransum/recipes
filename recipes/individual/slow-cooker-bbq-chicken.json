@@ -18,7 +18,12 @@
     "8 sandwich rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "slow-cooker",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213668/slow-cooker-bbq-chicken/"
 }

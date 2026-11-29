@@ -14,7 +14,11 @@
     "4 (2 liter) bottles ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73125/red-slush-punch/"
 }

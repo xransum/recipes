@@ -16,7 +16,10 @@
     "8 tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230957/slow-cooker-santa-fe-chicken/"
 }

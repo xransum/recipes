@@ -16,7 +16,11 @@
     "4 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239948/easy-oven-fried-pork-chops/"
 }

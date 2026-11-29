@@ -19,7 +19,11 @@
     "4 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141728/chicken-sandwiches-with-zang/"
 }

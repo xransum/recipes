@@ -12,7 +12,9 @@
     "4 fluid ounces hickory-flavored liquid smoke"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23916/beef-or-moose-jerky/"
 }

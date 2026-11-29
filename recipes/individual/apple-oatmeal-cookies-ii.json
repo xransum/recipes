@@ -17,7 +17,13 @@
     "1  apple, cored and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26106/apple-oatmeal-cookies-ii/"
 }

@@ -18,7 +18,12 @@
     "3 (4.5 ounce) packages chocolate covered thin mints"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16212/chocolate-mint-candies-cookies/"
 }

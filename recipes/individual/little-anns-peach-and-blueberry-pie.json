@@ -18,7 +18,11 @@
     "1 egg yolk, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223283/little-anns-peach-and-blueberry-pie/"
 }

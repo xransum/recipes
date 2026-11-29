@@ -21,7 +21,12 @@
     "1 tablespoon all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244173/coq-au-vin-with-rosemary-and-thyme/"
 }

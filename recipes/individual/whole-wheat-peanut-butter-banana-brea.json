@@ -20,7 +20,12 @@
     "1 teaspoon baking soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232379/whole-wheat-peanut-butter-banana-brea/"
 }

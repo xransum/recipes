@@ -18,7 +18,9 @@
     "4  hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14682/loosemeat-sandwiches-i/"
 }

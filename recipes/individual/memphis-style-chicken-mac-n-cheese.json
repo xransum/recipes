@@ -34,7 +34,10 @@
     "Reynolds Wrap Non-Stick Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247442/memphis-style-chicken-mac-n-cheese/"
 }

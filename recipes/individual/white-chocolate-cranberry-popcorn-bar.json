@@ -15,7 +15,12 @@
     "1/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256150/white-chocolate-cranberry-popcorn-bar/"
 }

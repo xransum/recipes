@@ -14,7 +14,13 @@
     "1 maraschino cherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221153/pineapple-upside-down-cake-in-a-glass/"
 }

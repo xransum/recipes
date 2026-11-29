@@ -28,7 +28,11 @@
     "1 beaten egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103983/easter-birds-nest-bread/"
 }

@@ -12,7 +12,11 @@
     "extra-virgin olive oil, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229285/tofu-ricotta/"
 }

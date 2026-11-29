@@ -20,7 +20,10 @@
     "2 (2 pound) beef tenderloin roasts, trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53796/herbed-and-spiced-roasted-beef-tender/"
 }

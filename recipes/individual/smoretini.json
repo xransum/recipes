@@ -14,7 +14,9 @@
     "1 small cocktail skewer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239288/smoretini/"
 }

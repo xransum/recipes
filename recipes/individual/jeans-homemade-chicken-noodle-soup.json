@@ -16,7 +16,11 @@
     "1/2 cup egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15346/jeans-homemade-chicken-noodle-soup/"
 }

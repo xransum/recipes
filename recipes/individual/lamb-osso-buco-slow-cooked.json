@@ -20,7 +20,11 @@
     "5 sprigs fresh thyme, leaves removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238895/lamb-osso-buco-slow-cooked/"
 }

@@ -20,7 +20,11 @@
     "paprika, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89205/mimis-curried-hawaiian-chicken-salad/"
 }

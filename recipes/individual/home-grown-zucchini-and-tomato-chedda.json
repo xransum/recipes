@@ -20,7 +20,12 @@
     "1 cup French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239375/home-grown-zucchini-and-tomato-chedda/"
 }

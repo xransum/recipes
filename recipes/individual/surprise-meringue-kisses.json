@@ -16,7 +16,9 @@
     "44 milk chocolate candy kisses, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10174/surprise-meringue-kisses/"
 }

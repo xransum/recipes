@@ -16,7 +16,11 @@
     "8 slices processed cheese food (such as Velveeta)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231176/dorito-casserole/"
 }

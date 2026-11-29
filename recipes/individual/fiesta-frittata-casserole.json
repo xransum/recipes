@@ -19,7 +19,12 @@
     "1 cup fresh salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18824/fiesta-frittata-casserole/"
 }

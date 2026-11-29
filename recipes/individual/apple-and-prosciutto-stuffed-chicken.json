@@ -19,7 +19,12 @@
     "1 dash ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141401/apple-and-prosciutto-stuffed-chicken/"
 }

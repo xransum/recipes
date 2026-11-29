@@ -21,7 +21,11 @@
     "6 ounces queso fresco, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256833/juanitas-plantain-cake/"
 }

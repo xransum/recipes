@@ -14,7 +14,11 @@
     "1 teaspoon sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232087/mashed-cauliflower-mashed-potatoes-r/"
 }

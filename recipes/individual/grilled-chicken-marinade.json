@@ -17,7 +17,12 @@
     "5  skinless, boneless chicken breasts, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241890/grilled-chicken-marinade/"
 }

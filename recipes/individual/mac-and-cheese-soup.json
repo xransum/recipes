@@ -19,7 +19,13 @@
     "1 pinch crushed red pepper flakes, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218630/mac-and-cheese-soup/"
 }

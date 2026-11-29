@@ -20,7 +20,10 @@
     "1 teaspoon prepared yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236193/deviled-pickled-eggs/"
 }

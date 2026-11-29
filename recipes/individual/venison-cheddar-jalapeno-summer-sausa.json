@@ -17,7 +17,12 @@
     "2 jalapeno peppers, seeded and minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166202/venison-cheddar-jalapeno-summer-sausa/"
 }

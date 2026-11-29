@@ -34,7 +34,12 @@
     "5 (4 ounce) fillets tilapia"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218348/caribbean-fish-with-mango-salsa/"
 }

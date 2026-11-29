@@ -17,7 +17,10 @@
     "12 ounces penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11856/penne-a-la-vodka-i/"
 }

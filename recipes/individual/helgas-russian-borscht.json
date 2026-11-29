@@ -22,7 +22,10 @@
     "1/4 cup chopped dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132449/helgas-russian-borscht/"
 }

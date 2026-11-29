@@ -13,7 +13,10 @@
     "1 cup ghee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45512/caesar-salad-croutons/"
 }

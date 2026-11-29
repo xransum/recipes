@@ -16,7 +16,12 @@
     "1 (14.5 ounce) can stewed tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mediterranean",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231372/lebanese-stuffed-zucchini-coosakoos/"
 }

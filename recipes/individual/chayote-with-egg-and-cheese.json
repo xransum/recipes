@@ -15,7 +15,11 @@
     "2 slices American cheese, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214869/chayote-with-egg-and-cheese/"
 }

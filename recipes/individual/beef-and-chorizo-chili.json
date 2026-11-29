@@ -19,7 +19,11 @@
     "1 (1.25 ounce) package chili seasoning mix, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240626/beef-and-chorizo-chili/"
 }

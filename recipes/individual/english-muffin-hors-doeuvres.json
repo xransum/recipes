@@ -15,7 +15,10 @@
     "1 (12 ounce) package English muffin, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203255/english-muffin-hors-doeuvres/"
 }

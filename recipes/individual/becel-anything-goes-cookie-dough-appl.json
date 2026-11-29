@@ -21,7 +21,13 @@
     "3 tablespoons HERSHEY'S Chipits White Chocolate Baking Chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245224/becel-anything-goes-cookie-dough-appl/"
 }

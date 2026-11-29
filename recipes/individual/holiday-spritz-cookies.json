@@ -18,7 +18,12 @@
     "1 (12 ounce) container Pillsbury Funfetti Garland Green Vanilla Flavored Frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239524/holiday-spritz-cookies/"
 }

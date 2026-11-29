@@ -15,7 +15,11 @@
     "1/8 tablespoon coarse-ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228425/chicken-and-feta-burgers/"
 }

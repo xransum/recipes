@@ -27,7 +27,10 @@
     "1 tablespoon coffee flavored liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15704/chocolate-decadence-yule-log/"
 }

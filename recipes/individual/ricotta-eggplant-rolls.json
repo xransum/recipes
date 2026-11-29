@@ -28,7 +28,10 @@
     "fresh parsley, for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53118/ricotta-eggplant-rolls/"
 }

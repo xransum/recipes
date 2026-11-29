@@ -18,7 +18,11 @@
     "1 1/2 cups egg noodles (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254892/turkey-stuffing-soup/"
 }

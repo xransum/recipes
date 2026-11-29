@@ -15,7 +15,11 @@
     "1 teaspoon dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19351/tasty-tuna-pasta/"
 }

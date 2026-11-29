@@ -13,7 +13,9 @@
     "1 (4 ounce) can diced green chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16775/pepper-corn/"
 }

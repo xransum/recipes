@@ -15,7 +15,12 @@
     "1/2 cup coarsely chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255955/fall-flavors-cranberry-walnut-pie/"
 }

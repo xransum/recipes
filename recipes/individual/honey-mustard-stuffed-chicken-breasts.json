@@ -15,7 +15,10 @@
     "1/4 cup yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216691/honey-mustard-stuffed-chicken-breasts/"
 }

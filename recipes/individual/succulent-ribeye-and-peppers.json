@@ -15,7 +15,9 @@
     "1 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16928/succulent-ribeye-and-peppers/"
 }

@@ -20,7 +20,10 @@
     "2 (15 ounce) cans ranch-style beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229458/presidential-debate-chili/"
 }

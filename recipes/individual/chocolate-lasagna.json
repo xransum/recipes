@@ -12,7 +12,12 @@
     "1 (1.5 ounce) milk chocolate candy bar (such as Hershey's), cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235238/chocolate-lasagna/"
 }

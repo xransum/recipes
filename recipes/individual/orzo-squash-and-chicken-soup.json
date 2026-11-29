@@ -23,7 +23,12 @@
     "4 cups (32 fl. oz./1 l) chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pumpkin",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/orzo-squash-and-chicken-soup.html"
 }

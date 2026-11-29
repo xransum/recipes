@@ -16,7 +16,10 @@
     "1 1/2 pounds flank steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14558/barbequed-marinated-flank-steak/"
 }

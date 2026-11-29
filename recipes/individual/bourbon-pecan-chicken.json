@@ -19,7 +19,10 @@
     "1/2 cup sliced green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69792/bourbon-pecan-chicken/"
 }

@@ -20,7 +20,10 @@
     "6 burrito-size flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241096/gracies-amazing-vegetarian-burritos/"
 }

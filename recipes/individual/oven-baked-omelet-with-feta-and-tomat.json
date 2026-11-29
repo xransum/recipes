@@ -16,7 +16,15 @@
     "8 ounces Italian bread, cut into bite-size cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "cheese",
+    "eggs",
+    "roasted",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213635/oven-baked-omelet-with-feta-and-tomat/"
 }

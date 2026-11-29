@@ -26,7 +26,12 @@
     "1 cup tomato-vegetable juice cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60216/lighter-lasagna/"
 }

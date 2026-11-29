@@ -13,7 +13,12 @@
     "20 toothpicks, soaked in water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170936/shrimp-kisses-with-feta-cheese/"
 }

@@ -19,7 +19,13 @@
     "1 ripe tomato, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "salad",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143587/grilled-chicken-salad-sandwich/"
 }

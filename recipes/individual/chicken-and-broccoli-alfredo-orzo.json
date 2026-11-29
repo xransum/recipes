@@ -16,7 +16,11 @@
     "1 (24 ounce) jar Ragu Classic Alfredo Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241966/chicken-and-broccoli-alfredo-orzo/"
 }

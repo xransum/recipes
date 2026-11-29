@@ -12,7 +12,10 @@
     "2 liters lemon-lime flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20421/hawaiian-punch-slush-for-adults/"
 }

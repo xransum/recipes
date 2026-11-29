@@ -30,7 +30,13 @@
     "1/4 cup chopped almonds, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245885/almond-cherry-tres-leches-cake/"
 }

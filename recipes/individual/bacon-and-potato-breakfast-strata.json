@@ -17,7 +17,12 @@
     "2 1/2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230945/bacon-and-potato-breakfast-strata/"
 }

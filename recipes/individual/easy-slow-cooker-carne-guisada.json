@@ -17,7 +17,12 @@
     "3 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "quick",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54610/easy-slow-cooker-carne-guisada/"
 }

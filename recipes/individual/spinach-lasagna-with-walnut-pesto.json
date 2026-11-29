@@ -33,7 +33,14 @@
     "Additional extra-virgin olive oil (for storage)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "nuts",
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215731/spinach-lasagna-with-walnut-pesto/"
 }

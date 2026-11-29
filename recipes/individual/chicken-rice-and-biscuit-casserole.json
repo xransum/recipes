@@ -18,7 +18,12 @@
     "1 (10 ounce) can refrigerated flaky-style biscuit dough, separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239601/chicken-rice-and-biscuit-casserole/"
 }

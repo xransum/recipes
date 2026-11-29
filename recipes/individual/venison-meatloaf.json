@@ -21,7 +21,9 @@
     "1 tablespoon brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115765/venison-meatloaf/"
 }

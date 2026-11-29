@@ -16,7 +16,13 @@
     "6 slices French bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "garlic",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12937/french-onion-soup-with-browned-garlic/"
 }

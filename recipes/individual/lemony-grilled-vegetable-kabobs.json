@@ -20,7 +20,13 @@
     "ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "mushroom",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247182/lemony-grilled-vegetable-kabobs/"
 }

@@ -16,7 +16,12 @@
     "4 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54067/hamburger-potato-and-kidney-bean-ca/"
 }

@@ -11,7 +11,11 @@
     "12 chocolate chip cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254372/milk-and-cookies-ice-pops/"
 }

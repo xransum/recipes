@@ -22,7 +22,11 @@
     "1 cup sliced celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233873/hearty-cranberry-bison-stew/"
 }

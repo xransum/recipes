@@ -11,7 +11,12 @@
     "1 1/2 oranges, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230042/drunken-cranberry-sauce/"
 }

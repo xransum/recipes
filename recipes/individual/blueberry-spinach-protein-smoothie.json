@@ -9,7 +9,12 @@
     "1 scoop chocolate-flavored protein powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254565/blueberry-spinach-protein-smoothie/"
 }

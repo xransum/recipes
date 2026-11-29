@@ -19,7 +19,11 @@
     "4 potatoes, peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26473/vegetable-beef-soup-iii/"
 }

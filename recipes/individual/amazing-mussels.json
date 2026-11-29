@@ -19,7 +19,11 @@
     "5 pounds fresh mussels, scrubbed and debearded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51849/amazing-mussels/"
 }

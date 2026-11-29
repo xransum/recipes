@@ -18,7 +18,13 @@
     "1/2 cup creamy Caesar-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "grilled",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25163/lime-grilled-chicken-caesar-salad/"
 }

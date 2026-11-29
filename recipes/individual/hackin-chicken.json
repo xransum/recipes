@@ -12,7 +12,10 @@
     "1/3 pound thinly sliced Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47476/hackin-chicken/"
 }

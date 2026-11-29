@@ -12,7 +12,9 @@
     "3  apples - peeled, cored, and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17282/tarte-tatin/"
 }

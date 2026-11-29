@@ -16,7 +16,11 @@
     "2 (16 ounce) jars spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231823/spinach-and-cheese-stuffed-manicotti/"
 }

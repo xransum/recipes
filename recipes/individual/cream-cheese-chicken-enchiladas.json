@@ -24,7 +24,10 @@
     "1 (15 ounce) can green enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233571/cream-cheese-chicken-enchiladas/"
 }

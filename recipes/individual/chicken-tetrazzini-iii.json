@@ -19,7 +19,11 @@
     "1 ounce chopped almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11960/chicken-tetrazzini-iii/"
 }

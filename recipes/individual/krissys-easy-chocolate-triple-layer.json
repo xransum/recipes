@@ -12,7 +12,12 @@
     "1/2 cup chocolate shavings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18434/krissys-easy-chocolate-triple-layer/"
 }

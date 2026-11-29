@@ -20,7 +20,12 @@
     "3/4 teaspoon flaked salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239447/green-apple-and-macadamia-quinoa/"
 }

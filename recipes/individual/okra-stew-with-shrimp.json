@@ -21,7 +21,10 @@
     "1 green chile pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13265/okra-stew-with-shrimp/"
 }

@@ -16,7 +16,12 @@
     "salt and freshly ground pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244167/really-good-vegan-caesar-salad-dressi/"
 }

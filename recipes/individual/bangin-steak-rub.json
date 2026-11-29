@@ -14,7 +14,11 @@
     "1 teaspoon steak seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90162/bangin-steak-rub/"
 }

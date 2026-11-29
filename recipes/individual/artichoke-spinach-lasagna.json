@@ -21,7 +21,12 @@
     "1 (4 ounce) package herb and garlic feta, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20082/artichoke-spinach-lasagna/"
 }

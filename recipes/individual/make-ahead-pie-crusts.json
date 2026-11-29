@@ -10,7 +10,12 @@
     "2 (12 ounce) cans diet lemon lime soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "make-ahead",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62731/make-ahead-pie-crusts/"
 }

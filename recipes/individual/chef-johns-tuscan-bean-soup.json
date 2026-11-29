@@ -27,7 +27,11 @@
     "1 tablespoon chopped fresh flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245617/chef-johns-tuscan-bean-soup/"
 }

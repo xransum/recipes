@@ -17,7 +17,11 @@
     "1 cup uncooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16309/passover-soup-with-chicken-dumplings/"
 }

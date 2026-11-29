@@ -12,7 +12,12 @@
     "1 (16 ounce) package all-beef hot dogs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159003/easy-crunchy-hot-dogs/"
 }

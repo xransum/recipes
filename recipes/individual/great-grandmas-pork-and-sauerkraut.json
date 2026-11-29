@@ -10,7 +10,9 @@
     "1 apple, cored and chopped with peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14741/great-grandmas-pork-and-sauerkraut/"
 }

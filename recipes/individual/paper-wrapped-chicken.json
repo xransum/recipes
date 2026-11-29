@@ -19,7 +19,9 @@
     "oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220100/paper-wrapped-chicken/"
 }

@@ -23,7 +23,11 @@
     "Prepared salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237008/baked-chipotle-chicken-flautas/"
 }

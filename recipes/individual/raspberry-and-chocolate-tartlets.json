@@ -17,7 +17,11 @@
     "4 cups raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/raspberry-and-chocolate-tartlets.html"
 }

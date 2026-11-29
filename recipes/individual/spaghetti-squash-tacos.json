@@ -16,7 +16,13 @@
     "12 crisp taco shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pumpkin",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216051/spaghetti-squash-tacos/"
 }

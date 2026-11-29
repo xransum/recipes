@@ -14,7 +14,12 @@
     "1 cup shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232838/easy-taco-skillet/"
 }

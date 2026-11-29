@@ -8,7 +8,10 @@
     "12 eggs, at room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241213/hard-steamed-eggs/"
 }

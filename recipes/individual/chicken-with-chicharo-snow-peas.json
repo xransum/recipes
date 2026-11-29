@@ -19,7 +19,9 @@
     "1 teaspoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212928/chicken-with-chicharo-snow-peas/"
 }

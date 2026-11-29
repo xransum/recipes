@@ -20,7 +20,12 @@
     "1 cup Greek vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222797/tuna-souvlaki-pasta-salad/"
 }

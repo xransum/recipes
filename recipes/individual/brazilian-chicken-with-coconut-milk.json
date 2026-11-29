@@ -22,7 +22,11 @@
     "1 bunch chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58647/brazilian-chicken-with-coconut-milk/"
 }

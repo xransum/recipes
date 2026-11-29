@@ -23,7 +23,12 @@
     "star-shaped candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245178/christmas-tree-mini-cupcakes/"
 }

@@ -20,7 +20,11 @@
     "1 sprig fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246264/protein-power-eggs-with-mushrooms-and/"
 }

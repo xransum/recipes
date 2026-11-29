@@ -20,7 +20,12 @@
     "1 (8 ounce) container frozen whipped topping, thawed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235271/easy-pumpkin-pie-bars/"
 }

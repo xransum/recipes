@@ -12,7 +12,12 @@
     "1 cup frozen pitted cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255890/berry-banana-and-almond-butter-blis/"
 }

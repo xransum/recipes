@@ -19,7 +19,10 @@
     "2 tablespoons golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24655/fruit-soup-fruchtsuppe/"
 }

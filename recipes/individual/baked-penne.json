@@ -16,7 +16,11 @@
     "3 cups hot cooked penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216865/baked-penne/"
 }

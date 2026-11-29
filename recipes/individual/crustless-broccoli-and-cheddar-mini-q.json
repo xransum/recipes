@@ -16,7 +16,10 @@
     "1 (14.5 ounce) can RED GOLD Petite Diced Tomatoes, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240357/crustless-broccoli-and-cheddar-mini-q/"
 }

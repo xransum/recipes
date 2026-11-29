@@ -36,7 +36,12 @@
     "1/4 cup almond flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "gluten-free",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256611/paleo-stuffed-cabbage/"
 }

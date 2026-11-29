@@ -20,7 +20,13 @@
     "1 (10 ounce) package frozen chopped spinach, thawed and squeezed dry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238309/penne-with-ham-and-parmesan/"
 }

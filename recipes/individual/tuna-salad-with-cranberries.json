@@ -11,7 +11,10 @@
     "salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75384/tuna-salad-with-cranberries/"
 }

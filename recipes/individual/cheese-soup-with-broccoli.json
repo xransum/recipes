@@ -18,7 +18,11 @@
     "1 pound processed cheese food (eg. Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15118/cheese-soup-with-broccoli/"
 }

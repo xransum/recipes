@@ -23,7 +23,10 @@
     "1/4 cup green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11682/vodka-rigatoni/"
 }

@@ -12,7 +12,11 @@
     "4 bananas, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18992/uncooked-banana-pudding/"
 }

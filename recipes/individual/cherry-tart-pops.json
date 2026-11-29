@@ -22,7 +22,11 @@
     "1 teaspoon multicolored candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219127/cherry-tart-pops/"
 }

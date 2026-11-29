@@ -20,7 +20,12 @@
     "Ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "roasted",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244402/slow-roasted-potato-salad-with-bacon/"
 }

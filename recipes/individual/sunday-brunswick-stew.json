@@ -24,7 +24,12 @@
     "1 (18 ounce) bottle hickory-flavored barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228639/sunday-brunswick-stew/"
 }

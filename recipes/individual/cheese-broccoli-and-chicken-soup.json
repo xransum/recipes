@@ -16,7 +16,11 @@
     "4 cups uncooked instant rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83660/cheese-broccoli-and-chicken-soup/"
 }

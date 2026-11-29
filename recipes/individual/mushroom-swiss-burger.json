@@ -16,7 +16,11 @@
     "6 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143896/mushroom-swiss-burger/"
 }

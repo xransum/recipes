@@ -17,7 +17,9 @@
     "1 pound kielbasa sausage, cut into 1 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22397/sausage-smothered-in-red-cabbage/"
 }

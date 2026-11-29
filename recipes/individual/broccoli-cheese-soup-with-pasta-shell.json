@@ -21,7 +21,13 @@
     "Horizon Organic Shreds shredded Cheddar cheese, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241906/broccoli-cheese-soup-with-pasta-shell/"
 }

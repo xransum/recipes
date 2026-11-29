@@ -16,7 +16,11 @@
     "1 pound uncooked pasta, cooked according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11868/onion-pasta/"
 }

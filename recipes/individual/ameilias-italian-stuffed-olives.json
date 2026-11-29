@@ -28,7 +28,11 @@
     "vegetable oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48498/ameilias-italian-stuffed-olives/"
 }

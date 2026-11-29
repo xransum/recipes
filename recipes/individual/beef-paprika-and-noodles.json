@@ -21,7 +21,9 @@
     "1 (16 ounce) package egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235705/beef-paprika-and-noodles/"
 }

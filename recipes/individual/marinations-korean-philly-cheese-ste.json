@@ -20,7 +20,12 @@
     "4 sandwich rolls, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "cheese",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247344/marinations-korean-philly-cheese-ste/"
 }

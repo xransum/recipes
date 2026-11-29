@@ -19,7 +19,12 @@
     "Thai basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247010/egg-and-edamame-brown-rice-bowl/"
 }

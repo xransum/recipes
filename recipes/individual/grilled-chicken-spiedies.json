@@ -25,7 +25,11 @@
     "6 Italian-style hoagie buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228371/grilled-chicken-spiedies/"
 }

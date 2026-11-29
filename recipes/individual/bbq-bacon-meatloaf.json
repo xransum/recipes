@@ -21,7 +21,12 @@
     "1 (18 ounce) bottle barbeque sauce (such as Sweet Baby Ray's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239071/bbq-bacon-meatloaf/"
 }

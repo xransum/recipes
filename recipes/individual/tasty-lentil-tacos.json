@@ -17,7 +17,9 @@
     "12 taco shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222610/tasty-lentil-tacos/"
 }

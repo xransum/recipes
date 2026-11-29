@@ -25,7 +25,14 @@
     "1 1/2 quarts chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "potato",
+    "pumpkin",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25720/spicy-pumpkin-and-sweet-potato-soup/"
 }

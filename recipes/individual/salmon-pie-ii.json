@@ -29,7 +29,11 @@
     "2 cups cubed tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21707/salmon-pie-ii/"
 }

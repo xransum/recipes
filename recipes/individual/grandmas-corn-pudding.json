@@ -15,7 +15,10 @@
     "2 (14.75 ounce) cans cream-style corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15985/grandmas-corn-pudding/"
 }

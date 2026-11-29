@@ -15,7 +15,12 @@
     "2 1/2 pounds jumbo chicken wings, tips removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234342/oriental-spicy-chicken-wings/"
 }

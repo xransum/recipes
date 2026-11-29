@@ -28,7 +28,15 @@
     "3 habanero peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "sauce",
+    "spicy",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234526/blackberry-habanero-bbq-sauce/"
 }

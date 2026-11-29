@@ -22,7 +22,9 @@
     "4 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44245/tangy-hawaiian-chicken/"
 }

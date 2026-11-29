@@ -13,7 +13,11 @@
     "3 slices Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23827/amys-triple-decker-turkey-bacon-sand/"
 }

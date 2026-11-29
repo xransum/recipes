@@ -18,7 +18,12 @@
     "7 (1.4 ounce) bars chocolate covered toffee bar, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17922/toffee-bar-cheesecake/"
 }

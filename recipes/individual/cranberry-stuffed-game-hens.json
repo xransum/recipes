@@ -35,7 +35,10 @@
     "2 tablespoons maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239049/cranberry-stuffed-game-hens/"
 }

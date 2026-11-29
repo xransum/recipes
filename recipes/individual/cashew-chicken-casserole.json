@@ -15,7 +15,11 @@
     "1 cup cashew nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16553/cashew-chicken-casserole/"
 }

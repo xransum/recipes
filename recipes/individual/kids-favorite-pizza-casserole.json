@@ -16,7 +16,14 @@
     "1 pound shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231064/kids-favorite-pizza-casserole/"
 }

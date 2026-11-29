@@ -22,7 +22,11 @@
     "1/2 (10.75 ounce) can milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214765/crazy-good-stuffing-and-baked-chops/"
 }

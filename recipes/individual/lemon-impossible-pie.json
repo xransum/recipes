@@ -14,7 +14,11 @@
     "1 2/3 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19840/lemon-impossible-pie/"
 }

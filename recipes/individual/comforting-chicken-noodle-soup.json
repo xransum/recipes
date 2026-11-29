@@ -33,7 +33,11 @@
     "1/4 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220092/comforting-chicken-noodle-soup/"
 }

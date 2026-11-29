@@ -13,7 +13,10 @@
     "1/2 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149032/carrot-sweet-potato-mash/"
 }

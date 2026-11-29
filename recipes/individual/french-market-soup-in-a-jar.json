@@ -19,7 +19,12 @@
     "1 pound dried red beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22824/french-market-soup-in-a-jar/"
 }

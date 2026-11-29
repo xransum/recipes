@@ -11,7 +11,11 @@
     "1 fluid ounce brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32674/italian-stallion/"
 }

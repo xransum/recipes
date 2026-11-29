@@ -23,7 +23,10 @@
     "1 tomato, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228318/authentic-elvis-burgers/"
 }

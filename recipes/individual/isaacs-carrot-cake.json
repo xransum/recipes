@@ -20,7 +20,11 @@
     "1 teaspoon grated orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240469/isaacs-carrot-cake/"
 }

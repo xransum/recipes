@@ -13,7 +13,11 @@
     "1 splash orange juice (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244668/sour-berry-blast-slushy/"
 }

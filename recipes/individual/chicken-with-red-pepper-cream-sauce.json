@@ -20,7 +20,13 @@
     "1 cup fat-free evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72570/chicken-with-red-pepper-cream-sauce/"
 }

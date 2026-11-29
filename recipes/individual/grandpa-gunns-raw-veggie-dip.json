@@ -15,7 +15,10 @@
     "1/2 teaspoon Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24588/grandpa-gunns-raw-veggie-dip/"
 }

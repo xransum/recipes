@@ -18,7 +18,10 @@
     "3 tablespoons cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97697/herb-cheese-pretzels/"
 }

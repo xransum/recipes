@@ -20,7 +20,10 @@
     "1 (10 ounce) bag fresh baby spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228894/balsamic-tuna-salad/"
 }

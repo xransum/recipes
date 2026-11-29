@@ -14,7 +14,9 @@
     "6 (1.45 ounce) bars dark chocolate candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18404/toffee-ii/"
 }

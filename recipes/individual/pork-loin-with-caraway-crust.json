@@ -15,7 +15,9 @@
     "3 pounds boneless pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70279/pork-loin-with-caraway-crust/"
 }

@@ -13,7 +13,10 @@
     "1/2 teaspoon dried dill weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46479/chicken-with-lime-butter/"
 }

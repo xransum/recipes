@@ -26,7 +26,12 @@
     "8 ounces turkey ham, diced, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237776/smoky-penne-and-cheese-with-ham-and-k/"
 }

@@ -20,7 +20,11 @@
     "2 cups bean sprouts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231376/shrimp-stirfry/"
 }

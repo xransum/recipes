@@ -13,7 +13,10 @@
     "2 cloves garlic, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165470/asparagus-with-garlic-and-onions/"
 }

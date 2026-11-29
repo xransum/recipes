@@ -18,7 +18,10 @@
     "2 pounds ground pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16539/italian-style-sausage/"
 }

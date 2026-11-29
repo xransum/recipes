@@ -18,7 +18,9 @@
     "3 drops red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24310/rich-delights/"
 }

@@ -31,7 +31,12 @@
     "2 tomatoes, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "french",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244961/bo-luc-lac-french-vietnamese-shaking/"
 }

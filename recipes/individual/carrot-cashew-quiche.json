@@ -20,7 +20,12 @@
     "1 (9 inch) pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86963/carrot-cashew-quiche/"
 }

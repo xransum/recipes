@@ -17,7 +17,10 @@
     "1 teaspoon onion salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233982/my-sloppy-joes/"
 }

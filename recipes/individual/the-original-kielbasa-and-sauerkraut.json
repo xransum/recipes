@@ -10,7 +10,9 @@
     "5 links kielbasa sausage, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230527/the-original-kielbasa-and-sauerkraut/"
 }

@@ -10,7 +10,10 @@
     "1 teaspoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73939/pickled-cheese/"
 }

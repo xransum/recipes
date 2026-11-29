@@ -16,7 +16,11 @@
     "12 (1 ounce) cooked meatballs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240333/spaghetti-and-meatballs-muffin-bites/"
 }

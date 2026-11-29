@@ -22,7 +22,11 @@
     "1/3 cup chopped peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10492/chocolate-peanut-butter-dreams/"
 }

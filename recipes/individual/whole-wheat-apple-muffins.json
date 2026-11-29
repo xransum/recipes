@@ -19,7 +19,10 @@
     "1 cup chopped apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6897/whole-wheat-apple-muffins/"
 }

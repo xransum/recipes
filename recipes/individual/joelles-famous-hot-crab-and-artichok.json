@@ -22,7 +22,12 @@
     "2 (1 pound) loaves sourdough bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21367/joelles-famous-hot-crab-and-artichok/"
 }

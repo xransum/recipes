@@ -16,7 +16,10 @@
     "1 (3 ounce) package sunflower seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232432/broccoli-raisin-salad/"
 }

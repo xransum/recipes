@@ -17,7 +17,12 @@
     "Sharp Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "italian",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234540/breakfast-bruschetta/"
 }

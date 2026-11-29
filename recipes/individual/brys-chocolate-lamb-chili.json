@@ -23,7 +23,11 @@
     "4 cups red beans, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68757/brys-chocolate-lamb-chili/"
 }

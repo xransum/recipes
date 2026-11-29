@@ -12,7 +12,10 @@
     "flour for dusting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175600/super-easy-scones/"
 }

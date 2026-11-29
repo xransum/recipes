@@ -18,7 +18,11 @@
     "1 slice thick-cut prosciutto, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256963/prosciutto-egg-cups/"
 }

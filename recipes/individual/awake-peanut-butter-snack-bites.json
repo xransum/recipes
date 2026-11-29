@@ -13,7 +13,10 @@
     "2 ounces BAKER'S White Chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246883/awake-peanut-butter-snack-bites/"
 }

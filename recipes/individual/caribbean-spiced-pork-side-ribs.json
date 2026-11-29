@@ -20,7 +20,9 @@
     "1 rack pork spareribs, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107487/caribbean-spiced-pork-side-ribs/"
 }

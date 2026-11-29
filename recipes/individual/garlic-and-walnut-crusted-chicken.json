@@ -30,7 +30,11 @@
     "1 pomegranate, seeds only (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230584/garlic-and-walnut-crusted-chicken/"
 }

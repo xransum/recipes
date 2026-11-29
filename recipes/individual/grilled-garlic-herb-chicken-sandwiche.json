@@ -21,7 +21,12 @@
     "Black pepper (to taste)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247180/grilled-garlic-herb-chicken-sandwiche/"
 }

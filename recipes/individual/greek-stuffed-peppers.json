@@ -15,7 +15,10 @@
     "8 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189201/greek-stuffed-peppers/"
 }

@@ -19,7 +19,11 @@
     "1 (10 ounce) can whole kernel corn, drained (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53224/spanish-rice-original/"
 }

@@ -22,7 +22,10 @@
     "6  egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80902/alannahs-chocolate-galaxy/"
 }

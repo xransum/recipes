@@ -13,7 +13,12 @@
     "1 (29 ounce) can sliced peaches, juice reserved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18435/lazy-peach-cobbler/"
 }

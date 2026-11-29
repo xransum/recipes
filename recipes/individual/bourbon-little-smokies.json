@@ -13,7 +13,9 @@
     "1 (14 ounce) package beef smoky cocktail sausages"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219926/bourbon-little-smokies/"
 }

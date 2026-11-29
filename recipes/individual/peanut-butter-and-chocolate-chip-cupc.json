@@ -20,7 +20,11 @@
     "1/2 cup semisweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255300/peanut-butter-and-chocolate-chip-cupc/"
 }

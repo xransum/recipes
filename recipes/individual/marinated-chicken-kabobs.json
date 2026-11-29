@@ -19,7 +19,10 @@
     "1  green bell pepper, cut into large chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37333/marinated-chicken-kabobs/"
 }

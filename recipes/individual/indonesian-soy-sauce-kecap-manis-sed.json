@@ -10,7 +10,11 @@
     "8 bay leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208259/indonesian-soy-sauce-kecap-manis-sed/"
 }

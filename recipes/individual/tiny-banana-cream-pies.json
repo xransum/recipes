@@ -9,7 +9,10 @@
     "5 (1/2-inch) slices banana"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256313/tiny-banana-cream-pies/"
 }

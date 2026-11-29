@@ -20,7 +20,9 @@
     "1 tablespoon chopped fresh tarragon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212346/creamy-mustard-and-tarragon-chicken/"
 }

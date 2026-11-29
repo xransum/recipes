@@ -21,7 +21,12 @@
     "1 (1 pound) flat iron steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159324/citrus-ginger-flat-iron-steak/"
 }

@@ -23,7 +23,10 @@
     "3 tablespoons prepared mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16669/fried-chicken-tenders/"
 }

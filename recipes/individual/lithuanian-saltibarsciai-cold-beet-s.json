@@ -13,7 +13,10 @@
     "1 bunch fresh dill, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215037/lithuanian-saltibarsciai-cold-beet-s/"
 }

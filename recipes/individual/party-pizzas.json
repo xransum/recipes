@@ -14,7 +14,10 @@
     "1 (16 ounce) package cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17138/party-pizzas/"
 }

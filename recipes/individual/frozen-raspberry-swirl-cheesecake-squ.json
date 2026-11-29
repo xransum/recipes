@@ -23,7 +23,14 @@
     "1 (10 ounce) package frozen raspberries, partially thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143336/frozen-raspberry-swirl-cheesecake-squ/"
 }

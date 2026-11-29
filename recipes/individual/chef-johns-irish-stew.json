@@ -26,7 +26,12 @@
     "1/4 cup chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236603/chef-johns-irish-stew/"
 }

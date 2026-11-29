@@ -18,7 +18,11 @@
     "1 (1 ounce) package ranch dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13376/tortilla-and-bean-soup/"
 }

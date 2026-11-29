@@ -20,7 +20,11 @@
     "Shredded cheese, sour cream, chopped tomato, cilantro, green onions, shredded lettuce, lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247151/baked-chicken-and-rice-chimichangas/"
 }

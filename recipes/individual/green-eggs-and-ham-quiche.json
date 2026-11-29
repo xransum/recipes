@@ -16,7 +16,11 @@
     "1  tomato, thickly sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/181588/green-eggs-and-ham-quiche/"
 }

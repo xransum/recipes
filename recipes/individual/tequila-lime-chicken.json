@@ -15,7 +15,10 @@
     "3 ounces shredded Mexican-style cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239151/tequila-lime-chicken/"
 }

@@ -25,7 +25,13 @@
     "1 package microgreens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "potato",
+    "roasted",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255321/jacobs-grilled-cajun-salmon-with-roa/"
 }

@@ -15,7 +15,10 @@
     "1 box toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142584/bacon-wrapped-pineapple-bites/"
 }

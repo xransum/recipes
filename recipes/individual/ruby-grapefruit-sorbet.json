@@ -16,7 +16,12 @@
     "1 large ruby or pink grapefruit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/ruby-grapefruit-sorbet.html"
 }

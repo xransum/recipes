@@ -21,7 +21,13 @@
     "2 cups carrots, peeled and diced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125552/harvest-pork-stew/"
 }

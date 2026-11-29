@@ -21,7 +21,11 @@
     "1 tablespoon soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45932/sesame-tuna-with-soy-miso-dressing/"
 }

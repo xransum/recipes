@@ -23,7 +23,10 @@
     "1 (8 ounce) package shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233686/tex-mex-chicken-casserole/"
 }

@@ -22,7 +22,10 @@
     "1 teaspoon ground coriander"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230474/roast-chicken-by-kevin-sbraga/"
 }

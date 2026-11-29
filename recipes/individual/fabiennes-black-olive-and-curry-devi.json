@@ -17,7 +17,12 @@
     "1 garlic clove, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236512/fabiennes-black-olive-and-curry-devi/"
 }

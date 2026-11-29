@@ -10,7 +10,10 @@
     "4 fluid ounces chocolate milk, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235462/chocolate-amnesia/"
 }

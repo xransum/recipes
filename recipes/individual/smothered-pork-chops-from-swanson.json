@@ -15,7 +15,10 @@
     "2 cloves garlic, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244588/smothered-pork-chops-from-swanson/"
 }

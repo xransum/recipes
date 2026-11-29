@@ -14,7 +14,9 @@
     "ground white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256183/chef-bills-green-bean-almondine-with/"
 }

@@ -12,7 +12,11 @@
     "3 vegetarian burger patties (such as Gardenburger), thawed and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236041/healthy-egg-muffins/"
 }

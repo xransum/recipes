@@ -10,7 +10,13 @@
     "1 (12 fluid ounce) can or bottle lemon-lime flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22278/easy-fruit-cobbler-cake/"
 }

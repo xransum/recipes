@@ -25,7 +25,11 @@
     "1 tablespoon cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150781/turkey-patties-with-cranberry-cream-s/"
 }

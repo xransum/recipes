@@ -15,7 +15,11 @@
     "2 Fresno chile peppers, sliced into rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255075/cheese-and-vegetable-noodle-medley/"
 }

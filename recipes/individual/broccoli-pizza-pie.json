@@ -21,7 +21,13 @@
     "1 (14 ounce) jar pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "pizza",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25329/broccoli-pizza-pie/"
 }

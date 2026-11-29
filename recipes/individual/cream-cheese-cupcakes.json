@@ -14,7 +14,10 @@
     "3 1/2 cups apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8259/cream-cheese-cupcakes/"
 }

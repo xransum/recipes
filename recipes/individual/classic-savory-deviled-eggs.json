@@ -14,7 +14,10 @@
     "12 sprigs fresh dill (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228129/classic-savory-deviled-eggs/"
 }

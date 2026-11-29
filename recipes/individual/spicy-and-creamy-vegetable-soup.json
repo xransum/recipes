@@ -27,7 +27,13 @@
     "1/2 bunch kale, stemmed and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228493/spicy-and-creamy-vegetable-soup/"
 }

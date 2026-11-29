@@ -15,7 +15,11 @@
     "2 cups mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84745/steffs-shepherd-pie/"
 }

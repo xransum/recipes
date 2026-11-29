@@ -11,7 +11,9 @@
     "1/2 cup chocolate-covered peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256126/messy-delights/"
 }

@@ -17,7 +17,12 @@
     "2 apples, peeled and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pasta",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256080/apple-and-cinnamon-spaghetti-squash/"
 }

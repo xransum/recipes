@@ -12,7 +12,11 @@
     "1 (10.75 ounce) can condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175773/cream-of-mushroom-and-soy-sauce-pork/"
 }

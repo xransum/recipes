@@ -11,7 +11,10 @@
     "10 (10 inch) flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21036/tortilla-wraps/"
 }

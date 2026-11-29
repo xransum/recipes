@@ -18,7 +18,12 @@
     "1/2 teaspoon curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256417/artichoke-jalapeno-hummus-dip/"
 }

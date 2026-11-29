@@ -21,7 +21,10 @@
     "1/4 cup apple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7005/applesauce-raisin-bread/"
 }

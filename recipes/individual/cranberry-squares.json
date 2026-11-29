@@ -16,7 +16,10 @@
     "2 cups cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71817/cranberry-squares/"
 }

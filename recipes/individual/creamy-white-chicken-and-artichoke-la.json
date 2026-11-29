@@ -19,7 +19,12 @@
     "12 lasagna noodles, cooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217196/creamy-white-chicken-and-artichoke-la/"
 }

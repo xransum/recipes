@@ -13,7 +13,11 @@
     "1/2 cup half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20211/creamy-hot-cocoa/"
 }

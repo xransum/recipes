@@ -18,7 +18,11 @@
     "1/4 cup chopped parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14168/artichoke-rice-salad/"
 }

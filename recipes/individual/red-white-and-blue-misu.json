@@ -15,7 +15,9 @@
     "1 (4 ounce) bar dark chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133756/red-white-and-blue-misu/"
 }

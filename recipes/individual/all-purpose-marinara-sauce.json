@@ -22,7 +22,13 @@
     "1 teaspoon cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "sauce",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79774/all-purpose-marinara-sauce/"
 }

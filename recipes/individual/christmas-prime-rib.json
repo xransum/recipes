@@ -23,7 +23,10 @@
     "1 teaspoon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219587/christmas-prime-rib/"
 }

@@ -24,7 +24,11 @@
     "4 wedges lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73257/tandoori-chicken-salad/"
 }

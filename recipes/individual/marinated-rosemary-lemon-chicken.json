@@ -13,7 +13,10 @@
     "1  lemon, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8952/marinated-rosemary-lemon-chicken/"
 }

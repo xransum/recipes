@@ -22,7 +22,12 @@
     "1/2 cup crushed pineapple, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7321/pineapple-layer-cake/"
 }

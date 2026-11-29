@@ -13,7 +13,12 @@
     "8 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228752/chicken-walnut-cheese-wrapped-in-baco/"
 }

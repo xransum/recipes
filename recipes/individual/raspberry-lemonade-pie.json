@@ -15,7 +15,12 @@
     "2 (6 ounce) HONEY MAID Graham Pie Crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "drinks",
+    "fruit",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/194340/raspberry-lemonade-pie/"
 }

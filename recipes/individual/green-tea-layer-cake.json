@@ -26,7 +26,11 @@
     "1 ½ teaspoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53655/green-tea-layer-cake/"
 }

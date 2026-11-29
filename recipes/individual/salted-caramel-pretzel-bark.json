@@ -14,7 +14,10 @@
     "sea salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240648/salted-caramel-pretzel-bark/"
 }

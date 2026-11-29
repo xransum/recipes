@@ -12,7 +12,10 @@
     "1/4 cup honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241760/easy-energy-balls/"
 }

@@ -19,7 +19,11 @@
     "1 cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233124/whoa-momma-fried-green-tomatoes/"
 }

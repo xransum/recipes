@@ -18,7 +18,10 @@
     "2 pounds medium shrimp - peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12703/shrimp-creole-i/"
 }

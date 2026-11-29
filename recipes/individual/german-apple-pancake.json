@@ -23,7 +23,11 @@
     "1 large tart apple - peeled, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23900/german-apple-pancake/"
 }

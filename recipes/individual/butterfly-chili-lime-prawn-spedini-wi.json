@@ -21,7 +21,14 @@
     "1 jalapeno pepper, seeded and minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "sauce",
+    "seafood",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216189/butterfly-chili-lime-prawn-spedini-wi/"
 }

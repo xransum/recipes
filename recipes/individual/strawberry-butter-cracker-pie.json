@@ -19,7 +19,11 @@
     "2 cups fresh strawberries, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20085/strawberry-butter-cracker-pie/"
 }

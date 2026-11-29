@@ -18,7 +18,10 @@
     "8 cups unbleached flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20179/honey-multigrain-bread/"
 }

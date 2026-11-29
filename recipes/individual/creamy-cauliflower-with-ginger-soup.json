@@ -26,7 +26,11 @@
     "Garnish: 1 seared sea scallop for each bowl of soup*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77934/creamy-cauliflower-with-ginger-soup/"
 }

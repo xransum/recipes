@@ -27,7 +27,13 @@
     "1/2 teaspoon baking soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8171/cream-cheese-coffee-cake-i/"
 }

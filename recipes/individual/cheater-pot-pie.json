@@ -16,7 +16,10 @@
     "1 (10 ounce) can refrigerated layered biscuits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18370/cheater-pot-pie/"
 }

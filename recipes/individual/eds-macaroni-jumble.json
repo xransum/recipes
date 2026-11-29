@@ -20,7 +20,10 @@
     "1/2 cup grated Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236589/eds-macaroni-jumble/"
 }

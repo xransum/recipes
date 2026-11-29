@@ -11,7 +11,10 @@
     "1 (3 ounce) package gummy worms candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219101/worm-punch/"
 }

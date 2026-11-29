@@ -23,7 +23,9 @@
     "2 3/4 cups all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18066/herman-applesauce-doughnuts/"
 }

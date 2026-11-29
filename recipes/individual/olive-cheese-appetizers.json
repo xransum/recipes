@@ -13,7 +13,10 @@
     "1 (6 ounce) can black olives, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15848/olive-cheese-appetizers/"
 }

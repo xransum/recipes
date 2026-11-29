@@ -21,7 +21,11 @@
     "1 (16 ounce) package penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11935/ryans-fantastic-spaghetti-sauce/"
 }

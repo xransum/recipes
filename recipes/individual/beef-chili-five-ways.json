@@ -14,7 +14,10 @@
     "Shredded Cheddar cheese, chopped fresh cilantro, minced green onion (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232637/beef-chili-five-ways/"
 }

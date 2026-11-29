@@ -16,7 +16,12 @@
     "1 pinch sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237376/funfetti-cake-batter-rice-krispies/"
 }

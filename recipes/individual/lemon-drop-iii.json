@@ -11,7 +11,11 @@
     "1 fluid ounce triple sec"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145849/lemon-drop-iii/"
 }

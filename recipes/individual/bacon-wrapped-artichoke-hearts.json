@@ -12,7 +12,9 @@
     "20 toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234431/bacon-wrapped-artichoke-hearts/"
 }

@@ -18,7 +18,13 @@
     "1 pound salmon fillet"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242145/grilled-salmon-with-pesto-crust/"
 }

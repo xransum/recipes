@@ -15,7 +15,11 @@
     "1 medium tomato - peeled, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17123/shrimp-spread-i/"
 }

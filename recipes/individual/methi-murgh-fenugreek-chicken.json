@@ -24,7 +24,10 @@
     "1/2 teaspoon garam masala"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212719/methi-murgh-fenugreek-chicken/"
 }

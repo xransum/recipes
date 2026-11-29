@@ -19,7 +19,11 @@
     "2 tablespoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23372/pepper-rice-and-confetti-beef/"
 }

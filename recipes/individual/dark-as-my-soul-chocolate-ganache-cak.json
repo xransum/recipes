@@ -41,7 +41,12 @@
     "1 cup chopped bittersweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255948/dark-as-my-soul-chocolate-ganache-cak/"
 }

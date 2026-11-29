@@ -20,7 +20,10 @@
     "2 pounds leg of lamb"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230176/awesome-herb-roast-leg-of-lamb/"
 }

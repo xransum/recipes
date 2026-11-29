@@ -20,7 +20,12 @@
     "1/2 cup flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9754/almond-raspberry-meringue-bars/"
 }

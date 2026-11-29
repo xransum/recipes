@@ -14,7 +14,9 @@
     "1 cup instant mashed potato flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39837/tater-dipped-eggplant/"
 }

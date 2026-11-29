@@ -14,7 +14,11 @@
     "7 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66295/eunahs-korean-style-seaweed-soup/"
 }

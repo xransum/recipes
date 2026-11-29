@@ -20,7 +20,12 @@
     "1 (14.5 ounce) can chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21371/oyster-and-cornbread-dressing/"
 }

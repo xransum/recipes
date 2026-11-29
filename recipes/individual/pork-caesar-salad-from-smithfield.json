@@ -18,7 +18,10 @@
     "Fresh ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244484/pork-caesar-salad-from-smithfield/"
 }

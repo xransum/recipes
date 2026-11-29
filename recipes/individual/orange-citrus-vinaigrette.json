@@ -13,7 +13,11 @@
     "1 teaspoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152168/orange-citrus-vinaigrette/"
 }

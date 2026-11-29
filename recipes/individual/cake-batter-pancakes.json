@@ -22,7 +22,11 @@
     "Additional candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234265/cake-batter-pancakes/"
 }

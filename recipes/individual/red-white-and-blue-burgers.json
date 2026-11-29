@@ -12,7 +12,9 @@
     "4 ounces crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168192/red-white-and-blue-burgers/"
 }

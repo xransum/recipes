@@ -12,7 +12,11 @@
     "Freshly cut vegetables, corn or potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245069/hidden-valley-bacon-cheddar-dip/"
 }

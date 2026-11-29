@@ -12,7 +12,10 @@
     "8 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229223/grandwich-breakfast-sandwiches/"
 }

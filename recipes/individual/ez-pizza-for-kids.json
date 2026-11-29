@@ -15,7 +15,11 @@
     "1 cup shredded Mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143016/ez-pizza-for-kids/"
 }

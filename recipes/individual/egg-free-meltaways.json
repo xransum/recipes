@@ -12,7 +12,10 @@
     "1 1/2 cups margarine, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11575/egg-free-meltaways/"
 }

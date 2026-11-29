@@ -12,7 +12,11 @@
     "2 teaspoons teriyaki sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "stir-fry",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25276/stir-fried-asparagus/"
 }

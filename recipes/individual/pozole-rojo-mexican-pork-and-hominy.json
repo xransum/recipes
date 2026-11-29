@@ -29,7 +29,11 @@
     "4 limes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257061/pozole-rojo-mexican-pork-and-hominy/"
 }

@@ -21,7 +21,11 @@
     "8 fluid ounces root beer, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17867/root-beer-cake-ii/"
 }

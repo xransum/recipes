@@ -11,7 +11,10 @@
     "1 cup queso fresco, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143617/pupusas-de-queso-cheese-stuffed-tort/"
 }

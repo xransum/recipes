@@ -18,7 +18,12 @@
     "1 (10 ounce) package green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16179/corned-beef-casserole/"
 }

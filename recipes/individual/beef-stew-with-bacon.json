@@ -27,7 +27,12 @@
     "1 Tbs. minced fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-stew-with-bacon.html"
 }

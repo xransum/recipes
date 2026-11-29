@@ -27,7 +27,14 @@
     "finely grated Parmigiano-Reggiano (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fruit",
+    "pasta",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220057/slow-braised-beef-and-cherry-tomato-s/"
 }

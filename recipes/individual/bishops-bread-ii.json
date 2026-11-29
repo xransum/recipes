@@ -24,7 +24,10 @@
     "2 cups chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25212/bishops-bread-ii/"
 }

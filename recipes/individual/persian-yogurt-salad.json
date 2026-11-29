@@ -11,7 +11,11 @@
     "1 cucumber - peeled, seeded, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30220/persian-yogurt-salad/"
 }

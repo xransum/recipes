@@ -19,7 +19,12 @@
     "1 hard-cooked egg, peeled and sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60908/joys-green-banana-salad/"
 }

@@ -15,7 +15,10 @@
     "Ranch-Style Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151616/creamy-ranch-pork-chops-and-rice/"
 }

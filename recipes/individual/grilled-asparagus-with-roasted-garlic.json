@@ -18,7 +18,15 @@
     "4 slices sourdough bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "grilled",
+    "roasted",
+    "sauce",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18292/grilled-asparagus-with-roasted-garlic/"
 }

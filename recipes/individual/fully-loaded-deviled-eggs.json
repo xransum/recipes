@@ -22,7 +22,10 @@
     "1/4 teaspoon paprika, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223491/fully-loaded-deviled-eggs/"
 }

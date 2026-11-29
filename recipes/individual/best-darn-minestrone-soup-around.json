@@ -26,7 +26,11 @@
     "1/2 cup grated Parmesan cheese for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50901/best-darn-minestrone-soup-around/"
 }

@@ -20,7 +20,12 @@
     "1 pears - peeled, cored and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9237/winter-fruit-salad-with-lemon-poppyse/"
 }

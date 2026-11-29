@@ -16,7 +16,11 @@
     "6 chicken legs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8596/mediterranean-lemon-chicken/"
 }

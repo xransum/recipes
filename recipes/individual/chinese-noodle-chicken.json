@@ -16,7 +16,11 @@
     "1/4 cup teriyaki sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8859/chinese-noodle-chicken/"
 }

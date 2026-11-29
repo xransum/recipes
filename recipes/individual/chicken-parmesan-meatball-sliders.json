@@ -19,7 +19,12 @@
     "12 slider rolls, halved horizontally"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241772/chicken-parmesan-meatball-sliders/"
 }

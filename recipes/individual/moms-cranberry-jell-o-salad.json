@@ -16,7 +16,10 @@
     "1 apple, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238108/moms-cranberry-jell-o-salad/"
 }

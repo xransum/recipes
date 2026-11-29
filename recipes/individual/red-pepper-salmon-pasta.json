@@ -20,7 +20,13 @@
     "1 (8 ounce) package angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11700/red-pepper-salmon-pasta/"
 }

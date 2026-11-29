@@ -23,7 +23,12 @@
     "1 ½ cups whole wheat flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222791/cream-cheese-and-almond-wheat-bread/"
 }

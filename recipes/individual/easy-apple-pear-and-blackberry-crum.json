@@ -15,7 +15,13 @@
     "1 cup blackberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229136/easy-apple-pear-and-blackberry-crum/"
 }

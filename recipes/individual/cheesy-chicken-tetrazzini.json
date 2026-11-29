@@ -26,7 +26,11 @@
     "1 cup shredded Jarlsberg cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85965/cheesy-chicken-tetrazzini/"
 }

@@ -16,7 +16,11 @@
     "1 tablespoon cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86373/mushrooms-in-white-wine-sauce/"
 }

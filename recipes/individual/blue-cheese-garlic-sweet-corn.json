@@ -13,7 +13,11 @@
     "1 cup crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222176/blue-cheese-garlic-sweet-corn/"
 }

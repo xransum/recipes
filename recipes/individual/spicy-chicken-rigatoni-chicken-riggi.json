@@ -21,7 +21,11 @@
     "1 small bunch fresh basil leaves, torn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245282/spicy-chicken-rigatoni-chicken-riggi/"
 }

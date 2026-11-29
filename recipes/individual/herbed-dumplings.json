@@ -16,7 +16,10 @@
     "3/4 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87270/herbed-dumplings/"
 }

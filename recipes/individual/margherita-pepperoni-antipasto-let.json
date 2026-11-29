@@ -13,7 +13,9 @@
     "24 leaves Boston or Bibb lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235123/margherita-pepperoni-antipasto-let/"
 }

@@ -12,7 +12,12 @@
     "3/4 cup frozen raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232843/peach-sangria-with-raspberries/"
 }

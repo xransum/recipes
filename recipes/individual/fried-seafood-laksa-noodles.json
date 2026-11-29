@@ -20,7 +20,10 @@
     "18 ounces fresh rice noodles, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247224/fried-seafood-laksa-noodles/"
 }

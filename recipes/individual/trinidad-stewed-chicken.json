@@ -22,7 +22,10 @@
     "1 tablespoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83421/trinidad-stewed-chicken/"
 }

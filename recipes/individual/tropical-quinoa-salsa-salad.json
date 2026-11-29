@@ -27,7 +27,13 @@
     "1 jalapeno pepper, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "salad",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236684/tropical-quinoa-salsa-salad/"
 }

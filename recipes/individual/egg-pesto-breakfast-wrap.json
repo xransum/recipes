@@ -20,7 +20,15 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "italian",
+    "pork",
+    "sandwich",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/182811/egg-pesto-breakfast-wrap/"
 }

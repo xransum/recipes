@@ -9,7 +9,10 @@
     "2 large eggs, beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241223/moms-kimchi-egg/"
 }

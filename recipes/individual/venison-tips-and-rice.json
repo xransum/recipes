@@ -13,7 +13,10 @@
     "1 (6.8 ounce) package beef flavored rice mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83744/venison-tips-and-rice/"
 }

@@ -32,7 +32,12 @@
     "2 cups shucked oysters with their liquor"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "seafood",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218907/the-very-best-family-style-oyster-dre/"
 }

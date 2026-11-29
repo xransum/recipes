@@ -21,7 +21,9 @@
     "1 (12 ounce) package white chocolate morsels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231982/kerris-concoction-sweet-snack-mix/"
 }

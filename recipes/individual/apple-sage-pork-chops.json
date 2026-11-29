@@ -22,7 +22,10 @@
     "1 tablespoon brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241941/apple-sage-pork-chops/"
 }

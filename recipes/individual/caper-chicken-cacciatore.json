@@ -20,7 +20,11 @@
     "8 ounces pepperoni sausage, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8993/caper-chicken-cacciatore/"
 }

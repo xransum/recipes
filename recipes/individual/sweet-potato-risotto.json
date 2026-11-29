@@ -23,7 +23,13 @@
     "1 lime, zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "italian",
+    "potato",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255018/sweet-potato-risotto/"
 }

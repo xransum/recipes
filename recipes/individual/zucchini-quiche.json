@@ -19,7 +19,11 @@
     "1 zucchini, sliced into rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22513/zucchini-quiche/"
 }

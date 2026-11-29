@@ -13,7 +13,9 @@
     "1 (16 ounce) package fresh strawberries, hulled and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232414/the-girls-chicken-sandwiches/"
 }

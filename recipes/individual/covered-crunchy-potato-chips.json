@@ -13,7 +13,11 @@
     "1 tablespoon sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236404/covered-crunchy-potato-chips/"
 }

@@ -18,7 +18,10 @@
     "3 dried whole red chilies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149229/taiwanese-style-three-cup-chicken/"
 }

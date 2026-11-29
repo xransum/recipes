@@ -22,7 +22,11 @@
     "20 fluid ounces tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155546/chili---the-heat-is-on/"
 }

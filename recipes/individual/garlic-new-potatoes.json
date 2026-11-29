@@ -9,7 +9,11 @@
     "4 cups small new potatoes cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177547/garlic-new-potatoes/"
 }

@@ -21,7 +21,10 @@
     "1 (8 ounce) package uncooked egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50757/beef-and-mushroom-stroganoff-aussie/"
 }

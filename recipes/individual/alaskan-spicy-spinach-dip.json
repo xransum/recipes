@@ -12,7 +12,11 @@
     "3 cups spinach, rinsed and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19700/alaskan-spicy-spinach-dip/"
 }

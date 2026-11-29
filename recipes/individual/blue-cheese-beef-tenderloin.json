@@ -17,7 +17,10 @@
     "1 1/2 teaspoons Worcestershire sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30575/blue-cheese-beef-tenderloin/"
 }

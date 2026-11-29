@@ -13,7 +13,10 @@
     "1/2 teaspoon lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241728/bacon-garlic-green-beans/"
 }

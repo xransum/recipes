@@ -20,7 +20,10 @@
     "3 tablespoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159370/byrdhouse-spicy-chicken-and-peaches/"
 }

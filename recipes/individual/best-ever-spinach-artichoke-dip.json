@@ -13,7 +13,10 @@
     "1 cup Alfredo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79844/best-ever-spinach-artichoke-dip/"
 }

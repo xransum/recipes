@@ -16,7 +16,11 @@
     "1 pound deli roast beef, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220776/dill-cream-cheese-roast-beef-and-cuc/"
 }

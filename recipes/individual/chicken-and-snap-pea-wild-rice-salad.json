@@ -25,7 +25,11 @@
     "1/2 cup toasted slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214960/chicken-and-snap-pea-wild-rice-salad/"
 }

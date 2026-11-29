@@ -16,7 +16,12 @@
     "Coarse colored sugar (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254291/hot-chocolate-truffles/"
 }

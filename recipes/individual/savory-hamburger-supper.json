@@ -15,7 +15,10 @@
     "1 (7.25 ounce) package macaroni and cheese mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236921/savory-hamburger-supper/"
 }

@@ -29,7 +29,13 @@
     "1 (8.5 ounce) package coleslaw mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161462/chipotle-tilapia-tacos-with-mango-cil/"
 }

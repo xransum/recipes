@@ -22,7 +22,10 @@
     "1 fresh tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76295/duck-cassoulet/"
 }

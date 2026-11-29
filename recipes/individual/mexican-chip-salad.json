@@ -15,7 +15,11 @@
     "1/2 (14.5 ounce) package tortilla chips, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233912/mexican-chip-salad/"
 }

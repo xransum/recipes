@@ -18,7 +18,11 @@
     "Salt and black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255965/cheesy-one-pan-mac-and-cheese-from-ba/"
 }

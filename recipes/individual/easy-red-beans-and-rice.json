@@ -18,7 +18,11 @@
     "1/2 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34419/easy-red-beans-and-rice/"
 }

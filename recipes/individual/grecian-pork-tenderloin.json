@@ -14,7 +14,9 @@
     "2 (1 pound) pork tenderloins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14951/grecian-pork-tenderloin/"
 }

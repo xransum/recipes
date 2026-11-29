@@ -15,7 +15,10 @@
     "1 teaspoon butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133896/super-scrambled-eggs-number-one/"
 }

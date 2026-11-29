@@ -22,7 +22,10 @@
     "1 green onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75981/ashleys-chicken-katsu-with-tonkatsu/"
 }

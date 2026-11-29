@@ -22,7 +22,13 @@
     "1 large Hass avocado, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "mexican",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255814/mexican-style-shrimp-cocktail/"
 }

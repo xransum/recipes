@@ -15,7 +15,10 @@
     "2 medium tomatoes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8684/chicken-as-you-like-it/"
 }

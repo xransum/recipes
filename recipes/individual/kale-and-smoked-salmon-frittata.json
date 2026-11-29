@@ -18,7 +18,13 @@
     "3 ounces crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "grilled",
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242504/kale-and-smoked-salmon-frittata/"
 }

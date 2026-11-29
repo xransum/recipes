@@ -15,7 +15,11 @@
     "2 (12 fluid ounce) cans spinach, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15487/spinach-dip-ii/"
 }

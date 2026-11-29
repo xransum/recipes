@@ -18,7 +18,11 @@
     "2 tablespoons olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83419/chicken-breast-stuffed-with-spinach-b/"
 }

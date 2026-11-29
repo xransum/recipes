@@ -20,7 +20,11 @@
     "1 (16 ounce) package dry flat rice noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233624/chicken-adobo-with-noodles-filipino-m/"
 }

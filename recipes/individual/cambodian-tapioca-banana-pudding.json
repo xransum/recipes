@@ -15,7 +15,12 @@
     "3/4 cup coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99919/cambodian-tapioca-banana-pudding/"
 }

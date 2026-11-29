@@ -16,7 +16,11 @@
     "3 cups broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247159/weeknight-noodle-bowl/"
 }

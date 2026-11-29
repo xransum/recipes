@@ -13,7 +13,11 @@
     "4 cups seasoned croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27022/party-hit-creamy-pumpkin-soup/"
 }

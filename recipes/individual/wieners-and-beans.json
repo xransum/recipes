@@ -12,7 +12,10 @@
     "2 (16 ounce) cans baked beans with pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21341/wieners-and-beans/"
 }

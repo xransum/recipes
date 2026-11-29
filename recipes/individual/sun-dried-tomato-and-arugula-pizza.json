@@ -13,7 +13,12 @@
     "2 cups chopped arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61914/sun-dried-tomato-and-arugula-pizza/"
 }

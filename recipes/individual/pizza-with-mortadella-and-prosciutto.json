@@ -17,7 +17,12 @@
     "Fresno chile peppers, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239550/pizza-with-mortadella-and-prosciutto/"
 }

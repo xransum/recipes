@@ -24,7 +24,11 @@
     "6 (6 inch) corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "slow-cooker",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232121/easy-slow-cooker-enchiladas/"
 }

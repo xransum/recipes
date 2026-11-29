@@ -21,7 +21,11 @@
     "2 (15.25 ounce) cans whole kernel corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246239/beef-tips-and-gravy/"
 }

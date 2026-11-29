@@ -17,7 +17,13 @@
     "1 tablespoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "citrus",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10941/chocolate-orange-cookies/"
 }

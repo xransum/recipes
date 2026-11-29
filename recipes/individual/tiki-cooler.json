@@ -18,7 +18,10 @@
     "cocktail umbrellas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246986/tiki-cooler/"
 }

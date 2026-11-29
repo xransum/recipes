@@ -17,7 +17,11 @@
     "6 ounces mozzarella cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22669/onion-and-sausage-pizza/"
 }

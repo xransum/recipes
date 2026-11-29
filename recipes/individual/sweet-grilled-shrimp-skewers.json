@@ -21,7 +21,11 @@
     "wooden skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67002/sweet-grilled-shrimp-skewers/"
 }

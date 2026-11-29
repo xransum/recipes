@@ -31,7 +31,13 @@
     "1 (1 ounce) square semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7384/chocolate-cappuccino-cheesecake/"
 }

@@ -20,7 +20,11 @@
     "1 (12 fluid ounce) can or bottle caffeinated citrus-flavored soda (such as Mountain Dew)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223402/apple-walnut-cinnamon-rolls/"
 }

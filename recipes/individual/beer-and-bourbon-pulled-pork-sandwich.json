@@ -31,7 +31,9 @@
     "6 crusty bread rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235167/beer-and-bourbon-pulled-pork-sandwich/"
 }

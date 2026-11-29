@@ -12,7 +12,11 @@
     "1 tablespoon fresh thyme leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31540/lemon-thyme-rice/"
 }

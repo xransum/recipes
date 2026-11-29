@@ -19,7 +19,11 @@
     "1 tablespoon sweet pickle relish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8791/veggies-and-chicken-in-cream-sauce/"
 }

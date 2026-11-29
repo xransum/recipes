@@ -24,7 +24,10 @@
     "3 whole vanilla beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245402/vanillekipferl/"
 }

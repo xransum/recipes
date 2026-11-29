@@ -27,7 +27,12 @@
     "1/2 teaspoon Kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220908/pauls-shrimp-and-grits/"
 }

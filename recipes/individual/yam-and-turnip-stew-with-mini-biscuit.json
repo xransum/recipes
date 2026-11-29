@@ -29,7 +29,11 @@
     "1 cup vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216708/yam-and-turnip-stew-with-mini-biscuit/"
 }

@@ -13,7 +13,10 @@
     "1 1/2 teaspoons red pepper flakes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242104/dry-rub-for-ribs-or-chicken/"
 }

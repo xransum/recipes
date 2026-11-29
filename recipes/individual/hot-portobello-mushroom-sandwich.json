@@ -14,7 +14,12 @@
     "2 slices Havarti cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "sandwich",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143222/hot-portobello-mushroom-sandwich/"
 }

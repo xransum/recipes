@@ -20,7 +20,12 @@
     "1/4 cup pineapple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255251/grandmas-pineapple-upside-down-cake/"
 }

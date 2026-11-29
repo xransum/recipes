@@ -19,7 +19,9 @@
     "1 1/2 cups barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138023/busy-day-barbeque-brisket/"
 }

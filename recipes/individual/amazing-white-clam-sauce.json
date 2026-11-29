@@ -17,7 +17,11 @@
     "1 (8 ounce) package dried linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47234/amazing-white-clam-sauce/"
 }

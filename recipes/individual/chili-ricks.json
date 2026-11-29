@@ -21,7 +21,11 @@
     "2 (1 ounce) squares unsweetened chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25687/chili-ricks/"
 }

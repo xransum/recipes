@@ -22,7 +22,11 @@
     "1 (4 to 6 pound) whole chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234847/best-oven-baked-chicken/"
 }

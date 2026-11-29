@@ -17,7 +17,13 @@
     "water, as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "slow-cooker",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208383/chicken-and-fresh-tomato-slow-cooker/"
 }

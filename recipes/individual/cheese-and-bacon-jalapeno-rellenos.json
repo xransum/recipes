@@ -16,7 +16,11 @@
     "18 jalapeno peppers, cut lengthwise in half, seeds and membranes removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217200/cheese-and-bacon-jalapeno-rellenos/"
 }

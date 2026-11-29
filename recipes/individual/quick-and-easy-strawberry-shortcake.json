@@ -13,7 +13,11 @@
     "1 pint fresh strawberries, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238195/quick-and-easy-strawberry-shortcake/"
 }

@@ -16,7 +16,9 @@
     "8 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75195/tangy-turkey-and-swiss-sandwiches/"
 }

@@ -21,7 +21,10 @@
     "16 poached eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/corned-beef-hash-patties.html"
 }

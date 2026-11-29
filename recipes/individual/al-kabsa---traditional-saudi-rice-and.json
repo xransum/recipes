@@ -35,7 +35,10 @@
     "1/4 cup toasted slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216889/al-kabsa---traditional-saudi-rice-and/"
 }

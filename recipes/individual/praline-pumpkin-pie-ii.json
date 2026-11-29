@@ -22,7 +22,11 @@
     "1 cup light cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24103/praline-pumpkin-pie-ii/"
 }

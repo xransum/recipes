@@ -14,7 +14,10 @@
     "24 yellow or red cherry or grape tomatoes, or a combination of yellow and red"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235113/salami-rosettes/"
 }

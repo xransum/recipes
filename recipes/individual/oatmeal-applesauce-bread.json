@@ -16,7 +16,11 @@
     "1 (.25 ounce) package active dry yeast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18104/oatmeal-applesauce-bread/"
 }

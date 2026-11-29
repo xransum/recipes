@@ -31,7 +31,11 @@
     "Chopped fresh flat-leaf parsley for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/short-rib-ragu-with-fresh-pappardelle.html"
 }

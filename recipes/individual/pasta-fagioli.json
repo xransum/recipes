@@ -21,7 +21,11 @@
     "1 (15 ounce) can cannellini beans, with liquid"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13009/pasta-fagioli/"
 }

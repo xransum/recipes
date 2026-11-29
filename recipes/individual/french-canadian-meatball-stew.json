@@ -25,7 +25,14 @@
     "4 potatoes, peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "french",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218462/french-canadian-meatball-stew/"
 }

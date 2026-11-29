@@ -16,7 +16,9 @@
     "4 slices American cheese OR your choice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16331/tex-mex-meatloaf/"
 }

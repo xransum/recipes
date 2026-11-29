@@ -10,7 +10,11 @@
     "1/4 cup cranberry juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14892/cranberry-kamikaze/"
 }

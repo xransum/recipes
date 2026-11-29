@@ -16,7 +16,10 @@
     "1 cup shredded Colby-Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233830/easy-santa-fe-style-stuffed-peppers/"
 }

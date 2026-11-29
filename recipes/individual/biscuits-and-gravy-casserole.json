@@ -19,7 +19,11 @@
     "1 (1.5 ounce) package pork gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245119/biscuits-and-gravy-casserole/"
 }

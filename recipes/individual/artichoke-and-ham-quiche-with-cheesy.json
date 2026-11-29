@@ -27,7 +27,13 @@
     "Crunchy onion packet for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234778/artichoke-and-ham-quiche-with-cheesy/"
 }

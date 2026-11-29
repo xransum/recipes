@@ -15,7 +15,9 @@
     "6 slices Smithfield Hickory Smoked Bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244380/bacon-wrapped-pork-filets-with-texas/"
 }

@@ -16,7 +16,11 @@
     "20 fresh mint leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241426/lebanese-radish-salad/"
 }

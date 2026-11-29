@@ -17,7 +17,11 @@
     "1/4 teaspoon crushed bay leaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231408/leslies-ham-lentil-soup/"
 }

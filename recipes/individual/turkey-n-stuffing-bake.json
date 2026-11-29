@@ -14,7 +14,10 @@
     "1 (10 ounce) package frozen green peas, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13639/turkey-n-stuffing-bake/"
 }

@@ -22,7 +22,10 @@
     "1 pound cooked turkey, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9340/turkey-tetrazzini/"
 }

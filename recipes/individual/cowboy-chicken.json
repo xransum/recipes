@@ -12,7 +12,9 @@
     "1 teaspoon brown mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99954/cowboy-chicken/"
 }

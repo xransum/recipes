@@ -28,7 +28,11 @@
     "9-inch pie pan, a 1 1/2- to 2-inch cookie cutter, preferably leaf-shaped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/concord-grape-and-pear-pie-51257290"
 }

@@ -15,7 +15,12 @@
     "1 lemon, finely zested and juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239413/roasted-asparagus-with-sea-salt-and-p/"
 }

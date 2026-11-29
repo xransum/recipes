@@ -12,7 +12,11 @@
     "1/2 (12 ounce) jar cocktail sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24233/shrimp-cream-cheese-spread/"
 }

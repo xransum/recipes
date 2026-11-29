@@ -23,7 +23,11 @@
     "1 (3 inch) cinnamon stick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/102269/glazed-ham-with-peach-ginger-sauce/"
 }

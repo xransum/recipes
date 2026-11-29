@@ -12,7 +12,9 @@
     "1 (16 ounce) package brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234436/bacon-wrapped-sausage/"
 }

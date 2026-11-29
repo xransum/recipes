@@ -14,7 +14,13 @@
     "6 cups torn romaine lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "pork",
+    "salad",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74687/apple-blue-cheese-salad/"
 }

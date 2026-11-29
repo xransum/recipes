@@ -18,7 +18,11 @@
     "1 hard-boiled egg, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232665/asparagus-lemon-and-mint-soup/"
 }

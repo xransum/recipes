@@ -25,7 +25,11 @@
     "1/4 cup sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149635/almond-apple-cinnamon-scones/"
 }

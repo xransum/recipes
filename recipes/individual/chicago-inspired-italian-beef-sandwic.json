@@ -28,7 +28,12 @@
     "2 teaspoons chopped fresh flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236322/chicago-inspired-italian-beef-sandwic/"
 }

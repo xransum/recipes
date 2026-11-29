@@ -16,7 +16,11 @@
     "1 cup slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67499/marions-santa-fe-almond-slaw/"
 }

@@ -20,7 +20,12 @@
     "1 sweet potato, peeled and cut into thin matchsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201917/rosemary-egg-frittata/"
 }

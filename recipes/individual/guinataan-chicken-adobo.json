@@ -18,7 +18,10 @@
     "1 (14 ounce) can coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212950/guinataan-chicken-adobo/"
 }

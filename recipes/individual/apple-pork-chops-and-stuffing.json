@@ -16,7 +16,10 @@
     "1 (21 ounce) can apple pie filling with cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230680/apple-pork-chops-and-stuffing/"
 }

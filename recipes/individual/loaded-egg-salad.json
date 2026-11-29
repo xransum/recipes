@@ -21,7 +21,11 @@
     "12 hard boiled eggs, shells removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235727/loaded-egg-salad/"
 }

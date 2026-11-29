@@ -22,7 +22,10 @@
     "1 pinch ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8568/chicken-salad-al-la-barbara/"
 }

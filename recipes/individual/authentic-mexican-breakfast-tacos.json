@@ -18,7 +18,11 @@
     "1/2 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85185/authentic-mexican-breakfast-tacos/"
 }

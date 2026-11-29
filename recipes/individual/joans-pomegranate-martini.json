@@ -13,7 +13,12 @@
     "pomegranate seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/101839/joans-pomegranate-martini/"
 }

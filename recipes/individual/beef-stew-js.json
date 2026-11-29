@@ -17,7 +17,11 @@
     "1/2 lb. carrots, peeled and cut into 1-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-stew-js.html"
 }

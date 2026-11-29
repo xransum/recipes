@@ -19,7 +19,10 @@
     "3 pounds assorted chicken pieces such as breasts, thighs, wings, and drumsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232116/hawaiian-pineapple-chicken/"
 }

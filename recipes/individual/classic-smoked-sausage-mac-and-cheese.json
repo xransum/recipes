@@ -22,7 +22,12 @@
     "1/4 cup butter, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233536/classic-smoked-sausage-mac-and-cheese/"
 }

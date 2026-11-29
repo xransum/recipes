@@ -17,7 +17,12 @@
     "2 gallons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45192/mikes-bait-shops-turtle-stew/"
 }

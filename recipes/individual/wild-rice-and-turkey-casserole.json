@@ -21,7 +21,12 @@
     "1 1/2 cups soft bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232758/wild-rice-and-turkey-casserole/"
 }

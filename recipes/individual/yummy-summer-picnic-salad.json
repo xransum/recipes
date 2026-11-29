@@ -19,7 +19,12 @@
     "1 hard-boiled egg, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215897/yummy-summer-picnic-salad/"
 }

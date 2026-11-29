@@ -13,7 +13,11 @@
     "4 leaves butter lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73285/summer-sandwich/"
 }

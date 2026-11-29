@@ -15,7 +15,11 @@
     "2 1/2 teaspoons active dry yeast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6789/cottage-cheese-bread-i/"
 }

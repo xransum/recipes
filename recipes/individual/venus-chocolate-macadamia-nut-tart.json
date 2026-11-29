@@ -26,7 +26,12 @@
     "1 cup macadamia nuts, whole"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17356/venus-chocolate-macadamia-nut-tart/"
 }

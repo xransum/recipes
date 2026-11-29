@@ -18,7 +18,11 @@
     "1 (16 ounce) package pearl onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230891/country-beef-stew/"
 }

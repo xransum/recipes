@@ -9,7 +9,11 @@
     "1 (10 ounce) can Ro*Tel Original Diced Tomatoes & Green Chilies, undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234710/famous-queso-dip/"
 }

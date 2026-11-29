@@ -14,7 +14,11 @@
     "2 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49768/beths-portobello-mushroom-burgers/"
 }

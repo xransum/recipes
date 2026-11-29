@@ -16,7 +16,11 @@
     "1 cup rolled oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231532/moms-peach-crisp/"
 }

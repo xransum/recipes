@@ -25,7 +25,11 @@
     "2 (10 ounce) packages round dumpling wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91858/north-indian-nepali-curry-dumplings/"
 }

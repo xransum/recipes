@@ -20,7 +20,11 @@
     "1/2 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238105/glazed-ham-with-mango-sauce/"
 }

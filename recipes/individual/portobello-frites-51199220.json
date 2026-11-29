@@ -26,23 +26,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Wine",
-    "Mushroom",
-    "Potato",
-    "Vegetable",
-    "Bake",
-    "Fry",
-    "Vegetarian",
-    "Dinner",
-    "Vegan",
-    "Sugar Conscious",
-    "Pescatarian",
-    "Dairy Free",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "mushroom",
+    "potato",
+    "vegan",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/portobello-frites-51199220"

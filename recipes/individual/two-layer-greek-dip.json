@@ -19,7 +19,12 @@
     "pita bread rounds, cut into triangles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76101/two-layer-greek-dip/"
 }

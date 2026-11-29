@@ -13,7 +13,12 @@
     "ice-pop molds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238171/chocolate-cookie-pudding-pops/"
 }

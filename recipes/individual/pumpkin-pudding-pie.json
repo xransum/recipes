@@ -19,7 +19,11 @@
     "3/4 teaspoon pumpkin pie spice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244372/pumpkin-pudding-pie/"
 }

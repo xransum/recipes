@@ -11,7 +11,12 @@
     "6 ounces ground pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53095/ground-pork-omelet/"
 }

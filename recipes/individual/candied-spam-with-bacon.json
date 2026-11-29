@@ -12,7 +12,9 @@
     "1 (12 ounce) can fully cooked luncheon meat with bacon (such as SPAM with Bacon), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254437/candied-spam-with-bacon/"
 }

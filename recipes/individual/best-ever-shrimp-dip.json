@@ -11,7 +11,10 @@
     "1/2 pound cooked and peeled shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14818/best-ever-shrimp-dip/"
 }

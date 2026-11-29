@@ -27,7 +27,11 @@
     "Reynolds Wrap Heavy Duty Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245232/fennel-apple-and-blue-cheese-stuffed/"
 }

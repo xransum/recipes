@@ -26,7 +26,11 @@
     "1/2 cup honey mustard salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52640/chicken-pecan-salad/"
 }

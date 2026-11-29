@@ -11,7 +11,12 @@
     "4 leaves fresh basil, cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255135/strawberry-goat-cheese-pretzel-bites/"
 }

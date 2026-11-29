@@ -17,7 +17,11 @@
     "2 cups diced, cooked chicken breast meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25938/easy-chicken-alfredo-ii/"
 }

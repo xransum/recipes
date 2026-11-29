@@ -13,7 +13,11 @@
     "1/4 teaspoon lemon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238851/cucumber-sandwich-spread/"
 }

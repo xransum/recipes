@@ -20,7 +20,11 @@
     "3 cubes beef bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90497/scrumptious-salisbury-steak-in-mushro/"
 }

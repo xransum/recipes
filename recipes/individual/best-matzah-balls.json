@@ -14,7 +14,9 @@
     "4 quarts water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231327/best-matzah-balls/"
 }

@@ -9,7 +9,11 @@
     "1 tablespoon diced strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254455/double-chocolate-dipped-strawberry-yo/"
 }

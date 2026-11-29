@@ -14,7 +14,11 @@
     "1/2 large onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90277/potato-dumplings-with-bacon-and-onion/"
 }

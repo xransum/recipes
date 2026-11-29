@@ -25,7 +25,15 @@
     "2  jalapeno peppers, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "cheese",
+    "dessert",
+    "mushroom",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/187799/habanero-and-goat-cheese-meat-loaf/"
 }

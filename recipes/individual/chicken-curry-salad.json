@@ -11,7 +11,12 @@
     "1 (10 ounce) can chunk chicken, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27899/chicken-curry-salad/"
 }

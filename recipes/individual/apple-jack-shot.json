@@ -8,7 +8,11 @@
     "1 fluid ounce sour apple schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153120/apple-jack-shot/"
 }

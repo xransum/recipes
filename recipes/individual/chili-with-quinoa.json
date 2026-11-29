@@ -19,7 +19,11 @@
     "1 cup quinoa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242063/chili-with-quinoa/"
 }

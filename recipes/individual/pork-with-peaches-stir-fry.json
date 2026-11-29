@@ -18,7 +18,11 @@
     "1 tablespoon all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42653/pork-with-peaches-stir-fry/"
 }

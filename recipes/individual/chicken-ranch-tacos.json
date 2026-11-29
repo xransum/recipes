@@ -18,7 +18,9 @@
     "Additional ranch dressing (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233846/chicken-ranch-tacos/"
 }

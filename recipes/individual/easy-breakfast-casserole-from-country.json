@@ -15,7 +15,13 @@
     "8 slices bacon, crisp-cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork",
+    "potato",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232020/easy-breakfast-casserole-from-country/"
 }

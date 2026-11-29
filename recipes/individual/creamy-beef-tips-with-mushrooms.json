@@ -17,7 +17,12 @@
     "1 (16 ounce) package linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "coconut",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246238/creamy-beef-tips-with-mushrooms/"
 }

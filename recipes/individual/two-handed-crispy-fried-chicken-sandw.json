@@ -16,7 +16,10 @@
     "1/4 cup mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236759/two-handed-crispy-fried-chicken-sandw/"
 }

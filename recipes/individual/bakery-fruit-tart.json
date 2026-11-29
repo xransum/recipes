@@ -22,7 +22,10 @@
     "1 (16 ounce) can apricot halves, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215209/bakery-fruit-tart/"
 }

@@ -15,7 +15,9 @@
     "1/2 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14657/ropa-vieja/"
 }

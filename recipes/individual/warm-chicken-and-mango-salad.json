@@ -24,7 +24,11 @@
     "8 cups torn romaine lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43779/warm-chicken-and-mango-salad/"
 }

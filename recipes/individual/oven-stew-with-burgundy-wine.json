@@ -20,7 +20,10 @@
     "1 cup Burgundy wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25705/oven-stew-with-burgundy-wine/"
 }

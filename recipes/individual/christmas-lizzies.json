@@ -22,7 +22,10 @@
     "1/3 pound diced candied lemon peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10195/christmas-lizzies/"
 }

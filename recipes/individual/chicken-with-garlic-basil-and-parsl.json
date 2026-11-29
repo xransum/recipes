@@ -15,7 +15,10 @@
     "2 tomatoes, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89321/chicken-with-garlic-basil-and-parsl/"
 }

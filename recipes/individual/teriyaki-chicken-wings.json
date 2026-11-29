@@ -16,7 +16,10 @@
     "3 pounds chicken wings or drumettes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88438/teriyaki-chicken-wings/"
 }

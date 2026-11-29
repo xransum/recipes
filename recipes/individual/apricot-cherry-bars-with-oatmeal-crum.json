@@ -20,7 +20,12 @@
     "1 1/2 (14 ounce) cans sweetened condensed milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79252/apricot-cherry-bars-with-oatmeal-crum/"
 }

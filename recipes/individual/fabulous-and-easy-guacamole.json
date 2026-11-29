@@ -10,7 +10,13 @@
     "3/4 cup taco sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20738/fabulous-and-easy-guacamole/"
 }

@@ -11,7 +11,10 @@
     "7 ounces crushed potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25860/tuna-casserole-iii/"
 }

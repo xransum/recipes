@@ -24,7 +24,14 @@
     "6 slices crisp cooked bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25666/creamy-slow-cooker-potato-cheese-soup/"
 }

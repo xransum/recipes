@@ -20,7 +20,12 @@
     "1/2 red onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55394/spinach-and-strawberry-daiquiri-salad/"
 }

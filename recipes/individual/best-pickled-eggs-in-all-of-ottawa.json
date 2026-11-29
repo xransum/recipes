@@ -15,7 +15,10 @@
     "2 slices fresh ginger root (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13765/best-pickled-eggs-in-all-of-ottawa/"
 }

@@ -11,7 +11,10 @@
     "8 raisins, or more to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228550/vermicelli-pudding/"
 }

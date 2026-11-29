@@ -26,7 +26,11 @@
     "4 ounces manchego cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75821/chorizo-burger/"
 }

@@ -23,7 +23,12 @@
     "tortilla chips, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203762/sopa-de-lima-mexican-lime-soup/"
 }

@@ -20,7 +20,10 @@
     "1 tablespoon Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45641/roasted-rack-of-lamb/"
 }

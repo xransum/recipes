@@ -16,7 +16,10 @@
     "1 (8 ounce) package Monterey Jack cheese, cut into 10 slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8613/california-chicken/"
 }

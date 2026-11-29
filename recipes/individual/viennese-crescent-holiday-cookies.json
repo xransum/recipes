@@ -19,7 +19,12 @@
     "1 vanilla bean"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16006/viennese-crescent-holiday-cookies/"
 }

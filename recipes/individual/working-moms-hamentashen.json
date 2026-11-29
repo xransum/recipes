@@ -13,7 +13,9 @@
     "1 cup fruit preserves, any flavor"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27203/working-moms-hamentashen/"
 }

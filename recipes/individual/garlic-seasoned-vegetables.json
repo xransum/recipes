@@ -9,7 +9,10 @@
     "4 cups fresh cut up vegetables (broccoli, celery, peppers, carrots)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244566/garlic-seasoned-vegetables/"
 }

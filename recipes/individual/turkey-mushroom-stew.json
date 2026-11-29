@@ -19,7 +19,11 @@
     "1 pound fresh mushrooms, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36133/turkey-mushroom-stew/"
 }

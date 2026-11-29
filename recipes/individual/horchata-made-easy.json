@@ -12,7 +12,10 @@
     "2 quarts rice milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221318/horchata-made-easy/"
 }

@@ -29,7 +29,11 @@
     "1 drop violet food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51518/ube-macapuno-cake/"
 }

@@ -13,7 +13,12 @@
     "4 1/2 ounces mesquite sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222143/healthier-bbq-pork-for-sandwiches/"
 }

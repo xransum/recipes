@@ -19,7 +19,11 @@
     "1 teaspoon vodka"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22393/black-russian-cake-ii/"
 }

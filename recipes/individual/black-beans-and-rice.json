@@ -19,7 +19,12 @@
     "2 cups cooked Canilla Extra Long Grain Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215237/black-beans-and-rice/"
 }

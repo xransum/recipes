@@ -27,7 +27,11 @@
     "1 tablespoon chopped toasted peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220589/asian-style-chicken-and-vegetables/"
 }

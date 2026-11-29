@@ -8,7 +8,9 @@
     "1 (1.5 fluid ounce) jigger Irish whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70397/dirty-irishman/"
 }

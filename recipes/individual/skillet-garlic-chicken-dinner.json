@@ -16,7 +16,10 @@
     "Paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177609/skillet-garlic-chicken-dinner/"
 }

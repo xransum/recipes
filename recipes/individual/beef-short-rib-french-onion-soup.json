@@ -27,7 +27,12 @@
     "2 cups shredded Gruyere cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228856/beef-short-rib-french-onion-soup/"
 }

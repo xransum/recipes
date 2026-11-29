@@ -20,7 +20,9 @@
     "1 lemon, zested and juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222901/lemony-lentils-with-kale/"
 }

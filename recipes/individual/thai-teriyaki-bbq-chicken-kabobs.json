@@ -20,7 +20,12 @@
     "Kikkoman Thai Style Chili Sauce (to serve)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232594/thai-teriyaki-bbq-chicken-kabobs/"
 }

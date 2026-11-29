@@ -16,7 +16,12 @@
     "Shredded Parmesan cheese, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255585/italian-wedding-rice-with-sausage/"
 }

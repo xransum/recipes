@@ -22,7 +22,12 @@
     "1 cup freshly grated mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238617/broiled-cauliflower-with-four-cheese/"
 }

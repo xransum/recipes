@@ -21,7 +21,13 @@
     "1 cup cubed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222640/easy-spinach-lentil-soup/"
 }

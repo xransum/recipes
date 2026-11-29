@@ -19,7 +19,11 @@
     "1/2 red bell pepper, seeded and cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141155/rolled-flank-steak/"
 }

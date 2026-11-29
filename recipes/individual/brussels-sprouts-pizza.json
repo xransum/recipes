@@ -17,7 +17,11 @@
     "1 12-inch pizza crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229001/brussels-sprouts-pizza/"
 }

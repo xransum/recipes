@@ -20,7 +20,11 @@
     "10 (6 inch) corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8707/chicken-enchilada-casserole-i/"
 }

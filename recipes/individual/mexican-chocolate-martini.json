@@ -10,7 +10,13 @@
     "1/4 fluid ounce cinnamon schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160888/mexican-chocolate-martini/"
 }

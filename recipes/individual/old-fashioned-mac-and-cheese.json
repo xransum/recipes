@@ -19,7 +19,11 @@
     "1/4 pound shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18805/old-fashioned-mac-and-cheese/"
 }

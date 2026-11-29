@@ -31,7 +31,13 @@
     "2 carrots, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut",
+    "mushroom",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244255/whole30-thai-stir-fry/"
 }

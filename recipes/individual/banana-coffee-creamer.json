@@ -9,7 +9,10 @@
     "3 bananas, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242413/banana-coffee-creamer/"
 }

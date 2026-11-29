@@ -20,7 +20,11 @@
     "4 green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222137/healthier-ultimate-twice-baked-potato/"
 }

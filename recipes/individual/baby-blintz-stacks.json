@@ -27,7 +27,9 @@
     "2 fresh peaches, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212779/baby-blintz-stacks/"
 }

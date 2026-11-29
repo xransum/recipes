@@ -21,7 +21,12 @@
     "8 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "mediterranean",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12963/greek-lemon-chicken-soup/"
 }

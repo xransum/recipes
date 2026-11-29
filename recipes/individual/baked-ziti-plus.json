@@ -25,7 +25,13 @@
     "1 (24 ounce) carton ricotta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232921/baked-ziti-plus/"
 }

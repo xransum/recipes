@@ -20,7 +20,11 @@
     "1 (8 ounce) package rice noodles, soaked and cut into 2 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8916/chicken-hekka/"
 }

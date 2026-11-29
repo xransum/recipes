@@ -13,7 +13,11 @@
     "extra virgin olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87649/linguine-with-spinach-and-brie/"
 }

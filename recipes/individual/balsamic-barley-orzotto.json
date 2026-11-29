@@ -18,7 +18,9 @@
     "1 tablespoon dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238682/balsamic-barley-orzotto/"
 }

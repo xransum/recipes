@@ -22,7 +22,11 @@
     "2 slices cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246260/monte-cristo-sandwich-with-bacon/"
 }

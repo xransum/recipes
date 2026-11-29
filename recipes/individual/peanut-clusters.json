@@ -10,7 +10,10 @@
     "12 ounces raw Spanish peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16281/peanut-clusters/"
 }

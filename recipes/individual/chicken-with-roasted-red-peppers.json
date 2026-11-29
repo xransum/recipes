@@ -12,7 +12,10 @@
     "4 slices mozzarella cheese, 1/4 inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216668/chicken-with-roasted-red-peppers/"
 }

@@ -20,7 +20,11 @@
     "1 pound smoked sausage, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211146/red-beans-and-rice/"
 }

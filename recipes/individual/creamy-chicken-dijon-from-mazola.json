@@ -18,7 +18,10 @@
     "Chopped parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239427/creamy-chicken-dijon-from-mazola/"
 }

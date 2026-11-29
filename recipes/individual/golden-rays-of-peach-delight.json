@@ -12,7 +12,11 @@
     "1 dash grenadine syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20626/golden-rays-of-peach-delight/"
 }

@@ -19,7 +19,9 @@
     "2 apples, cored and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241264/boneless-pork-chops-and-apples/"
 }

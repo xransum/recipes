@@ -13,7 +13,11 @@
     "1/2 gallon raspberry sorbet"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18957/party-punch-i/"
 }

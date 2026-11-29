@@ -17,7 +17,12 @@
     "3 Granny Smith apples, cored and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235569/nancys-butternut-squash-and-apple-so/"
 }

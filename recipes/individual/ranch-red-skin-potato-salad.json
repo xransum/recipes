@@ -13,7 +13,11 @@
     "1 (15.5 ounce) container ranch-style dip (such as T. Marzettis)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72874/ranch-red-skin-potato-salad/"
 }

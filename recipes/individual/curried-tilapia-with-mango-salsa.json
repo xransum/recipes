@@ -19,7 +19,12 @@
     "4 fresh tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142603/curried-tilapia-with-mango-salsa/"
 }

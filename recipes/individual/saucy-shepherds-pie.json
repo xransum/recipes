@@ -19,7 +19,11 @@
     "1 (15 ounce) jar Classico Tomato and Basil Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238606/saucy-shepherds-pie/"
 }

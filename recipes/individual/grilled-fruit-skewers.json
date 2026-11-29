@@ -18,7 +18,11 @@
     "1/2 lime, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244443/grilled-fruit-skewers/"
 }

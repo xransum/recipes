@@ -15,7 +15,10 @@
     "1 pound bulk pork sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240221/quick-and-easy-sausage-stuffing/"
 }

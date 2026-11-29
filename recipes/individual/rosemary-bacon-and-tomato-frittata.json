@@ -19,7 +19,13 @@
     "1 large tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork",
+    "potato",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238161/rosemary-bacon-and-tomato-frittata/"
 }

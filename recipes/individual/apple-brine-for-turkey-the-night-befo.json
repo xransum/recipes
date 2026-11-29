@@ -12,7 +12,10 @@
     "5 pounds ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172354/apple-brine-for-turkey-the-night-befo/"
 }

@@ -21,7 +21,11 @@
     "1 pinch dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222235/cocoa-cherry-pork/"
 }

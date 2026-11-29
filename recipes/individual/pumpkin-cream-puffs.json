@@ -20,7 +20,10 @@
     "1/2 (15 ounce) can pumpkin puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211532/pumpkin-cream-puffs/"
 }

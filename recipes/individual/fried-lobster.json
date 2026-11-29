@@ -23,7 +23,10 @@
     "4 lobster tails, shelled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12841/fried-lobster/"
 }

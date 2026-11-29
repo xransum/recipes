@@ -18,7 +18,13 @@
     "1/4 teaspoon red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "dessert",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256476/bacon-egg-and-cheese-stuffed-loaf/"
 }

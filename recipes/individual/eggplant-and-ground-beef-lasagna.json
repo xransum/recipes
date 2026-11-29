@@ -25,7 +25,13 @@
     "2 cups mozzarella and cheddar cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220346/eggplant-and-ground-beef-lasagna/"
 }

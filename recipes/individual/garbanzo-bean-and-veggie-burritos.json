@@ -27,7 +27,9 @@
     "1 dash hot sauce, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241095/garbanzo-bean-and-veggie-burritos/"
 }

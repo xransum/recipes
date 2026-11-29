@@ -9,7 +9,10 @@
     "2/3 cup semisweet chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222409/petes-chocolate-malted-milk-syrup-fo/"
 }

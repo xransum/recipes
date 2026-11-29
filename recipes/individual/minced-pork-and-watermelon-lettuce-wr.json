@@ -21,7 +21,11 @@
     "12 iceberg lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215585/minced-pork-and-watermelon-lettuce-wr/"
 }

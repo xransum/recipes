@@ -12,7 +12,11 @@
     "4 skinless, boneless chicken breast halves - cooked and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217004/easy-fruited-chicken-salad/"
 }

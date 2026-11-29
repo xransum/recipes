@@ -16,7 +16,12 @@
     "1 1/2 lemon, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fried",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254974/deep-fried-cauliflower-and-lemon-sauc/"
 }

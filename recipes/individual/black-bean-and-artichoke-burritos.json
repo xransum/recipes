@@ -16,7 +16,9 @@
     "1 large tomato, diced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85875/black-bean-and-artichoke-burritos/"
 }

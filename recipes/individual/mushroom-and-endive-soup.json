@@ -20,7 +20,11 @@
     "2 cups plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80801/mushroom-and-endive-soup/"
 }

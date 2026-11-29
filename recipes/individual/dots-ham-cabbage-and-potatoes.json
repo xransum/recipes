@@ -13,7 +13,10 @@
     "1 head cabbage, cored and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220499/dots-ham-cabbage-and-potatoes/"
 }

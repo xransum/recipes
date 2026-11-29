@@ -32,7 +32,12 @@
     "3/4 cup plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "mediterranean",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256726/mushroom-and-chickpea-tagine/"
 }

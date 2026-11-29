@@ -11,7 +11,9 @@
     "1/2 (1.5 fluid ounce) jigger creme de menthe"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148311/slippery-frog/"
 }

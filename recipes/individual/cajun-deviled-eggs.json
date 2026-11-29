@@ -14,7 +14,10 @@
     "1/4 teaspoon ground cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33472/cajun-deviled-eggs/"
 }

@@ -24,7 +24,10 @@
     "1/4 cup shredded Italian cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238616/eggplant-manicotti-with-sausage/"
 }

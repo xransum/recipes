@@ -35,7 +35,13 @@
     "1 tablespoon chopped fresh marjoram"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "mediterranean",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221070/spicy-mediterranean-chicken-with-saus/"
 }

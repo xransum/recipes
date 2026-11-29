@@ -18,7 +18,11 @@
     "1 teaspoon dried cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237903/carrot-ginger-soup/"
 }

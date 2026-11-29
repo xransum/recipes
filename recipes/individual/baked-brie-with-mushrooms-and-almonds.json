@@ -15,7 +15,12 @@
     "1 (8 ounce) wedge Brie cheese, coating removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24905/baked-brie-with-mushrooms-and-almonds/"
 }

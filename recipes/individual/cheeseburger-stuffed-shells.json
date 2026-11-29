@@ -30,7 +30,10 @@
     "2 tablespoons shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255191/cheeseburger-stuffed-shells/"
 }

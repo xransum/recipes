@@ -15,7 +15,11 @@
     "1 (750 milliliter) bottle champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32466/champagne-punch-ii/"
 }

@@ -22,7 +22,11 @@
     "1 cup uncooked couscous"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50096/moroccan-style-stuffed-acorn-squash/"
 }

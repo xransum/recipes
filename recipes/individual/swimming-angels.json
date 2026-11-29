@@ -21,7 +21,9 @@
     "1 (8 ounce) package baked tofu, cut into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159230/swimming-angels/"
 }

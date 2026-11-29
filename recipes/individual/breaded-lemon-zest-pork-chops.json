@@ -16,7 +16,10 @@
     "olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241479/breaded-lemon-zest-pork-chops/"
 }

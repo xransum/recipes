@@ -12,7 +12,10 @@
     "2 cups whipping cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17612/creme-de-menthe-grasshopper-pie/"
 }

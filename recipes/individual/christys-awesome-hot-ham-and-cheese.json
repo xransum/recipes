@@ -13,7 +13,11 @@
     "1 teaspoon whole grain mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214825/christys-awesome-hot-ham-and-cheese/"
 }

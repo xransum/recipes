@@ -15,7 +15,11 @@
     "3 tablespoons cocoa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16208/no-fail-chocolate-fudge/"
 }

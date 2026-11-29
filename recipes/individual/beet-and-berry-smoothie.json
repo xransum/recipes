@@ -13,7 +13,11 @@
     "4 slices cucumber"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238345/beet-and-berry-smoothie/"
 }

@@ -32,7 +32,9 @@
     "4 leaves fresh basil, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19419/cannelloni-florentine/"
 }

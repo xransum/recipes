@@ -22,7 +22,11 @@
     "2 cups shredded cheese of choice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76519/the-humble-shepherd/"
 }

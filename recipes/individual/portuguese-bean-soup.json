@@ -20,7 +20,11 @@
     "1 (15 ounce) can kidney beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80285/portuguese-bean-soup/"
 }

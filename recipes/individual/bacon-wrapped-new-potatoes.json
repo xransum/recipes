@@ -11,7 +11,10 @@
     "15 toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218223/bacon-wrapped-new-potatoes/"
 }

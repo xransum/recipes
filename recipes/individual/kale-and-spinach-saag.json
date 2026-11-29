@@ -22,7 +22,10 @@
     "2 onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211116/kale-and-spinach-saag/"
 }

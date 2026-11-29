@@ -19,7 +19,11 @@
     "6 large fresh basil leaves, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/zucchini-and-basil-pizzas.html"
 }

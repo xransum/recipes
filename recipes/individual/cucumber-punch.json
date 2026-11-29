@@ -12,7 +12,11 @@
     "1/2 medium cucumber, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85496/cucumber-punch/"
 }

@@ -21,7 +21,11 @@
     "1/2 cup dried currants"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212765/currant-cardamom-bread-pudding/"
 }

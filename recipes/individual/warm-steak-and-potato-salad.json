@@ -20,7 +20,11 @@
     "1/4 teaspoon dried tarragon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142702/warm-steak-and-potato-salad/"
 }

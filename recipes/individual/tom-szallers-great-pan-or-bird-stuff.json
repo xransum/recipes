@@ -26,7 +26,10 @@
     "3 (1 pound) loaves white bread, torn into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21263/tom-szallers-great-pan-or-bird-stuff/"
 }

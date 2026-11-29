@@ -14,7 +14,12 @@
     "2 apples - peeled, cored, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219805/apple-squash-soup/"
 }

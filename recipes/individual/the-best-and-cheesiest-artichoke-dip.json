@@ -14,7 +14,11 @@
     "1 teaspoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17062/the-best-and-cheesiest-artichoke-dip/"
 }

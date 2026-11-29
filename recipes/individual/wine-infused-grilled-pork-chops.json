@@ -17,7 +17,11 @@
     "ancho chile powder** (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231917/wine-infused-grilled-pork-chops/"
 }

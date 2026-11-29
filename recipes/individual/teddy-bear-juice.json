@@ -10,7 +10,10 @@
     "1 teaspoon honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229319/teddy-bear-juice/"
 }

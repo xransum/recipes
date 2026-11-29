@@ -34,7 +34,12 @@
     "1 (12 fluid ounce) bottle dark beer, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189266/mr-bills-new-mexico-buffalo-chili/"
 }

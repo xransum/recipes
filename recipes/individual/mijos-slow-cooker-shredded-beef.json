@@ -29,7 +29,11 @@
     "2 jalapeno chile peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16166/mijos-slow-cooker-shredded-beef/"
 }

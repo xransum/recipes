@@ -13,7 +13,12 @@
     "1 (4.25 ounce) can black olives, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23966/yummy-pasta-salad/"
 }

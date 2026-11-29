@@ -10,7 +10,9 @@
     "1 bunch spinach - rinsed, stemmed, and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19875/stuffed-pea-pods/"
 }

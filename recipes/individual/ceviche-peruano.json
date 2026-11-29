@@ -22,7 +22,11 @@
     "1  bibb or Boston lettuce, separated into leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134464/ceviche-peruano/"
 }

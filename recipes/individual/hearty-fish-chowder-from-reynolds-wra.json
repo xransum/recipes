@@ -23,7 +23,13 @@
     "1 Reynolds Slow Cooker Liner"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "sandwich",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245836/hearty-fish-chowder-from-reynolds-wra/"
 }

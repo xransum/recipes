@@ -13,7 +13,11 @@
     "6 splashes ginger ale, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215572/white-wine-sangria/"
 }

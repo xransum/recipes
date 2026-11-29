@@ -11,7 +11,10 @@
     "4 skinless, boneless chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16174/soy-and-garlic-marinated-chicken/"
 }

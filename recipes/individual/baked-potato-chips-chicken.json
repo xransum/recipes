@@ -18,7 +18,11 @@
     "8 chicken tenders"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214612/baked-potato-chips-chicken/"
 }

@@ -10,7 +10,10 @@
     "6 ounces sliced fully cooked deli ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142930/ham-and-pineapple-pinwheels/"
 }

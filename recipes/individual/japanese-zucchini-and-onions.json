@@ -13,7 +13,11 @@
     "ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87651/japanese-zucchini-and-onions/"
 }

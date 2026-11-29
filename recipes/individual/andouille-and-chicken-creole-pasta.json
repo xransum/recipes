@@ -23,7 +23,13 @@
     "1 (16 ounce) package linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49124/andouille-and-chicken-creole-pasta/"
 }

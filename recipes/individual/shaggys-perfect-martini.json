@@ -9,7 +9,11 @@
     "2 pimento-stuffed green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20132/shaggys-perfect-martini/"
 }

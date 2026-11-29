@@ -20,7 +20,13 @@
     "2 avocados - pitted, peeled, and sliced the long way"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "avocado",
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189477/california-roll-sushi/"
 }

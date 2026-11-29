@@ -20,7 +20,10 @@
     "1 cup whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228308/old-fashioned-strawberry-shortcake/"
 }

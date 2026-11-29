@@ -14,7 +14,12 @@
     "1 cup thawed COOL WHIP Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151749/chocolate-truffle-pie/"
 }

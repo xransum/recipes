@@ -21,7 +21,10 @@
     "1/2 cup sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222379/chicken-chive-and-feta-zucchini-fri/"
 }

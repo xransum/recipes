@@ -11,7 +11,10 @@
     "1 cup KRAFT Mexican Style Finely Shredded Four Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230898/layered-black-bean-dip/"
 }

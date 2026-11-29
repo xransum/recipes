@@ -21,7 +21,11 @@
     "1 red bell pepper, chopped small"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241926/grits-sausage-and-egg-casserole/"
 }

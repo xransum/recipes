@@ -24,7 +24,12 @@
     "1/4 cup melted butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218304/red-velvet-pancakes-with-cream-cheese/"
 }

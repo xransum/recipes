@@ -18,7 +18,10 @@
     "2 ounces blue cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41439/salmon-fettuccini-with-blue-cheese-an/"
 }

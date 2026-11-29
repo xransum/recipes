@@ -21,7 +21,11 @@
     "1 (4 pound) broiler-fryer chicken, cut in half lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228363/crispy-roasted-chicken/"
 }

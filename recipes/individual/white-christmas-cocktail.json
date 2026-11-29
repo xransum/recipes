@@ -12,7 +12,11 @@
     "1 small candy cane (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212905/white-christmas-cocktail/"
 }

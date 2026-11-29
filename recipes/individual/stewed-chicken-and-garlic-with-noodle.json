@@ -22,7 +22,10 @@
     "1 ounce dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257086/stewed-chicken-and-garlic-with-noodle/"
 }

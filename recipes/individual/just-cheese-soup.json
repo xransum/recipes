@@ -18,7 +18,11 @@
     "chopped fresh parsley for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72705/just-cheese-soup/"
 }

@@ -24,7 +24,10 @@
     "6  hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215061/maple-apple-chicken-burgers/"
 }

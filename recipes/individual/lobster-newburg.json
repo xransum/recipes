@@ -15,7 +15,9 @@
     "3/4 pound cooked lobster meat, broken into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57042/lobster-newburg/"
 }

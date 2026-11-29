@@ -21,7 +21,10 @@
     "2 turnips, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13111/scotch-broth-ii/"
 }

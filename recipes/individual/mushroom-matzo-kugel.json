@@ -19,7 +19,10 @@
     "6 large eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241428/mushroom-matzo-kugel/"
 }

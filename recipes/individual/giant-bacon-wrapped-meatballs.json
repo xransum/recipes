@@ -21,7 +21,10 @@
     "1 pound sliced bacon, cut in half crosswise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229346/giant-bacon-wrapped-meatballs/"
 }

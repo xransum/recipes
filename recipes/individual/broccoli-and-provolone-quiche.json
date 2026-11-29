@@ -21,7 +21,12 @@
     "1 cup shredded provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40575/broccoli-and-provolone-quiche/"
 }

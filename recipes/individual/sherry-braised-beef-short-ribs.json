@@ -24,7 +24,10 @@
     "1 quart beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237320/sherry-braised-beef-short-ribs/"
 }

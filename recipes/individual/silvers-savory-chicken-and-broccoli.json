@@ -20,7 +20,11 @@
     "1 cup shredded provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35468/silvers-savory-chicken-and-broccoli/"
 }

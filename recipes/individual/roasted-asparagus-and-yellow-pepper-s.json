@@ -22,7 +22,11 @@
     "salad seasoning mix to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60491/roasted-asparagus-and-yellow-pepper-s/"
 }

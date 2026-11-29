@@ -16,7 +16,10 @@
     "1 large watermelon, sliced into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233891/noodles-and-watermelon/"
 }

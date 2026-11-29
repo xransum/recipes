@@ -16,7 +16,11 @@
     "1 (10 count) package refrigerated biscuit dough, separated and cut into quarters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237601/chicken-pot-pie-bubble-bake/"
 }

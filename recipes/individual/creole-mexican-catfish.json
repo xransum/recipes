@@ -18,7 +18,11 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers, partially drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44781/creole-mexican-catfish/"
 }

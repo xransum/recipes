@@ -10,7 +10,9 @@
     "4 (15 ounce) cans green beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56479/yum-yum-green-beans/"
 }

@@ -13,7 +13,11 @@
     "2 pounds boneless pork roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43024/orange-ginger-pork-roast/"
 }

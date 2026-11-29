@@ -18,7 +18,10 @@
     "2 tablespoons shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216289/southwest-white-chicken-chili/"
 }

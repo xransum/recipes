@@ -20,7 +20,11 @@
     "1/4 cup pomegranate seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/96713/blushing-pomegranate-chicken/"
 }

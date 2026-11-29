@@ -17,7 +17,12 @@
     "1 (8 ounce) tub COOL WHIP Whipped Topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129996/chocolate-candy-cane-cake/"
 }

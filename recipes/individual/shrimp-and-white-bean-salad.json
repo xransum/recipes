@@ -17,7 +17,10 @@
     "6 cups salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217068/shrimp-and-white-bean-salad/"
 }

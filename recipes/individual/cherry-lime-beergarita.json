@@ -10,7 +10,12 @@
     "5 (12 fluid ounce) cans or bottles beer (such as Budweiser), or more if needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245789/cherry-lime-beergarita/"
 }

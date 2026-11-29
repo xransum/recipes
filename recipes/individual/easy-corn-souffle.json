@@ -16,7 +16,10 @@
     "1 teaspoon cream of tartar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254423/easy-corn-souffle/"
 }

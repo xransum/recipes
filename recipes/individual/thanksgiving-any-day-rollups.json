@@ -17,7 +17,11 @@
     "3 large flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "holiday",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230124/thanksgiving-any-day-rollups/"
 }

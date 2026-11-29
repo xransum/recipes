@@ -15,7 +15,10 @@
     "1/2 (12 fluid ounce) can or bottle bock beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218297/joannes-jalapeno-chicken/"
 }

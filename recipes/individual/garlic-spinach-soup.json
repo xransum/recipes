@@ -14,7 +14,11 @@
     "4 cups fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169074/garlic-spinach-soup/"
 }

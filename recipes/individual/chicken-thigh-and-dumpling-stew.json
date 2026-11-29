@@ -24,7 +24,11 @@
     "1 (10 ounce) can buttermilk biscuits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141158/chicken-thigh-and-dumpling-stew/"
 }

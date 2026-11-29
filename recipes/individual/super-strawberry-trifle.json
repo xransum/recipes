@@ -18,7 +18,10 @@
     "1/2 cup blueberries (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233667/super-strawberry-trifle/"
 }

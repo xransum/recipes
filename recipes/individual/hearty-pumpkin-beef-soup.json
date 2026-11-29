@@ -25,7 +25,11 @@
     "2 green onions, pressed flat with a knife"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254528/hearty-pumpkin-beef-soup/"
 }

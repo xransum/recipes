@@ -20,7 +20,12 @@
     "1/2 teaspoon cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216963/asian-coleslaw-with-candied-walnuts/"
 }

@@ -15,7 +15,10 @@
     "3 tablespoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9015/dressed-up-chicken/"
 }

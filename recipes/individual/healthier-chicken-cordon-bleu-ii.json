@@ -18,7 +18,10 @@
     "1 cup fat free half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222090/healthier-chicken-cordon-bleu-ii/"
 }

@@ -15,7 +15,10 @@
     "1 fresh jalapeno pepper, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14874/over-the-top-nachos/"
 }

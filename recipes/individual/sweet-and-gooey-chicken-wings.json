@@ -14,7 +14,9 @@
     "1 1/2 pounds chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17054/sweet-and-gooey-chicken-wings/"
 }

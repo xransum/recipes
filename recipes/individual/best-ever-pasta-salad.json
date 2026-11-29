@@ -22,7 +22,12 @@
     "4 boneless chicken breast halves - cooked, cooled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26536/best-ever-pasta-salad/"
 }

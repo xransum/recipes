@@ -20,7 +20,12 @@
     "1 1/2 cups chopped fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255107/cajun-shrimp-potato-chowder/"
 }

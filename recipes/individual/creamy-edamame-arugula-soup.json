@@ -18,7 +18,10 @@
     "Greek-style yogurt (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230341/creamy-edamame-arugula-soup/"
 }

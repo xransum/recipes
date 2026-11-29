@@ -19,7 +19,10 @@
     "3 cups cooked, cubed chicken meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8537/chicken-chow-mein/"
 }

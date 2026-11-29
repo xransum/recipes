@@ -18,7 +18,12 @@
     "1 loaf unsliced Italian bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216077/garlic-bread-spread/"
 }

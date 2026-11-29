@@ -22,7 +22,10 @@
     "1 (10 ounce) can red enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16731/cottage-cheese-chicken-enchiladas/"
 }

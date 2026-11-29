@@ -20,7 +20,11 @@
     "1/4 cup shredded Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16156/ground-beef-shepherds-pie/"
 }

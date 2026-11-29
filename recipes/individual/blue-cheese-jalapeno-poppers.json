@@ -17,7 +17,11 @@
     "1/2 cup crumbled bleu cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146220/blue-cheese-jalapeno-poppers/"
 }

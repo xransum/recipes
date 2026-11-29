@@ -18,7 +18,12 @@
     "salt and black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "lamb",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164837/roast-leg-of-lamb-with-orange-juice-a/"
 }

@@ -19,7 +19,11 @@
     "1 (10 inch) unbaked pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13453/saras-pumpkin-pie/"
 }

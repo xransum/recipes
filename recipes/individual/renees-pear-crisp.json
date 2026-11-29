@@ -20,7 +20,11 @@
     "1/2 cup butter, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234401/renees-pear-crisp/"
 }

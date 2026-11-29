@@ -12,7 +12,12 @@
     "5 (6 inch) corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mexican",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254323/chorizo-con-huevos-spicy-mexican-sau/"
 }

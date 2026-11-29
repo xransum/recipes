@@ -30,7 +30,12 @@
     "1 recipe seven minute frosting (from recipe link)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8093/japanese-fruit-cake-i/"
 }

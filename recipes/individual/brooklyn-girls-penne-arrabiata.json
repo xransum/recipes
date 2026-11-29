@@ -23,7 +23,10 @@
     "1 pound thin chicken breast cutlets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77758/brooklyn-girls-penne-arrabiata/"
 }

@@ -18,7 +18,10 @@
     "2 (10 pound) goose, cut up"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229864/slow-cooked-goose/"
 }

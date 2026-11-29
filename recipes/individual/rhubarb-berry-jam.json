@@ -11,7 +11,11 @@
     "1 (3 ounce) package raspberry flavored Jell-O mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51469/rhubarb-berry-jam/"
 }

@@ -24,7 +24,12 @@
     "3/4 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15021/cream-of-chicken-with-wild-rice-soup/"
 }

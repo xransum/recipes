@@ -15,7 +15,11 @@
     "1 (32 ounce) carton College Inn Chicken Broth, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "make-ahead",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255645/make-ahead-gravy/"
 }

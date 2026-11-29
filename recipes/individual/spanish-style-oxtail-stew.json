@@ -20,7 +20,10 @@
     "2  carrots, thickly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128573/spanish-style-oxtail-stew/"
 }

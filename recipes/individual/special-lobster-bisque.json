@@ -17,7 +17,11 @@
     "1/2 cup light cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47894/special-lobster-bisque/"
 }

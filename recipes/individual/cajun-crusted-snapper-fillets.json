@@ -15,7 +15,9 @@
     "vegetable oil as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105065/cajun-crusted-snapper-fillets/"
 }

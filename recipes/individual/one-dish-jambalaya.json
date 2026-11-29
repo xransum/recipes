@@ -16,7 +16,11 @@
     "1/2 cup frozen green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25646/one-dish-jambalaya/"
 }

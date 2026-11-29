@@ -13,7 +13,11 @@
     "1/2 cup chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18344/cheese-and-bacon-potato-rounds/"
 }

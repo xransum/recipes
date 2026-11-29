@@ -14,7 +14,11 @@
     "1 (10.5 ounce) can condensed chicken with rice soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21259/pork-chops-a-la-slow-cooker/"
 }

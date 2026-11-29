@@ -13,7 +13,10 @@
     "4 (2.16 ounce) bars chocolate-coated caramel-peanut nougat candy, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10822/candy-bar-brownies/"
 }

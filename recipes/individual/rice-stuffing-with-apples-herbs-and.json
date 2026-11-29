@@ -25,7 +25,11 @@
     "6 tablespoons dried mixed herbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43769/rice-stuffing-with-apples-herbs-and/"
 }

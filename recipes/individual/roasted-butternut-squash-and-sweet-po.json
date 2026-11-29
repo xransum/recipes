@@ -26,7 +26,15 @@
     "1 teaspoon ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "pork",
+    "potato",
+    "pumpkin",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235704/roasted-butternut-squash-and-sweet-po/"
 }

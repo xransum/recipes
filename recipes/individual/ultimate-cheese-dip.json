@@ -17,7 +17,12 @@
     "1 (2 pound) loaf processed cheese (such as Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236111/ultimate-cheese-dip/"
 }

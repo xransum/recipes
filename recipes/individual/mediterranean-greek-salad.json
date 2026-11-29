@@ -12,7 +12,11 @@
     "1/2 red onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14403/mediterranean-greek-salad/"
 }

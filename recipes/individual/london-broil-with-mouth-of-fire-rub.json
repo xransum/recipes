@@ -18,7 +18,10 @@
     "PAM for Grilling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74502/london-broil-with-mouth-of-fire-rub/"
 }

@@ -19,7 +19,12 @@
     "1 1/2 cups shredded Mexican-style cheese blend, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238224/cheesy-mexican-casserole/"
 }

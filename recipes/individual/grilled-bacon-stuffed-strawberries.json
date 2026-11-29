@@ -11,7 +11,11 @@
     "4 slices cooked bacon, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223544/grilled-bacon-stuffed-strawberries/"
 }

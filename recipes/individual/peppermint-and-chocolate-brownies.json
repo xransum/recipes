@@ -22,7 +22,11 @@
     "1/2 teaspoon peppermint extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230399/peppermint-and-chocolate-brownies/"
 }

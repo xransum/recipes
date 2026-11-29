@@ -19,7 +19,10 @@
     "1 1/2 pounds flat iron steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160405/marinated-flat-iron-steak/"
 }

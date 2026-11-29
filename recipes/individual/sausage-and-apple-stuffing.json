@@ -18,7 +18,11 @@
     "1 tablespoon chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26499/sausage-and-apple-stuffing/"
 }

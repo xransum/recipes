@@ -29,7 +29,10 @@
     "3 sprigs cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236773/pork-vindaloo/"
 }

@@ -12,7 +12,12 @@
     "1 (14.5 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "soup",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25743/tomato-macaroni-soup/"
 }

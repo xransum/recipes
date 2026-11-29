@@ -16,7 +16,11 @@
     "1/2 (10 ounce) jar maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17935/hawaiian-wedding-cake-ii/"
 }

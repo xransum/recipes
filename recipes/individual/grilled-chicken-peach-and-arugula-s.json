@@ -20,7 +20,13 @@
     "8 cups baby arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "grilled",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242415/grilled-chicken-peach-and-arugula-s/"
 }

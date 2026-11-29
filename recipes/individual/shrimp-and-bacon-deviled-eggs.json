@@ -21,7 +21,11 @@
     "2 tablespoons chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236524/shrimp-and-bacon-deviled-eggs/"
 }

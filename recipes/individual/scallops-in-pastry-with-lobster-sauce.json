@@ -18,7 +18,10 @@
     "1 (15 ounce) package double crust ready-to-use pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100161/scallops-in-pastry-with-lobster-sauce/"
 }

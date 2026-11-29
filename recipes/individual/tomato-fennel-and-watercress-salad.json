@@ -15,7 +15,12 @@
     "6 large tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14417/tomato-fennel-and-watercress-salad/"
 }

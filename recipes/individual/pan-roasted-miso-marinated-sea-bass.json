@@ -21,7 +21,12 @@
     "6 (6 ounce) fillets sea bass"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163437/pan-roasted-miso-marinated-sea-bass/"
 }

@@ -23,7 +23,10 @@
     "2 tablespoons sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213733/chicken-mole/"
 }

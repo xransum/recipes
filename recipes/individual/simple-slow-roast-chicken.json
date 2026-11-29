@@ -17,7 +17,11 @@
     "1 (4 pound) whole chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214477/simple-slow-roast-chicken/"
 }

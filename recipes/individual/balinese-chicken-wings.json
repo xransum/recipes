@@ -16,7 +16,9 @@
     "12 chicken wings, separated at joints, tips discarded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/137903/balinese-chicken-wings/"
 }

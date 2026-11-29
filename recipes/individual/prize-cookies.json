@@ -15,7 +15,11 @@
     "1 (9 ounce) package condensed mincemeat, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15290/prize-cookies/"
 }

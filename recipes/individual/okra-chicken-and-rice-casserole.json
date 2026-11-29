@@ -15,7 +15,11 @@
     "1 (16 ounce) package frozen okra, thawed and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8799/okra-chicken-and-rice-casserole/"
 }

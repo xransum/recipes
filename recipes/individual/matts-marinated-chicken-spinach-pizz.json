@@ -34,7 +34,14 @@
     "1 ounce shredded Cheddar cheese (such as Cabot), or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pizza",
+    "quick",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237191/matts-marinated-chicken-spinach-pizz/"
 }

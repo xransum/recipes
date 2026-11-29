@@ -25,7 +25,11 @@
     "2 tablespoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214113/rhubarb-cranberry-roll-ups/"
 }

@@ -17,7 +17,11 @@
     "Ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232887/baked-pumpkin-custard-from-eagle-bran/"
 }

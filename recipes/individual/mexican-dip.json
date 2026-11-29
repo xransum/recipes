@@ -11,7 +11,11 @@
     "2 pounds processed cheese food, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24589/mexican-dip/"
 }

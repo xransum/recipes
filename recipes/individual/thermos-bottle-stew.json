@@ -20,7 +20,10 @@
     "9 ¾ cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13350/thermos-bottle-stew/"
 }

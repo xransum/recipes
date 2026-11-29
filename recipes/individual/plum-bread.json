@@ -27,7 +27,11 @@
     "2 1/2 tablespoons lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7274/plum-bread/"
 }

@@ -21,7 +21,13 @@
     "1/4 cup sour cream, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237058/djangos-southern-borscht/"
 }

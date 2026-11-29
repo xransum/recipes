@@ -12,7 +12,10 @@
     "1/4 cup whole grain mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213402/mustard-mashed-potatoes/"
 }

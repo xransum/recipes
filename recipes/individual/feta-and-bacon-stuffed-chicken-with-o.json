@@ -23,7 +23,12 @@
     "3 tablespoons sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174720/feta-and-bacon-stuffed-chicken-with-o/"
 }

@@ -28,7 +28,15 @@
     "8 ounces shredded pepperjack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mexican",
+    "pizza",
+    "sauce",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74685/blackened-chicken-pizza-with-yellow-t/"
 }

@@ -10,7 +10,9 @@
     "1 (6 ounce) can frozen lemonade concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239177/whisper/"
 }

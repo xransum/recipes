@@ -18,7 +18,11 @@
     "Fresh basil leaves, torn into pieces, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/margherita-pizza.html"
 }

@@ -24,7 +24,11 @@
     "1 (8 ounce) package American cheese slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254810/crack-chicken-casserole/"
 }

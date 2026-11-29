@@ -24,7 +24,10 @@
     "1 quart 190 proof grain alcohol"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68122/lithuanian-krupnikas/"
 }

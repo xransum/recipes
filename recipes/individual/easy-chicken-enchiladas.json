@@ -23,7 +23,10 @@
     "12 Old El Paso flour tortillas for burritos, 8 inch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228816/easy-chicken-enchiladas/"
 }

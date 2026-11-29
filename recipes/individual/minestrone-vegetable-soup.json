@@ -22,7 +22,10 @@
     "2 cups rotini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232274/minestrone-vegetable-soup/"
 }

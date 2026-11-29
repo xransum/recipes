@@ -14,7 +14,11 @@
     "1 cup red seedless grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24828/rainbow-fruit-salad/"
 }

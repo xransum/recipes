@@ -11,7 +11,10 @@
     "1 packet Classic French Vanilla Flavor CARNATION BREAKFAST ESSENTIALS LIGHT START™ Complete Nutritional Drink"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256901/fuzzy-navel-shake/"
 }

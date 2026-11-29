@@ -29,7 +29,13 @@
     "4 leaves fresh basil, torn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245121/velvety-mushroom-and-bacon-pasta/"
 }

@@ -19,7 +19,11 @@
     "1 bunch green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "stir-fry",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90344/turkey-stir-fry-with-lychees/"
 }

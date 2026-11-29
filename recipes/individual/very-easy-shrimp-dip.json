@@ -9,7 +9,11 @@
     "1/2 (12 ounce) bottle cocktail sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25857/very-easy-shrimp-dip/"
 }

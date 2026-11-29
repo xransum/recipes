@@ -27,7 +27,10 @@
     "1/4 cup cinnamon red hot candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15088/chocolate-lebkuchen/"
 }

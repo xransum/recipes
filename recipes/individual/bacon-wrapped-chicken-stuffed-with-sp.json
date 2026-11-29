@@ -21,7 +21,11 @@
     "8 slices thick sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149828/bacon-wrapped-chicken-stuffed-with-sp/"
 }

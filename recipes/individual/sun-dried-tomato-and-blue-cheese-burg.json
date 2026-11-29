@@ -19,7 +19,11 @@
     "12 hamburger rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142220/sun-dried-tomato-and-blue-cheese-burg/"
 }

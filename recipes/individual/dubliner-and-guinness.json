@@ -11,7 +11,9 @@
     "1 (8 ounce) package Dubliner Irish cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139214/dubliner-and-guinness/"
 }

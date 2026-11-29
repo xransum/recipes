@@ -23,7 +23,12 @@
     "1 (9.74 ounce) package Idahoan Signature™ Russets Mashed Potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255419/creamy-tuscan-chicken-rollups/"
 }

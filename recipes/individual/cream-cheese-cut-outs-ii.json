@@ -15,7 +15,10 @@
     "1/2 teaspoon baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26133/cream-cheese-cut-outs-ii/"
 }

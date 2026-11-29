@@ -13,7 +13,10 @@
     "1 cup beef drippings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70230/grandmas-yorkshire-pudding/"
 }

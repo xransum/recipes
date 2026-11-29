@@ -13,7 +13,10 @@
     "2 tablespoons pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24176/mozzarella-puffs/"
 }

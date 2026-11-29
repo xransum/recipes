@@ -15,7 +15,12 @@
     "2 mangos - peeled, seeded, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47658/mango-salsa-salmon/"
 }

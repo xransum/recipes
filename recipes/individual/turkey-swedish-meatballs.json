@@ -31,7 +31,10 @@
     "1/4 cup light sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245985/turkey-swedish-meatballs/"
 }

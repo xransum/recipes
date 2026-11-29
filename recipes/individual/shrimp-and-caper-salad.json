@@ -15,7 +15,10 @@
     "1 dash lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74353/shrimp-and-caper-salad/"
 }

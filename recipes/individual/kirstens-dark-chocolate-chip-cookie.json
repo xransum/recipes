@@ -18,7 +18,12 @@
     "2 cups dark chocolate chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256172/kirstens-dark-chocolate-chip-cookie/"
 }

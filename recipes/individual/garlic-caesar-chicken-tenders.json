@@ -12,7 +12,10 @@
     "2 cups bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8931/garlic-caesar-chicken-tenders/"
 }

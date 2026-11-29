@@ -12,7 +12,11 @@
     "Cocoa powder, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228004/hot-mocha/"
 }

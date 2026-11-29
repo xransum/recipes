@@ -13,7 +13,9 @@
     "18 ounces semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176961/kentucky-bourbon-balls/"
 }

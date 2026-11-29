@@ -22,7 +22,12 @@
     "1 cup mandarin oranges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "nuts",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146992/sugar-toasted-almond-spinach-salad/"
 }

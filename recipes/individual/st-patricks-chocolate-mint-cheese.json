@@ -31,7 +31,13 @@
     "1 (10 ounce) package dark chocolate and mint chips (such as Nestle Toll House Dark Chocolate and Mint Morsels)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220321/st-patricks-chocolate-mint-cheese/"
 }

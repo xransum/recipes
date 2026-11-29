@@ -18,7 +18,9 @@
     "1/2 fluid ounce orange liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22334/flan-iii/"
 }

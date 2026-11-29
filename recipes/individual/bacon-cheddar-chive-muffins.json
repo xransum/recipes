@@ -22,7 +22,10 @@
     "1/2 cup condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20093/bacon-cheddar-chive-muffins/"
 }

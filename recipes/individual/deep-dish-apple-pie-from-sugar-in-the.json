@@ -20,7 +20,11 @@
     "1 tablespoon cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245321/deep-dish-apple-pie-from-sugar-in-the/"
 }

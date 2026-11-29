@@ -16,7 +16,10 @@
     "8 ounces processed cheese food, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/98970/cheesy-stuffed-lobster/"
 }

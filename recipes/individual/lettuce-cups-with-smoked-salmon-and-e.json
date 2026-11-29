@@ -18,7 +18,11 @@
     "1 lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "grilled",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247229/lettuce-cups-with-smoked-salmon-and-e/"
 }

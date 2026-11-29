@@ -16,7 +16,9 @@
     "2  lemons, thinly sliced and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246274/spatchcock-chicken/"
 }

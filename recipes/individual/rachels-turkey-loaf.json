@@ -19,7 +19,12 @@
     "chili powder to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80821/rachels-turkey-loaf/"
 }

@@ -20,7 +20,10 @@
     "2 tablespoons coarse Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239927/corned-beef-dinner-for-st-patricks/"
 }

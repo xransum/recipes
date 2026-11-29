@@ -21,7 +21,10 @@
     "4 slices bacon, cooked crisp and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204813/savory-cheddar-zucchini-muffins/"
 }

@@ -19,7 +19,9 @@
     "2 (15 ounce) cans chili beans in sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138163/venison-tequila-chili/"
 }

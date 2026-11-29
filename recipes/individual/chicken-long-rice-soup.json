@@ -17,7 +17,11 @@
     "1 small head bok choy, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112818/chicken-long-rice-soup/"
 }

@@ -18,7 +18,10 @@
     "1 tablespoon chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150986/cheddar-thyme-flaky-biscuits/"
 }

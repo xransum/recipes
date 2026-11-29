@@ -16,7 +16,11 @@
     "1 cup chocolate-coated toffee bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256718/chocolate-caramel-pretzel-crisps/"
 }

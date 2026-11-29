@@ -11,7 +11,12 @@
     "4 ounces Sauza Blanco Tequila"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217810/rosemary-lemon-margarita/"
 }

@@ -15,7 +15,11 @@
     "8 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247226/french-toast-wrapped-in-bacon/"
 }

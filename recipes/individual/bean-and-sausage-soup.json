@@ -18,7 +18,12 @@
     "2 cups frozen green peas, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13034/bean-and-sausage-soup/"
 }

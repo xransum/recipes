@@ -16,7 +16,11 @@
     "1 tablespoon Cajun-style seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16589/creolized-stuffed-chicken-breasts/"
 }

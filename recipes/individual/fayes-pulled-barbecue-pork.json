@@ -15,7 +15,11 @@
     "3 cups barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14731/fayes-pulled-barbecue-pork/"
 }

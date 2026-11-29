@@ -23,7 +23,11 @@
     "1/4 fresh pineapple, cut into bite-size chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213807/stir-fried-sweet-and-sour-vegetables/"
 }

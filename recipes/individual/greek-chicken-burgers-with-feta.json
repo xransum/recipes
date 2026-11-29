@@ -17,7 +17,11 @@
     "2 ounces crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202951/greek-chicken-burgers-with-feta/"
 }

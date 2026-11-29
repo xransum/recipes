@@ -32,7 +32,12 @@
     "1/4 cup orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254776/orange-poppy-seed-zucchini-cake/"
 }

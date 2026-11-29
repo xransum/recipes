@@ -24,7 +24,10 @@
     "10 whole-wheat buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "make-ahead"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158170/adriennes-overnight-barbecued-beef-s/"
 }

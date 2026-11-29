@@ -11,7 +11,9 @@
     "1 (5.5 ounce) package pork flavored seasoning coating mix (e.g. - SHAKE-N-BAKE)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70582/liver-and-bacon/"
 }

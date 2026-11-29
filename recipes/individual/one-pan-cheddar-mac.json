@@ -17,7 +17,12 @@
     "Sliced green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255651/one-pan-cheddar-mac/"
 }

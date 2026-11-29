@@ -23,7 +23,13 @@
     "1 small red onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20996/black-bean-soup-with-rice-and-sherry/"
 }

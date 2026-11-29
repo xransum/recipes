@@ -22,7 +22,11 @@
     "2 teaspoons garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238302/even-better-cheesy-potatoes/"
 }

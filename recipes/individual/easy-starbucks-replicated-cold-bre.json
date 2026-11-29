@@ -12,7 +12,10 @@
     "4 cups ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256814/easy-starbucks-replicated-cold-bre/"
 }

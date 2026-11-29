@@ -11,7 +11,11 @@
     "16 slices prosciutto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73565/asparagus-wrapped-in-crisp-prosciutto/"
 }

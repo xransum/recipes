@@ -26,7 +26,12 @@
     "2 pastries for 9-inch double-crust pies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239889/black-friday-turkey-pot-pie/"
 }

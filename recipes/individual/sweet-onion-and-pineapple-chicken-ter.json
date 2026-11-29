@@ -22,7 +22,11 @@
     "4 slices Swiss cheese, cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239013/sweet-onion-and-pineapple-chicken-ter/"
 }

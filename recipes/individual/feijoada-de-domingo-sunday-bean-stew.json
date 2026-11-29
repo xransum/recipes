@@ -28,7 +28,11 @@
     "2 bunches fresh parsley, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254723/feijoada-de-domingo-sunday-bean-stew/"
 }

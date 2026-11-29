@@ -19,7 +19,12 @@
     "watercress leaves for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47576/thai-style-chicken-pasta/"
 }

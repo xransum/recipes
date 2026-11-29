@@ -23,7 +23,12 @@
     "1/2 cup peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234672/african-quinoa-soup/"
 }

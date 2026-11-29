@@ -18,7 +18,11 @@
     "1 teaspoon ground mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221520/chicken-with-a-creamy-marsala-sauce/"
 }

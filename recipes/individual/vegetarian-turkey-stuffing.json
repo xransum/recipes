@@ -18,7 +18,11 @@
     "1 (10.75 ounce) can condensed cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "turkey",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51657/vegetarian-turkey-stuffing/"
 }

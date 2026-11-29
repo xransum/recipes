@@ -20,7 +20,10 @@
     "3 (3 1/2) pound fryer chickens, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237163/huli-huli-pineapple-chicken/"
 }

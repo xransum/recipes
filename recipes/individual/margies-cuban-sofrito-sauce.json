@@ -18,7 +18,11 @@
     "3/4 cup canned tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45837/margies-cuban-sofrito-sauce/"
 }

@@ -16,7 +16,12 @@
     "1 (4 pound) chicken, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fried",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15003/oven-fried-parmesan-chicken/"
 }

@@ -10,7 +10,11 @@
     "1 marshmallow ghosts (such as Peeps)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244823/a-spiritful-hot-chocolate/"
 }

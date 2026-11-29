@@ -15,7 +15,12 @@
     "1 jalapeno chile peppers, seeded and sliced into fine strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247022/easy-white-albacore-ceviche/"
 }

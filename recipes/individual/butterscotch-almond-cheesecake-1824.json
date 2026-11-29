@@ -31,21 +31,11 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Cheese",
-    "Dairy",
-    "Egg",
-    "Nut",
-    "Dessert",
-    "Bake",
-    "Cream Cheese",
-    "Almond",
-    "Whiskey",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "cake",
+    "cheese",
+    "dessert",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/butterscotch-almond-cheesecake-1824"

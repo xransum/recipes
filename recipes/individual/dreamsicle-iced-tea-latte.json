@@ -13,7 +13,9 @@
     "4 orange herbal tea bags"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254739/dreamsicle-iced-tea-latte/"
 }

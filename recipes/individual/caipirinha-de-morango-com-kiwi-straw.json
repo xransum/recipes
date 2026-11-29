@@ -11,7 +11,12 @@
     "1 3/4 fluid ounces cachaca"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254725/caipirinha-de-morango-com-kiwi-straw/"
 }

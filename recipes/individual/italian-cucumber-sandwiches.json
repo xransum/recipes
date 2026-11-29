@@ -13,7 +13,11 @@
     "1 cucumber, peeled and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24640/italian-cucumber-sandwiches/"
 }

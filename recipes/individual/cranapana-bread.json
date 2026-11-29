@@ -16,7 +16,10 @@
     "1 banana, peeled and mashed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15426/cranapana-bread/"
 }

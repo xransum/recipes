@@ -9,7 +9,12 @@
     "1 (4 ounce) package sweetened raspberry-flavored drink mix powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18962/pineapple-punch-drink/"
 }

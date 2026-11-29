@@ -20,7 +20,12 @@
     "3/4 (1 pound) chorizo sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232554/slow-cooker-chicken-tinga/"
 }

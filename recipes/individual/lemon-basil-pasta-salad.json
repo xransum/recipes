@@ -19,7 +19,13 @@
     "1 (10 ounce) package baby spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "italian",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232858/lemon-basil-pasta-salad/"
 }

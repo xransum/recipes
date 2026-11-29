@@ -24,7 +24,11 @@
     "cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216429/seared-scallops-with-sweet-potato-sou/"
 }

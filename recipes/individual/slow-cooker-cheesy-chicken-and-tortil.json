@@ -18,7 +18,11 @@
     "6 cups hot cooked long-grain white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212616/slow-cooker-cheesy-chicken-and-tortil/"
 }

@@ -14,7 +14,10 @@
     "1 cup whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163344/rated-g-mexican-coffee/"
 }

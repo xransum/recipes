@@ -13,7 +13,11 @@
     "1 teaspoon freshly ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18269/cheesy-ranch-new-red-potatoes/"
 }

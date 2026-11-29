@@ -13,7 +13,13 @@
     "1 teaspoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "garlic",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228822/easy-cheesy-garlic-bread/"
 }

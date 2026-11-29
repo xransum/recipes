@@ -19,7 +19,10 @@
     "2 cups shredded Mexican-style cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24889/hot-lips-chicken/"
 }

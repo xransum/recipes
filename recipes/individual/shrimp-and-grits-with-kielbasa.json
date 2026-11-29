@@ -18,7 +18,10 @@
     "8 ounces shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220905/shrimp-and-grits-with-kielbasa/"
 }

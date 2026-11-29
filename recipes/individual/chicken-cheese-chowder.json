@@ -20,7 +20,12 @@
     "2 cups chopped, cooked chicken meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13398/chicken-cheese-chowder/"
 }

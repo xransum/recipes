@@ -13,7 +13,11 @@
     "1 pound favorite ground beef mixture"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237748/asian-style-soy-burger/"
 }

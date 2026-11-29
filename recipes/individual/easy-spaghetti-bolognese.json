@@ -18,7 +18,13 @@
     "1 lb. spaghetti, cooked, water reserved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pork",
+    "quick"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/easy-spaghetti-bolognese.html"
 }

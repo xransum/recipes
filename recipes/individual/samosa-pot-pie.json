@@ -27,7 +27,12 @@
     "1 sheet frozen puff pastry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "indian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237067/samosa-pot-pie/"
 }

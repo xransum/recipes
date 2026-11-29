@@ -25,7 +25,9 @@
     "Ground thyme (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235109/mini-calzones-with-margherita-pepp/"
 }

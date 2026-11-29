@@ -41,7 +41,11 @@
     "2 (10.5 ounce) bags corn chips (such as Fritos)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235945/pile-high-snack-stadium/"
 }

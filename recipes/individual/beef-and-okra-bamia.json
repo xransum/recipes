@@ -21,7 +21,10 @@
     "1  jalapeno pepper, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/227988/beef-and-okra-bamia/"
 }

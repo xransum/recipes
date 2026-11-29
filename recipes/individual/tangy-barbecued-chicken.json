@@ -14,7 +14,9 @@
     "4 chicken halves (1 leg and 1 breast each)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17104/tangy-barbecued-chicken/"
 }

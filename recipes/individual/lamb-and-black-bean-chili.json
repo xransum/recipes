@@ -14,7 +14,11 @@
     "2 cups beef stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236680/lamb-and-black-bean-chili/"
 }

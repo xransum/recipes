@@ -17,7 +17,11 @@
     "2 tablespoons pine nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16487/curried-chicken-and-rice-salad/"
 }

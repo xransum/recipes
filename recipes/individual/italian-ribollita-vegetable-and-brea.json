@@ -24,7 +24,14 @@
     "8 slices day-old bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "italian",
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112310/italian-ribollita-vegetable-and-brea/"
 }

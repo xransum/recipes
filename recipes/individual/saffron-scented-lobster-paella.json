@@ -26,7 +26,10 @@
     "2 lemons, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103510/saffron-scented-lobster-paella/"
 }

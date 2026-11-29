@@ -8,7 +8,11 @@
     "4 dried shiitake mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/144301/hoshi-shiitake-dashi/"
 }

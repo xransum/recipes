@@ -20,7 +20,10 @@
     "1/2 red bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24267/chicken-rotini-stovetop-casserole/"
 }

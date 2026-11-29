@@ -11,7 +11,10 @@
     "1 pound pork belly, cut into 1-inch squares"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246480/cracklins-deep-fried-pork-belly/"
 }

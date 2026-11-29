@@ -16,7 +16,10 @@
     "1 chopped green onion (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247035/spam-pad-thai/"
 }

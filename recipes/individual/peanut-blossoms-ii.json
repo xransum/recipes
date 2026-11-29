@@ -20,7 +20,10 @@
     "2 (9 ounce) bags milk chocolate candy kisses, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9920/peanut-blossoms-ii/"
 }

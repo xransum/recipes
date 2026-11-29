@@ -15,7 +15,12 @@
     "5 or 6 fresh basil leaves, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/heirloom-tomato-and-basil-pizza.html"
 }

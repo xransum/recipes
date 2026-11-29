@@ -13,7 +13,10 @@
     "3 quarts fresh mussels, scrubbed and debearded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78162/million-dollar-mussels/"
 }

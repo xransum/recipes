@@ -15,7 +15,10 @@
     "6 English muffins, split in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16873/curried-cheese-bites/"
 }

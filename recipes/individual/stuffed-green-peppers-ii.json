@@ -17,7 +17,10 @@
     "1 (16 ounce) jar spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23432/stuffed-green-peppers-ii/"
 }

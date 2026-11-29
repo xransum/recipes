@@ -14,7 +14,11 @@
     "1 cup shredded reduced-fat Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46930/reduced-fat-potato-soup/"
 }

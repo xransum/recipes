@@ -21,7 +21,11 @@
     "1/2 gallon vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238015/brownies-for-ice-cream-sandwiches/"
 }

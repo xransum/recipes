@@ -15,7 +15,12 @@
     "Sliced green onion (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240712/no-yolks-asian-fried-noodles/"
 }

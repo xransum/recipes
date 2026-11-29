@@ -16,7 +16,9 @@
     "3 cups vanilla bean ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74422/classic-cherries-jubilee/"
 }

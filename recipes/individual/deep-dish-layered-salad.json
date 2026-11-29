@@ -21,7 +21,11 @@
     "1/2 teaspoon curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16109/deep-dish-layered-salad/"
 }

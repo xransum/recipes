@@ -18,7 +18,13 @@
     "¼ cup spicy ranch-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "salad",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242004/lees-taco-salad/"
 }

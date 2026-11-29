@@ -15,7 +15,10 @@
     "1 (4 ounce) can diced green chilies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218631/homemade-chili-in-a-can/"
 }

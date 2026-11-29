@@ -16,7 +16,11 @@
     "1 (6 ounce) can black olives, drained and cut in half horizontally"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/128914/spicy-deviled-eggs/"
 }

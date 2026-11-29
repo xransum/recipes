@@ -23,7 +23,11 @@
     "1 tablespoon minced fresh ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245880/malaysian-tangy-noodle-salad/"
 }

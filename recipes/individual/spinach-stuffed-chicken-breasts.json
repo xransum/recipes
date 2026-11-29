@@ -15,7 +15,10 @@
     "4 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8551/spinach-stuffed-chicken-breasts/"
 }

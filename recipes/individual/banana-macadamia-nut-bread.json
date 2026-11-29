@@ -15,7 +15,12 @@
     "1/2 cup chopped macadamia nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7090/banana-macadamia-nut-bread/"
 }

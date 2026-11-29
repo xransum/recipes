@@ -18,7 +18,10 @@
     "1/2 cup sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71422/spectacular-marsala-glazed-carrots-wi/"
 }

@@ -11,7 +11,10 @@
     "4 banana slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247176/pb-bacon-and-banana-smores/"
 }

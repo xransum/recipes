@@ -10,7 +10,11 @@
     "Freshly ground black pepper, coarse grind"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254274/chef-johns-brie-with-ripe-pear-and-b/"
 }

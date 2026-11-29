@@ -22,7 +22,10 @@
     "2 green onions, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12026/asian-carryout-noodles/"
 }

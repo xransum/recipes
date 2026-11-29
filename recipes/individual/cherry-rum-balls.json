@@ -15,7 +15,11 @@
     "24 red candied cherries, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11270/cherry-rum-balls/"
 }

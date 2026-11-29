@@ -12,7 +12,11 @@
     "1 (10.5 ounce) package miniature marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60711/christmas-eve-salad/"
 }

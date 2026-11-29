@@ -23,7 +23,10 @@
     "1 teaspoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219287/sweet-and-sour-meatballs-in-sauce/"
 }

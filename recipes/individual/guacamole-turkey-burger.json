@@ -32,7 +32,13 @@
     "Trimmings: as desired, such as mayo, lettuce, tomato, onion and pickles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256906/guacamole-turkey-burger/"
 }

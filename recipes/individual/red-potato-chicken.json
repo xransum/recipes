@@ -11,7 +11,10 @@
     "1 (16 ounce) bottle Italian-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16704/red-potato-chicken/"
 }

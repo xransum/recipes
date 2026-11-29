@@ -25,7 +25,9 @@
     "1/2 teaspoon ground allspice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242378/kansas-city-style-st-louis-ribs/"
 }

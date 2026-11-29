@@ -20,7 +20,12 @@
     "7 leaves fresh basil, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/167235/potatoes-au-gratin-with-fennel-and-ba/"
 }

@@ -22,7 +22,14 @@
     "1 (12 ounce) can evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "seafood",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223416/slow-cooker-fish-chowder/"
 }

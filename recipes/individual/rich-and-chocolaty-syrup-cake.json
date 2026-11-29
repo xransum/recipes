@@ -14,7 +14,11 @@
     "16 ounces white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8050/rich-and-chocolaty-syrup-cake/"
 }

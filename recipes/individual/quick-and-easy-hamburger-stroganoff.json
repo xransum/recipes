@@ -18,7 +18,12 @@
     "1 cup sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240773/quick-and-easy-hamburger-stroganoff/"
 }

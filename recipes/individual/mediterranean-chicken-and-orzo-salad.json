@@ -23,7 +23,12 @@
     "4 sprigs fresh oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214679/mediterranean-chicken-and-orzo-salad/"
 }

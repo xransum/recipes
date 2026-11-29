@@ -16,7 +16,10 @@
     "1 (1 ounce) package dry onion and mushroom soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213999/leg-o-lamb-with-lemon-and-rosemary/"
 }

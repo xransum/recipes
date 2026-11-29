@@ -18,7 +18,12 @@
     "1 (9 inch) pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12692/mocha-cheese-pie/"
 }

@@ -13,7 +13,11 @@
     "1/2 cup hot pepper jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223553/cheesy-thumbprint-appetizers-with-hot/"
 }

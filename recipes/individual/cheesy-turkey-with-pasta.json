@@ -20,7 +20,12 @@
     "1 pound cooked turkey breast, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23973/cheesy-turkey-with-pasta/"
 }

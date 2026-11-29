@@ -22,7 +22,10 @@
     "9 cups bread flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35205/gramma-goods-fennel-bread/"
 }

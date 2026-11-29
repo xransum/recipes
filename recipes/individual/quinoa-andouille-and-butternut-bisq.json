@@ -19,7 +19,12 @@
     "1/2 cup half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245334/quinoa-andouille-and-butternut-bisq/"
 }

@@ -15,7 +15,12 @@
     "1 (15 ounce) can pork and beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15841/hamburger-stew/"
 }

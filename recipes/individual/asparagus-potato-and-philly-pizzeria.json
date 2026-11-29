@@ -19,7 +19,13 @@
     "90 grams PHILADELPHIA Brick Cream Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239584/asparagus-potato-and-philly-pizzeria/"
 }

@@ -18,7 +18,10 @@
     "4 eggs, fried or poached"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256206/cauliflower-and-sweet-potato-hash/"
 }

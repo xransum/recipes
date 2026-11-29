@@ -18,7 +18,11 @@
     "4 cups cubed apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255460/apple-fritter-bread/"
 }

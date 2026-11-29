@@ -21,7 +21,10 @@
     "3 zucchini, cut into long strands"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241980/zucchini-spaghetti/"
 }

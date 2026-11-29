@@ -17,7 +17,12 @@
     "3/4 cup quick-cooking barley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158711/tarragon-turkey-soup/"
 }

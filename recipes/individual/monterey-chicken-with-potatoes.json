@@ -17,7 +17,10 @@
     "1 lime, cut into wedges (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73993/monterey-chicken-with-potatoes/"
 }

@@ -16,7 +16,10 @@
     "Barbecue sauce or chili sauce, if desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179356/sausage-cheese-balls/"
 }

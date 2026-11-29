@@ -15,7 +15,10 @@
     "1/2 cup feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16010/roasted-red-pepper-chicken/"
 }

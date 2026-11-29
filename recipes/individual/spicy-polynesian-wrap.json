@@ -22,7 +22,12 @@
     "1/2 cup chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73331/spicy-polynesian-wrap/"
 }

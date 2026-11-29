@@ -20,7 +20,10 @@
     "1 cup dry red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235633/red-wine-braised-short-ribs-with-rose/"
 }

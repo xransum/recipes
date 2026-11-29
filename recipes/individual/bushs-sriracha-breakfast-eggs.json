@@ -19,7 +19,12 @@
     "Shredded cheese of choice (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255414/bushs-sriracha-breakfast-eggs/"
 }

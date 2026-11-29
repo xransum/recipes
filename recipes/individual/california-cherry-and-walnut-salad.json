@@ -12,7 +12,12 @@
     "1/4 pound cooked chicken breast strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "nuts",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158698/california-cherry-and-walnut-salad/"
 }

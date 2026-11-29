@@ -22,7 +22,11 @@
     "4 fluid ounces beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240464/pretty-easy-chili/"
 }

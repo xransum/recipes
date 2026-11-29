@@ -11,7 +11,12 @@
     "2 sandwich rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8788/grilled-pineapple-chicken-sandwiches/"
 }

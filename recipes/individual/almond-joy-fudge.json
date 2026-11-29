@@ -12,7 +12,12 @@
     "1/2 cup sweetened flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246957/almond-joy-fudge/"
 }

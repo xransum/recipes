@@ -24,7 +24,10 @@
     "Guacamole, salsa, and/or sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238499/easy-flank-steak-fajitas/"
 }

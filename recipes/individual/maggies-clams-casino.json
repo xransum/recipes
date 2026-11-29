@@ -21,7 +21,10 @@
     "4 slices bacon, cut into 1 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22795/maggies-clams-casino/"
 }

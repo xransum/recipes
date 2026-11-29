@@ -10,7 +10,11 @@
     "4 maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76118/lemon-drop-ii/"
 }

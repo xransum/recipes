@@ -24,7 +24,11 @@
     "2 cups canola oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148509/vegan-friendly-falafel/"
 }

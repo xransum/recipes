@@ -10,7 +10,10 @@
     "1/2 cup Gouda cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239336/smoky-golden-mashed-potatoes/"
 }

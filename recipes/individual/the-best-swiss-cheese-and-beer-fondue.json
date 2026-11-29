@@ -17,7 +17,10 @@
     "1 baguette, sliced or torn into chunky 1-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236772/the-best-swiss-cheese-and-beer-fondue/"
 }

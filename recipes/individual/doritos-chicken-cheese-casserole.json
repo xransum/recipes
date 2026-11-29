@@ -18,7 +18,11 @@
     "8 ounces sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237159/doritos-chicken-cheese-casserole/"
 }

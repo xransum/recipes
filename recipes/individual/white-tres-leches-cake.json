@@ -29,7 +29,11 @@
     "1 (3.5 ounce) package instant vanilla pudding mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221905/white-tres-leches-cake/"
 }

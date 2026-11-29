@@ -17,7 +17,9 @@
     "2 cups regular long-grain white rice, cooked according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220370/savory-balsamic-herb-chicken/"
 }

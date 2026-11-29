@@ -11,7 +11,9 @@
     "1 pint heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48873/chicken-a-la-creme/"
 }

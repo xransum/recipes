@@ -18,7 +18,11 @@
     "1 teaspoon sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171343/spicy-cucumber-soup/"
 }

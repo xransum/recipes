@@ -15,7 +15,12 @@
     "6 lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/135541/bistecca-alla-fiorentina-tuscan-port/"
 }

@@ -19,7 +19,11 @@
     "1 pinch kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220973/apple-raisin-sauce/"
 }

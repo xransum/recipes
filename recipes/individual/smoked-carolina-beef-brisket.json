@@ -14,7 +14,10 @@
     "8 ears of corn, unshucked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/smoked-carolina-beef-brisket.html"
 }

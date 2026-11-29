@@ -11,7 +11,12 @@
     "4 ounces sliced pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "pizza",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54615/grilled-pizza-wraps/"
 }

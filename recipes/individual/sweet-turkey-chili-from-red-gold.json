@@ -22,7 +22,10 @@
     "Salt and black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240370/sweet-turkey-chili-from-red-gold/"
 }

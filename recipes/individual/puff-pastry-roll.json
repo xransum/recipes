@@ -26,7 +26,11 @@
     "2 tablespoons white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8540/puff-pastry-roll/"
 }

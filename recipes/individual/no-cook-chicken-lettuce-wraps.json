@@ -15,7 +15,9 @@
     "1 head Boston lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242271/no-cook-chicken-lettuce-wraps/"
 }

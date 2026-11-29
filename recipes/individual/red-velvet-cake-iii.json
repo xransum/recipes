@@ -21,7 +21,12 @@
     "1 (8 ounce) container frozen whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8090/red-velvet-cake-iii/"
 }

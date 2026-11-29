@@ -13,7 +13,10 @@
     "10 slices smoked bacon, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235147/el-dorado-shrimp/"
 }

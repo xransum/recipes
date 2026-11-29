@@ -19,7 +19,11 @@
     "1 large banana, cut into slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220152/oven-fried-bananas/"
 }

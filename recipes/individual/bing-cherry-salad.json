@@ -12,7 +12,11 @@
     "1 (3 ounce) package cherry Jell-O"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217832/bing-cherry-salad/"
 }

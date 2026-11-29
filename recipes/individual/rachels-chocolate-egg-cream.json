@@ -9,7 +9,11 @@
     "1 cup seltzer water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218467/rachels-chocolate-egg-cream/"
 }

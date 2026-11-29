@@ -14,7 +14,10 @@
     "1 1/2 cups shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238888/heavenly-chicken-garlic-sandwiches/"
 }

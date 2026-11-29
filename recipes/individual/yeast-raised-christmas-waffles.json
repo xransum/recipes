@@ -18,7 +18,10 @@
     "4 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15383/yeast-raised-christmas-waffles/"
 }

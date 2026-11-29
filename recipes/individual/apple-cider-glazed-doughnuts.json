@@ -25,7 +25,11 @@
     "1 tablespoon Karo Light Corn Syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218695/apple-cider-glazed-doughnuts/"
 }

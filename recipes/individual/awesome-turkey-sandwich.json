@@ -16,7 +16,11 @@
     "2 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34400/awesome-turkey-sandwich/"
 }

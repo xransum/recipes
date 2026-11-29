@@ -18,7 +18,12 @@
     "1  egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246456/gluten-free-turkey-meatballs/"
 }

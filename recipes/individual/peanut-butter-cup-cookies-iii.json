@@ -18,7 +18,12 @@
     "24 miniature peanut butter cups"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18146/peanut-butter-cup-cookies-iii/"
 }

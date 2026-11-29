@@ -13,7 +13,10 @@
     "1/4 cup KRAFT Creamy Caesar Dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246106/classic-chicken-caesar-salad/"
 }

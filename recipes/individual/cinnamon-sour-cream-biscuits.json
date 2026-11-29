@@ -22,7 +22,9 @@
     "2 teaspoons milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6948/cinnamon-sour-cream-biscuits/"
 }

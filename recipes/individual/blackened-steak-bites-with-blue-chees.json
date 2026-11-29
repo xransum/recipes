@@ -18,7 +18,11 @@
     "1/4 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238361/blackened-steak-bites-with-blue-chees/"
 }

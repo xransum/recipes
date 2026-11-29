@@ -29,7 +29,11 @@
     "1/4 cup chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246110/zucchini-noodles-pad-thai/"
 }

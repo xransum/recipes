@@ -16,7 +16,12 @@
     "4 pounds pork spareribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169923/baby-back-ribs-with-spicy-papaya-sauc/"
 }

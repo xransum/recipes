@@ -18,7 +18,13 @@
     "1 (16 ounce) package large dried Thai-style rice noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "mushroom",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241606/curried-lemongrass-chicken-noodle-sou/"
 }

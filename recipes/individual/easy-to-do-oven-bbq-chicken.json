@@ -15,7 +15,12 @@
     "6 cut up chicken pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "quick",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16856/easy-to-do-oven-bbq-chicken/"
 }

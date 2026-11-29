@@ -21,7 +21,12 @@
     "1 cup uncooked spinach pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13280/bean-and-pasta-soup/"
 }

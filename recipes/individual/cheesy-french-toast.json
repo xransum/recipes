@@ -14,7 +14,12 @@
     "1 cup tomato chutney"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87263/cheesy-french-toast/"
 }

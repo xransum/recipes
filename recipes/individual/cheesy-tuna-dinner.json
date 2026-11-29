@@ -15,7 +15,10 @@
     "French fried onions or crushed potato chips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150435/cheesy-tuna-dinner/"
 }

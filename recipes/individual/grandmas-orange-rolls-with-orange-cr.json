@@ -35,7 +35,12 @@
     "2 teaspoons orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "citrus",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231305/grandmas-orange-rolls-with-orange-cr/"
 }

@@ -19,7 +19,10 @@
     "3/4 cup grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247270/eggs-strapazzate-del-giardino-with-wh/"
 }

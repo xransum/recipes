@@ -20,7 +20,12 @@
     "1 (8 ounce) package processed American cheese, cut into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24321/moms-favorite-baked-mac-and-cheese/"
 }

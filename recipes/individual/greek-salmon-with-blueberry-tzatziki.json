@@ -21,7 +21,11 @@
     "1/2 cup crushed blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "mediterranean",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237939/greek-salmon-with-blueberry-tzatziki/"
 }

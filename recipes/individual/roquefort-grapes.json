@@ -16,7 +16,9 @@
     "1/4 pound seedless green grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26928/roquefort-grapes/"
 }

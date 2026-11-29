@@ -14,7 +14,12 @@
     "2 (1 ounce) packages dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8829/baked-chicken-on-rice/"
 }

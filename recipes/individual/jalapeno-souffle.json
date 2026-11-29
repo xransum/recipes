@@ -11,7 +11,10 @@
     "16 ounces pickled jalapeno slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21845/jalapeno-souffle/"
 }

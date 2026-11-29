@@ -10,7 +10,12 @@
     "1/2 fluid ounce cranberry juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235481/zenas-cranberry-apple-cider-punch/"
 }

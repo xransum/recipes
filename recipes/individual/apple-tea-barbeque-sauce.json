@@ -19,7 +19,11 @@
     "1/2 cup black tea leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236270/apple-tea-barbeque-sauce/"
 }

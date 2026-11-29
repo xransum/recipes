@@ -23,7 +23,10 @@
     "1/4 teaspoon caraway seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25679/beef-bean-and-barley-stew/"
 }

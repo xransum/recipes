@@ -14,7 +14,9 @@
     "1 1/2 pounds seedless red grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218665/special-grapes/"
 }

@@ -17,7 +17,11 @@
     "1 1/4 cups wheat and barley flake cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17384/mock-pecan-pie-ii/"
 }

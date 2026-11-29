@@ -26,7 +26,10 @@
     "1 tablespoon vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219631/nana-bessies-whoopie-pies/"
 }

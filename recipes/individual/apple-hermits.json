@@ -23,7 +23,10 @@
     "1 tablespoon milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54918/apple-hermits/"
 }

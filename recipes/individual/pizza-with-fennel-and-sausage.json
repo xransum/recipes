@@ -18,7 +18,11 @@
     "Williams-Sonoma Spicy Chile Pizza Oil for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pizza-with-fennel-and-sausage.html"
 }

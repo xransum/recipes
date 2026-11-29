@@ -12,7 +12,12 @@
     "1/2 cup crunchy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "nuts",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13095/nigerian-peanut-soup/"
 }

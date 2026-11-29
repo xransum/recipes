@@ -16,7 +16,10 @@
     "1/2 cup blue cheese salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24088/buffalo-chicken-wings-ii/"
 }

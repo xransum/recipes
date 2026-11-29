@@ -25,7 +25,11 @@
     "1/2 teaspoon ground cinnamon (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212706/caramel-apple-cranberry-pie/"
 }

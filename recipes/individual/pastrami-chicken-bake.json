@@ -18,7 +18,12 @@
     "1 (4.5 ounce) can mushrooms, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25143/pastrami-chicken-bake/"
 }

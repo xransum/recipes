@@ -15,7 +15,12 @@
     "dried rosemary (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "garlic",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218475/rosemary-blue-cheese-garlic-bread/"
 }

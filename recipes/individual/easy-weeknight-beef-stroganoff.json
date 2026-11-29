@@ -12,7 +12,10 @@
     "Hot cooked noodles (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228599/easy-weeknight-beef-stroganoff/"
 }

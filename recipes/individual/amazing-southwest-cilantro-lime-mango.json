@@ -46,7 +46,14 @@
     "8 slices Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "fruit",
+    "grilled",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143458/amazing-southwest-cilantro-lime-mango/"
 }

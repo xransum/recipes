@@ -9,7 +9,11 @@
     "1 (10.75 ounce) can  condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45352/nics-easiest-creamiest-macaroni-and/"
 }

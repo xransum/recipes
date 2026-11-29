@@ -26,7 +26,11 @@
     "Salsa (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255678/jalapeno-and-canadian-bacon-breakfast/"
 }

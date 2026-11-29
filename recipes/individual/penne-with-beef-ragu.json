@@ -27,7 +27,10 @@
     "1 lb. penne or rigatoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/penne-with-beef-ragu.html"
 }

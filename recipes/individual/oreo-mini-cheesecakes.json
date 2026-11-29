@@ -14,7 +14,9 @@
     "24 chocolate sandwich cookies (such as Oreo)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239794/oreo-mini-cheesecakes/"
 }

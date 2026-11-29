@@ -13,7 +13,12 @@
     "1 (6 ounce) can frozen lemonade concentrate, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82247/lemonade-mint-iced-tea/"
 }

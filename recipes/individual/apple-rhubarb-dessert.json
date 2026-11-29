@@ -19,7 +19,11 @@
     "3/8 cup warm water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24946/apple-rhubarb-dessert/"
 }

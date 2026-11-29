@@ -14,7 +14,12 @@
     "4 slices sandwich bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239022/sweet-n-creamy-peanut-butter-apple-s/"
 }

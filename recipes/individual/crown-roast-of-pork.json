@@ -33,7 +33,11 @@
     "12 paper frills"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240646/crown-roast-of-pork/"
 }

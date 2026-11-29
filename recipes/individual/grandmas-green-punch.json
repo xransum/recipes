@@ -12,7 +12,11 @@
     "1 (2 liter) bottle lemon-lime soda (such as Sprite), chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220566/grandmas-green-punch/"
 }

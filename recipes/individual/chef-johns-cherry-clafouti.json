@@ -17,7 +17,10 @@
     "12 ounces fresh cherries, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254553/chef-johns-cherry-clafouti/"
 }

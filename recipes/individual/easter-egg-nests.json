@@ -12,7 +12,11 @@
     "6 ounces white confectioners' coating"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15929/easter-egg-nests/"
 }

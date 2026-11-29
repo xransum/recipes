@@ -11,7 +11,10 @@
     "1 cup vanilla yogurt or vanilla frozen yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223561/blueberry-smoothies/"
 }

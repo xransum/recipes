@@ -25,7 +25,13 @@
     "1 1/2 tablespoons cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "eggs",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25140/egg-foo-yung-ii/"
 }

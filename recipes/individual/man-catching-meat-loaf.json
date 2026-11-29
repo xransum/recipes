@@ -34,7 +34,13 @@
     "1 tablespoon yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149566/man-catching-meat-loaf/"
 }

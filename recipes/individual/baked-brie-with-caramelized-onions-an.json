@@ -15,7 +15,12 @@
     "Sliced apples or pears"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256134/baked-brie-with-caramelized-onions-an/"
 }

@@ -31,22 +31,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Coffee",
-    "Milk/Cream",
-    "Tea",
-    "Cheese",
-    "Egg",
-    "Dessert",
-    "Pineapple",
-    "Cognac/Armagnac",
-    "Chill",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "dessert",
+    "fruit",
+    "italian",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/caramelized-fresh-pineapple-tiramisu-239811"

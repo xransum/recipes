@@ -24,7 +24,10 @@
     "1 (16 ounce) package kielbasa sausage, cut into 2-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219021/spaetzle-sauerkraut-and-sausage-cass/"
 }

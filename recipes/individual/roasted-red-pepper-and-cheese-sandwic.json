@@ -15,7 +15,12 @@
     "1 leaf leaf lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "roasted",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72372/roasted-red-pepper-and-cheese-sandwic/"
 }

@@ -15,7 +15,10 @@
     "2 tablespoons Dijon-style prepared mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8922/chicken-dijon/"
 }

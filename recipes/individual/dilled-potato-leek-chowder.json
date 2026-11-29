@@ -19,7 +19,11 @@
     "2 tablespoons all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220548/dilled-potato-leek-chowder/"
 }

@@ -15,7 +15,11 @@
     "1/2 cup acini di pepe pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24036/tims-sausage-stew/"
 }

@@ -26,7 +26,10 @@
     "Rye toast for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/poached-salmon-over-greens-with-caper-vinaigrette.html"
 }

@@ -24,7 +24,11 @@
     "6 almonds, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7811/easy-light-fruitcake/"
 }

@@ -14,7 +14,11 @@
     "1 (29 ounce) can sliced peaches, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234261/classic-bisquick-peach-cobbler/"
 }

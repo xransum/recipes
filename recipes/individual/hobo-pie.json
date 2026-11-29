@@ -10,7 +10,10 @@
     "3 tablespoons apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107321/hobo-pie/"
 }

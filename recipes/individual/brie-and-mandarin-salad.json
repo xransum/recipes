@@ -15,7 +15,12 @@
     "1 1/2 ounces macadamia nuts, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "citrus",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23780/brie-and-mandarin-salad/"
 }

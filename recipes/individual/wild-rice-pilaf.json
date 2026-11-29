@@ -10,7 +10,11 @@
     "1 (4.5 ounce) can sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21141/wild-rice-pilaf/"
 }

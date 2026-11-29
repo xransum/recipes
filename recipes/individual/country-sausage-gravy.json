@@ -22,7 +22,11 @@
     "1/4 cup minced fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21513/country-sausage-gravy/"
 }

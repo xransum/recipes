@@ -26,7 +26,12 @@
     "1 0.42 oz packet concentrated vegetable base (such as Swanson Vegetable Flavor Boost)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241813/slow-cooker-belgian-chicken-booyah/"
 }

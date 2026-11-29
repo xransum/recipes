@@ -15,7 +15,10 @@
     "5 pounds chicken wings, cut into thirds, tips discarded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204245/chinese-chicken-wings/"
 }

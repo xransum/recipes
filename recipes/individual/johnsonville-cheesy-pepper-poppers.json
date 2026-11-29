@@ -13,7 +13,11 @@
     "20 large jalapeno peppers, cut in half lengthwise, seeds removed**"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246355/johnsonville-cheesy-pepper-poppers/"
 }

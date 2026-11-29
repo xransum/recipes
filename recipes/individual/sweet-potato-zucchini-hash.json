@@ -12,7 +12,10 @@
     "1 zucchini, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229888/sweet-potato-zucchini-hash/"
 }

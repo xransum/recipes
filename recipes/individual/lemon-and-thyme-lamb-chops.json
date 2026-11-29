@@ -13,7 +13,10 @@
     "12 lamb chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14553/lemon-and-thyme-lamb-chops/"
 }

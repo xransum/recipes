@@ -16,7 +16,10 @@
     "1 (16 ounce) container sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/30773/beef-in-bay-leaf-gravy/"
 }

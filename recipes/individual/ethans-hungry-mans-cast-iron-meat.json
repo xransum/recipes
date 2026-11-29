@@ -27,7 +27,9 @@
     "1/2 teaspoon cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246398/ethans-hungry-mans-cast-iron-meat/"
 }

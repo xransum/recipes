@@ -21,7 +21,11 @@
     "6 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241983/nutty-waffles-gluten-free-sugar-fre/"
 }

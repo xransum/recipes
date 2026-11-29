@@ -23,7 +23,13 @@
     "1 tablespoon dried parsley flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236208/jans-jalapeno-popper-pizza/"
 }

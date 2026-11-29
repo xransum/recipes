@@ -22,7 +22,12 @@
     "30 almond slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255457/halloween-shortbread-poppy-seed-cooki/"
 }

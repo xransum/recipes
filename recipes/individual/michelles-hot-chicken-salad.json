@@ -18,7 +18,12 @@
     "2/3 cup crushed potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242280/michelles-hot-chicken-salad/"
 }

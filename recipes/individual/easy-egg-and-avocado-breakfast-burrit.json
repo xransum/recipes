@@ -15,7 +15,15 @@
     "1/4 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "breakfast",
+    "eggs",
+    "mexican",
+    "quick",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85720/easy-egg-and-avocado-breakfast-burrit/"
 }

@@ -22,7 +22,11 @@
     "1 cup chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228290/easy-tea-poached-chicken-with-rice/"
 }

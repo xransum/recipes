@@ -17,7 +17,10 @@
     "1 small Macintosh apple - peeled, cored, and cubed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186806/winter-market-salad/"
 }

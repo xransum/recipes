@@ -28,7 +28,9 @@
     "1/2 pound sharp provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246690/porchetta-italiano/"
 }

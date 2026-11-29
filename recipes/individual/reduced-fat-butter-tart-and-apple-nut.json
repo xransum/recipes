@@ -34,7 +34,13 @@
     "1 teaspoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239123/reduced-fat-butter-tart-and-apple-nut/"
 }

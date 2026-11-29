@@ -24,7 +24,12 @@
     "12 slider-size burger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "grilled",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238276/smoked-salmon-sliders-with-garlic-aio/"
 }

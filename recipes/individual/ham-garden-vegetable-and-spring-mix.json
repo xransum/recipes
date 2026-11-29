@@ -23,7 +23,13 @@
     "1 tablespoon mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork",
+    "salad",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220700/ham-garden-vegetable-and-spring-mix/"
 }

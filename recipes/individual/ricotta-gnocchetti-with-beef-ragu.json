@@ -39,7 +39,12 @@
     "Kosher salt and freshy ground pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/ricotta-gnocchetti-with-beef-ragu.html"
 }

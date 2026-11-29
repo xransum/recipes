@@ -31,7 +31,11 @@
     "1 (16 ounce) package phyllo dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24871/beef-samosas/"
 }

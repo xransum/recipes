@@ -16,7 +16,12 @@
     "2 (10 ounce) cans minced clams"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13078/new-england-clam-chowder-i/"
 }

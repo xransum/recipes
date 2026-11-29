@@ -33,7 +33,12 @@
     "1/4 cup cherry tomatoes, quartered (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "french",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220222/asparagus-chicken-quiche/"
 }

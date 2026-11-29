@@ -12,7 +12,11 @@
     "chocolate shavings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109992/ultimate-irish-cream-chocolate-mousse/"
 }

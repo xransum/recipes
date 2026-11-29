@@ -22,7 +22,11 @@
     "6 peppermint candy canes, crushed - or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230289/peppermint-bark-cookies/"
 }

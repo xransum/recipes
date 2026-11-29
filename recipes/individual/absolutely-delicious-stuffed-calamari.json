@@ -23,7 +23,11 @@
     "1 (8 ounce) package linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63248/absolutely-delicious-stuffed-calamari/"
 }

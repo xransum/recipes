@@ -27,7 +27,13 @@
     "1/2 cup shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "mushroom",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221199/spinach-and-mushroom-quiche-with-shii/"
 }

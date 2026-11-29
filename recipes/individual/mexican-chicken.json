@@ -17,7 +17,10 @@
     "1 cup green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232455/mexican-chicken/"
 }

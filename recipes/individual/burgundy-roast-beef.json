@@ -16,7 +16,11 @@
     "1 (8 ounce) jar sliced mushrooms, drained (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228402/burgundy-roast-beef/"
 }

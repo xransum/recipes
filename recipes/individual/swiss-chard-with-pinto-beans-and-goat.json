@@ -19,7 +19,10 @@
     "3 tablespoons goat cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150367/swiss-chard-with-pinto-beans-and-goat/"
 }

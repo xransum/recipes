@@ -12,7 +12,11 @@
     "1 (16 ounce) can blueberry pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240679/blueberry-angel-food-dessert/"
 }

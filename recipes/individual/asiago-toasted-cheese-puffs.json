@@ -17,7 +17,10 @@
     "1 French baguette, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20694/asiago-toasted-cheese-puffs/"
 }

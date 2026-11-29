@@ -23,7 +23,11 @@
     "2 1/2 cups dried currants"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13705/pear-mincemeat-with-apricots/"
 }

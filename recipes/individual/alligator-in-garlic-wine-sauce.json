@@ -15,7 +15,12 @@
     "1/2 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139298/alligator-in-garlic-wine-sauce/"
 }

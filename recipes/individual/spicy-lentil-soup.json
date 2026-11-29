@@ -20,7 +20,11 @@
     "1 1/2 cups dry lentils"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220391/spicy-lentil-soup/"
 }

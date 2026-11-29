@@ -11,7 +11,9 @@
     "6 cups Kellogg's Rice Krispies cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70570/the-original-treats/"
 }

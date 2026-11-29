@@ -12,7 +12,12 @@
     "1 teaspoon powdered lemonade mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86729/lemon-berry-smoothie/"
 }

@@ -9,7 +9,12 @@
     "6 fluid ounces caffeinated citrus-flavored soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20631/margarita-made-easy/"
 }

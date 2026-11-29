@@ -20,7 +20,9 @@
     "24  uncooked medium shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223072/popcorn-shrimp/"
 }

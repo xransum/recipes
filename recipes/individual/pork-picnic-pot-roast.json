@@ -15,7 +15,13 @@
     "1 (14 ounce) can beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "roasted",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242108/pork-picnic-pot-roast/"
 }

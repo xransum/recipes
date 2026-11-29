@@ -18,7 +18,13 @@
     "1/2 cup seedless red raspberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244683/raspberry-swirl-cheesecake-bars/"
 }

@@ -26,7 +26,12 @@
     "1 whole star anise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "coconut",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246075/sumatran-style-beef-rendang/"
 }

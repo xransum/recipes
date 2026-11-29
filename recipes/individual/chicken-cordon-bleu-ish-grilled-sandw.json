@@ -14,7 +14,13 @@
     "2 slices honey-cured deli ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "pork",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/192124/chicken-cordon-bleu-ish-grilled-sandw/"
 }

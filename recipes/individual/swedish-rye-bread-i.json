@@ -18,7 +18,10 @@
     "3 cups rye flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6707/swedish-rye-bread-i/"
 }

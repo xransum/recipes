@@ -14,7 +14,10 @@
     "1 loaf focaccia bread, cut in half horizontally"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75398/focaccia-chicken-sandwiches/"
 }

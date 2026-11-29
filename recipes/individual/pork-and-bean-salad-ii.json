@@ -13,7 +13,10 @@
     "1 (16 ounce) jar creamy salad dressing (e.g. Miracle Whip)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56934/pork-and-bean-salad-ii/"
 }

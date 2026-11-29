@@ -26,7 +26,11 @@
     "1/4 cup guacamole, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230583/big-bad-burgers/"
 }

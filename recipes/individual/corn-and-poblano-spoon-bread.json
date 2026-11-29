@@ -22,7 +22,10 @@
     "1 (15.25 ounce) can Del Monte Whole Kernel Corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234250/corn-and-poblano-spoon-bread/"
 }

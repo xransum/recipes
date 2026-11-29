@@ -17,7 +17,16 @@
     "Bottled blue cheese dressing, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "chicken",
+    "grilled",
+    "pork",
+    "salad",
+    "summer",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220702/grilled-chicken-tomato-and-baby-gree/"
 }

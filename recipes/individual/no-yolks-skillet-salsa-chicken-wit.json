@@ -21,7 +21,12 @@
     "Shredded Cheddar cheese, chopped green onions and low fat sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240722/no-yolks-skillet-salsa-chicken-wit/"
 }

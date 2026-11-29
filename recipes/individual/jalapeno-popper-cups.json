@@ -13,7 +13,11 @@
     "bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213558/jalapeno-popper-cups/"
 }

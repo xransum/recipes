@@ -24,7 +24,12 @@
     "2 cups frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "indian",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245728/kheema-matar-beef-and-pea-curry/"
 }

@@ -14,7 +14,11 @@
     "2 (8 ounce) containers frozen whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12242/peanut-butter-pie-v/"
 }

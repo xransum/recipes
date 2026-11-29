@@ -23,7 +23,14 @@
     "1 (10 ounce) can diced tomatoes with green chile peppers, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "mexican",
+    "pizza",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81156/taco-pie-pizza/"
 }

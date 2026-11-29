@@ -13,7 +13,10 @@
     "1/4 pound smoked sausage, cut into 1 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21121/stuffed-tomatoes/"
 }

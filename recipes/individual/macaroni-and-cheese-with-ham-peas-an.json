@@ -13,7 +13,11 @@
     "1 cup frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87863/macaroni-and-cheese-with-ham-peas-an/"
 }

@@ -32,7 +32,11 @@
     "3 tablespoons cold butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229365/sweet-moist-apple-bread/"
 }

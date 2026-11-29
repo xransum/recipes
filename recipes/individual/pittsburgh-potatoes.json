@@ -18,7 +18,10 @@
     "paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97928/pittsburgh-potatoes/"
 }

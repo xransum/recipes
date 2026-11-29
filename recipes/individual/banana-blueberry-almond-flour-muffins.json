@@ -17,7 +17,12 @@
     "3/4 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "gluten-free",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238012/banana-blueberry-almond-flour-muffins/"
 }

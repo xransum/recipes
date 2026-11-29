@@ -19,7 +19,12 @@
     "1 1/2 fluid ounces whiskey (such as Jack Daniel's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239986/habanero-hot-sauce/"
 }

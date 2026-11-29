@@ -14,7 +14,11 @@
     "1 ounce enoki mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85268/stuffed-cod-wrapped-in-bacon/"
 }

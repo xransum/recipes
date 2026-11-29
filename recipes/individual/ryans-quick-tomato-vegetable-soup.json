@@ -9,7 +9,13 @@
     "2 (.4 ounce) packets dry vegetable soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "soup",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233451/ryans-quick-tomato-vegetable-soup/"
 }

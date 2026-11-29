@@ -16,7 +16,12 @@
     "5 1-pint canning jars with lids and rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238386/raspberry-habanero-jam/"
 }

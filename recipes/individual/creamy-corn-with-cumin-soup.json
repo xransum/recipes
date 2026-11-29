@@ -25,7 +25,10 @@
     "Garnish: corn chips and chopped tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77937/creamy-corn-with-cumin-soup/"
 }

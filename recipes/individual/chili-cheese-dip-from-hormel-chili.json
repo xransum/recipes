@@ -9,7 +9,12 @@
     "1 (16 ounce) package pasteurized prepared cheese product, cut into 1/2-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240377/chili-cheese-dip-from-hormel-chili/"
 }

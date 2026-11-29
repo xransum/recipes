@@ -25,7 +25,14 @@
     "1/4 cup red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "pumpkin",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159246/cabbage-veggie-cream-soup/"
 }

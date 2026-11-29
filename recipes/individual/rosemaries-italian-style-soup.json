@@ -16,7 +16,12 @@
     "1/4 pound cooked pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16640/rosemaries-italian-style-soup/"
 }

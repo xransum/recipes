@@ -19,7 +19,12 @@
     "1/2 pound spinach, rinsed and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15233/deadly-delicious-lasagna/"
 }

@@ -21,7 +21,11 @@
     "1/2 cup heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161438/cabbage-borscht-mennonite-soup/"
 }

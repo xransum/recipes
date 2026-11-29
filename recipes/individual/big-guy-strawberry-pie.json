@@ -18,7 +18,11 @@
     "1 quart fresh strawberries, hulled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12239/big-guy-strawberry-pie/"
 }

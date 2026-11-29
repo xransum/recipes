@@ -19,7 +19,13 @@
     "8 sprigs mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254678/pineapple-lavender-mint-spritzer-wit/"
 }

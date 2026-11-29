@@ -11,7 +11,12 @@
     "1/4 cup hot, brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27456/hot-coffee-frosting/"
 }

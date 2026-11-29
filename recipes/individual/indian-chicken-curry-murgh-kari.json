@@ -29,7 +29,11 @@
     "1 tablespoon fresh lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212721/indian-chicken-curry-murgh-kari/"
 }

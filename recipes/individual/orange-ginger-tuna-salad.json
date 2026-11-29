@@ -14,7 +14,11 @@
     "6 leaves fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14164/orange-ginger-tuna-salad/"
 }

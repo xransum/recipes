@@ -21,7 +21,11 @@
     "1/2 cup orange marmalade"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133638/couscous-stuffed-pork-chops/"
 }

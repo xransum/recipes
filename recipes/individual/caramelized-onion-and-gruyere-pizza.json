@@ -28,7 +28,13 @@
     "2 Tbs. grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork",
+    "pumpkin"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/caramelized-onion-and-gruyere-pizza.html"
 }

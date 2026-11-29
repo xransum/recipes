@@ -12,7 +12,11 @@
     "2 tablespoons taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238237/taco-mix-with-black-beans/"
 }

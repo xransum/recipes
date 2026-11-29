@@ -18,7 +18,10 @@
     "80 inches sausage casing, 1 1/2 inches wide"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38399/italian-sausage---tuscan-style/"
 }

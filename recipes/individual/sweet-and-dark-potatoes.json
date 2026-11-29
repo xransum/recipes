@@ -12,7 +12,11 @@
     "6  russet potatoes, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86648/sweet-and-dark-potatoes/"
 }

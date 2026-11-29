@@ -18,7 +18,15 @@
     "1 ripe avocado, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "fruit",
+    "nuts",
+    "salad",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88324/spinach-and-hazelnut-salad-with-straw/"
 }

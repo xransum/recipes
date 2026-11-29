@@ -14,7 +14,10 @@
     "3/4 cup blue cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14561/blue-cheese-surprise/"
 }

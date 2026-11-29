@@ -15,7 +15,10 @@
     "1 (7.6 ounce) can table cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254357/brazilian-chicken-stroganoff/"
 }

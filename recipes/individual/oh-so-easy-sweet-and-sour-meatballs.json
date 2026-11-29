@@ -12,7 +12,11 @@
     "3 cups hot cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234699/oh-so-easy-sweet-and-sour-meatballs/"
 }

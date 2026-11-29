@@ -14,7 +14,12 @@
     "1 cup Swanson Chicken Broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219578/hearty-roasted-chicken-and-sausage/"
 }

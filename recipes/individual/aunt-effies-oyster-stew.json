@@ -21,7 +21,11 @@
     "water, as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220244/aunt-effies-oyster-stew/"
 }

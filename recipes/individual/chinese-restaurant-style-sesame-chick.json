@@ -22,7 +22,10 @@
     "1 large tomato, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9052/chinese-restaurant-style-sesame-chick/"
 }

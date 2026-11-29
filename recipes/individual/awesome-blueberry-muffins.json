@@ -19,7 +19,10 @@
     "2 cups frozen blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229526/awesome-blueberry-muffins/"
 }

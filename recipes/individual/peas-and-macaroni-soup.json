@@ -18,7 +18,11 @@
     "1 (16 ounce) package ditalini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202346/peas-and-macaroni-soup/"
 }

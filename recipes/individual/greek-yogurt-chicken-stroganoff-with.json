@@ -17,7 +17,11 @@
     "1/2 pound shredded cooked chicken, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239275/greek-yogurt-chicken-stroganoff-with/"
 }

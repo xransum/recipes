@@ -16,7 +16,11 @@
     "1/2 cup olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38466/cuban-midnight-sandwich/"
 }

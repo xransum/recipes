@@ -14,7 +14,11 @@
     "1 teaspoon Spice Islands Dried Dill Weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239467/spicy-cajun-pretzels/"
 }

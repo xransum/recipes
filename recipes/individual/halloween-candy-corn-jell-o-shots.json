@@ -20,7 +20,10 @@
     "1/2 cup light rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254844/halloween-candy-corn-jell-o-shots/"
 }

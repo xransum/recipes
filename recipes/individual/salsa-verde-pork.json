@@ -12,7 +12,11 @@
     "11 ounces green salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240599/salsa-verde-pork/"
 }

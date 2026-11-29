@@ -21,7 +21,11 @@
     "1 tablespoon grated Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13279/stuffed-pepper-soup-iii/"
 }

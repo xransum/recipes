@@ -14,7 +14,12 @@
     "1 1/2 cups plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256359/indian-chicken-marinade/"
 }

@@ -16,7 +16,12 @@
     "3 bananas, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245354/banana-coconut-pudding-or-pie-filling/"
 }

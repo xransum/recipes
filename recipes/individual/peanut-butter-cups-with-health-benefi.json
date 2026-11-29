@@ -18,7 +18,12 @@
     "1 packet stevia powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241877/peanut-butter-cups-with-health-benefi/"
 }

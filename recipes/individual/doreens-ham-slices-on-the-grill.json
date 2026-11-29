@@ -13,7 +13,9 @@
     "2 slices ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25454/doreens-ham-slices-on-the-grill/"
 }

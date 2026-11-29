@@ -24,7 +24,11 @@
     "5 oz. pecorino romano cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "salad",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/baby-spinach-salad-with-roasted-strawberries.html"
 }

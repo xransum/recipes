@@ -25,7 +25,14 @@
     "1 (16 ounce) can whole cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7249/sourdough-chocolate-cranberry-cake/"
 }

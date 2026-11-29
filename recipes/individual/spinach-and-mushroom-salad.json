@@ -18,7 +18,11 @@
     "1/4 pound fresh mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14400/spinach-and-mushroom-salad/"
 }

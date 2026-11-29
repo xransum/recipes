@@ -19,7 +19,11 @@
     "1/3 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235740/angels-cabbage-salad/"
 }

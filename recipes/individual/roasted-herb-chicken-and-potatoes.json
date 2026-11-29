@@ -18,7 +18,11 @@
     "1 (4 pound) whole roasting chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/65734/roasted-herb-chicken-and-potatoes/"
 }

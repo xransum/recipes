@@ -18,7 +18,11 @@
     "1 pound grated extra-sharp cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87860/creamy-macaroni-and-cheese/"
 }

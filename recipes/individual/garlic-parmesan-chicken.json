@@ -17,7 +17,12 @@
     "8 bone-in chicken breast halves, skinless"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "garlic",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16703/garlic-parmesan-chicken/"
 }

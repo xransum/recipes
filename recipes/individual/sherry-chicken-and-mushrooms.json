@@ -19,7 +19,10 @@
     "4 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231665/sherry-chicken-and-mushrooms/"
 }

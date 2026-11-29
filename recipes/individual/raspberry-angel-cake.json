@@ -13,7 +13,11 @@
     "1 cup thawed COOL WHIP Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208587/raspberry-angel-cake/"
 }

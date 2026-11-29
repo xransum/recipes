@@ -23,7 +23,11 @@
     "1/4 pound scallops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "holiday",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28615/christmas-seafood-casserole/"
 }

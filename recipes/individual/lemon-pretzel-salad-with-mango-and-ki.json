@@ -28,7 +28,12 @@
     "1 kiwi, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "citrus",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242187/lemon-pretzel-salad-with-mango-and-ki/"
 }

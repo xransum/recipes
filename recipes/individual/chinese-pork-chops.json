@@ -15,7 +15,10 @@
     "6 boneless pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72007/chinese-pork-chops/"
 }

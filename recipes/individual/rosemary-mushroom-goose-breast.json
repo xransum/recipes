@@ -22,7 +22,9 @@
     "2 cups uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32069/rosemary-mushroom-goose-breast/"
 }

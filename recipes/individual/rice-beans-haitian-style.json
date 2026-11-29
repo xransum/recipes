@@ -20,7 +20,11 @@
     "1  scotch bonnet chile pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53063/rice-beans-haitian-style/"
 }

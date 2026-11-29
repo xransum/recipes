@@ -25,7 +25,11 @@
     "Kecap manis (Indonesian soy sauce), for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/black-sesame-noodle-bowl"
 }

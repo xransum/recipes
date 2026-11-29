@@ -21,7 +21,12 @@
     "3 large slices Gruyere, white Cheddar, or provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cheese",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255905/open-faced-tuna-melt-sandwich/"
 }

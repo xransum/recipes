@@ -14,7 +14,12 @@
     "4 ounces feta cheese, cut into 1/4-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215044/watermelon-feta-salad/"
 }

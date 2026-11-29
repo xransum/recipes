@@ -14,7 +14,12 @@
     "2 pounds thick cut bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20099/cheddar-jalapeno-shrimp/"
 }

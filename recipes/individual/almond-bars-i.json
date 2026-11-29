@@ -21,7 +21,11 @@
     "1/2 cup blanched slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15065/almond-bars-i/"
 }

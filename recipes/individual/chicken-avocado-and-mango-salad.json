@@ -15,7 +15,12 @@
     "1 (10 ounce) package spring lettuce mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75019/chicken-avocado-and-mango-salad/"
 }

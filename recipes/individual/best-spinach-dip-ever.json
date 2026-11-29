@@ -13,7 +13,10 @@
     "1 (1 pound) loaf round sourdough bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22617/best-spinach-dip-ever/"
 }

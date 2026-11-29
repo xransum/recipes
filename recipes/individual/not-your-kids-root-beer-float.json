@@ -9,7 +9,9 @@
     "2 fluid ounces root beer-flavored schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238810/not-your-kids-root-beer-float/"
 }

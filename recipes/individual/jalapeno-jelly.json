@@ -16,7 +16,11 @@
     "4 jalapeno peppers, seeded and finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47520/jalapeno-jelly/"
 }

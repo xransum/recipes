@@ -14,7 +14,10 @@
     "8 leaves lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14195/salmon-salad/"
 }

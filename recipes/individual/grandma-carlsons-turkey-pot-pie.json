@@ -29,7 +29,11 @@
     "1 tablespoon chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215445/grandma-carlsons-turkey-pot-pie/"
 }

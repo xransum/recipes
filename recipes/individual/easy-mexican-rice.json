@@ -16,7 +16,13 @@
     "1/2 cup shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "quick",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24724/easy-mexican-rice/"
 }

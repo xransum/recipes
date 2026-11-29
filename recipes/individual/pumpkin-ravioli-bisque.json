@@ -15,7 +15,13 @@
     "1 (14 ounce) can pumpkin pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136646/pumpkin-ravioli-bisque/"
 }

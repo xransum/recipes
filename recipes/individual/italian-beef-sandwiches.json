@@ -15,7 +15,10 @@
     "1 tablespoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48932/italian-beef-sandwiches/"
 }

@@ -23,7 +23,11 @@
     "1/4 cup vegan sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246505/vegan-quinoa-and-guac-bowl/"
 }

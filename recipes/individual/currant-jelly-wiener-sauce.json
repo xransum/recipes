@@ -11,7 +11,11 @@
     "4 (16 ounce) packages little smokie sausages"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24638/currant-jelly-wiener-sauce/"
 }

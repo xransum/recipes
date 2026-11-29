@@ -21,7 +21,9 @@
     "1 (9 inch) pie crust, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12467/fruit-chiffon-pie/"
 }

@@ -12,7 +12,12 @@
     "4 hard-boiled eggs, peeled and coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236330/my-favorite-no-mayo-egg-salad/"
 }

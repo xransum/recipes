@@ -14,7 +14,11 @@
     "2/3 cup KRAFT 100% Grated Parmesan Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220684/creamy-scalloped-potatoes/"
 }

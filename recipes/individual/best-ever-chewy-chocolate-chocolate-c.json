@@ -19,7 +19,12 @@
     "1 (11.5 ounce) package semi-sweet chocolate chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21501/best-ever-chewy-chocolate-chocolate-c/"
 }

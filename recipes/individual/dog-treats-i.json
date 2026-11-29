@@ -19,7 +19,9 @@
     "3 cups whole wheat flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18027/dog-treats-i/"
 }

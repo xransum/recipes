@@ -8,7 +8,9 @@
     "1 pound thick sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158727/bacon-for-the-family-or-a-crowd/"
 }

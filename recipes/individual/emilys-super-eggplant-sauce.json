@@ -18,7 +18,10 @@
     "1 (16 ounce) package uncooked egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57674/emilys-super-eggplant-sauce/"
 }

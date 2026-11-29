@@ -12,7 +12,11 @@
     "3/4 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "slow-cooker",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143226/wisconsin-slow-cooker-brats/"
 }

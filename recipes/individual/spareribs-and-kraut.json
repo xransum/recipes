@@ -13,7 +13,10 @@
     "1 (16 ounce) jar sauerkraut, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83511/spareribs-and-kraut/"
 }

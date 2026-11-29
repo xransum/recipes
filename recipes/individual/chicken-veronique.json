@@ -21,7 +21,9 @@
     "Italian parsley, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87705/chicken-veronique/"
 }

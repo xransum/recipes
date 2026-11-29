@@ -19,7 +19,11 @@
     "1 rotisserie chicken, boned and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141114/cajun-chicken-and-sausage-gumbo/"
 }

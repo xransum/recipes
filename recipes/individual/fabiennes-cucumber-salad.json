@@ -19,7 +19,10 @@
     "4 small tomatoes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233946/fabiennes-cucumber-salad/"
 }

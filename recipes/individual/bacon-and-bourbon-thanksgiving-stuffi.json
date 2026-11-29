@@ -24,7 +24,11 @@
     "1 cup good quality bourbon whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130410/bacon-and-bourbon-thanksgiving-stuffi/"
 }

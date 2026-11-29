@@ -10,7 +10,10 @@
     "1 tablespoon Kikkoman Wasabi Sauce*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237739/wasabi-mashed-potatoes-from-kikkoman/"
 }

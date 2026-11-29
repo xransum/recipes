@@ -10,7 +10,9 @@
     "4 cups chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19730/jelly-bean-nests/"
 }

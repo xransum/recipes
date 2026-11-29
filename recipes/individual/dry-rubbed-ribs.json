@@ -21,7 +21,9 @@
     "2 slabs baby back pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242102/dry-rubbed-ribs/"
 }

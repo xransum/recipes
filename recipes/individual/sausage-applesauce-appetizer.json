@@ -13,7 +13,9 @@
     "1  onion, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16972/sausage-applesauce-appetizer/"
 }

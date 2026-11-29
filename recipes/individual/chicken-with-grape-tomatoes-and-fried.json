@@ -22,7 +22,12 @@
     "1 pint grape tomatoes, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "fruit",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73018/chicken-with-grape-tomatoes-and-fried/"
 }

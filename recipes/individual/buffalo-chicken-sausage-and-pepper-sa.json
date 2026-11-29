@@ -17,7 +17,12 @@
     "4 hoagie rolls, split lengthwise and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232077/buffalo-chicken-sausage-and-pepper-sa/"
 }

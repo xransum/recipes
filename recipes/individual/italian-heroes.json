@@ -19,7 +19,10 @@
     "1/2 red onion, thinly sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89026/italian-heroes/"
 }

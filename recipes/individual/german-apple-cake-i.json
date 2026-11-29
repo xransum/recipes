@@ -18,7 +18,12 @@
     "4 cups apples - peeled, cored and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7915/german-apple-cake-i/"
 }

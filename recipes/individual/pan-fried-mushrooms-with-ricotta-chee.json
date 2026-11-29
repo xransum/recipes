@@ -12,7 +12,12 @@
     "1 tablespoon ricotta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "fried",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222796/pan-fried-mushrooms-with-ricotta-chee/"
 }

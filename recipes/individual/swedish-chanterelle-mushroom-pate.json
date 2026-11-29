@@ -21,7 +21,10 @@
     "10 thin slices smoked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163214/swedish-chanterelle-mushroom-pate/"
 }

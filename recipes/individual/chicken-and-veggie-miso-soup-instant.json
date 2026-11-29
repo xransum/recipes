@@ -23,7 +23,14 @@
     "1 head baby bok choy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "slow-cooker",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256345/chicken-and-veggie-miso-soup-instant/"
 }

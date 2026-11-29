@@ -16,7 +16,11 @@
     "1 medium tomato - peeled, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8523/chicken-and-summer-squash/"
 }

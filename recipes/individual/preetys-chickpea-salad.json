@@ -16,7 +16,11 @@
     "1/2 lemon, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89316/preetys-chickpea-salad/"
 }

@@ -11,7 +11,10 @@
     "5 3/4 ounces toasted oat cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11005/nature-nuts-chewy-bars/"
 }

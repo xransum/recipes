@@ -29,7 +29,11 @@
     "1/2 tablespoon cream of tartar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8039/bee-sting-cake-bienenstich-ii/"
 }

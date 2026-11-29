@@ -16,7 +16,10 @@
     "6 ounces flaked smoked salmon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212784/tasty-salmon-spread/"
 }

@@ -27,7 +27,13 @@
     "1/3 (28 ounce) jar marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238865/parmesan-chicken-pasta-with-marinara/"
 }

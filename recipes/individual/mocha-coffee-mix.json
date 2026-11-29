@@ -12,7 +12,10 @@
     "1 3/4 cups powdered non-dairy creamer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32516/mocha-coffee-mix/"
 }

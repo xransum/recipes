@@ -23,7 +23,11 @@
     "1 cup matchstick-cut carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233330/tiffanys-asian-infused-salmon-packet/"
 }

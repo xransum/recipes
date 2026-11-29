@@ -24,7 +24,11 @@
     "2 cups freshly grated Parmigiano-Reggiano cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219965/lighter-chicken-fettuccine-alfredo/"
 }

@@ -15,7 +15,11 @@
     "1 pinch cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234591/sunday-football-cheese-dip-and-chips/"
 }

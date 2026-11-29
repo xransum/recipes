@@ -21,7 +21,12 @@
     "12 maraschino cherries, well drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245327/skillet-chocolate-chip-cookie-sundae/"
 }

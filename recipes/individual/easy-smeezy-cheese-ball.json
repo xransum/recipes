@@ -11,7 +11,11 @@
     "1 teaspoon grated onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/199572/easy-smeezy-cheese-ball/"
 }

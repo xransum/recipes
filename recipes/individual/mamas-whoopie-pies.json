@@ -24,7 +24,10 @@
     "2 cups marshmallow creme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232347/mamas-whoopie-pies/"
 }

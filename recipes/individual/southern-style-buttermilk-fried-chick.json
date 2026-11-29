@@ -19,7 +19,10 @@
     "5 cups vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178809/southern-style-buttermilk-fried-chick/"
 }

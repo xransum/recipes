@@ -11,7 +11,9 @@
     "ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44331/root-beer-paralyzer/"
 }

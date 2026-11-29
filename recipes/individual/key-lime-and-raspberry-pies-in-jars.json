@@ -25,7 +25,11 @@
     "1 cup fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254339/key-lime-and-raspberry-pies-in-jars/"
 }

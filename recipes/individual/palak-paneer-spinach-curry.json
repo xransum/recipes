@@ -20,7 +20,12 @@
     "8 ounces paneer, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221828/palak-paneer-spinach-curry/"
 }

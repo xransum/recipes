@@ -15,7 +15,10 @@
     "1 (1.5 ounce) bar chocolate candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19017/chocolate-trifle/"
 }

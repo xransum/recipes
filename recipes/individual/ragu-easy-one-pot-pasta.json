@@ -9,7 +9,13 @@
     "1 (8 ounce) package spaghetti, broken in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211046/ragu-easy-one-pot-pasta/"
 }

@@ -15,7 +15,13 @@
     "1 (16 ounce) container plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "lamb",
+    "nuts",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82464/middle-eastern-pasta-with-yogurt-and/"
 }

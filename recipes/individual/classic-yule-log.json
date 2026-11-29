@@ -29,7 +29,10 @@
     "8 ounces marzipan"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9359/classic-yule-log/"
 }

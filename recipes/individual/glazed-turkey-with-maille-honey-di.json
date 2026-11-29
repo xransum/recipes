@@ -29,7 +29,12 @@
     "Olive oil for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "pork",
+    "pumpkin",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229536/glazed-turkey-with-maille-honey-di/"
 }

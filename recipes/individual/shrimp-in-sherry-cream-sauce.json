@@ -20,7 +20,11 @@
     "1 teaspoon minced fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12838/shrimp-in-sherry-cream-sauce/"
 }

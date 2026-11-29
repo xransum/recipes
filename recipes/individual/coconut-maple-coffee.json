@@ -9,7 +9,10 @@
     "1 cup brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236479/coconut-maple-coffee/"
 }

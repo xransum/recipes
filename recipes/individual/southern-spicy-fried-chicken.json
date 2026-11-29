@@ -21,7 +21,11 @@
     "vegetable oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/196428/southern-spicy-fried-chicken/"
 }

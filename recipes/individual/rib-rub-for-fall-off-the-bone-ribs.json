@@ -20,7 +20,9 @@
     "4 racks pork spareribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242101/rib-rub-for-fall-off-the-bone-ribs/"
 }

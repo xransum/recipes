@@ -21,7 +21,11 @@
     "1/4 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245083/bacon-rice-and-vermicelli-pilaf/"
 }

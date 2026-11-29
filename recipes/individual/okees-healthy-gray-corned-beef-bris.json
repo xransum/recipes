@@ -39,7 +39,11 @@
     "1 head cabbage, cut into eighths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "healthy",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220529/okees-healthy-gray-corned-beef-bris/"
 }

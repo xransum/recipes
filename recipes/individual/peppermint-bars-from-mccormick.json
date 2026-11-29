@@ -21,7 +21,10 @@
     "Crushed peppermint candies or candy canes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230239/peppermint-bars-from-mccormick/"
 }

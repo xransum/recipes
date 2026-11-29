@@ -12,7 +12,13 @@
     "2 green onions, trimmed and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/208297/miso-soup-with-shiitake-mushrooms/"
 }

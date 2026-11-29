@@ -21,7 +21,12 @@
     "4 slices cooked bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "french",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231750/spinach-potatoes-and-bacon-au-grati/"
 }

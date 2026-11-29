@@ -19,7 +19,13 @@
     "1 (16 ounce) container cream cheese frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237990/chocolate-chip-cheesecake-cupcakes/"
 }

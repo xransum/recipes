@@ -16,7 +16,12 @@
     "5 hard-boiled eggs, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232219/24-hour-ham-casserole/"
 }

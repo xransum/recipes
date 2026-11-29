@@ -16,7 +16,11 @@
     "1 cucumber, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214968/thai-style-cucumber-salad/"
 }

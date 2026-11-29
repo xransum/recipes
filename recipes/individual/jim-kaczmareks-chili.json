@@ -25,7 +25,10 @@
     "2 (15 ounce) cans pinto beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12892/jim-kaczmareks-chili/"
 }

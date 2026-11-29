@@ -13,7 +13,10 @@
     "2 (16 ounce) packages cocktail-size smoked link sausages (such as Hillshire Farm Lit'l Smokies )"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77978/moms-little-smokies/"
 }

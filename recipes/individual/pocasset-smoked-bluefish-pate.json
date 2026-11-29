@@ -16,7 +16,10 @@
     "1/2 pound skinless, boneless smoked bluefish, flaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240117/pocasset-smoked-bluefish-pate/"
 }

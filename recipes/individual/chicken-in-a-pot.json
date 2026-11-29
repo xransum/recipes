@@ -19,7 +19,10 @@
     "2 cups fresh sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16611/chicken-in-a-pot/"
 }

@@ -17,7 +17,10 @@
     "4 cups cooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222674/tango-mango-chicken/"
 }

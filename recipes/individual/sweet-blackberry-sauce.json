@@ -10,7 +10,12 @@
     "1/4 lemon, juiced, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233418/sweet-blackberry-sauce/"
 }

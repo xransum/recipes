@@ -23,7 +23,10 @@
     "Chopped fresh cilantro (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236709/slow-cooked-chipotle-chicken/"
 }

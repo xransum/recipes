@@ -13,7 +13,11 @@
     "1 (.7 ounce) package dry Italian-style salad dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231945/white-spaghetti/"
 }

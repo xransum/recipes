@@ -16,7 +16,10 @@
     "2 tablespoons seasoning salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9146/homestyle-turkey-the-michigander-way/"
 }

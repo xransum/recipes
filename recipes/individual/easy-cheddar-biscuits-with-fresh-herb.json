@@ -16,7 +16,11 @@
     "1 egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83940/easy-cheddar-biscuits-with-fresh-herb/"
 }

@@ -18,7 +18,12 @@
     "1 (6 ounce) package crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21120/shrimp-and-feta-cheese-pasta/"
 }

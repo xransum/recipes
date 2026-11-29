@@ -19,7 +19,11 @@
     "1 (8 ounce) package kluski noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241547/herbal-kluski-zucchini-soup/"
 }

@@ -27,7 +27,13 @@
     "1 pound dry bread cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "fruit",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56259/apple-sausage-bacon-and-mushroom-s/"
 }

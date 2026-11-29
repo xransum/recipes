@@ -14,7 +14,10 @@
     "lard for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104412/creole-hot-water-cornbread/"
 }

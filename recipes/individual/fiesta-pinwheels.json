@@ -16,7 +16,10 @@
     "8 flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228300/fiesta-pinwheels/"
 }

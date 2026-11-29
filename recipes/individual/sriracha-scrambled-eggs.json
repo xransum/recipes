@@ -12,7 +12,11 @@
     "2 tablespoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238457/sriracha-scrambled-eggs/"
 }

@@ -22,7 +22,9 @@
     "7 ounces sliced mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247387/fricassee-de-frango-gratinado-creamy/"
 }

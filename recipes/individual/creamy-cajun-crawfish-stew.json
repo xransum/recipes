@@ -25,7 +25,10 @@
     "1 tablespoon ground paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46920/creamy-cajun-crawfish-stew/"
 }

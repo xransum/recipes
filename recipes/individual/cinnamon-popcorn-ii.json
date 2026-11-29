@@ -12,7 +12,9 @@
     "2 (2.25 ounce) packages cinnamon red hot candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55131/cinnamon-popcorn-ii/"
 }

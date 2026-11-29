@@ -14,7 +14,13 @@
     "2 pints fresh strawberries, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7508/strawberry-angels-cake/"
 }

@@ -10,7 +10,11 @@
     "1 tablespoon corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7391/chocolate-glaze-i/"
 }

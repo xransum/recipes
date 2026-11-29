@@ -16,7 +16,10 @@
     "1 tablespoon crushed whole wheat crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85922/easy-asparagus/"
 }

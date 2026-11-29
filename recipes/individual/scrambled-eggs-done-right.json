@@ -11,7 +11,10 @@
     "salt and pepper to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86587/scrambled-eggs-done-right/"
 }

@@ -9,7 +9,11 @@
     "5 fluid ounces Champagne"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145917/annex-theater-champagne-cocktail/"
 }

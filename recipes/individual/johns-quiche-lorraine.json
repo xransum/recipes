@@ -16,7 +16,11 @@
     "1 pinch ground nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217135/johns-quiche-lorraine/"
 }

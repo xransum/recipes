@@ -20,7 +20,12 @@
     "Cooked brown basmati or brown jasmine rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/cauliflower-tofu-curry.html"
 }

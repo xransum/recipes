@@ -12,7 +12,13 @@
     "1 (18 ounce) package yellow cake mix, batter prepared as directed on package"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188567/fresh-strawberry-upside-down-cake/"
 }

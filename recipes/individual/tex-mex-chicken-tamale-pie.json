@@ -27,7 +27,11 @@
     "1 (12 ounce) bag shredded Cheddar and Monterey Jack cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254335/tex-mex-chicken-tamale-pie/"
 }

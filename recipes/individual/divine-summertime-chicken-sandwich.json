@@ -16,7 +16,10 @@
     "4 thick slices French bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87144/divine-summertime-chicken-sandwich/"
 }

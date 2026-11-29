@@ -14,7 +14,15 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "citrus",
+    "french",
+    "fruit",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165076/pomegranate-feta-salad-with-lemon-dij/"
 }

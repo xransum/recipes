@@ -15,7 +15,11 @@
     "1 tablespoon Dijon-style prepared mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8923/mushroom-chicken-dijon/"
 }

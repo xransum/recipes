@@ -22,7 +22,10 @@
     "1 (8 ounce) package Mexican style shredded cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215417/squash-and-zucchini-burritos/"
 }

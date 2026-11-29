@@ -25,7 +25,12 @@
     "1 bunch fresh cilantro, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234419/caldo-de-pollo-mexican-chicken-soup/"
 }

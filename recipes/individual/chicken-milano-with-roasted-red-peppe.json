@@ -22,7 +22,11 @@
     "8 ounces fettuccine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237203/chicken-milano-with-roasted-red-peppe/"
 }

@@ -15,7 +15,11 @@
     "1 (14.5 ounce) can stewed tomatoes, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25191/quick-turkey-and-rice/"
 }

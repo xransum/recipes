@@ -10,7 +10,11 @@
     "4 salmon steaks*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237744/teriyaki-ginger-salmon-marinade/"
 }

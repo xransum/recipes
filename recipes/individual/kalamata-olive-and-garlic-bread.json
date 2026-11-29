@@ -26,7 +26,12 @@
     "1 tablespoon cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "garlic",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7209/kalamata-olive-and-garlic-bread/"
 }

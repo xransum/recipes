@@ -19,7 +19,9 @@
     "1 small onion, sliced into rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56306/breaded-hamburgers/"
 }

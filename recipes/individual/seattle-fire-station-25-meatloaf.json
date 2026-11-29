@@ -21,7 +21,10 @@
     "1/2 cup ketchup, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68462/seattle-fire-station-25-meatloaf/"
 }

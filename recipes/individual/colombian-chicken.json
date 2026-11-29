@@ -20,7 +20,9 @@
     "1 1/2 cups orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84596/colombian-chicken/"
 }

@@ -29,7 +29,13 @@
     "2 sprigs fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "roasted",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220125/slow-cooker-beef-pot-roast/"
 }

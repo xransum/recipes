@@ -18,7 +18,12 @@
     "1/3 French baguette, cut in half lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86219/easy-steak-sandwich/"
 }

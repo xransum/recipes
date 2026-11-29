@@ -18,7 +18,10 @@
     "1 teaspoon prepared yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60333/glazed-tofu-meatloaf/"
 }

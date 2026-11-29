@@ -12,7 +12,10 @@
     "3/4 cup creamy cucumber salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8942/gourmet-cucumber-chicken-salad/"
 }

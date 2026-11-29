@@ -20,7 +20,12 @@
     "1 cup croutons (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "mushroom",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232959/pineapple-chicken-salad/"
 }

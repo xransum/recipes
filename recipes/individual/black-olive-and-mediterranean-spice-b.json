@@ -23,7 +23,11 @@
     "1 tablespoon cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254702/black-olive-and-mediterranean-spice-b/"
 }

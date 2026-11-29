@@ -29,7 +29,10 @@
     "1 pound small shrimp - peeled and deveined, shells reserved for stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12940/seafood-gumbo/"
 }

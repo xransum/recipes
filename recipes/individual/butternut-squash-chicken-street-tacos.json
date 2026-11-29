@@ -21,7 +21,10 @@
     "1 (15 ounce) can diced tomatoes in juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255595/butternut-squash-chicken-street-tacos/"
 }

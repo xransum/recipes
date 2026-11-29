@@ -12,7 +12,11 @@
     "1 lemon twist"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62788/lemon-kamikaze/"
 }

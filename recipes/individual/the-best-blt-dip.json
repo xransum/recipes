@@ -15,7 +15,11 @@
     "1 (1 pound) loaf sliced white sandwich bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17185/the-best-blt-dip/"
 }

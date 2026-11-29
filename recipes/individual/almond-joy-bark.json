@@ -22,7 +22,11 @@
     "3 (4.23 ounce) packages extra-large dark chocolate bars (such as Hershey's Special Dark)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255392/almond-joy-bark/"
 }

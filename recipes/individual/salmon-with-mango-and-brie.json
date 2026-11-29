@@ -14,7 +14,11 @@
     "2 mangos - peeled, seeded, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55053/salmon-with-mango-and-brie/"
 }

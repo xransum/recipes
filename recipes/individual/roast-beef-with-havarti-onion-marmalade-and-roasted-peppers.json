@@ -20,7 +20,11 @@
     "Horseradish cream for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "roasted"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/roast-beef-with-havarti-onion-marmalade-and-roasted-peppers.html"
 }

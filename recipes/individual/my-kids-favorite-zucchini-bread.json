@@ -21,7 +21,10 @@
     "3 cups shredded zucchini, squeezed dry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215490/my-kids-favorite-zucchini-bread/"
 }

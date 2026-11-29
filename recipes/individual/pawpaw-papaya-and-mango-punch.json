@@ -13,7 +13,12 @@
     "4 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173746/pawpaw-papaya-and-mango-punch/"
 }

@@ -12,7 +12,11 @@
     "24 ounces white almond bar, broken into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "slow-cooker",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234077/slow-cooker-chocolate-covered-nuts/"
 }

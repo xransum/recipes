@@ -16,7 +16,11 @@
     "1 tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240787/easy-chicken-wing-dip/"
 }

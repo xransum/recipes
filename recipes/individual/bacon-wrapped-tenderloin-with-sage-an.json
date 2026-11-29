@@ -20,7 +20,10 @@
     "2 lemons, juiced, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234850/bacon-wrapped-tenderloin-with-sage-an/"
 }

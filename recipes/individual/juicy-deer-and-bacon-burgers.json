@@ -16,7 +16,10 @@
     "4 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213480/juicy-deer-and-bacon-burgers/"
 }

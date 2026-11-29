@@ -23,7 +23,10 @@
     "1 (4 pound) pork shoulder roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241452/cuban-style-roast-pork/"
 }

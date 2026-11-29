@@ -15,7 +15,10 @@
     "1 (8 ounce) package shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169982/slow-cooker-venison-burritos/"
 }

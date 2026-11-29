@@ -29,7 +29,12 @@
     "Fresh lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220701/spicy-gingered-beef-and-snap-pea-sala/"
 }

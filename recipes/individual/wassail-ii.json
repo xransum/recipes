@@ -17,7 +17,10 @@
     "1 (6 ounce) can frozen orange juice concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15667/wassail-ii/"
 }

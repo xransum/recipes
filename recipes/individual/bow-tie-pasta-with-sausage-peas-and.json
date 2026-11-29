@@ -18,7 +18,12 @@
     "1/2 cup Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234501/bow-tie-pasta-with-sausage-peas-and/"
 }

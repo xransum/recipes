@@ -16,7 +16,13 @@
     "1 pound broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pasta",
+    "salad",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244578/ramen-noodle-broccoli-salad/"
 }

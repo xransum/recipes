@@ -12,7 +12,10 @@
     "15 cubes  ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25846/creamy-orange-glorious/"
 }

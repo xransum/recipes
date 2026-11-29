@@ -21,7 +21,10 @@
     "2 pounds chicken wings and drummettes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219938/big-game-hot-wings/"
 }

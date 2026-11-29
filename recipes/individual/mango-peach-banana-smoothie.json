@@ -11,7 +11,11 @@
     "1 frozen banana, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232028/mango-peach-banana-smoothie/"
 }

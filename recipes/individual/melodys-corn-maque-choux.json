@@ -26,7 +26,10 @@
     "1 (20 ounce) package frozen corn kernels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220113/melodys-corn-maque-choux/"
 }

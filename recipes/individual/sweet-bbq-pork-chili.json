@@ -26,7 +26,12 @@
     "Warm corn bread (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "soup",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256055/sweet-bbq-pork-chili/"
 }

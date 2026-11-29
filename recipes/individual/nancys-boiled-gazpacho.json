@@ -17,7 +17,10 @@
     "1 dash hot pepper sauce (such as Tabasco) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217016/nancys-boiled-gazpacho/"
 }

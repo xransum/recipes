@@ -15,7 +15,11 @@
     "2 (6 ounce) rib-eye steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230252/senseis-crusty-crumbled-blue-cheese/"
 }

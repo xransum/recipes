@@ -24,7 +24,11 @@
     "1 ½ cups crisp rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11437/double-chocolate-crumble-bars/"
 }

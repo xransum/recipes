@@ -20,7 +20,11 @@
     "1 (12 ounce) container frozen whipped topping (such as Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237994/mile-high-strawberry-pie/"
 }

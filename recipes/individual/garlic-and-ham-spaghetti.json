@@ -16,7 +16,12 @@
     "12 slices ham, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19292/garlic-and-ham-spaghetti/"
 }

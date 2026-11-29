@@ -12,7 +12,11 @@
     "6 cubes ice, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20792/b-and-ls-strawberry-smoothie/"
 }

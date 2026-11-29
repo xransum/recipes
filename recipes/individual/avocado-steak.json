@@ -20,7 +20,10 @@
     "2 avocados - peeled, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45856/avocado-steak/"
 }

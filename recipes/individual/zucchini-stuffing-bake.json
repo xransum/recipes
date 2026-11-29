@@ -21,7 +21,10 @@
     "1 cup grated Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245251/zucchini-stuffing-bake/"
 }

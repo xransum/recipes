@@ -25,7 +25,11 @@
     "3 mushrooms, sliced, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239046/oven-bag-pot-roast/"
 }

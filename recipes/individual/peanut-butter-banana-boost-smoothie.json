@@ -15,7 +15,12 @@
     "4 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246884/peanut-butter-banana-boost-smoothie/"
 }

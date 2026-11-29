@@ -11,7 +11,11 @@
     "1 teaspoon onion powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23998/a-good-easy-garlic-chicken/"
 }

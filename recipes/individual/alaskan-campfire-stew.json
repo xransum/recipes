@@ -18,7 +18,12 @@
     "1 cup diced green bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234175/alaskan-campfire-stew/"
 }

@@ -15,7 +15,10 @@
     "1 (2 pound) boneless pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222978/roast-adobo-pork-loin/"
 }

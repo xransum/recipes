@@ -13,7 +13,11 @@
     "1 large red onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53834/greek-lentil-salad/"
 }

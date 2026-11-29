@@ -15,7 +15,11 @@
     "2 (10 ounce) cans green enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217018/chili-relleno-casserole/"
 }

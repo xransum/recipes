@@ -18,7 +18,11 @@
     "1 (12 ounce) package linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23843/surprise-pasta/"
 }

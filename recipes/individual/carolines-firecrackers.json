@@ -12,7 +12,9 @@
     "1 (8.5 ounce) bag spicy cheese-flavored cornmeal snack (such as Cheetos Flamin' Hot)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220187/carolines-firecrackers/"
 }

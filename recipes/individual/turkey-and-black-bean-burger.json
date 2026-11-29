@@ -18,7 +18,11 @@
     "4 slices American cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237404/turkey-and-black-bean-burger/"
 }

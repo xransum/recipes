@@ -20,7 +20,11 @@
     "2/3 cup yellow cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9178/pecan-pie-bars-ii/"
 }

@@ -19,7 +19,13 @@
     "Cilantro leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "grilled",
+    "indian",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237688/grilled-masala-chicken-with-vegetable/"
 }

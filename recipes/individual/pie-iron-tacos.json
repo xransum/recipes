@@ -17,7 +17,10 @@
     "1 (8 ounce) container sour cream (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/145442/pie-iron-tacos/"
 }

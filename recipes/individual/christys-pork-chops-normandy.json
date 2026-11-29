@@ -20,7 +20,10 @@
     "1 Granny Smith apple, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143175/christys-pork-chops-normandy/"
 }

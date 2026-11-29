@@ -25,7 +25,11 @@
     "2 cups Clamato tomato cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241354/clamato-baked-chicken-legs/"
 }

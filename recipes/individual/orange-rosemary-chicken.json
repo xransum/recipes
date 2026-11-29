@@ -16,7 +16,10 @@
     "1 (2.5 pound) whole chicken, cut into 8 pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55584/orange-rosemary-chicken/"
 }

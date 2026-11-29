@@ -26,7 +26,10 @@
     "2 teaspoons vanilla extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256341/zucchini-bread-in-a-jar/"
 }

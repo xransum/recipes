@@ -20,7 +20,10 @@
     "1 pound crawfish, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69634/crawfish-and-corn-soup/"
 }

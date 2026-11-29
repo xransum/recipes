@@ -16,7 +16,11 @@
     "1/2 cup crushed potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220847/grandmas-creamy-ham-casserole/"
 }

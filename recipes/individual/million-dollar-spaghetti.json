@@ -19,7 +19,11 @@
     "1 (8 ounce) package shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232227/million-dollar-spaghetti/"
 }

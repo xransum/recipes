@@ -21,7 +21,11 @@
     "1 (8 ounce) package manicotti shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46887/spinach-cheese-manicotti/"
 }

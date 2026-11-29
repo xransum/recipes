@@ -11,7 +11,11 @@
     "1 bunch cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206284/lil-sis-jalapeno-dip/"
 }

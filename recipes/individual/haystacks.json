@@ -21,7 +21,9 @@
     "1 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14114/haystacks/"
 }

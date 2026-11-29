@@ -16,7 +16,13 @@
     "1 (3.4 ounce) package cheesecake-flavored pudding mix (such as Jell-O)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256363/white-chocolate-chip-strawberry-cake/"
 }

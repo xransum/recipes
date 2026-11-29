@@ -15,7 +15,11 @@
     "6 thin cut boneless pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72020/pork-chops-with-pear-sauce/"
 }

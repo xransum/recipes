@@ -21,7 +21,11 @@
     "1/4 cup roasted almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238672/roasted-eggplant-and-tomato-towers/"
 }

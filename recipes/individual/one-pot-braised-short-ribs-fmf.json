@@ -26,7 +26,12 @@
     "2 Tbs. minced fresh flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/one-pot-braised-short-ribs-fmf.html"
 }

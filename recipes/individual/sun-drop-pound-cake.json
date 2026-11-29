@@ -22,7 +22,11 @@
     "1 fluid ounce citrus-flavored soda (such as Sun Drop)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231990/sun-drop-pound-cake/"
 }

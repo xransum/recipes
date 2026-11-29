@@ -24,7 +24,11 @@
     "1 tablespoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16030/lesleys-valentine-brownies-with-rasp/"
 }

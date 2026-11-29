@@ -28,7 +28,12 @@
     "2 cups shredded mozzarella cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217203/zucchini-lasagna/"
 }

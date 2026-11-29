@@ -12,7 +12,12 @@
     "3 tablespoons Thousand Island salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231031/reuben-pasta-salad/"
 }

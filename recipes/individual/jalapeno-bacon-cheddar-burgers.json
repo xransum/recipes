@@ -21,7 +21,12 @@
     "Lettuce, tomato slices and onion slices for serving (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/jalapeno-bacon-cheddar-burgers.html"
 }

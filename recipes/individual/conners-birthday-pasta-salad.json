@@ -17,7 +17,14 @@
     "1 (16 ounce) bottle Italian dressing (such as Ken's Steak House Lite Northern Italian Dressing)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222810/conners-birthday-pasta-salad/"
 }

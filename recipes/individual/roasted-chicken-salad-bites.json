@@ -20,7 +20,11 @@
     "24 miniature croissants"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26926/roasted-chicken-salad-bites/"
 }

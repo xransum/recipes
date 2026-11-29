@@ -16,7 +16,12 @@
     "2 teaspoons butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "grilled",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228616/crispy-polenta-with-sage-and-smoked-g/"
 }

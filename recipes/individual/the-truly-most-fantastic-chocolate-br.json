@@ -27,7 +27,11 @@
     "1 cup walnuts, toasted and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15244/the-truly-most-fantastic-chocolate-br/"
 }

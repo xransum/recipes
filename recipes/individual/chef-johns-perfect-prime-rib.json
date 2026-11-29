@@ -14,7 +14,9 @@
     "kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221958/chef-johns-perfect-prime-rib/"
 }

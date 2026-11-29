@@ -14,7 +14,10 @@
     "1 lemon, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21306/fish-in-foil/"
 }

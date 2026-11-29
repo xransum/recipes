@@ -15,7 +15,11 @@
     "1 teaspoon minced fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140999/roasted-red-onions-stuffed-with-masca/"
 }

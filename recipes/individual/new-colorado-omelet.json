@@ -23,7 +23,12 @@
     "1 pinch dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220395/new-colorado-omelet/"
 }

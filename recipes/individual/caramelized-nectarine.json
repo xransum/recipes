@@ -10,7 +10,10 @@
     "2 tablespoons plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247294/caramelized-nectarine/"
 }

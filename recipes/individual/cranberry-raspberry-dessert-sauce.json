@@ -10,7 +10,13 @@
     "2 cups fresh or frozen raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130638/cranberry-raspberry-dessert-sauce/"
 }

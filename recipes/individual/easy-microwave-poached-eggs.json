@@ -10,7 +10,11 @@
     "2 cold large eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241278/easy-microwave-poached-eggs/"
 }

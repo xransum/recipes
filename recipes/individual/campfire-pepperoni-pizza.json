@@ -12,7 +12,10 @@
     "1/2 cup sliced pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215041/campfire-pepperoni-pizza/"
 }

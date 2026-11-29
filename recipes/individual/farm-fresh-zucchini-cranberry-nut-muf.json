@@ -25,7 +25,11 @@
     "1/2 cup walnut pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233429/farm-fresh-zucchini-cranberry-nut-muf/"
 }

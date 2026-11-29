@@ -26,7 +26,13 @@
     "1 pound crumbled Gorgonzola cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "dessert",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245904/savory-pear-gorgonzola-and-bacon-br/"
 }

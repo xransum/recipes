@@ -19,7 +19,10 @@
     "4  skinless, boneless chicken breast halves - cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75333/dark-saucy-chicken/"
 }

@@ -16,7 +16,10 @@
     "2 (10 ounce) cans red enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237269/refried-bean-and-cheese-enchiladas/"
 }

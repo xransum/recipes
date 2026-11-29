@@ -16,7 +16,11 @@
     "2 (8 ounce) packages cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12974/butternut-squash-soup/"
 }

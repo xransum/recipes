@@ -15,7 +15,10 @@
     "1 (1 pound) halibut steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12837/barbeque-halibut-steaks/"
 }

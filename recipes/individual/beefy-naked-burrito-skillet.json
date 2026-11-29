@@ -18,7 +18,11 @@
     "Sour cream for topping (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247047/beefy-naked-burrito-skillet/"
 }

@@ -14,7 +14,10 @@
     "12 red new potatoes, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228632/pressure-cooker-pork/"
 }

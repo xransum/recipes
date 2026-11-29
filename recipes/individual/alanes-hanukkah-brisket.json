@@ -19,7 +19,10 @@
     "2 (12 fluid ounce) cans or bottles beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221044/alanes-hanukkah-brisket/"
 }

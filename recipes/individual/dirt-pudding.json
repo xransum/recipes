@@ -14,7 +14,10 @@
     "1 (14 ounce) package chocolate cream-filled sandwich cookies, crushed (divided)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223415/dirt-pudding/"
 }

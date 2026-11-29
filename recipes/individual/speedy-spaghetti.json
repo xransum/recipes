@@ -17,7 +17,10 @@
     "4 ounces uncooked spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24076/speedy-spaghetti/"
 }

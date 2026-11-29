@@ -27,7 +27,11 @@
     "1 (17.5 ounce) package frozen puff pastry, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256286/puff-pastry-roast-beef-pot-pies/"
 }

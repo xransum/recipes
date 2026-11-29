@@ -15,7 +15,10 @@
     "1 1/2 cups corn chips such as Fritos"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73166/estrellita-salad/"
 }

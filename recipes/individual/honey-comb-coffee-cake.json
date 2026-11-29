@@ -24,7 +24,11 @@
     "1/4 cup honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7599/honey-comb-coffee-cake/"
 }

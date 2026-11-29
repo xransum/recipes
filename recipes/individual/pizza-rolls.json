@@ -16,7 +16,10 @@
     "1 (14 ounce) package egg roll wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/207913/pizza-rolls/"
 }

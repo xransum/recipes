@@ -15,7 +15,11 @@
     "1 pound shredded cooked chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180362/quick-and-easy-chicken-chili/"
 }

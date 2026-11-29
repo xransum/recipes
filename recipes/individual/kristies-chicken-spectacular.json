@@ -13,7 +13,9 @@
     "6 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165900/kristies-chicken-spectacular/"
 }

@@ -16,7 +16,9 @@
     "1/2 pound Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164787/real-welsh-rarebit/"
 }

@@ -24,7 +24,10 @@
     "1/4 teaspoon ground sage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232226/amazing-venison-meatloaf/"
 }

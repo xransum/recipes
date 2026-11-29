@@ -23,7 +23,11 @@
     "1/8 teaspoon ground ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237165/sweet-asian-short-ribs/"
 }

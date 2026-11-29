@@ -22,7 +22,12 @@
     "1/2 cup shredded part-skim mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "pork",
+    "turkey"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/whole-wheat-pizza-with-broccoli-rabe-and-turkey-sausage.html"
 }

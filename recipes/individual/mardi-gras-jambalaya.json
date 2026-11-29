@@ -19,7 +19,11 @@
     "1 (5.6 ounce) package Knorr Cajun Sides™ - Red Beans & Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246395/mardi-gras-jambalaya/"
 }

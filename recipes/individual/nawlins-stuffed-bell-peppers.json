@@ -24,7 +24,11 @@
     "1 cup plain bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43640/nawlins-stuffed-bell-peppers/"
 }

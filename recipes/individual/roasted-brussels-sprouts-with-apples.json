@@ -18,7 +18,11 @@
     "1 tablespoon Chardonnay wine, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230659/roasted-brussels-sprouts-with-apples/"
 }

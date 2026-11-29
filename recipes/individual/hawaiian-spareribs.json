@@ -18,7 +18,9 @@
     "3 pounds pork spareribs, cut into serving size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86733/hawaiian-spareribs/"
 }

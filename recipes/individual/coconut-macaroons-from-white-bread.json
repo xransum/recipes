@@ -12,7 +12,11 @@
     "1 (7 ounce) package sweetened flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70389/coconut-macaroons-from-white-bread/"
 }

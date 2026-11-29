@@ -27,7 +27,13 @@
     "1/2 cup chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149586/spicy-chicken-and-sweet-potato-stew/"
 }

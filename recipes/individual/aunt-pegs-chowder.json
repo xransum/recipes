@@ -23,7 +23,10 @@
     "1/2 cup grated Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43456/aunt-pegs-chowder/"
 }

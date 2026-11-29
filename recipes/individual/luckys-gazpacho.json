@@ -21,7 +21,10 @@
     "1 1/2 teaspoons red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223509/luckys-gazpacho/"
 }

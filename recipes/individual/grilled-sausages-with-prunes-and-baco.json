@@ -15,7 +15,11 @@
     "6 bratwurst buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141787/grilled-sausages-with-prunes-and-baco/"
 }

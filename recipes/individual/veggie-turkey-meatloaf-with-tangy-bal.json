@@ -31,7 +31,13 @@
     "2 tablespoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "frosting",
+    "mushroom",
+    "turkey",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223346/veggie-turkey-meatloaf-with-tangy-bal/"
 }

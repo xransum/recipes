@@ -13,7 +13,11 @@
     "1 (14 ounce) can beef consomme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218133/hamburgers-with-mushroom-gravy/"
 }

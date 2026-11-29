@@ -16,7 +16,9 @@
     "Sprinkles or additional garnishes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220749/classic-red-velvet-cupcakes/"
 }

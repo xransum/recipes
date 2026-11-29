@@ -21,7 +21,11 @@
     "salt and freshly cracked black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242059/creamy-quinoa-risotto/"
 }

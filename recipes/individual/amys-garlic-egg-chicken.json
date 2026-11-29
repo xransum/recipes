@@ -19,7 +19,11 @@
     "1 tablespoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19886/amys-garlic-egg-chicken/"
 }

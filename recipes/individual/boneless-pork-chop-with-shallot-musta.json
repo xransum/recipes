@@ -24,7 +24,11 @@
     "1/4 teaspoon fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234474/boneless-pork-chop-with-shallot-musta/"
 }

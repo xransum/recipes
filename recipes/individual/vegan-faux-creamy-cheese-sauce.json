@@ -15,7 +15,12 @@
     "1 pinch cayenne pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241962/vegan-faux-creamy-cheese-sauce/"
 }

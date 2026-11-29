@@ -26,7 +26,14 @@
     "3 tablets Mexican chocolate (such as Chocolate Ibarra), coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "mexican",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242495/spiced-rice-cookies-with-mexican-choc/"
 }

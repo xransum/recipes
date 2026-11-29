@@ -28,7 +28,10 @@
     "1/2 yellow bell pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154321/chicken-and-two-bean-chili/"
 }

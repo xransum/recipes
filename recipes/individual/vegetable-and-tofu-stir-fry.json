@@ -28,7 +28,11 @@
     "2 medium green onions, thinly sliced diagonally"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "stir-fry",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48123/vegetable-and-tofu-stir-fry/"
 }

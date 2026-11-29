@@ -19,7 +19,12 @@
     "4 ounces crumbled goat cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84726/penne-with-spicy-chicken-sausage-bea/"
 }

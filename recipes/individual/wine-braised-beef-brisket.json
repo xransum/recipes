@@ -20,7 +20,9 @@
     "1/2 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221041/wine-braised-beef-brisket/"
 }

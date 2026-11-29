@@ -15,7 +15,11 @@
     "1/2 cup chocolate chips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155527/moist-banana-muffins/"
 }

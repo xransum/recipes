@@ -21,7 +21,10 @@
     "2 cups tomato puree"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spiced-beef-brisket.html"
 }

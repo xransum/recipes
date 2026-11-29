@@ -28,7 +28,12 @@
     "1 (16 ounce) package angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "indian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246489/somali-spaghetti-sauce/"
 }

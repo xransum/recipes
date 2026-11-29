@@ -14,7 +14,11 @@
     "1 slice tomato (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32112/wwii-spam-and-egg-sandwich/"
 }

@@ -18,7 +18,12 @@
     "1 cup crushed saltine crackers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18861/turkey-a-la-matt/"
 }

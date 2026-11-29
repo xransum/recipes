@@ -12,7 +12,13 @@
     "1 (12 ounce) jar caramel ice cream topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fried",
+    "rice",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47063/crispy-rice-caramel-ice-cream-dessert/"
 }

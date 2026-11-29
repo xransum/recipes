@@ -12,7 +12,11 @@
     "8 hot dog buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234437/fried-bacon-wrapped-hot-dog/"
 }

@@ -9,7 +9,11 @@
     "1 (2 liter) bottle diet lemon-lime carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234946/quick-and-easy-witches-brew/"
 }

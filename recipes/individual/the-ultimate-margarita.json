@@ -11,7 +11,11 @@
     "1 fluid ounce agave nectar or simple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221143/the-ultimate-margarita/"
 }

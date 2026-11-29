@@ -16,7 +16,11 @@
     "3 small carrots, peeled and cut into matchstick-sized pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/203192/salt-and-pepper-chicken-stir-fry/"
 }

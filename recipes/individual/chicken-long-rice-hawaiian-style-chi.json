@@ -23,7 +23,13 @@
     "2 cups chopped bok choy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236916/chicken-long-rice-hawaiian-style-chi/"
 }

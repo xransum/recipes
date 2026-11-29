@@ -17,7 +17,12 @@
     "3 dashes aromatic bitters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13165/pumpkin-and-split-pea-soup/"
 }

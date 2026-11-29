@@ -17,7 +17,10 @@
     "1 teaspoon Greek-style seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26363/beefy-cabbage-stew/"
 }

@@ -11,7 +11,12 @@
     "1 (16 ounce) package Green Giant™ Broccoli & Cheese Veggie Tots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mexican",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256204/broccoli-cheese-veggie-tots-with-sa/"
 }

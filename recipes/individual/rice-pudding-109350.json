@@ -19,23 +19,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Fruit",
-    "Rice",
-    "Dessert",
-    "Diwali",
-    "Raisin",
-    "Almond",
-    "Cashew",
-    "Spice",
-    "Saffron",
-    "Simmer",
-    "Gourmet",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "dessert",
+    "nuts",
+    "rice",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/rice-pudding-109350"

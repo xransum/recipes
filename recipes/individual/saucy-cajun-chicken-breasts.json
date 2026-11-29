@@ -11,7 +11,9 @@
     "1 (18 ounce) bottle barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14548/saucy-cajun-chicken-breasts/"
 }

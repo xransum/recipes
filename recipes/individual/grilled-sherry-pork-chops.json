@@ -12,7 +12,11 @@
     "4 pork chops, 1-inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103304/grilled-sherry-pork-chops/"
 }

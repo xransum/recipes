@@ -16,7 +16,11 @@
     "1 (10 ounce) package burrito-size flour tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216357/easy-money-breakfast-burritos/"
 }

@@ -12,7 +12,11 @@
     "1 (18 ounce) bottle barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14530/chicken-roll-ups/"
 }

@@ -23,7 +23,12 @@
     "1 (10 ounce) package mixed salad greens, rinsed and dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "citrus",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24820/avocado-salad-with-orange-wasabi-glaz/"
 }

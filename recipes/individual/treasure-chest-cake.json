@@ -28,7 +28,11 @@
     "1 tablespoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7379/treasure-chest-cake/"
 }

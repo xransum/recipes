@@ -16,7 +16,10 @@
     "1 tablespoon red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23336/fantastic-black-bean-chili/"
 }

@@ -12,7 +12,12 @@
     "1 (1 ounce) package dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "quick",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8729/julias-easy-slow-cooker-chicken/"
 }

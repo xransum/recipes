@@ -28,7 +28,12 @@
     "12 chocolate-covered peanut butter cups (such as Reese's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245590/chocolate-peanut-butter-brownie-trifl/"
 }

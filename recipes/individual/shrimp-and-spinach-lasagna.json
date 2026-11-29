@@ -26,7 +26,12 @@
     "1 tablespoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257088/shrimp-and-spinach-lasagna/"
 }

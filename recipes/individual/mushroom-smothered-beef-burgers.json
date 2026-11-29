@@ -17,7 +17,10 @@
     "1 1/2 cups sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212605/mushroom-smothered-beef-burgers/"
 }

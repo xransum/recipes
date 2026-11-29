@@ -30,7 +30,12 @@
     "1 splash dry red wine, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246926/tofu-meatballs-with-no-fat-added/"
 }

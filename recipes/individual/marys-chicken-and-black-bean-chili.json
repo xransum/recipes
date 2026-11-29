@@ -22,7 +22,10 @@
     "water, as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238633/marys-chicken-and-black-bean-chili/"
 }

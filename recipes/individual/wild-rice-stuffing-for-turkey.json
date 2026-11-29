@@ -16,7 +16,11 @@
     "2 teaspoons poultry seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77977/wild-rice-stuffing-for-turkey/"
 }

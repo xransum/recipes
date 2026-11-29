@@ -11,7 +11,9 @@
     "1 cup spiced rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14934/spiced-rum-cream/"
 }

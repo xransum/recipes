@@ -14,7 +14,11 @@
     "1/4 teaspoon dry mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241757/patsys-spinach-salad-dressing/"
 }

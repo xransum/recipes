@@ -24,7 +24,10 @@
     "3 cups peeled, sliced peaches"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169097/rubbed-roast-chicken-with-peaches/"
 }

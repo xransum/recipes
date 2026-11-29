@@ -21,7 +21,12 @@
     "3 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256702/strawberry-cheesecake-jell-o-shots/"
 }

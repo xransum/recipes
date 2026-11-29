@@ -16,7 +16,10 @@
     "1 (10 ounce) package frozen chopped spinach, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23625/chicken-stuffed-buns/"
 }

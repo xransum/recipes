@@ -22,7 +22,10 @@
     "1 (10.75 ounce) can milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229359/easy-salisbury-steak/"
 }

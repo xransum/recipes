@@ -30,7 +30,16 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "pasta",
+    "pork",
+    "salad",
+    "sauce",
+    "summer",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14292/tortellini-salad-with-grilled-tomato/"
 }

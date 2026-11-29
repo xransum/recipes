@@ -24,7 +24,9 @@
     "1 teaspoon ketchup, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245170/my-omurice/"
 }

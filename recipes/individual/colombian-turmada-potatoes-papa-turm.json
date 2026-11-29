@@ -26,7 +26,11 @@
     "6 hard-boiled eggs, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/182113/colombian-turmada-potatoes-papa-turm/"
 }

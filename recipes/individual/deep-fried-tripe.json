@@ -18,7 +18,10 @@
     "1 tablespoon Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180911/deep-fried-tripe/"
 }

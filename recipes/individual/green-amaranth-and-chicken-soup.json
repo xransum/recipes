@@ -20,7 +20,11 @@
     "2 cups cubed, cooked chicken, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246072/green-amaranth-and-chicken-soup/"
 }

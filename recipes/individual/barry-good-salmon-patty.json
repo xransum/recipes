@@ -22,7 +22,10 @@
     "16 sprigs fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233622/barry-good-salmon-patty/"
 }

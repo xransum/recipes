@@ -22,7 +22,12 @@
     "1 (12 ounce) loaf rustic white bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "french",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231144/baked-garden-ratatouille/"
 }

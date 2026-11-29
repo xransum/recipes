@@ -26,7 +26,10 @@
     "1/4 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218499/mango-chicken-with-greens/"
 }

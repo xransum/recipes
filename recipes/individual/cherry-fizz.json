@@ -8,7 +8,11 @@
     "1/2 cup ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32619/cherry-fizz/"
 }

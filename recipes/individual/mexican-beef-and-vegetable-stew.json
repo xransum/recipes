@@ -29,7 +29,12 @@
     "1/2 head cabbage, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256295/mexican-beef-and-vegetable-stew/"
 }

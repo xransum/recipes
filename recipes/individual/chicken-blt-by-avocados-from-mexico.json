@@ -14,7 +14,12 @@
     "2 slices toasted Tuscan bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240210/chicken-blt-by-avocados-from-mexico/"
 }

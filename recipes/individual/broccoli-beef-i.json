@@ -15,7 +15,9 @@
     "4 cups chopped fresh broccoli"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20593/broccoli-beef-i/"
 }

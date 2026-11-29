@@ -15,7 +15,10 @@
     "1 1/2 pounds Monterey Jack cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46312/calabacitas-con-queso---zucchini-with/"
 }

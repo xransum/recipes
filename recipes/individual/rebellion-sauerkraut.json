@@ -9,7 +9,10 @@
     "1 cup hard apple cider"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247140/rebellion-sauerkraut/"
 }

@@ -20,7 +20,10 @@
     "1 teaspoon soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87272/mad-hatter-salad/"
 }

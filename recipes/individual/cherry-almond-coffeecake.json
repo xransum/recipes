@@ -18,7 +18,11 @@
     "1 dash vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7876/cherry-almond-coffeecake/"
 }

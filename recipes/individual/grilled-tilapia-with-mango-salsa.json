@@ -25,7 +25,15 @@
     "salt and pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "mexican",
+    "sauce",
+    "seafood",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166771/grilled-tilapia-with-mango-salsa/"
 }

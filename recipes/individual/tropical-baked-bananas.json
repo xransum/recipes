@@ -14,7 +14,11 @@
     "1/3 cup shredded coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27162/tropical-baked-bananas/"
 }

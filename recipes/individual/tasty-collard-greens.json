@@ -15,7 +15,10 @@
     "1 tablespoon crushed red pepper flakes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31478/tasty-collard-greens/"
 }

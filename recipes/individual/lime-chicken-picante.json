@@ -15,7 +15,10 @@
     "1 lime, sliced into segments"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9058/lime-chicken-picante/"
 }

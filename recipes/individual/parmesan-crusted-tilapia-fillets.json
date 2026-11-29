@@ -15,7 +15,11 @@
     "olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228056/parmesan-crusted-tilapia-fillets/"
 }

@@ -18,7 +18,11 @@
     "2 (14.5 ounce) cans vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43789/barley-bake/"
 }

@@ -30,7 +30,10 @@
     "1/2 cup red wine (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234895/the-ultimate-slow-cooked-chili/"
 }

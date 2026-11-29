@@ -34,7 +34,12 @@
     "4 ciabatta rolls, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236682/sriracha-quinoa-burger-melt/"
 }

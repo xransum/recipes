@@ -25,7 +25,9 @@
     "1 dash red (girl) or blue (boy) food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245001/best-gender-reveal-cupcakes-ever/"
 }

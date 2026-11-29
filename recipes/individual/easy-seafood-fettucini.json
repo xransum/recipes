@@ -19,7 +19,10 @@
     "16 ounces dry fettuccini noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21582/easy-seafood-fettucini/"
 }

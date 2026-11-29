@@ -19,7 +19,10 @@
     "1 tablespoon cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38893/st-josephs-bread/"
 }

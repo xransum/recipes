@@ -15,7 +15,11 @@
     "1 (5.6 ounce) package Knorr Fiesta Sides™ - Spanish Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245950/hearty-chili-chicken-rice/"
 }

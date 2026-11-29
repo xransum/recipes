@@ -15,7 +15,11 @@
     "2 cups uncooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8747/chicken-bake-and-rice/"
 }

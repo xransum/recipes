@@ -20,7 +20,10 @@
     "1/2 pound fresh spinach, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214940/wat-wah-tat/"
 }

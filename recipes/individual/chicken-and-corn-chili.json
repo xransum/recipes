@@ -17,7 +17,10 @@
     "1 (15 ounce) can pinto beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12906/chicken-and-corn-chili/"
 }

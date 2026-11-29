@@ -13,7 +13,11 @@
     "1/2 cup rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10211/chocolate-rum-balls-i/"
 }

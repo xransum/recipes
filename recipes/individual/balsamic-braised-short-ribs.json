@@ -18,7 +18,11 @@
     "2 1/2 cups (20 fl. oz./625 ml) beef or chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/balsamic-braised-short-ribs.html"
 }

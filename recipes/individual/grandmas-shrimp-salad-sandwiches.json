@@ -16,7 +16,10 @@
     "8 slices white bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241656/grandmas-shrimp-salad-sandwiches/"
 }

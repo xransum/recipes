@@ -19,7 +19,11 @@
     "Butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229541/ham-sandwich-with-crunchy-maille-c/"
 }

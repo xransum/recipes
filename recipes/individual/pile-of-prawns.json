@@ -14,7 +14,10 @@
     "1 pound uncooked prawns, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140597/pile-of-prawns/"
 }

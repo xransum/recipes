@@ -15,7 +15,10 @@
     "1 large onion, peeled and grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220946/potato-kugel/"
 }

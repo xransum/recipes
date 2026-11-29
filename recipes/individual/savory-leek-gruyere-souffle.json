@@ -21,7 +21,10 @@
     "6 eggs, separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/savory-leek-gruyere-souffle.html"
 }

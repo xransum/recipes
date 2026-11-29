@@ -20,7 +20,11 @@
     "1 green onion, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46402/pork-and-shrimp-pancit/"
 }

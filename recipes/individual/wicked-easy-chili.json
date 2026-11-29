@@ -22,7 +22,12 @@
     "1 (14.5 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233973/wicked-easy-chili/"
 }

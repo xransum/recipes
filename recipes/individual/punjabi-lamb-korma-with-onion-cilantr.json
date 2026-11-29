@@ -26,7 +26,11 @@
     "salt to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "lamb",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246875/punjabi-lamb-korma-with-onion-cilantr/"
 }

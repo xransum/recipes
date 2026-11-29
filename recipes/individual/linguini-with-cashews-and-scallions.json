@@ -13,7 +13,9 @@
     "1 bunch green onions, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73424/linguini-with-cashews-and-scallions/"
 }

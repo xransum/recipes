@@ -21,7 +21,10 @@
     "1 mini sub roll"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254906/scrambled-eggs-with-peppers-peas/"
 }

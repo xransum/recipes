@@ -22,7 +22,10 @@
     "4 cups uncooked white rice, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73337/authentic-paella-valenciana/"
 }

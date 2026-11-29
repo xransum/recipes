@@ -20,7 +20,13 @@
     "1 recipe Foolproof PHILLY Pie Crust*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239771/chicken-and-bacon-pot-pie/"
 }

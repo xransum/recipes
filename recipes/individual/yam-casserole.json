@@ -21,7 +21,11 @@
     "1 cup sugar frosted corn flake cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24766/yam-casserole/"
 }

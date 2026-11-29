@@ -19,7 +19,12 @@
     "3/4 cup prepared salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245166/spicy-jalapeno-cheese-pepper-potato-p/"
 }

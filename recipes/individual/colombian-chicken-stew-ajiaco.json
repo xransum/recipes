@@ -17,7 +17,12 @@
     "sour cream, for topping (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186515/colombian-chicken-stew-ajiaco/"
 }

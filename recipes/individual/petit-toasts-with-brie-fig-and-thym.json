@@ -12,7 +12,11 @@
     "1 pinch fresh thyme, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241821/petit-toasts-with-brie-fig-and-thym/"
 }

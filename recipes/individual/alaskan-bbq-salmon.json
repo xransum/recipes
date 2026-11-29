@@ -13,7 +13,11 @@
     "1 (4 pound) whole salmon fillet"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16646/alaskan-bbq-salmon/"
 }

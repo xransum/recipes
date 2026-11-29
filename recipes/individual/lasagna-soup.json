@@ -28,7 +28,14 @@
     "1 (16 ounce) package farfalle (bow tie) pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256873/lasagna-soup/"
 }

@@ -16,7 +16,10 @@
     "2 pounds ground pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16359/breakfast-sausage/"
 }

@@ -15,7 +15,11 @@
     "1 tablespoon fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92911/wine-sauce-for-seafood/"
 }

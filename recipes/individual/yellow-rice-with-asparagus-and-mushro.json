@@ -13,7 +13,11 @@
     "8 ounces fresh asparagus, cut into 1-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246132/yellow-rice-with-asparagus-and-mushro/"
 }

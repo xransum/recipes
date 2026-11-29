@@ -11,7 +11,10 @@
     "1 (8 ounce) can white meat chicken, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219880/white-chili-vi/"
 }

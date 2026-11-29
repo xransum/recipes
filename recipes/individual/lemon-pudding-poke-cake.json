@@ -14,7 +14,12 @@
     "2 pkg. (4 serving size) JELL-O Lemon Flavor Instant Pudding & Pie Filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153341/lemon-pudding-poke-cake/"
 }

@@ -13,7 +13,10 @@
     "1 (28 ounce) can diced tomatoes, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176909/curried-mango-chicken/"
 }

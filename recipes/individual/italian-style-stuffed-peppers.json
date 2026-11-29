@@ -24,7 +24,12 @@
     "Fresh chopped parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238614/italian-style-stuffed-peppers/"
 }

@@ -29,7 +29,9 @@
     "Barbecue sauce for serving (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/texas-style-barbecued-brisket.html"
 }

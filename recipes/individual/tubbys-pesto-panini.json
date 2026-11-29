@@ -21,7 +21,12 @@
     "2 thin slices smoked mozzarella"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111236/tubbys-pesto-panini/"
 }

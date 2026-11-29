@@ -15,7 +15,11 @@
     "1 pinch sea salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236372/chef-johns-summer-scrambled-eggs/"
 }

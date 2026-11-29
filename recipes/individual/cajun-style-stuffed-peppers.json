@@ -22,7 +22,11 @@
     "Louisiana-style hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38215/cajun-style-stuffed-peppers/"
 }

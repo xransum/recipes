@@ -21,7 +21,10 @@
     "12 slider buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246667/spring-lamb-sliders/"
 }

@@ -16,7 +16,11 @@
     "2 (10.75 ounce) cans milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "slow-cooker",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220268/slow-cooker-cream-of-broccoli-soup/"
 }

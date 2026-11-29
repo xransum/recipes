@@ -23,7 +23,14 @@
     "2/3 cup shredded smoked Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "grilled",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213108/pasta-primavera-with-smoked-gouda/"
 }

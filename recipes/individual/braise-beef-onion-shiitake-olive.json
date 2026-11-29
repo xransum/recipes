@@ -23,7 +23,10 @@
     "Polenta for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/braise-beef-onion-shiitake-olive.html"
 }

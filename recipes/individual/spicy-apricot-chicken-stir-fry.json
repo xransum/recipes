@@ -20,7 +20,12 @@
     "3 green onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "spicy",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159029/spicy-apricot-chicken-stir-fry/"
 }

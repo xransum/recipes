@@ -11,7 +11,11 @@
     "1/4 cup orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254464/strawberry-orange-creme-smoothies/"
 }

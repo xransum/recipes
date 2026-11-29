@@ -25,7 +25,11 @@
     "3 green onions, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190756/basil-brads-marinade-of-love/"
 }

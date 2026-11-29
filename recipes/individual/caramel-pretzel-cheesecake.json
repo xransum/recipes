@@ -20,7 +20,13 @@
     "1 1/4 cups BAKER'S Semi-Sweet Chocolate Chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239879/caramel-pretzel-cheesecake/"
 }

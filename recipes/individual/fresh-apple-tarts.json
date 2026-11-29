@@ -25,7 +25,10 @@
     "4 ounces apricot jam (if using jam, use less sugar) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15785/fresh-apple-tarts/"
 }

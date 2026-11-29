@@ -28,7 +28,12 @@
     "fresh chopped cilantro, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80683/traditional-chicken-curry/"
 }

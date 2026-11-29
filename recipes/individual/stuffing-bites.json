@@ -20,7 +20,10 @@
     "1 cup cranberry sauce, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255941/stuffing-bites/"
 }

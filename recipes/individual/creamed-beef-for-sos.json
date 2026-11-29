@@ -14,7 +14,10 @@
     "1 1/2 cups low-fat milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61285/creamed-beef-for-sos/"
 }

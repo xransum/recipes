@@ -21,7 +21,11 @@
     "1 (16 ounce) bag fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236537/tuscan-bean-soup-ribollita/"
 }

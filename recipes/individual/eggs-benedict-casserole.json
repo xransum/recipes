@@ -24,7 +24,12 @@
     "1/4 cup margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221988/eggs-benedict-casserole/"
 }

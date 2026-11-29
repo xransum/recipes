@@ -26,7 +26,14 @@
     "1 (1 1/2-pound) flank steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214800/flank-steak-with-avocado-salsa/"
 }

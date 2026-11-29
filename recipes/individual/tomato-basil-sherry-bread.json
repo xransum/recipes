@@ -16,7 +16,12 @@
     "2/3 cup diced sun-dried tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7081/tomato-basil-sherry-bread/"
 }

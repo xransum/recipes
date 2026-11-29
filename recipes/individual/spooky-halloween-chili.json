@@ -12,7 +12,11 @@
     "1 tablespoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229157/spooky-halloween-chili/"
 }

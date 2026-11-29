@@ -14,7 +14,11 @@
     "3 tablespoons beef or bacon drippings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21389/classic-yorkshire-pudding/"
 }

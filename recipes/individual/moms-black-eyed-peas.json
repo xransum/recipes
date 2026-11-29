@@ -13,7 +13,9 @@
     "3 (16 ounce) packages frozen black-eyed peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213018/moms-black-eyed-peas/"
 }

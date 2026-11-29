@@ -15,7 +15,10 @@
     "1 tablespoon milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213829/irish-soda-bread-from-county-cork/"
 }

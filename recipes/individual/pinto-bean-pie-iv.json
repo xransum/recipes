@@ -16,7 +16,10 @@
     "1/2 cup pecan halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20379/pinto-bean-pie-iv/"
 }

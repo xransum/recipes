@@ -20,7 +20,10 @@
     "1/4 pound thinly sliced mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213442/muffuletta-pinwheels/"
 }

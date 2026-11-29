@@ -20,7 +20,12 @@
     "4 Granny Smith apples - peeled, cored, and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213673/moist-passover-apple-cake/"
 }

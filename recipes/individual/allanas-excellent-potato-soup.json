@@ -18,7 +18,12 @@
     "1/2 teaspoon salt-free seasoning blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22700/allanas-excellent-potato-soup/"
 }

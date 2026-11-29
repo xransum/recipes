@@ -16,7 +16,10 @@
     "1/2 cup crushed corn flake cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25278/sweet-potato-balls/"
 }

@@ -16,7 +16,10 @@
     "6 leaves lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12813/golden-bread-shrimp-roll/"
 }

@@ -22,7 +22,10 @@
     "10 pounds beef brisket, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238689/yeah-i-lived-in-texas-smoked-briske/"
 }

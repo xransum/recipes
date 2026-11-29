@@ -30,7 +30,11 @@
     "1 Tbs. chopped fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pumpkin"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/braised-beef-with-autumn-vegetables.html"
 }

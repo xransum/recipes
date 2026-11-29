@@ -11,7 +11,12 @@
     "1/2 cup Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "grilled",
+    "mexican",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24806/smoked-turkey-tortilla-wraps/"
 }

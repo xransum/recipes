@@ -20,7 +20,11 @@
     "1 (3 pound) package country-style pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221315/kiwi-lime-pork-ribs/"
 }

@@ -16,7 +16,10 @@
     "1/2 cup uncooked alphabet pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16927/friendship-soup-mix-in-a-jar/"
 }

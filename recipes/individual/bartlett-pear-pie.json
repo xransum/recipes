@@ -19,7 +19,11 @@
     "5 Bartlett pears, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235661/bartlett-pear-pie/"
 }

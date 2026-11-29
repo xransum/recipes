@@ -14,7 +14,11 @@
     "16 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75478/my-mother-in-laws-cheese-saucesss/"
 }

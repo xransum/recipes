@@ -14,7 +14,12 @@
     "2 onions, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175258/summertime-tomato-salad/"
 }

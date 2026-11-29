@@ -9,7 +9,11 @@
     "1/2 pound imitation crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22974/spicy-crab-dip/"
 }

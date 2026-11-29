@@ -15,7 +15,11 @@
     "1 bunch fresh cilantro, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56109/mexican-beans/"
 }

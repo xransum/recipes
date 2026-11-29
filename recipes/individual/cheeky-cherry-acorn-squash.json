@@ -33,7 +33,11 @@
     "1 sprig fresh mint (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244656/cheeky-cherry-acorn-squash/"
 }

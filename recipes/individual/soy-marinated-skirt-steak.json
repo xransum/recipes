@@ -21,7 +21,12 @@
     "1 (1 pound) skirt steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241030/soy-marinated-skirt-steak/"
 }

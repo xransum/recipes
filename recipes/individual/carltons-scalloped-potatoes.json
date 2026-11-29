@@ -19,7 +19,10 @@
     "1/2 cup shredded Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231886/carltons-scalloped-potatoes/"
 }

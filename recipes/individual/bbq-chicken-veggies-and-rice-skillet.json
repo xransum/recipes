@@ -20,7 +20,12 @@
     "1 green onion (green tops only), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "rice",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247306/bbq-chicken-veggies-and-rice-skillet/"
 }

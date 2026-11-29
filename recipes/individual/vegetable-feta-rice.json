@@ -16,7 +16,11 @@
     "2 tablespoons red wine vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16880/vegetable-feta-rice/"
 }

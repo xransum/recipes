@@ -19,7 +19,9 @@
     "1/4 cup Greek yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238582/carrots-and-lentils/"
 }

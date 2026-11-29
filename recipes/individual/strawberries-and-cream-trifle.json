@@ -12,7 +12,9 @@
     "3 pints fresh strawberries, hulled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229363/strawberries-and-cream-trifle/"
 }

@@ -18,7 +18,9 @@
     "1 teaspoon mustard powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240124/calico-veggie-beans/"
 }

@@ -13,7 +13,12 @@
     "1/2 (1 ounce) package ranch dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255544/ranch-taco-chicken-dip/"
 }

@@ -14,7 +14,10 @@
     "7 ounces Emmentaler cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45657/best-formula-three-cheese-fondue/"
 }

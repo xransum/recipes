@@ -26,7 +26,11 @@
     "2/3 cup warm milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217812/classic-shepherds-pie/"
 }

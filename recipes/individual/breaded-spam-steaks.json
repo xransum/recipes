@@ -13,7 +13,9 @@
     "2 cups Italian seasoned bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/116003/breaded-spam-steaks/"
 }

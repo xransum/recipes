@@ -15,7 +15,11 @@
     "1 tablespoon chopped cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212885/tomato-raita-yogurt/"
 }

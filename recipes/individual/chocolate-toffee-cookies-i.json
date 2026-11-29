@@ -12,7 +12,12 @@
     "3/4 cup coarsely chopped chocolate-covered toffee candy bars"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9848/chocolate-toffee-cookies-i/"
 }

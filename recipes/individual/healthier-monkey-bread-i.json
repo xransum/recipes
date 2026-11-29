@@ -16,7 +16,11 @@
     "1 cup packed brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222076/healthier-monkey-bread-i/"
 }

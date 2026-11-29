@@ -17,7 +17,9 @@
     "12 round sandwich rolls or hamburger rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177700/campbells-slow-cooked-pulled-pork/"
 }

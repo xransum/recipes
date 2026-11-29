@@ -20,7 +20,11 @@
     "1/2 pound smoked turkey sausage links, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33142/apple-sausage-wagon-wheel/"
 }

@@ -17,7 +17,10 @@
     "4 ounces raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41879/duck-breasts-with-raspberry-sauce/"
 }

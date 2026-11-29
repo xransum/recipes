@@ -23,7 +23,12 @@
     "1/2 cup shredded Gruyere cheese, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246048/loris-cauliflower-au-gratin/"
 }

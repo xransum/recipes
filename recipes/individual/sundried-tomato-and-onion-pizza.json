@@ -20,7 +20,13 @@
     "1 tablespoon herbes de Provence"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228389/sundried-tomato-and-onion-pizza/"
 }

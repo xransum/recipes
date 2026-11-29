@@ -30,7 +30,13 @@
     "1/2 cup Greek vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mediterranean",
+    "mushroom",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233876/sea-and-shore-bison-kabobs-with-medit/"
 }

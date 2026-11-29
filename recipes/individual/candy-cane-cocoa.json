@@ -11,7 +11,11 @@
     "4 small peppermint candy canes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9258/candy-cane-cocoa/"
 }

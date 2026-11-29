@@ -31,7 +31,11 @@
     "24 tablespoons tzatziki sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240559/traditional-gyros/"
 }

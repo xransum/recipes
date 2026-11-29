@@ -20,7 +20,10 @@
     "3/4 cup white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20411/sixteenth-century-orange-chicken/"
 }

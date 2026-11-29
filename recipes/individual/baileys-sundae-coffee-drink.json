@@ -10,7 +10,11 @@
     "12 fluid ounces Irish cream liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20409/baileys-sundae-coffee-drink/"
 }

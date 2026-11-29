@@ -18,7 +18,11 @@
     "1 teaspoon allspice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66549/pumpkin-pie-flan/"
 }

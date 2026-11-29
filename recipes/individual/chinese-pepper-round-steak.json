@@ -19,7 +19,10 @@
     "1 1/2 cups hot cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160234/chinese-pepper-round-steak/"
 }

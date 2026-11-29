@@ -20,7 +20,10 @@
     "2 tablespoons cherry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6970/butterfly-buns/"
 }

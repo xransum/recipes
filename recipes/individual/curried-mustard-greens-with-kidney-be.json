@@ -16,7 +16,9 @@
     "1/2 cup half and half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85498/curried-mustard-greens-with-kidney-be/"
 }

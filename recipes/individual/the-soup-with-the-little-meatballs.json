@@ -15,7 +15,11 @@
     "1 pound acini di pepe pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16211/the-soup-with-the-little-meatballs/"
 }

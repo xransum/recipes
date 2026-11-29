@@ -15,7 +15,11 @@
     "2 (6 inch) fajita size whole wheat tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244830/toasted-breakfast-burritos/"
 }

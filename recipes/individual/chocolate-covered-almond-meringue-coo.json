@@ -16,7 +16,13 @@
     "1 pound milk chocolate, broken into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231630/chocolate-covered-almond-meringue-coo/"
 }

@@ -22,7 +22,11 @@
     "1 cup molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76965/moist-tender-spice-cake-gingerbread/"
 }

@@ -13,7 +13,9 @@
     "1 pound sliced Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81940/mini-reubens/"
 }

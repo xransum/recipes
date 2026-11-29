@@ -13,7 +13,12 @@
     "1 1/2 fluid ounces lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232300/magnificent-frozen-mango-margaritas/"
 }

@@ -19,7 +19,11 @@
     "4 (2.15 ounce)  milk chocolate covered caramel and nougat bars"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7452/caramel-nougat-cake-ii/"
 }

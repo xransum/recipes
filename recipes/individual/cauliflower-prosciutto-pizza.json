@@ -19,7 +19,12 @@
     "1/4 pound sliced prosciutto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235555/cauliflower-prosciutto-pizza/"
 }

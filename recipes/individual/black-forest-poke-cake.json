@@ -22,7 +22,11 @@
     "Chocolate bar for shavings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245200/black-forest-poke-cake/"
 }

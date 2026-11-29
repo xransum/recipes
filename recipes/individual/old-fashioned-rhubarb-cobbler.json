@@ -24,7 +24,10 @@
     "1 cup boiling water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233077/old-fashioned-rhubarb-cobbler/"
 }

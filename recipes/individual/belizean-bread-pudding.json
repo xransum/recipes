@@ -20,7 +20,12 @@
     "1 loaf bread, torn in pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244518/belizean-bread-pudding/"
 }

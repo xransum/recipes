@@ -13,7 +13,10 @@
     "1 1/2 pounds country style pork ribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21112/cranberry-glazed-pork-ribs/"
 }

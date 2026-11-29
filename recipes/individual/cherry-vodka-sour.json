@@ -9,7 +9,11 @@
     "1 tablespoon cherry grenadine syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53861/cherry-vodka-sour/"
 }

@@ -16,7 +16,10 @@
     "soy sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24743/fairy-godmother-rice/"
 }

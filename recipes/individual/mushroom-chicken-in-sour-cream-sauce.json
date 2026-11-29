@@ -17,7 +17,11 @@
     "1 (8 ounce) package sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217272/mushroom-chicken-in-sour-cream-sauce/"
 }

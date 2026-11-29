@@ -15,7 +15,11 @@
     "1 cup shredded Mexican cheese blend or Monterey Jack cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255272/spanish-rice-stuffed-bell-peppers/"
 }

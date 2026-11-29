@@ -19,7 +19,11 @@
     "4 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148759/authentic-no-shortcuts-louisiana-re/"
 }

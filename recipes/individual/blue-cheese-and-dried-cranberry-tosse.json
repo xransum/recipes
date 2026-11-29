@@ -13,7 +13,12 @@
     "3/4 cup balsamic vinaigrette"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143425/blue-cheese-and-dried-cranberry-tosse/"
 }

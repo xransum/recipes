@@ -37,7 +37,12 @@
     "8 bacon slices, cooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "cheese",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/classic-beef-burgers.html"
 }

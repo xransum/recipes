@@ -20,7 +20,13 @@
     "1 small green onion, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "mexican",
+    "pizza",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237993/ground-beef-taco-flatbread/"
 }

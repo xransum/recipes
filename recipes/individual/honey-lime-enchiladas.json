@@ -19,7 +19,10 @@
     "1 cup fat free half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180744/honey-lime-enchiladas/"
 }

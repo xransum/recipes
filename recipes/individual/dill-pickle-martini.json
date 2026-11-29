@@ -10,7 +10,11 @@
     "2 dill pickle spears"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230547/dill-pickle-martini/"
 }

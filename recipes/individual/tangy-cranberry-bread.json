@@ -15,7 +15,11 @@
     "1 tablespoon active dry yeast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17011/tangy-cranberry-bread/"
 }

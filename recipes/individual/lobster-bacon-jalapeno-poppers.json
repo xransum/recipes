@@ -17,7 +17,11 @@
     "6 slices thinly sliced bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240838/lobster-bacon-jalapeno-poppers/"
 }

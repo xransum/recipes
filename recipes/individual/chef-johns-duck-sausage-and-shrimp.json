@@ -33,7 +33,12 @@
     "1 tablespoon chopped green onion (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235356/chef-johns-duck-sausage-and-shrimp/"
 }

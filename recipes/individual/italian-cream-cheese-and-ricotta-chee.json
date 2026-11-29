@@ -18,7 +18,13 @@
     "1 pint sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154297/italian-cream-cheese-and-ricotta-chee/"
 }

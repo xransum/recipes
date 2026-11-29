@@ -13,7 +13,12 @@
     "1 (18.25 ounce) package devil's food cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24980/new-orleans-crumb-cake/"
 }

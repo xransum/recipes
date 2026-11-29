@@ -17,7 +17,10 @@
     "lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218569/chicken-pineapple-fajitas/"
 }

@@ -18,7 +18,11 @@
     "1/4 cup dry white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79293/chicken-livers-fandango/"
 }

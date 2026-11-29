@@ -25,7 +25,11 @@
     "1 tablespoon chopped fresh parsley (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217989/chicken-with-vegetables-and-herb-sauc/"
 }

@@ -20,7 +20,12 @@
     "1/4 cup freshly brewed hot coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234000/chocolate-cake-pops/"
 }

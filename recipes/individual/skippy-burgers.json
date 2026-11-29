@@ -17,7 +17,10 @@
     "1 fresh jalapeno chile pepper, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25484/skippy-burgers/"
 }

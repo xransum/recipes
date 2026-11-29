@@ -12,7 +12,10 @@
     "5 tablespoons cider vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18873/one-skillet-corned-beef-hash/"
 }

@@ -16,7 +16,9 @@
     "2 large biscuits, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228059/cream-of-chicken-and-biscuits/"
 }

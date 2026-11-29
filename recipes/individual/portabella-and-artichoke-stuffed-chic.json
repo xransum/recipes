@@ -32,7 +32,11 @@
     "2 cups grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236585/portabella-and-artichoke-stuffed-chic/"
 }

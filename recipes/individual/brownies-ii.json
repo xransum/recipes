@@ -13,7 +13,10 @@
     "1 (18.25 ounce) package German chocolate cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17755/brownies-ii/"
 }

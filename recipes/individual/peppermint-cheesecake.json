@@ -21,7 +21,11 @@
     "2 (1.55 ounce) bars milk chocolate candy bars, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245696/peppermint-cheesecake/"
 }

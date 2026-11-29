@@ -23,7 +23,10 @@
     "1 cup prepared blue cheese dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237009/buffalo-chicken-tacos-from-mission/"
 }

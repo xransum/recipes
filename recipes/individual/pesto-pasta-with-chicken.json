@@ -15,7 +15,12 @@
     "1/2 cup pesto sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46982/pesto-pasta-with-chicken/"
 }

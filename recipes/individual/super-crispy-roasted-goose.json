@@ -23,7 +23,11 @@
     "2 cups giblet gravy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "mushroom",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9318/super-crispy-roasted-goose/"
 }

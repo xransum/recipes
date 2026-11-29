@@ -29,7 +29,11 @@
     "2 tablespoons corn syrup, such as Karo"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229642/prune-cake/"
 }

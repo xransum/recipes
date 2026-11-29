@@ -15,7 +15,10 @@
     "1 ½ (1.5 fluid ounce) jiggers tequila (such as Jose Cuervo)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241267/margarita-cupcakes/"
 }

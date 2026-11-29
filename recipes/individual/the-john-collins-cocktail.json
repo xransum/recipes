@@ -15,7 +15,11 @@
     "1 maraschino cherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222525/the-john-collins-cocktail/"
 }

@@ -22,7 +22,12 @@
     "1 (9 inch) unbaked 9 inch pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22135/bread-pudding-apple-pie/"
 }

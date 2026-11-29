@@ -27,7 +27,9 @@
     "1 (14 ounce) jar marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60144/arancini-ii/"
 }

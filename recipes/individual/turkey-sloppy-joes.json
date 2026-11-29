@@ -18,7 +18,9 @@
     "8 hamburger bun, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230021/turkey-sloppy-joes/"
 }

@@ -15,7 +15,10 @@
     "1/2 cup blue cheese dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188473/buffalo-chicken-wraps/"
 }

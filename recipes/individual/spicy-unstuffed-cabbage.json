@@ -17,7 +17,11 @@
     "10 cups shredded cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236131/spicy-unstuffed-cabbage/"
 }

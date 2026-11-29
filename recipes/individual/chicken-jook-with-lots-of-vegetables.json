@@ -24,7 +24,11 @@
     "1/2 cup chopped cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245280/chicken-jook-with-lots-of-vegetables/"
 }

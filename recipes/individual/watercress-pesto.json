@@ -11,7 +11,11 @@
     "2 tablespoons mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163880/watercress-pesto/"
 }

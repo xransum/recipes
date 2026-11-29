@@ -20,7 +20,11 @@
     "1 pound diced cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143471/macaroni-salad-with-a-twist/"
 }

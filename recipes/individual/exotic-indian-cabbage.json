@@ -23,7 +23,12 @@
     "1 (12 ounce) can kidney beans, garbanzo beans, or black eyed peas, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49285/exotic-indian-cabbage/"
 }

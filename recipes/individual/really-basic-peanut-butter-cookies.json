@@ -11,7 +11,12 @@
     "1 cup peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11087/really-basic-peanut-butter-cookies/"
 }

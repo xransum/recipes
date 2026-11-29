@@ -25,7 +25,9 @@
     "1 cup soft bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229316/scalloped-carrots/"
 }

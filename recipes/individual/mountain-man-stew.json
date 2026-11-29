@@ -21,7 +21,12 @@
     "5 cubes beef bouillon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25674/mountain-man-stew/"
 }

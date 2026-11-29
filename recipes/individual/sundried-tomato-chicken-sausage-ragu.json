@@ -27,7 +27,12 @@
     "Extra virgin olive oil cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220008/sundried-tomato-chicken-sausage-ragu/"
 }

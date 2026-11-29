@@ -19,7 +19,10 @@
     "hot sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245116/sun-dried-tomato-and-basil-yogurt-tac/"
 }

@@ -16,7 +16,11 @@
     "2 tablespoons Ranch-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67628/baked-fish-sandwiches/"
 }

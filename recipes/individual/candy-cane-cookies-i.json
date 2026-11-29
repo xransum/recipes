@@ -18,7 +18,11 @@
     "1/2 teaspoon red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10095/candy-cane-cookies-i/"
 }

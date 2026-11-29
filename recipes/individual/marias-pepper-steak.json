@@ -15,7 +15,10 @@
     "1 1/2 pounds flank steak, cut into thin strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54611/marias-pepper-steak/"
 }

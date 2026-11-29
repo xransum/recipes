@@ -10,7 +10,11 @@
     "1 gallon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246156/lemon-ginger-and-cinnamon-flavored/"
 }

@@ -21,7 +21,10 @@
     "Salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255418/tacos-de-papa-potato-tacos/"
 }

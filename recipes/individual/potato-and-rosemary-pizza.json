@@ -26,7 +26,13 @@
     "4 1/2 oz. pecorino romano cheese, shaved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "potato",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/potato-and-rosemary-pizza.html"
 }

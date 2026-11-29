@@ -20,7 +20,11 @@
     "3/4 cup NESTLE TOLL HOUSE Semi-Sweet Chocolate Morsels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/174865/layers-of-love-chocolate-brownies/"
 }

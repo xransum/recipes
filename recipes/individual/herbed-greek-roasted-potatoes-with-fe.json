@@ -18,7 +18,13 @@
     "1 (8 ounce) package crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mediterranean",
+    "potato",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200771/herbed-greek-roasted-potatoes-with-fe/"
 }

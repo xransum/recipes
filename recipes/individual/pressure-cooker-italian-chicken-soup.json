@@ -19,7 +19,13 @@
     "1 cup mild salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140516/pressure-cooker-italian-chicken-soup/"
 }

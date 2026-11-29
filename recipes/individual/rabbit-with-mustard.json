@@ -16,7 +16,9 @@
     "1 orange"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32049/rabbit-with-mustard/"
 }

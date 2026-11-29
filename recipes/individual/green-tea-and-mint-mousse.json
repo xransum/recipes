@@ -15,7 +15,10 @@
     "2 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244650/green-tea-and-mint-mousse/"
 }

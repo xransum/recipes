@@ -19,7 +19,12 @@
     "1 cup frozen corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246196/mexican-chicken-chili-and-rice/"
 }

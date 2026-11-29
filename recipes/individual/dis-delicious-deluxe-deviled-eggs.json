@@ -15,7 +15,10 @@
     "paprika, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25532/dis-delicious-deluxe-deviled-eggs/"
 }

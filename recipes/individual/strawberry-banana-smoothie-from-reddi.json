@@ -13,7 +13,11 @@
     "Reddi-wip Original Dairy Whipped Topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254302/strawberry-banana-smoothie-from-reddi/"
 }

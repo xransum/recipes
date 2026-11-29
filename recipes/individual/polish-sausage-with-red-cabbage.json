@@ -18,7 +18,9 @@
     "3/4 pound kielbasa, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21451/polish-sausage-with-red-cabbage/"
 }

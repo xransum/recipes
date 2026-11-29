@@ -15,7 +15,10 @@
     "1/4 pound fresh spinach, rinsed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35955/sukiyaki-beef/"
 }

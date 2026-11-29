@@ -22,7 +22,12 @@
     "1  fresh pineapple - peeled, cored and cut into rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7347/fresh-pineapple-upside-down-cake/"
 }

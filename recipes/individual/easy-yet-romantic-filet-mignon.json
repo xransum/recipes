@@ -14,7 +14,10 @@
     "2 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132814/easy-yet-romantic-filet-mignon/"
 }

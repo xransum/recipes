@@ -21,7 +21,10 @@
     "1 cup chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54923/vegetable-lo-mein-delight/"
 }

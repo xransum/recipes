@@ -16,7 +16,9 @@
     "3 skinless, boneless chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231535/ranch-style-thighs-and-breasts/"
 }

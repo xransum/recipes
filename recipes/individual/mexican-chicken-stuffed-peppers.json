@@ -30,7 +30,11 @@
     "1/2 cup shredded Mexican cheese blend, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239009/mexican-chicken-stuffed-peppers/"
 }

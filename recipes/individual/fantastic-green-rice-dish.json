@@ -16,7 +16,10 @@
     "1 1/2 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21741/fantastic-green-rice-dish/"
 }

@@ -14,7 +14,11 @@
     "1 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62985/fifteen-minute-macaroni-salmon-sala/"
 }

@@ -26,7 +26,11 @@
     "10 fluid ounces dark rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21581/aunt-ts-dwi-rum-cake/"
 }

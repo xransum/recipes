@@ -14,7 +14,10 @@
     "1 (16 ounce) jar prepared Alfredo sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229766/alfredo-chicken/"
 }

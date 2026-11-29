@@ -18,7 +18,10 @@
     "2 lemons, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216792/yia-yias-avgolemono/"
 }

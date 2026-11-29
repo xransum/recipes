@@ -14,7 +14,13 @@
     "water, if needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "nuts",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246737/walnut-and-parsley-pesto/"
 }

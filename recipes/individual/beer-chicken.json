@@ -11,7 +11,9 @@
     "1 teaspoon dried rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85750/beer-chicken/"
 }

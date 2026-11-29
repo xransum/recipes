@@ -21,7 +21,10 @@
     "1 cup vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13740/cornbread-and-sausage-stuffing/"
 }

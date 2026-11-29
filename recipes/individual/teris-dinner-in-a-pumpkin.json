@@ -22,7 +22,12 @@
     "2 (14.5 ounce) cans French cut green beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41108/teris-dinner-in-a-pumpkin/"
 }

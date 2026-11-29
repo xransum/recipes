@@ -26,7 +26,11 @@
     "1/2 cup chopped celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240143/light-apple-stuffing-muffins/"
 }

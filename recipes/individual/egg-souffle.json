@@ -18,7 +18,10 @@
     "1/4 cup margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24475/egg-souffle/"
 }

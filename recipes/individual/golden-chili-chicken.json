@@ -15,7 +15,10 @@
     "1 tablespoon chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8538/golden-chili-chicken/"
 }

@@ -15,7 +15,10 @@
     "1 (14 pound) whole turkey, fresh or frozen, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255977/thyme-roasted-turkey/"
 }

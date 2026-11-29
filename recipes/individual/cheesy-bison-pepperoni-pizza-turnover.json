@@ -16,7 +16,12 @@
     "Pizza sauce, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233866/cheesy-bison-pepperoni-pizza-turnover/"
 }

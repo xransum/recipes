@@ -12,7 +12,12 @@
     "5 ladyfingers, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152047/mango-ice-box-cake/"
 }

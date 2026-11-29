@@ -14,7 +14,11 @@
     "8 fresh mint leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229413/oreo-mint-chocolate-mousse/"
 }

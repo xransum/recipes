@@ -15,7 +15,10 @@
     "1/2 cup dry sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14761/sherry-apple-pork-chops/"
 }

@@ -8,7 +8,11 @@
     "5 pounds white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169939/candied-jalapenos/"
 }

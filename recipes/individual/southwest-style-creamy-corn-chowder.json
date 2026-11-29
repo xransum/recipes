@@ -16,7 +16,11 @@
     "2 tablespoons ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/200655/southwest-style-creamy-corn-chowder/"
 }

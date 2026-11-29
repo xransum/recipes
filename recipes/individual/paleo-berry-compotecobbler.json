@@ -13,7 +13,12 @@
     "1/2 cup almond meal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233510/paleo-berry-compotecobbler/"
 }

@@ -14,7 +14,10 @@
     "1 quart premium vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110713/easy-cherries-jubilee/"
 }

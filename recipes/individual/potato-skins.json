@@ -15,7 +15,10 @@
     "1 pound pepperoni sausage sticks, quartered and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20050/potato-skins/"
 }

@@ -13,7 +13,11 @@
     "3/4 fluid ounce grenadine syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222510/tequila-sunrise-cocktail/"
 }

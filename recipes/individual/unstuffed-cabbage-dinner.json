@@ -16,7 +16,9 @@
     "1 1/2 cups tomato-vegetable juice cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75394/unstuffed-cabbage-dinner/"
 }

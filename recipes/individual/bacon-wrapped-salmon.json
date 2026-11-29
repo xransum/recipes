@@ -13,7 +13,10 @@
     "1/2 pound bacon, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214944/bacon-wrapped-salmon/"
 }

@@ -12,7 +12,9 @@
     "1 large rutabaga, peeled and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244981/glazed-rutabagas/"
 }

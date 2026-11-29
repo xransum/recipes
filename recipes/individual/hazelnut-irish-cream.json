@@ -13,7 +13,10 @@
     "1 (750 milliliter) bottle Irish whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154706/hazelnut-irish-cream/"
 }

@@ -23,7 +23,11 @@
     "1 avocado - peeled, pitted, and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236006/chicken-salad-avocado/"
 }

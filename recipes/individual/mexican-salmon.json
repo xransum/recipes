@@ -22,7 +22,10 @@
     "1 lime, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38025/mexican-salmon/"
 }

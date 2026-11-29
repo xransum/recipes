@@ -12,7 +12,9 @@
     "1/2 (15.25 ounce) can fruit cocktail, including syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63834/almond-gelatin/"
 }

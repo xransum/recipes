@@ -13,7 +13,12 @@
     "2 cups diced cooked chicken (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244181/peach-bow-tie-salad/"
 }

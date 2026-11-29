@@ -10,7 +10,10 @@
     "12 ounces Sauza Blue Tequila"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215004/sauza-rita/"
 }

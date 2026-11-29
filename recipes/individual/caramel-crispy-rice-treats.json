@@ -13,7 +13,11 @@
     "1 (16 ounce) package marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241112/caramel-crispy-rice-treats/"
 }

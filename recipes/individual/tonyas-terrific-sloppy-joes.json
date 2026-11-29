@@ -17,7 +17,9 @@
     "8  white or wheat hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229487/tonyas-terrific-sloppy-joes/"
 }

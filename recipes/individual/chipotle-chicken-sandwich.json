@@ -26,7 +26,11 @@
     "1 cup torn lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sandwich",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220377/chipotle-chicken-sandwich/"
 }

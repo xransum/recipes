@@ -26,7 +26,10 @@
     "Fresh whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256957/pumpkin-spice-maple-bacon-waffles/"
 }

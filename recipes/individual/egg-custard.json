@@ -14,7 +14,10 @@
     "1 pinch ground nutmeg (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234837/egg-custard/"
 }

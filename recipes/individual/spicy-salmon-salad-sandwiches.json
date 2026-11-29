@@ -15,7 +15,11 @@
     "4 slices whole wheat bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240997/spicy-salmon-salad-sandwiches/"
 }

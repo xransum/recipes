@@ -11,7 +11,11 @@
     "2 tablespoons chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13343/egg-drop-soup-ii/"
 }

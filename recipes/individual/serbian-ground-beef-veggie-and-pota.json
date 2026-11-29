@@ -27,7 +27,12 @@
     "2 potatoes, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70589/serbian-ground-beef-veggie-and-pota/"
 }

@@ -20,7 +20,13 @@
     "Lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247076/catelli-bistro-kale-caesar-pasta-sala/"
 }

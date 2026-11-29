@@ -16,7 +16,9 @@
     "8 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213066/italian-broccoli-rabe-grinder/"
 }

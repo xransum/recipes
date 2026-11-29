@@ -27,7 +27,11 @@
     "2 hard-boiled eggs, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246384/the-best-kale-salad/"
 }

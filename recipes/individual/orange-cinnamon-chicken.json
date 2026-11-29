@@ -15,7 +15,10 @@
     "1/2 orange, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132255/orange-cinnamon-chicken/"
 }

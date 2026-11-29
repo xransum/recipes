@@ -34,7 +34,13 @@
     "1 cup salsa, or as desired (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mexican",
+    "pizza",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220190/ds-taco-pizza/"
 }

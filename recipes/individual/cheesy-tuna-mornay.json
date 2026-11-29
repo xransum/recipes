@@ -18,7 +18,10 @@
     "1/2 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77799/cheesy-tuna-mornay/"
 }

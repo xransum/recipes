@@ -25,7 +25,11 @@
     "Mashed potatoes for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/red-wine-braised-short-ribs.html"
 }

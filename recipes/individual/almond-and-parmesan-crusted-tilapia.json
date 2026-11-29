@@ -24,7 +24,12 @@
     "1 pound tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "nuts",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235422/almond-and-parmesan-crusted-tilapia/"
 }

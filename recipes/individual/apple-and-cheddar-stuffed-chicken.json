@@ -15,7 +15,11 @@
     "1 teaspoon olive oil, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234719/apple-and-cheddar-stuffed-chicken/"
 }

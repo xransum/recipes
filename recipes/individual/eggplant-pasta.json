@@ -13,7 +13,12 @@
     "1 (16 ounce) package rigatoni pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240955/eggplant-pasta/"
 }

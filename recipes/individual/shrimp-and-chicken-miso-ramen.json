@@ -23,7 +23,12 @@
     "2 spring onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241147/shrimp-and-chicken-miso-ramen/"
 }

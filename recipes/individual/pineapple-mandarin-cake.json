@@ -23,7 +23,13 @@
     "10 ounces crushed pineapple, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7692/pineapple-mandarin-cake/"
 }

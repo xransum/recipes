@@ -16,7 +16,12 @@
     "3/4 teaspoon vanilla bean paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254476/tiramisu-ice-pops/"
 }

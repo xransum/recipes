@@ -12,7 +12,9 @@
     "4 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13560/grandma-randolphs-noodles/"
 }

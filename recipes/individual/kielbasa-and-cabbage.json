@@ -18,7 +18,9 @@
     "1 pound Polish kielbasa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14714/kielbasa-and-cabbage/"
 }

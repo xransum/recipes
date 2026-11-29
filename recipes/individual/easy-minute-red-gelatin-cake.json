@@ -16,7 +16,11 @@
     "3 drops red food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22893/easy-minute-red-gelatin-cake/"
 }

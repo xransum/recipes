@@ -20,7 +20,11 @@
     "1 pound dry fettuccine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19399/kims-chicken-alfredo/"
 }

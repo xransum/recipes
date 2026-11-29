@@ -9,7 +9,9 @@
     "1 fresh peach, pitted and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247174/peaches-n-creme-smores/"
 }

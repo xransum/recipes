@@ -16,7 +16,13 @@
     "1 egg yolk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mediterranean",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238976/greek-italian-fusion---beef-souvlaki/"
 }

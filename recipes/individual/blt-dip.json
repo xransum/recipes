@@ -11,7 +11,11 @@
     "1 tomato - peeled, seeded and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14944/blt-dip/"
 }

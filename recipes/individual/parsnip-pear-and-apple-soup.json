@@ -20,7 +20,11 @@
     "1 (2 inch) sprig fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240399/parsnip-pear-and-apple-soup/"
 }

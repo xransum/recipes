@@ -15,7 +15,11 @@
     "1 cup chopped cooked turkey breast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238939/leftover-turkey-frittata/"
 }

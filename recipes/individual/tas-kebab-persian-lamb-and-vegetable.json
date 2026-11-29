@@ -27,7 +27,12 @@
     "3 potatoes, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "mediterranean",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255440/tas-kebab-persian-lamb-and-vegetable/"
 }

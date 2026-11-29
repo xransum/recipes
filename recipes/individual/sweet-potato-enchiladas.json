@@ -23,7 +23,10 @@
     "1 (8 ounce) package shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132097/sweet-potato-enchiladas/"
 }

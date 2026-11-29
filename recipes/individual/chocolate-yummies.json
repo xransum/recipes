@@ -16,7 +16,10 @@
     "3 cups Kellogg's Rice Krispies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179233/chocolate-yummies/"
 }

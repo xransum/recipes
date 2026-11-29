@@ -18,7 +18,10 @@
     "6 Hungarian hot peppers, cored and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21851/stuffed-hot-peppers/"
 }

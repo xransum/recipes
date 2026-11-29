@@ -21,7 +21,14 @@
     "4  onion rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "mushroom",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222784/chipotle-burgers-with-avocado-salsa/"
 }

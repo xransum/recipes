@@ -16,7 +16,10 @@
     "2 ounces Dietz & Watson Hoagie Dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255445/turkey-club-skewer/"
 }

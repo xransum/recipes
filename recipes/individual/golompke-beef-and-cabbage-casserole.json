@@ -15,7 +15,10 @@
     "1 (10.75 ounce) can water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64979/golompke-beef-and-cabbage-casserole/"
 }

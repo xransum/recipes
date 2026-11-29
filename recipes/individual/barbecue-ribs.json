@@ -19,7 +19,11 @@
     "1 dash ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22469/barbecue-ribs/"
 }

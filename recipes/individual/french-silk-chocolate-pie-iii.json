@@ -13,7 +13,12 @@
     "1 (9 inch) pie shell, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24110/french-silk-chocolate-pie-iii/"
 }

@@ -15,7 +15,11 @@
     "2 cups Minute White Rice or Minute Brown Rice, uncooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233831/easy-sweet-and-sour-chicken-from-minu/"
 }

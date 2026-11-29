@@ -15,7 +15,12 @@
     "2 smoked pork neck bones"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214507/carolina-bbq-sauce/"
 }

@@ -11,7 +11,9 @@
     "1 (16 ounce) package shredded Mexican-style cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189117/texn-meltm/"
 }

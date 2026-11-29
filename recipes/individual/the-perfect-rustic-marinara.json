@@ -23,7 +23,10 @@
     "1 teaspoon brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236946/the-perfect-rustic-marinara/"
 }

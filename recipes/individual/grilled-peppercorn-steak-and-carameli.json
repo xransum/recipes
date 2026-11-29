@@ -32,7 +32,15 @@
     "4 radishes, thinly shaved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "grilled",
+    "nuts",
+    "salad",
+    "sauce",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228985/grilled-peppercorn-steak-and-carameli/"
 }

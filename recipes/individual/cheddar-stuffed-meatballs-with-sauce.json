@@ -20,7 +20,10 @@
     "1 cup diced Cheddar cheese, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235728/cheddar-stuffed-meatballs-with-sauce/"
 }

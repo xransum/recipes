@@ -24,7 +24,12 @@
     "Shredded Colby Jack cheese, diced avocado, sliced green onions, fresh cilantro leaves, optional"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256259/lentil-and-sweet-potato-chili/"
 }

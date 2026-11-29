@@ -25,7 +25,11 @@
     "1 package Buckeye corn bread mix*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/chili-en-croute.html"
 }

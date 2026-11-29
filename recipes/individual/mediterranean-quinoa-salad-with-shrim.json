@@ -23,7 +23,11 @@
     "1 teaspoon oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245268/mediterranean-quinoa-salad-with-shrim/"
 }

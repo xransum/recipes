@@ -17,7 +17,11 @@
     "1/4 cup cooking sherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8887/chicken-marsala/"
 }

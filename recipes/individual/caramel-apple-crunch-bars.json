@@ -21,7 +21,11 @@
     "4 1/2 cups peeled and chopped favorite apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228737/caramel-apple-crunch-bars/"
 }

@@ -23,7 +23,10 @@
     "1/4 cup chopped parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13057/creamed-broccoli-soup/"
 }

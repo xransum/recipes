@@ -14,7 +14,11 @@
     "1 teaspoon vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240241/chef-johns-miso-glazed-barramundi/"
 }

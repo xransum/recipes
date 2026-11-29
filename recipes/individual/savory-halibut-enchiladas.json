@@ -23,7 +23,10 @@
     "2 avocados - peeled, pitted, and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146092/savory-halibut-enchiladas/"
 }

@@ -13,7 +13,10 @@
     "1 sprig fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228309/pork-chop-cocktail/"
 }

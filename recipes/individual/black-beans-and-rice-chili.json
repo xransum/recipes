@@ -20,7 +20,11 @@
     "Assorted toppings, such as shredded cheese, sour cream and chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218520/black-beans-and-rice-chili/"
 }

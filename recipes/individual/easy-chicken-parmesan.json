@@ -15,7 +15,13 @@
     "1 1/2 cups CRACKER BARREL Shredded Mozzarella Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246099/easy-chicken-parmesan/"
 }

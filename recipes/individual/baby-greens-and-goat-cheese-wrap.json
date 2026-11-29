@@ -15,7 +15,11 @@
     "olive oil to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168357/baby-greens-and-goat-cheese-wrap/"
 }

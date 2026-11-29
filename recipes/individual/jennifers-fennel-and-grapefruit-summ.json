@@ -18,7 +18,13 @@
     "1 avocado - peeled, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "citrus",
+    "salad",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201175/jennifers-fennel-and-grapefruit-summ/"
 }

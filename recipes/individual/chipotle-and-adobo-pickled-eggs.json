@@ -16,7 +16,11 @@
     "12 hard-cooked eggs, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112025/chipotle-and-adobo-pickled-eggs/"
 }

@@ -24,7 +24,11 @@
     "1 pound kale, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254719/braised-chickpeas-in-coconut-milk-wit/"
 }

@@ -14,7 +14,11 @@
     "1 (16 ounce) package dry penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39253/lauras-unbelievable-chicken-and-past/"
 }

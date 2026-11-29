@@ -17,7 +17,11 @@
     "1 (7 ounce) can green salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60014/mexican-beef-supreme/"
 }

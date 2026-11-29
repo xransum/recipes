@@ -23,7 +23,13 @@
     "1 teaspoon red pepper flakes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255565/bacon-spinach-artichoke-pizza/"
 }

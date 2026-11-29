@@ -23,7 +23,10 @@
     "1 teaspoon steak seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233259/surf-and-turf-for-two/"
 }

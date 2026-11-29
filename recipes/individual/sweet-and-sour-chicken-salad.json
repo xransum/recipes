@@ -14,7 +14,10 @@
     "1 pound diced cold, cooked chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25167/sweet-and-sour-chicken-salad/"
 }

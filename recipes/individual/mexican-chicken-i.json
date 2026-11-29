@@ -15,7 +15,10 @@
     "2 (15 ounce) cans black beans, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8722/mexican-chicken-i/"
 }

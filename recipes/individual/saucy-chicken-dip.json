@@ -15,7 +15,11 @@
     "1 hot yellow banana pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24902/saucy-chicken-dip/"
 }

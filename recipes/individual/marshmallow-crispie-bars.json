@@ -12,7 +12,10 @@
     "4 cups crisp rice cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11101/marshmallow-crispie-bars/"
 }

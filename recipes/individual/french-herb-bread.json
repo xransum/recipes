@@ -26,7 +26,11 @@
     "2 tablespoons margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7065/french-herb-bread/"
 }

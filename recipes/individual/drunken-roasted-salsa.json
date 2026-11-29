@@ -22,7 +22,14 @@
     "3 fluid ounces Mexican beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "roasted",
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143332/drunken-roasted-salsa/"
 }

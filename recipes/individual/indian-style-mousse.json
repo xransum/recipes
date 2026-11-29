@@ -13,7 +13,12 @@
     "4 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "dessert",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233907/indian-style-mousse/"
 }

@@ -34,7 +34,11 @@
     "1 cup grated Gruyere cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75075/jean-pierres-cod-fish-soup/"
 }

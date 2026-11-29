@@ -18,7 +18,11 @@
     "4 sprigs fresh dill weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75145/spicy-refrigerator-dill-pickles/"
 }

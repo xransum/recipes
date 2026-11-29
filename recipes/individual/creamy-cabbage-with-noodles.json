@@ -20,7 +20,9 @@
     "8 ounces dried egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239404/creamy-cabbage-with-noodles/"
 }

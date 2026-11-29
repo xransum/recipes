@@ -20,7 +20,11 @@
     "3/4 pound fresh prawns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12010/prawn-pasta/"
 }

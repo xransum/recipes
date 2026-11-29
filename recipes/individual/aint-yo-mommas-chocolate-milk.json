@@ -11,7 +11,10 @@
     "Ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81472/aint-yo-mommas-chocolate-milk/"
 }

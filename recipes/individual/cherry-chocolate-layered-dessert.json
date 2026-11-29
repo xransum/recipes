@@ -19,7 +19,11 @@
     "1 teaspoon powdered sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239971/cherry-chocolate-layered-dessert/"
 }

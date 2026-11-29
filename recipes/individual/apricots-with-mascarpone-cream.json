@@ -18,7 +18,9 @@
     "8 fresh apricots, pitted and halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214748/apricots-with-mascarpone-cream/"
 }

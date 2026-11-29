@@ -17,7 +17,13 @@
     "1/2 large baguette, sliced into thin rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "mushroom",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238969/truffle-bruschetta/"
 }

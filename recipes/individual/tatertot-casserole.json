@@ -13,7 +13,10 @@
     "1 (16 ounce) package frozen tater tots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222037/tatertot-casserole/"
 }

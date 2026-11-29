@@ -16,7 +16,13 @@
     "2 (11 ounce) cans condensed cream of Cheddar cheese soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "quick",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13379/easy-potato-cheese-soup/"
 }

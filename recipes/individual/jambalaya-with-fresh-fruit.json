@@ -33,7 +33,11 @@
     "1/2 cup diced apple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141166/jambalaya-with-fresh-fruit/"
 }

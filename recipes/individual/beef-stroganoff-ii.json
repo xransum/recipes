@@ -17,7 +17,9 @@
     "1 (8 ounce) package egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16105/beef-stroganoff-ii/"
 }

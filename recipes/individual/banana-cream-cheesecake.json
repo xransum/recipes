@@ -33,7 +33,12 @@
     "12 vanilla wafer cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68713/banana-cream-cheesecake/"
 }

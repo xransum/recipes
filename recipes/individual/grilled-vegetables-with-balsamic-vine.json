@@ -16,7 +16,12 @@
     "2 green bell peppers, cut into 1/2-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222702/grilled-vegetables-with-balsamic-vine/"
 }

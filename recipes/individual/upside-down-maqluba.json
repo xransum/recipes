@@ -24,7 +24,11 @@
     "1 (16 ounce) container plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "indian",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160087/upside-down-maqluba/"
 }

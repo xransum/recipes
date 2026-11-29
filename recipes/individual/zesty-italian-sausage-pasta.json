@@ -15,7 +15,12 @@
     "2 cups broccoli florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218856/zesty-italian-sausage-pasta/"
 }

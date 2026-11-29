@@ -15,7 +15,11 @@
     "Paprika, if desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179360/quick-chicken-and-dumplings/"
 }

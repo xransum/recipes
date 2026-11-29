@@ -19,7 +19,11 @@
     "1/2 cup marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239445/quinoa-jambalaya/"
 }

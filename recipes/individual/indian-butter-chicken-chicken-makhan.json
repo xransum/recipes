@@ -30,7 +30,11 @@
     "1 bunch fresh cilantro, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246717/indian-butter-chicken-chicken-makhan/"
 }

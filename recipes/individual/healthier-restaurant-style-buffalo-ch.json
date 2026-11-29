@@ -18,7 +18,10 @@
     "1 dash ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222115/healthier-restaurant-style-buffalo-ch/"
 }

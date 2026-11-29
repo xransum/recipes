@@ -27,7 +27,11 @@
     "1 (6 ounce) can French-fried onions, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220639/deluxe-ham-casserole/"
 }

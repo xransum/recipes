@@ -19,7 +19,13 @@
     "8 (1 ounce) slices fresh mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "grilled",
+    "italian",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220913/open-faced-grilled-tuscan-chicken-san/"
 }

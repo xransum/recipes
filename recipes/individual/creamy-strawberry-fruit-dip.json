@@ -12,7 +12,11 @@
     "2 fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62920/creamy-strawberry-fruit-dip/"
 }

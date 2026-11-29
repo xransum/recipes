@@ -18,7 +18,11 @@
     "lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "salad",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77073/post-holiday-salad/"
 }

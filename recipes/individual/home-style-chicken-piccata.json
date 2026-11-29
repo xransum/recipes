@@ -16,7 +16,10 @@
     "1/2 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244146/home-style-chicken-piccata/"
 }

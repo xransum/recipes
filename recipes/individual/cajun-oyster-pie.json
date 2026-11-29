@@ -17,7 +17,11 @@
     "2 (9 inch)  unbaked 9 inch pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19751/cajun-oyster-pie/"
 }

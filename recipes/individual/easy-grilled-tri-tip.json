@@ -14,7 +14,12 @@
     "4 pounds beef tri tip, cut into 1/2 inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "quick",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39374/easy-grilled-tri-tip/"
 }

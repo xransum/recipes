@@ -10,7 +10,11 @@
     "1 (10 ounce) bag pumpkin spice-flavored candies (such as Hershey's Pumpkin Spice Kisses), unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244804/hersheys-pumpkin-spice-kiss-pretz/"
 }

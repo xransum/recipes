@@ -15,7 +15,10 @@
     "chopped fresh parsley for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/81087/blue-cheese-bacon-and-chive-stuffed/"
 }

@@ -14,7 +14,11 @@
     "1 jalapeno-stuffed green olive"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/137420/texatini/"
 }

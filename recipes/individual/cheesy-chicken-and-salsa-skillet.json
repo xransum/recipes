@@ -14,7 +14,13 @@
     "1 cup KRAFT Mexican Style 2% Milk Finely Shredded Four Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mexican",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219847/cheesy-chicken-and-salsa-skillet/"
 }

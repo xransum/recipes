@@ -17,7 +17,10 @@
     "4  chicken leg quarters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46849/shandong-chinese-chicken/"
 }

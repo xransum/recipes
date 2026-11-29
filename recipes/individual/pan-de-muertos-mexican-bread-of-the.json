@@ -25,7 +25,11 @@
     "2 tablespoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7224/pan-de-muertos-mexican-bread-of-the/"
 }

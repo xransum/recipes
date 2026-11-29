@@ -18,7 +18,11 @@
     "1/2 teaspoon dried cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235407/quick-and-easy-black-beans-and-rice/"
 }

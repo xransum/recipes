@@ -21,7 +21,12 @@
     "1 (15 ounce) can kidney beans, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50100/polish-chili/"
 }

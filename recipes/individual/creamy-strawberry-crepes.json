@@ -22,7 +22,10 @@
     "4 cups sliced strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143886/creamy-strawberry-crepes/"
 }

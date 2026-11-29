@@ -28,7 +28,9 @@
     "1 cup mild, shredded cheese, such as Monterrey Jack or Colby"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/enchiladas-verdes-green-chicken-enchiladas-56389864"
 }

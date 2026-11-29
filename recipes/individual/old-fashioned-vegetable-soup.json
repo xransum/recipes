@@ -18,7 +18,10 @@
     "2 quarts beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24417/old-fashioned-vegetable-soup/"
 }

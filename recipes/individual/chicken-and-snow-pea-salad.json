@@ -18,7 +18,10 @@
     "1 pinch white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14427/chicken-and-snow-pea-salad/"
 }

@@ -10,7 +10,11 @@
     "1 (10.5 ounce) can condensed French onion soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23380/easy-minute-steaks/"
 }

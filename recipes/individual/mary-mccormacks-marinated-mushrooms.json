@@ -11,7 +11,11 @@
     "2 (8 ounce) cans mushrooms, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15845/mary-mccormacks-marinated-mushrooms/"
 }

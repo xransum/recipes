@@ -15,7 +15,11 @@
     "2 boneless pork chops, trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247066/parmesan-crusted-pork-chops/"
 }

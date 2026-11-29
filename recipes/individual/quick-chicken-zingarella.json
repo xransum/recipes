@@ -17,7 +17,12 @@
     "1 (16 ounce) package linguini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11756/quick-chicken-zingarella/"
 }

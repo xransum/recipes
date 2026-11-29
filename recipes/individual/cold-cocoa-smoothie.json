@@ -11,7 +11,11 @@
     "5 chocolate sandwich cookies, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32274/cold-cocoa-smoothie/"
 }

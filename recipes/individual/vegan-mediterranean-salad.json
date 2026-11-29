@@ -19,7 +19,12 @@
     "3 green onions, sliced, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246637/vegan-mediterranean-salad/"
 }

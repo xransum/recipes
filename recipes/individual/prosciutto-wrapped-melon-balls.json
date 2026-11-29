@@ -10,7 +10,11 @@
     "36 sprigs fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72907/prosciutto-wrapped-melon-balls/"
 }

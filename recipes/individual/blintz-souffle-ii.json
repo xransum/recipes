@@ -16,7 +16,9 @@
     "1 tablespoon orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212822/blintz-souffle-ii/"
 }

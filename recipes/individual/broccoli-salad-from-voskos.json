@@ -13,7 +13,10 @@
     "2 slices low-fat, low-sodium bacon, crisp-cooked, drained, and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237935/broccoli-salad-from-voskos/"
 }

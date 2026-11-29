@@ -14,7 +14,11 @@
     "1 teaspoon dry mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19339/fried-farfalle-chips/"
 }

@@ -13,7 +13,10 @@
     "2 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143322/red-white-and-blue-fruit-smoothie/"
 }

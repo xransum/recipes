@@ -20,7 +20,10 @@
     "1 egg for wash"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234936/turkey-remashed/"
 }

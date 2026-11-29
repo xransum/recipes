@@ -15,7 +15,11 @@
     "1 teaspoon almond extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26056/poppy-seed-bundt-cake-iii/"
 }

@@ -15,7 +15,11 @@
     "1 dash garlic salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23183/creamy-vegetable-sandwich-spread/"
 }

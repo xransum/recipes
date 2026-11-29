@@ -20,7 +20,11 @@
     "1 (8 ounce) jar cocktail sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "holiday",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234128/halloween-shrimp-cocktail-brain/"
 }

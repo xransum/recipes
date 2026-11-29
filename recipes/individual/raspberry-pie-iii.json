@@ -18,7 +18,11 @@
     "1 tablespoon half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12349/raspberry-pie-iii/"
 }

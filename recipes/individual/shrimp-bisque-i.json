@@ -28,7 +28,10 @@
     "1 teaspoon Old Bay Seasoning TM"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13261/shrimp-bisque-i/"
 }

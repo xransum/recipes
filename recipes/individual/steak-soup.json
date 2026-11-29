@@ -27,7 +27,11 @@
     "1 (15.25 ounce) can whole kernel corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214556/steak-soup/"
 }

@@ -15,7 +15,13 @@
     "Diced tomato, as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218749/easy-crescent-taco-bake/"
 }

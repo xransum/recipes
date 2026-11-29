@@ -29,7 +29,12 @@
     "3 cups cooked wild rice or brown rice, or combination of the two"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "fruit",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245148/apple-cider-chicken-with-wild-rice/"
 }

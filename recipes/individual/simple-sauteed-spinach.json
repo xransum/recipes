@@ -12,7 +12,11 @@
     "1/4 teaspoon crushed red pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238769/simple-sauteed-spinach/"
 }

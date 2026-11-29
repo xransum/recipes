@@ -18,7 +18,10 @@
     "3 ounces chopped candied pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/97389/eat-michigan-salad/"
 }

@@ -17,7 +17,11 @@
     "2 cups blue cheese salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230528/new-years-eve-chicken-wings/"
 }

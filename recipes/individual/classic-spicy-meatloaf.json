@@ -24,7 +24,11 @@
     "2 large eggs, slightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235250/classic-spicy-meatloaf/"
 }

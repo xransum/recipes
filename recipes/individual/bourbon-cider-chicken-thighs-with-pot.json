@@ -19,7 +19,11 @@
     "1/8 teaspoon ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256983/bourbon-cider-chicken-thighs-with-pot/"
 }

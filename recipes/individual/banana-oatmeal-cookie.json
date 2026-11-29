@@ -21,7 +21,13 @@
     "1/2 cup chopped nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15892/banana-oatmeal-cookie/"
 }

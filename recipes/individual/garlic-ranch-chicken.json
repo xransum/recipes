@@ -12,7 +12,10 @@
     "1 tablespoon chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14517/garlic-ranch-chicken/"
 }

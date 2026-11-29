@@ -20,7 +20,10 @@
     "1 head romaine lettuce, torn into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14172/caesar-salad-supreme/"
 }

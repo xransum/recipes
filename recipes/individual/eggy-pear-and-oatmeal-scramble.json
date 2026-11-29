@@ -13,7 +13,11 @@
     "1 large egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247060/eggy-pear-and-oatmeal-scramble/"
 }

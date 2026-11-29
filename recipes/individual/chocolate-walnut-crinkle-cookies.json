@@ -24,7 +24,13 @@
     "30 halves walnut halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215746/chocolate-walnut-crinkle-cookies/"
 }

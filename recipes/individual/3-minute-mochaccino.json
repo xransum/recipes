@@ -15,7 +15,10 @@
     "1 tablespoon whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222036/3-minute-mochaccino/"
 }

@@ -11,7 +11,11 @@
     "water, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240297/not-your-average-spaghetti-sauce/"
 }

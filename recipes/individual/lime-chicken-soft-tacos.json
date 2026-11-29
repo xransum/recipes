@@ -21,7 +21,10 @@
     "1/4 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25371/lime-chicken-soft-tacos/"
 }

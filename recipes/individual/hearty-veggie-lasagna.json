@@ -26,7 +26,12 @@
     "1 (8 ounce) package lasagna noodles, either oven-ready or cooked per package directions, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255690/hearty-veggie-lasagna/"
 }

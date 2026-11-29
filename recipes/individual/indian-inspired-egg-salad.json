@@ -16,7 +16,14 @@
     "Salt, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "indian",
+    "salad",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86645/indian-inspired-egg-salad/"
 }

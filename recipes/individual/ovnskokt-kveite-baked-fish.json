@@ -19,7 +19,10 @@
     "2 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29561/ovnskokt-kveite-baked-fish/"
 }

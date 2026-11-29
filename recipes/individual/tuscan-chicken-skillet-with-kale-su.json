@@ -15,7 +15,11 @@
     "Lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245957/tuscan-chicken-skillet-with-kale-su/"
 }

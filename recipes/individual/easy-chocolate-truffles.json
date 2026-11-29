@@ -15,7 +15,11 @@
     "Your choice of coating (see below)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79254/easy-chocolate-truffles/"
 }

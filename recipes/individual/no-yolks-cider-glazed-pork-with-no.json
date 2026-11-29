@@ -23,7 +23,11 @@
     "1/2 (12 ounce) package NO YOLKS Extra Broad Noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240714/no-yolks-cider-glazed-pork-with-no/"
 }

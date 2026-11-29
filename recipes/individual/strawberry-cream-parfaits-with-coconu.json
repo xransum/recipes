@@ -14,7 +14,11 @@
     "8 ounces crumbled store-bought coconut macaroons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/102454/strawberry-cream-parfaits-with-coconu/"
 }

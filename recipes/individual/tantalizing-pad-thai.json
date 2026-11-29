@@ -32,7 +32,12 @@
     "1/2 cup shredded carrot"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220133/tantalizing-pad-thai/"
 }

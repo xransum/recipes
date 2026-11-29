@@ -19,7 +19,10 @@
     "4 cups sliced fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18422/delightful-strawberry-dessert/"
 }

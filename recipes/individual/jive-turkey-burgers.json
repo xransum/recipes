@@ -16,7 +16,10 @@
     "salt and ground black pepper to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247368/jive-turkey-burgers/"
 }

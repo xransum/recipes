@@ -22,7 +22,12 @@
     "3 (6.5 ounce) cans tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22776/restaurant-style-lasagna/"
 }

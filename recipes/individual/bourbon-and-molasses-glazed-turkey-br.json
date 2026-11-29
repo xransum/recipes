@@ -15,7 +15,9 @@
     "1 (2 pound) bone-in turkey breast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229665/bourbon-and-molasses-glazed-turkey-br/"
 }

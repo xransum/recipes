@@ -17,7 +17,11 @@
     "2 dashes liquid smoke flavoring, or to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215305/slow-cooker-sausage-n-grits-meatloa/"
 }

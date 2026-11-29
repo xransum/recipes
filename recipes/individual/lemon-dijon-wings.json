@@ -15,7 +15,11 @@
     "2 pounds chicken wings, separated at joints, tips discarded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36057/lemon-dijon-wings/"
 }

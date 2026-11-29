@@ -20,7 +20,10 @@
     "1/2 cup Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/167972/momma-moots-pork-and-pierogies-casse/"
 }

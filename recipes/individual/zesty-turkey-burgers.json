@@ -14,7 +14,9 @@
     "4 slices Colby cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88304/zesty-turkey-burgers/"
 }

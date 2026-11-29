@@ -21,7 +21,10 @@
     "1/2 cup shredded part-skim mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71731/pepperoni-polenta-pizza/"
 }

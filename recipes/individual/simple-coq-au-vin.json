@@ -16,7 +16,11 @@
     "3 (6 ounce) cans mushroom stems and pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244143/simple-coq-au-vin/"
 }

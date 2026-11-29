@@ -26,7 +26,11 @@
     "½ cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257161/carrot-pulp-and-pineapple-muffins/"
 }

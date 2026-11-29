@@ -13,7 +13,12 @@
     "1/2 cup creamy salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14386/pasta-fruit-salad-i/"
 }

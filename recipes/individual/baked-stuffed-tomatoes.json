@@ -16,7 +16,11 @@
     "6 sprigs parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18248/baked-stuffed-tomatoes/"
 }

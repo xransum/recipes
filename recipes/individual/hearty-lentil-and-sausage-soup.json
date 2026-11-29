@@ -26,7 +26,11 @@
     "1 1/2 cups diced cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232418/hearty-lentil-and-sausage-soup/"
 }

@@ -16,7 +16,9 @@
     "Burger Bomb Sauce for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/the-ultimate-cheeseburger.html"
 }

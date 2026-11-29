@@ -17,7 +17,9 @@
     "6 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230600/bacon-wrapped-stuffed-pork-tenderloin/"
 }

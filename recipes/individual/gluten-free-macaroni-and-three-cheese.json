@@ -18,7 +18,12 @@
     "8 slices cooked bacon, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "gluten-free",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242276/gluten-free-macaroni-and-three-cheese/"
 }

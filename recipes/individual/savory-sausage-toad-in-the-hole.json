@@ -15,7 +15,9 @@
     "2 pounds pork sausage links"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23759/savory-sausage-toad-in-the-hole/"
 }

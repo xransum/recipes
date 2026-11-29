@@ -14,7 +14,10 @@
     "¼ cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239127/bacon-flavored-sweet-potato-fries/"
 }

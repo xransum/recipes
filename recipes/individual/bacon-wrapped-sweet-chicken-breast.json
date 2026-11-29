@@ -16,7 +16,10 @@
     "1 (16 ounce) package shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234438/bacon-wrapped-sweet-chicken-breast/"
 }

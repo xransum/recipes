@@ -22,7 +22,11 @@
     "1 large carrot, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115605/five-spice-turkey-and-lettuce-wraps/"
 }

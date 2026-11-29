@@ -21,7 +21,11 @@
     "6 hard rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235162/apple-cider-pulled-pork-with-carameli/"
 }

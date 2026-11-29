@@ -12,7 +12,13 @@
     "1 (750 milliliter) bottle spiced rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235526/spiked-hot-apple-cider/"
 }

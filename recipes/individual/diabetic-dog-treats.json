@@ -11,7 +11,9 @@
     "1 1/2 pounds beef liver, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88806/diabetic-dog-treats/"
 }

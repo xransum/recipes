@@ -16,7 +16,10 @@
     "12 ounces cooked crumbled bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238542/7-layer-salad/"
 }

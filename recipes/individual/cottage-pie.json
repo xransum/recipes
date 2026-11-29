@@ -18,7 +18,11 @@
     "1 1/2 cups frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169136/cottage-pie/"
 }

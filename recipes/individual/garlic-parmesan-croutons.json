@@ -15,7 +15,12 @@
     "5 thick slices day-old bread with crusts removed, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232997/garlic-parmesan-croutons/"
 }

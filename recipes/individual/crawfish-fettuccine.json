@@ -23,7 +23,12 @@
     "1 (16 ounce) package fettuccini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85313/crawfish-fettuccine/"
 }

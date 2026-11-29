@@ -10,7 +10,13 @@
     "4 fluid ounces frozen limeade concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24494/ultimate-frozen-strawberry-margarita/"
 }

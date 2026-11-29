@@ -20,7 +20,11 @@
     "1 (20 ounce) package Green Giant Original with Olive Oil & Sea Salt Mashed Cauliflower"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256217/loaded-shepherds-pie/"
 }

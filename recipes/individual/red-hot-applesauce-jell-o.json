@@ -10,7 +10,9 @@
     "2 cups applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229387/red-hot-applesauce-jell-o/"
 }

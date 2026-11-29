@@ -16,7 +16,13 @@
     "1 (10 ounce) bag shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "mexican",
+    "quick",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232924/easy-taco-bake/"
 }

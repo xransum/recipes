@@ -12,7 +12,11 @@
     "2 strips lemon peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232482/happy-birthday-martini/"
 }

@@ -14,7 +14,9 @@
     "1 (6.8 ounce) package Spanish-style rice mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234404/creole-chicken-recipe/"
 }

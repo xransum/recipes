@@ -33,7 +33,12 @@
     "3 cups baked tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222097/healthier-boilermaker-tailgate-chili/"
 }

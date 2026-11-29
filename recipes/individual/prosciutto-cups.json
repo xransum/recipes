@@ -12,7 +12,10 @@
     "1 cup ricotta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59889/prosciutto-cups/"
 }

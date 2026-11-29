@@ -33,7 +33,10 @@
     "2 teaspoons grated orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232437/chef-johns-brazilian-feijoada/"
 }

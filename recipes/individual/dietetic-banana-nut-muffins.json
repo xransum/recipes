@@ -17,7 +17,11 @@
     "1/4 cup applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33290/dietetic-banana-nut-muffins/"
 }

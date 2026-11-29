@@ -19,7 +19,11 @@
     "3 small potatoes, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214084/lentil-and-cactus-soup-moms-recipe/"
 }

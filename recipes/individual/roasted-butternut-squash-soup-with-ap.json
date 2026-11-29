@@ -26,7 +26,13 @@
     "1 1/2 cups sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "pumpkin",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/185896/roasted-butternut-squash-soup-with-ap/"
 }

@@ -15,7 +15,10 @@
     "1 (5.6 ounce) package Knorr Rice Sides™ - Chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255580/chicken-with-brussels-sprouts-butte/"
 }

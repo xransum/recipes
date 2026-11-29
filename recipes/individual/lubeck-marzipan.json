@@ -12,7 +12,9 @@
     "3 drops any color food coloring (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35434/lubeck-marzipan/"
 }

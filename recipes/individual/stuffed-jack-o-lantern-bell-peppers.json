@@ -21,7 +21,9 @@
     "1/4 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180596/stuffed-jack-o-lantern-bell-peppers/"
 }

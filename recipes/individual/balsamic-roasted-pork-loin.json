@@ -12,7 +12,11 @@
     "2 pounds boneless pork loin roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132815/balsamic-roasted-pork-loin/"
 }

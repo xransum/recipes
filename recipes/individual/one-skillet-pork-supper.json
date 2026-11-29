@@ -13,7 +13,10 @@
     "4 small carrots, cut into 2 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14762/one-skillet-pork-supper/"
 }

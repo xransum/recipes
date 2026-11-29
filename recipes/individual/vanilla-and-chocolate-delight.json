@@ -18,7 +18,10 @@
     "2 (1.45 ounce) bars milk chocolate with crispy rice, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9476/vanilla-and-chocolate-delight/"
 }

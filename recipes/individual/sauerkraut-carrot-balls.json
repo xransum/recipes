@@ -29,7 +29,11 @@
     "2 cups bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245501/sauerkraut-carrot-balls/"
 }

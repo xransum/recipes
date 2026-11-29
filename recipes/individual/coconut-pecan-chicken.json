@@ -13,7 +13,11 @@
     "1 1/2 pounds chicken breast, cut in 1-inch wide strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112870/coconut-pecan-chicken/"
 }

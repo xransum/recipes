@@ -15,7 +15,9 @@
     "1 (12 ounce) package refrigerated biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24922/herb-biscuits/"
 }

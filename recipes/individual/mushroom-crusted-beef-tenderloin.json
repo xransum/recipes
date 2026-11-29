@@ -15,7 +15,10 @@
     "1 (.5 ounce) package dried mushrooms, or more if needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218096/mushroom-crusted-beef-tenderloin/"
 }

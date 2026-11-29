@@ -13,7 +13,14 @@
     "1 fluid ounce frozen strawberry daiquiri concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "spicy",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233323/ultimate-frozen-strawberry-jalapeno-m/"
 }

@@ -26,7 +26,11 @@
     "5 cups beef stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13259/mulligatawny-soup-iii/"
 }

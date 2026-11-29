@@ -21,7 +21,10 @@
     "2 lemon slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215619/chicken-scallopini/"
 }

@@ -22,7 +22,11 @@
     "1 teaspoon dried orange peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19849/baked-fruit-dumplings/"
 }

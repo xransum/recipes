@@ -22,7 +22,11 @@
     "1/8 cup balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86938/orzo-with-chicken-and-artichokes/"
 }

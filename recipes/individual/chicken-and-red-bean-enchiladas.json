@@ -21,7 +21,9 @@
     "hot red pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76981/chicken-and-red-bean-enchiladas/"
 }

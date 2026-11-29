@@ -15,7 +15,12 @@
     "10 drops hot sauce (such as Frank's RedHot )"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241159/creamy-avocado-egg-salad/"
 }

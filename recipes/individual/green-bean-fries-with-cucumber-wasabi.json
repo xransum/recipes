@@ -34,7 +34,10 @@
     "8 cups vegetable oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242212/green-bean-fries-with-cucumber-wasabi/"
 }

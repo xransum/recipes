@@ -11,7 +11,9 @@
     "1 (3 ounce) package gummy worms candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216068/mud-and-worms/"
 }

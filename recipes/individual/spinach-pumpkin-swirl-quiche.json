@@ -29,7 +29,13 @@
     "2 tablespoons bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "potato",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15955/spinach-pumpkin-swirl-quiche/"
 }

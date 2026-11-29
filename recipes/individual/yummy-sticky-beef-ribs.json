@@ -22,7 +22,12 @@
     "3 pounds rack of beef back rib, at room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233460/yummy-sticky-beef-ribs/"
 }

@@ -16,7 +16,11 @@
     "1 head romaine lettuce leaves, torn into bite size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83758/turkey-red-grape-salad/"
 }

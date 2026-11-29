@@ -13,7 +13,11 @@
     "1 (6 ounce) can Cheddar-flavored French fried onions (such as French's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/126981/anikas-cheesy-green-bean-casserole/"
 }

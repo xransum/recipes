@@ -12,7 +12,12 @@
     "Lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/115121/roasted-broccoli-with-lemon/"
 }

@@ -16,7 +16,9 @@
     "1/2 cup ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23598/bacon-wrapped-water-chestnuts-iv/"
 }

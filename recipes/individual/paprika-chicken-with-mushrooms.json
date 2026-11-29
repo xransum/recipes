@@ -15,7 +15,10 @@
     "1 pound fresh mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8658/paprika-chicken-with-mushrooms/"
 }

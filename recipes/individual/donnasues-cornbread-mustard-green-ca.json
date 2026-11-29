@@ -22,7 +22,11 @@
     "2 cups shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218496/donnasues-cornbread-mustard-green-ca/"
 }

@@ -10,7 +10,10 @@
     "2 tablespoons tomato-based chili sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86654/savory-scrambled-eggs/"
 }

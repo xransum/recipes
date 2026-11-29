@@ -24,7 +24,10 @@
     "1/4 cup hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235725/bris-buffalo-chicken-meatballs/"
 }

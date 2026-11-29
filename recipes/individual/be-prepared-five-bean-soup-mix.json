@@ -26,7 +26,12 @@
     "4 (14.5 ounce) cans whole peeled tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13038/be-prepared-five-bean-soup-mix/"
 }

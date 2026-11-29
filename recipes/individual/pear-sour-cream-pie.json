@@ -23,7 +23,11 @@
     "2/3 cup rolled oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176287/pear-sour-cream-pie/"
 }

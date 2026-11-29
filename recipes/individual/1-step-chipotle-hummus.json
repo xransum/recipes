@@ -9,7 +9,12 @@
     "Pita chips or raw vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239397/1-step-chipotle-hummus/"
 }

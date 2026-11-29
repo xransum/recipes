@@ -12,7 +12,9 @@
     "12 cups plain popped popcorn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239973/festive-jell-o-popcorn-balls/"
 }

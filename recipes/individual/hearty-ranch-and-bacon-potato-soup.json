@@ -20,7 +20,12 @@
     "1/4 cup chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180876/hearty-ranch-and-bacon-potato-soup/"
 }

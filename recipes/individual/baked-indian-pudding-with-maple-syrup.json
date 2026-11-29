@@ -20,7 +20,13 @@
     "1/2 cup cold milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "casserole",
+    "dessert",
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231486/baked-indian-pudding-with-maple-syrup/"
 }

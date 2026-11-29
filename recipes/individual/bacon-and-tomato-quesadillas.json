@@ -15,7 +15,10 @@
     "Sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240352/bacon-and-tomato-quesadillas/"
 }

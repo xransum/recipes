@@ -20,7 +20,10 @@
     "1/4 teaspoon ground turmeric"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201906/curried-deviled-eggs/"
 }

@@ -25,7 +25,10 @@
     "4 cups bolognese sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/stuffed-cannelloni-with-bolognese.html"
 }

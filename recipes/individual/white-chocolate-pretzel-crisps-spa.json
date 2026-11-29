@@ -11,7 +11,12 @@
     "White sugar pearls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246598/white-chocolate-pretzel-crisps-spa/"
 }

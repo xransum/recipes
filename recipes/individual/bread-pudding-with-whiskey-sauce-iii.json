@@ -22,7 +22,12 @@
     "1/2 cup whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34014/bread-pudding-with-whiskey-sauce-iii/"
 }

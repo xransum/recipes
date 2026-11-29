@@ -12,7 +12,12 @@
     "8 fresh blackberries or raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/253147/very-berry-chocolate-milk-shake/"
 }

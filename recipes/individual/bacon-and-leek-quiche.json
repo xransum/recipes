@@ -23,7 +23,11 @@
     "1 cup shredded Gruyère cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/bacon-and-leek-quiche.html"
 }

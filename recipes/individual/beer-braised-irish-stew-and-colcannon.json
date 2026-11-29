@@ -35,7 +35,12 @@
     "2 tablespoons minced fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213340/beer-braised-irish-stew-and-colcannon/"
 }

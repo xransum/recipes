@@ -19,7 +19,13 @@
     "1 Granny Smith apple - peeled, cored, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "breakfast",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141047/apple-raisin-breakfast-bread-pudding/"
 }

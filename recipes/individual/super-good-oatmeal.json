@@ -12,7 +12,10 @@
     "1/4 cup soy milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25223/super-good-oatmeal/"
 }

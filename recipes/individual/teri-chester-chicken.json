@@ -13,7 +13,9 @@
     "1 lemon, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15614/teri-chester-chicken/"
 }

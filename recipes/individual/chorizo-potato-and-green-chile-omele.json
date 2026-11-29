@@ -18,7 +18,12 @@
     "1/2 cup red salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218195/chorizo-potato-and-green-chile-omele/"
 }

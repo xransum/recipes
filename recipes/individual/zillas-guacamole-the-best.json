@@ -15,7 +15,12 @@
     "1/2 tomato, diced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "mexican",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221290/zillas-guacamole-the-best/"
 }

@@ -12,7 +12,12 @@
     "8 slices whole wheat bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "french",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/182731/sweet-potato-french-toast/"
 }

@@ -34,7 +34,9 @@
     "1 teaspoon maple-flavored extract (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229402/bettys-famous-cinnamon-rolls/"
 }

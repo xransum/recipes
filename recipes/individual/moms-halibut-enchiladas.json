@@ -32,7 +32,10 @@
     "1/4 cup Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220218/moms-halibut-enchiladas/"
 }

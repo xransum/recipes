@@ -12,7 +12,11 @@
     "1 cup unsweetened whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14331/fresh-cranberry-salad/"
 }

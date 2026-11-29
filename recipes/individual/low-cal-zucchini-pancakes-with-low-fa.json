@@ -22,7 +22,10 @@
     "10 leaves chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222261/low-cal-zucchini-pancakes-with-low-fa/"
 }

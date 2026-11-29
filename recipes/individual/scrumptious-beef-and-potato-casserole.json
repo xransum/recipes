@@ -22,7 +22,11 @@
     "1 1/4 cups whole wheat flake cereal, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26648/scrumptious-beef-and-potato-casserole/"
 }

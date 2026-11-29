@@ -23,7 +23,10 @@
     "8  half-pint canning jars with lids and rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215775/real-fig-preserves/"
 }

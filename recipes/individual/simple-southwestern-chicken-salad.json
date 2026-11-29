@@ -12,7 +12,11 @@
     "1 (1 ounce) package taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25930/simple-southwestern-chicken-salad/"
 }

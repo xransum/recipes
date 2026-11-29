@@ -15,7 +15,11 @@
     "3 cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80840/mrs-allens-brunch-bake/"
 }

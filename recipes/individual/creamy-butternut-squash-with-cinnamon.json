@@ -26,7 +26,11 @@
     "Garnish: store-bought apple chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77931/creamy-butternut-squash-with-cinnamon/"
 }

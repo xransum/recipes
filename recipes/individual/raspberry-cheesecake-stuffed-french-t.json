@@ -18,7 +18,15 @@
     "nutmeg, for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cake",
+    "cheese",
+    "dessert",
+    "french",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75108/raspberry-cheesecake-stuffed-french-t/"
 }

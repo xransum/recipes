@@ -19,7 +19,9 @@
     "10 cherry tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35806/chicken-kabobs-mexicana/"
 }

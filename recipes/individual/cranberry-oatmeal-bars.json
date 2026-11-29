@@ -22,7 +22,13 @@
     "3/4 cup old-fashioned rolled oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148349/cranberry-oatmeal-bars/"
 }

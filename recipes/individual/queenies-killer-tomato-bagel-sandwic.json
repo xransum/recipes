@@ -11,7 +11,11 @@
     "4 leaves fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21539/queenies-killer-tomato-bagel-sandwic/"
 }

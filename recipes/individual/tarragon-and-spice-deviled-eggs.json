@@ -20,7 +20,10 @@
     "24 fresh tarragon leaves, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236510/tarragon-and-spice-deviled-eggs/"
 }

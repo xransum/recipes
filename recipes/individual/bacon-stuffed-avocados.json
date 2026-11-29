@@ -16,7 +16,10 @@
     "4 avocados - halved, pitted, and peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230757/bacon-stuffed-avocados/"
 }

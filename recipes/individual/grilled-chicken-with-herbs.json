@@ -17,7 +17,11 @@
     "1 1/2 pounds skinless, boneless chicken breasts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15641/grilled-chicken-with-herbs/"
 }

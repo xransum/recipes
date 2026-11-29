@@ -20,7 +20,10 @@
     "16 packets aspartame artificial sweetener"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19058/sugarfree-pumpkin-pie/"
 }

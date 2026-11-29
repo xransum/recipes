@@ -19,7 +19,10 @@
     "6 quarts water, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246121/pressure-cooker-beef-stock/"
 }

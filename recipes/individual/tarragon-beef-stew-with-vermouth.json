@@ -23,7 +23,12 @@
     "¼ teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47720/tarragon-beef-stew-with-vermouth/"
 }

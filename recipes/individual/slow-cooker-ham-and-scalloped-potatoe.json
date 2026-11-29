@@ -21,7 +21,11 @@
     "2 cups cubed smoke ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221002/slow-cooker-ham-and-scalloped-potatoe/"
 }

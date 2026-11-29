@@ -17,7 +17,11 @@
     "1 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10459/state-fair-butter-cookies/"
 }

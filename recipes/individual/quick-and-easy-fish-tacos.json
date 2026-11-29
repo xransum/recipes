@@ -15,7 +15,10 @@
     "3/4 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58559/quick-and-easy-fish-tacos/"
 }

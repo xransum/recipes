@@ -14,7 +14,11 @@
     "6 slices potato bread, crusts removed and bread cut into 4 triangles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241822/chile-cheese-triangle-toasts/"
 }

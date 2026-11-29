@@ -13,7 +13,10 @@
     "1 (16 ounce) container sour cream and onion dip"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24754/stuffed-potatoes/"
 }

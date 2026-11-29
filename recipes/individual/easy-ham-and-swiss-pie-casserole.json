@@ -18,7 +18,12 @@
     "1/4 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55049/easy-ham-and-swiss-pie-casserole/"
 }

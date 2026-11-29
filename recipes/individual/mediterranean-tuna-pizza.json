@@ -20,7 +20,13 @@
     "Shredded Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mediterranean",
+    "pizza",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247018/mediterranean-tuna-pizza/"
 }

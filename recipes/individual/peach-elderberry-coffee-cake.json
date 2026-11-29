@@ -30,7 +30,12 @@
     "1/4 cup butter, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245779/peach-elderberry-coffee-cake/"
 }

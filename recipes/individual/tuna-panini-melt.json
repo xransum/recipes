@@ -15,7 +15,10 @@
     "2 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254438/tuna-panini-melt/"
 }

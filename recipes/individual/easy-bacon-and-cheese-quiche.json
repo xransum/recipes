@@ -16,7 +16,13 @@
     "1 cup half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24474/easy-bacon-and-cheese-quiche/"
 }

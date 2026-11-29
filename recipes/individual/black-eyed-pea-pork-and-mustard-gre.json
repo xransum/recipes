@@ -37,7 +37,12 @@
     "1 (16 ounce) package sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240893/black-eyed-pea-pork-and-mustard-gre/"
 }

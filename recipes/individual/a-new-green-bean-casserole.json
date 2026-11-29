@@ -19,7 +19,10 @@
     "halved grape tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229808/a-new-green-bean-casserole/"
 }

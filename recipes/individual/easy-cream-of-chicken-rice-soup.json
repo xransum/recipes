@@ -24,7 +24,12 @@
     "1 teaspoon Old Bay Seasoning TM"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80735/easy-cream-of-chicken-rice-soup/"
 }

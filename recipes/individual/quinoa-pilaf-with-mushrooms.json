@@ -16,7 +16,12 @@
     "3 cups vegetable stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231326/quinoa-pilaf-with-mushrooms/"
 }

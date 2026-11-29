@@ -17,7 +17,10 @@
     "12 French rolls or hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24685/blue-cheese-burgers/"
 }

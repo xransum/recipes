@@ -19,7 +19,12 @@
     "1/2 teaspoon lemon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19389/greek-orzo-salad/"
 }

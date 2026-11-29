@@ -21,7 +21,10 @@
     "3 cups diced ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256267/ham-and-scalloped-potatoes/"
 }

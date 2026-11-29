@@ -15,7 +15,10 @@
     "salt and coarsely ground pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146143/buckwheat-and-bacon-side-dish/"
 }

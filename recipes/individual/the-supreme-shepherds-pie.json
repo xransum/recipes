@@ -12,7 +12,11 @@
     "4 cups mashed cooked potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16902/the-supreme-shepherds-pie/"
 }

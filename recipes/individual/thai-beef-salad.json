@@ -20,7 +20,12 @@
     "1 pint cherry tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19607/thai-beef-salad/"
 }

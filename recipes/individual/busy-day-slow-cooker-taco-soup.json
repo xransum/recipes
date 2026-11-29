@@ -15,7 +15,13 @@
     "1 (1 ounce) package buttermilk ranch dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242079/busy-day-slow-cooker-taco-soup/"
 }

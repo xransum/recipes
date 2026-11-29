@@ -13,7 +13,10 @@
     "1 cup shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48980/blat-wraps/"
 }

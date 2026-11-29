@@ -15,7 +15,11 @@
     "1 bunch green onions, green parts only"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106464/japanese-beef-rolls/"
 }

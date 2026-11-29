@@ -16,7 +16,11 @@
     "4 cups chopped cooked turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40545/turkey-tetrazzini-ii/"
 }

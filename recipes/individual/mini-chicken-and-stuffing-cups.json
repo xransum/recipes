@@ -14,7 +14,10 @@
     "1/2 cup whole berry cranberry sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235580/mini-chicken-and-stuffing-cups/"
 }

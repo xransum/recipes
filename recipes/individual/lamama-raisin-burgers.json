@@ -15,7 +15,9 @@
     "6 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112984/lamama-raisin-burgers/"
 }

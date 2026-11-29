@@ -22,7 +22,10 @@
     "1 (8 ounce) package shredded Mexican cheese blend (such as Sargento Authentic Mexican)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231514/vegetarian-mexican-inspired-stuffed-p/"
 }

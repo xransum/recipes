@@ -18,7 +18,11 @@
     "12 slices dill pickle"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85798/bacon-jack-chicken-sandwich/"
 }

@@ -16,7 +16,9 @@
     "1 cup matzo meal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256396/fluffy-matzo-balls/"
 }

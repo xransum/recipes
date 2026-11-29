@@ -14,7 +14,13 @@
     "4 slices ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "italian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235781/pesto-and-balsamic-waffle-sandwiches/"
 }

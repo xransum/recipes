@@ -12,7 +12,11 @@
     "10 fresh shiitake mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229497/bok-choy-and-shiitake-stir-fry/"
 }

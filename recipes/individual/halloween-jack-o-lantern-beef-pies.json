@@ -21,7 +21,10 @@
     "10 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219294/halloween-jack-o-lantern-beef-pies/"
 }

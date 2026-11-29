@@ -22,7 +22,11 @@
     "1 bunch arugula"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220464/italian-style-chicken-salad/"
 }

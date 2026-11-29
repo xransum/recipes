@@ -13,7 +13,11 @@
     "1/2 (20 ounce) package frozen cooked meatballs, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218894/easy-swedish-meatball-sauce/"
 }

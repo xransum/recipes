@@ -14,7 +14,11 @@
     "2 pounds flank steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25469/asian-barbequed-steak/"
 }

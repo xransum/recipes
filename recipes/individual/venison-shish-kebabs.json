@@ -21,7 +21,9 @@
     "4 green bell peppers, cut into large chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218482/venison-shish-kebabs/"
 }

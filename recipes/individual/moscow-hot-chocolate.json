@@ -10,7 +10,11 @@
     "4 fluid ounces hot milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24497/moscow-hot-chocolate/"
 }

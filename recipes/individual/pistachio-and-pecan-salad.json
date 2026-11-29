@@ -13,7 +13,11 @@
     "1 (8 ounce) can crushed pineapple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231575/pistachio-and-pecan-salad/"
 }

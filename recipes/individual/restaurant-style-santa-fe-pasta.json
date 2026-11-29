@@ -24,7 +24,11 @@
     "1 boneless chicken breast half, cooked and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11796/restaurant-style-santa-fe-pasta/"
 }

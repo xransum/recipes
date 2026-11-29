@@ -15,7 +15,12 @@
     "1 (16 ounce) container Duncan Hines Creamy Home-Style Vanilla Frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231744/red-velvet-sandwich-cookies/"
 }

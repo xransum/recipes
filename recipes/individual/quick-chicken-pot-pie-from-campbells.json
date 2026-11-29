@@ -14,7 +14,11 @@
     "1/2 cup biscuit baking mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239689/quick-chicken-pot-pie-from-campbells/"
 }

@@ -17,7 +17,10 @@
     "1/2 pound spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212929/chicken-tinola/"
 }

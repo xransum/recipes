@@ -32,7 +32,9 @@
     "1 tomato, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17626/sweet-and-sour-pork-i/"
 }

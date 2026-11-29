@@ -24,7 +24,12 @@
     "shredded Cheddar cheese, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "low-carb",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256129/smittys-low-carb-chili/"
 }

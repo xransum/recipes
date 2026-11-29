@@ -18,7 +18,10 @@
     "2 tablespoons teriyaki sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17641/marinated-teriyaki-chicken/"
 }

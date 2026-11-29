@@ -12,7 +12,11 @@
     "1 bunch chopped fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230552/pineapple-and-cream-cheese-ball/"
 }

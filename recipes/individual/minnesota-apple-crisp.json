@@ -15,7 +15,11 @@
     "1/2 cup butter, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211193/minnesota-apple-crisp/"
 }

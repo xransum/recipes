@@ -13,7 +13,12 @@
     "6 fresh mint leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/190060/champagne-sorbet-with-berry-medley/"
 }

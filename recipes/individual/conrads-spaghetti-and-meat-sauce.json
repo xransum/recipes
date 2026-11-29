@@ -19,7 +19,11 @@
     "1/4 tablespoon dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12002/conrads-spaghetti-and-meat-sauce/"
 }

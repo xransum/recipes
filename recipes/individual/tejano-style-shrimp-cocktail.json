@@ -15,7 +15,10 @@
     "1 lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/39534/tejano-style-shrimp-cocktail/"
 }

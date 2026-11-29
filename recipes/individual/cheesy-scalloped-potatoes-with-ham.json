@@ -27,7 +27,11 @@
     "1 pinch paprika, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221004/cheesy-scalloped-potatoes-with-ham/"
 }

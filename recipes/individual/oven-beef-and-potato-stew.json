@@ -27,7 +27,11 @@
     "1 1/2 cups beef stock, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229265/oven-beef-and-potato-stew/"
 }

@@ -13,7 +13,11 @@
     "1 cup skim milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16455/easy-scalloped-potatoes/"
 }

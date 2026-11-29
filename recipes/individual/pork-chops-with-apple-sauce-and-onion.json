@@ -15,7 +15,11 @@
     "4 cups applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228923/pork-chops-with-apple-sauce-and-onion/"
 }

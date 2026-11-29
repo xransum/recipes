@@ -13,7 +13,10 @@
     "4 slices Cheddar, Monterey Jack or favorite cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219213/sister-schuberts-breakfast-sandwi/"
 }

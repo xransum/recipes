@@ -20,7 +20,11 @@
     "1 cup canned white beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84060/spring-vegetable-soup/"
 }

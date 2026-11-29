@@ -18,7 +18,11 @@
     "1 (1.25 ounce) envelope dry onion gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219327/all-day-venison-pot-roast/"
 }

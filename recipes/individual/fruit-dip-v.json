@@ -9,7 +9,10 @@
     "1/2 cup yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22909/fruit-dip-v/"
 }

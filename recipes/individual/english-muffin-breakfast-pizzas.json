@@ -18,7 +18,11 @@
     "1 1/2 cups shredded part-skim mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256144/english-muffin-breakfast-pizzas/"
 }

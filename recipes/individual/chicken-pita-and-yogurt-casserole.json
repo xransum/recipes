@@ -15,7 +15,11 @@
     "1/2 cup pine nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49973/chicken-pita-and-yogurt-casserole/"
 }

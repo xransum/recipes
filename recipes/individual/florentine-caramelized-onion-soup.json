@@ -18,7 +18,11 @@
     "4 cups cubed, stale French or Italian bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25749/florentine-caramelized-onion-soup/"
 }

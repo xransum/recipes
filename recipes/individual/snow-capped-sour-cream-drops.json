@@ -23,7 +23,9 @@
     "8 teaspoons reduced fat (2%) milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238925/snow-capped-sour-cream-drops/"
 }

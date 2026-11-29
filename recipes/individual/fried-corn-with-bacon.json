@@ -11,7 +11,10 @@
     "1/2 large green bell pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21280/fried-corn-with-bacon/"
 }

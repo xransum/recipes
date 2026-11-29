@@ -16,7 +16,11 @@
     "8 slices processed cheese food (such as Velveeta)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80200/ground-beef-and-rice-with-cheese/"
 }

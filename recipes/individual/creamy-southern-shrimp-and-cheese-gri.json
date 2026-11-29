@@ -24,7 +24,11 @@
     "1 green onion (green tops only), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220904/creamy-southern-shrimp-and-cheese-gri/"
 }

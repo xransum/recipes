@@ -17,7 +17,11 @@
     "1/2 cup Marsala wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8974/easier-chicken-marsala/"
 }

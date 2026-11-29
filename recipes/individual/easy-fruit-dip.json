@@ -10,7 +10,11 @@
     "1 tablespoon maraschino cherry juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16618/easy-fruit-dip/"
 }

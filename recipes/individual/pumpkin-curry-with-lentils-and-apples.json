@@ -25,7 +25,14 @@
     "1 Granny Smith apple, unpeeled, cored and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "potato",
+    "pumpkin",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95860/pumpkin-curry-with-lentils-and-apples/"
 }

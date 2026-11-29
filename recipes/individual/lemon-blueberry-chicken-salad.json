@@ -12,7 +12,12 @@
     "1 (12 ounce) bag DOLE Greener Selection"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217304/lemon-blueberry-chicken-salad/"
 }

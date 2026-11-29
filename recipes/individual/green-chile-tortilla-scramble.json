@@ -11,7 +11,10 @@
     "3 tablespoons shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237444/green-chile-tortilla-scramble/"
 }

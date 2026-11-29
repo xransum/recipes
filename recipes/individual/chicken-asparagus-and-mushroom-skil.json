@@ -19,7 +19,10 @@
     "1 cup sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213654/chicken-asparagus-and-mushroom-skil/"
 }

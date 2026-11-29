@@ -9,7 +9,10 @@
     "1 (10.5 ounce) can condensed beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26583/awesome-roast-beef/"
 }

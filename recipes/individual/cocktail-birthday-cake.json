@@ -20,7 +20,12 @@
     "4 1/2 ounces toasted almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "drinks",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20650/cocktail-birthday-cake/"
 }

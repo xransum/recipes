@@ -26,7 +26,11 @@
     "3 tablespoons soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13302/fijian-dhal-soup/"
 }

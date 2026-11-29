@@ -22,7 +22,11 @@
     "1/8 cup rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17665/glorias-rum-cake/"
 }

@@ -14,7 +14,11 @@
     "1 (9 inch) prepared chocolate cookie crumb crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24119/chocolate-ribbon-pie/"
 }

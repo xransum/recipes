@@ -15,7 +15,9 @@
     "1 (16 ounce) package cream cheese frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73175/puff-pastry-cinnamon-rolls/"
 }

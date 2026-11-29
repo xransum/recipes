@@ -13,7 +13,13 @@
     "2 tablespoons basil pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "sauce",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77925/cream-of-tomato-soup-with-pesto/"
 }

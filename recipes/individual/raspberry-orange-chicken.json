@@ -18,7 +18,11 @@
     "1 orange, peeled and sectioned"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130909/raspberry-orange-chicken/"
 }

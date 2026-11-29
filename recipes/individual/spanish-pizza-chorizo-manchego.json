@@ -16,7 +16,12 @@
     "1 1/2 oz. Spanish chorizo, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spanish-pizza-chorizo-manchego.html"
 }

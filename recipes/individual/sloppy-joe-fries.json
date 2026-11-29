@@ -14,7 +14,9 @@
     "1 (12 ounce) bag shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244261/sloppy-joe-fries/"
 }

@@ -23,7 +23,10 @@
     "1 cup boiling water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214669/chicken-tagine-with-couscous/"
 }

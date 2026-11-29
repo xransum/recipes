@@ -19,7 +19,13 @@
     "8 ounces feta cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "nuts",
+    "salad",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73214/sun-dried-tomato-feta-and-pine-nut-s/"
 }

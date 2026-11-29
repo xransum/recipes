@@ -26,7 +26,11 @@
     "1 tablespoon minced fresh chives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235360/chef-johns-deviled-shrimp-ragu/"
 }

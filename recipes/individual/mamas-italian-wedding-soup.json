@@ -17,7 +17,12 @@
     "3/4 cup diced carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13434/mamas-italian-wedding-soup/"
 }

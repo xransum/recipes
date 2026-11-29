@@ -26,7 +26,11 @@
     "6 pint-sized canning jars with rings and lids:"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228064/red-hot-cinnamon-pickles/"
 }

@@ -20,7 +20,11 @@
     "1 tablespoon turbinado sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255904/hasselback-pear-tart/"
 }

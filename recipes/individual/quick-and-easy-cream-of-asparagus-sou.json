@@ -20,7 +20,11 @@
     "1/2 cup half-and-half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241847/quick-and-easy-cream-of-asparagus-sou/"
 }

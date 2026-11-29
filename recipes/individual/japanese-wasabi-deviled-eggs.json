@@ -16,7 +16,11 @@
     "16 pickled ginger slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236526/japanese-wasabi-deviled-eggs/"
 }

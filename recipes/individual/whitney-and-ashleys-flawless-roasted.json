@@ -21,7 +21,11 @@
     "1 lemon, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232200/whitney-and-ashleys-flawless-roasted/"
 }

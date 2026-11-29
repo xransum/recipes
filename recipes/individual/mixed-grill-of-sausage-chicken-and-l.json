@@ -22,7 +22,12 @@
     "12 chicken drumsticks, skin removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "lamb",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76989/mixed-grill-of-sausage-chicken-and-l/"
 }

@@ -16,7 +16,11 @@
     "4 strips cooked bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238300/picnic-baked-bean-casserole/"
 }

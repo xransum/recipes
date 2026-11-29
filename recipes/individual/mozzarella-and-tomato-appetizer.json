@@ -13,7 +13,11 @@
     "1/4 cup Italian salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140336/mozzarella-and-tomato-appetizer/"
 }

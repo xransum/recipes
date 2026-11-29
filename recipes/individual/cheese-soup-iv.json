@@ -14,7 +14,12 @@
     "1 pound processed cheese food (eg. Velveeta), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15117/cheese-soup-iv/"
 }

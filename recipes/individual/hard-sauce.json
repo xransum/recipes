@@ -10,7 +10,10 @@
     "1 dash almond extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16335/hard-sauce/"
 }

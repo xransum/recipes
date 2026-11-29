@@ -16,7 +16,10 @@
     "1 cup plain nonfat yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212381/kerrys-sweet-potato-latkes/"
 }

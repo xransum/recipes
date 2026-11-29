@@ -10,7 +10,11 @@
     "4 slices cooked bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256878/blt-unwrap-roll/"
 }

@@ -43,7 +43,10 @@
     "16 small rolls, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229991/bar-chicks---blackened-chicken-slider/"
 }

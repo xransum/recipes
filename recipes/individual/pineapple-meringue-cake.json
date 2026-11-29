@@ -28,7 +28,12 @@
     "1 (8 ounce) can crushed pineapple, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8423/pineapple-meringue-cake/"
 }

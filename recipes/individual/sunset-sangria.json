@@ -16,7 +16,11 @@
     "1 (6 ounce) container fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218364/sunset-sangria/"
 }

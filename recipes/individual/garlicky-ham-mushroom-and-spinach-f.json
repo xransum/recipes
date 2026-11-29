@@ -18,7 +18,12 @@
     "salt and ground black pepper to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230676/garlicky-ham-mushroom-and-spinach-f/"
 }

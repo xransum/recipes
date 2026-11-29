@@ -18,7 +18,11 @@
     "2 cups tomato sauce, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234508/italian-style-turkey-meatloaf/"
 }

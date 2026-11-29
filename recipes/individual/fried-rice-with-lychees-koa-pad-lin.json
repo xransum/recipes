@@ -21,7 +21,13 @@
     "5 canned lychees, drained and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125388/fried-rice-with-lychees-koa-pad-lin/"
 }

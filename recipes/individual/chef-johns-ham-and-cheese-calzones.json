@@ -26,7 +26,11 @@
     "2 cups marinara sauce for dipping, heated (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244557/chef-johns-ham-and-cheese-calzones/"
 }

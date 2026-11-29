@@ -9,7 +9,10 @@
     "1 bunch fresh dill tied with kitchen twine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75350/dill-poached-salmon/"
 }

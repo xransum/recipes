@@ -10,7 +10,12 @@
     "1/2 cup ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256897/chocolate-banana-soy-smoothie/"
 }

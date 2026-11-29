@@ -13,7 +13,12 @@
     "9 slices white bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206433/cinnamon-and-sugar-french-waffle-toas/"
 }

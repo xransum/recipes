@@ -8,7 +8,11 @@
     "2 fluid ounces cold chai tea"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160458/chai-martini/"
 }

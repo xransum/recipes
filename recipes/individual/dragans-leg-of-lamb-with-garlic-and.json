@@ -16,7 +16,11 @@
     "1 cup beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "lamb",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163691/dragans-leg-of-lamb-with-garlic-and/"
 }

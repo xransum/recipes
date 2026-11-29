@@ -15,7 +15,11 @@
     "5 tablespoons chopped fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25696/southwestern-cauliflower-and-ham-soup/"
 }

@@ -9,7 +9,11 @@
     "9 cups chilled club soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218468/grapefruit-soda/"
 }

@@ -28,7 +28,11 @@
     "Pizza sauce OR marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215381/sausage-spinach-and-ricotta-calzone/"
 }

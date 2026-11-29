@@ -22,7 +22,11 @@
     "4  green onions, with tops flared"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18160/shrimp-wrapped-with-prosciutto/"
 }

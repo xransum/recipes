@@ -15,7 +15,11 @@
     "1/2 cup root beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25631/root-beer-float-cake-ii/"
 }

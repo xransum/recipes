@@ -31,7 +31,11 @@
     "1 (12 fluid ounce) can or bottle beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13429/lima-and-navy-bean-and-ham-soup/"
 }

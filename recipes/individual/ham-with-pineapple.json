@@ -14,7 +14,10 @@
     "1 (4 ounce) jar chopped maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45000/ham-with-pineapple/"
 }

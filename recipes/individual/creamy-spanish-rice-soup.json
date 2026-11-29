@@ -19,7 +19,12 @@
     "1 (10 ounce) bag tortilla chips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222051/creamy-spanish-rice-soup/"
 }

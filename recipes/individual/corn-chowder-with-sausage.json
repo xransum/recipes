@@ -17,7 +17,11 @@
     "1 (12 fluid ounce) can evaporated milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12923/corn-chowder-with-sausage/"
 }

@@ -28,7 +28,13 @@
     "8 ounces uncooked orzo pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219168/risotto-with-chicken-sausage-and-pep/"
 }

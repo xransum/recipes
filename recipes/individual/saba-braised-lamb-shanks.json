@@ -25,7 +25,10 @@
     "1/2 teaspoon chopped fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236234/saba-braised-lamb-shanks/"
 }

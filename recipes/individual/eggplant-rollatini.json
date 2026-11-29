@@ -19,7 +19,11 @@
     "1 pound angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84774/eggplant-rollatini/"
 }

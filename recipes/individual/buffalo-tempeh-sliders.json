@@ -19,7 +19,10 @@
     "18 pita pockets, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245757/buffalo-tempeh-sliders/"
 }

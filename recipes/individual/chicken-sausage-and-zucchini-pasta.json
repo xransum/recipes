@@ -21,7 +21,13 @@
     "3 zucchinis, thickly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12041/chicken-sausage-and-zucchini-pasta/"
 }

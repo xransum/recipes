@@ -14,7 +14,11 @@
     "1/2 pound bulk sausage, cooked and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219506/sausage-and-mushroom-stuffing/"
 }

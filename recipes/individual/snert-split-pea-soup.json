@@ -26,7 +26,12 @@
     "1 (1 pound) package smoked sausage, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221233/snert-split-pea-soup/"
 }

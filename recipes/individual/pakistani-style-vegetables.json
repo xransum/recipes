@@ -22,7 +22,12 @@
     "1 1/2 cups frozen green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45010/pakistani-style-vegetables/"
 }

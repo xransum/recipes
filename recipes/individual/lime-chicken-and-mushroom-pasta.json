@@ -16,7 +16,13 @@
     "1 (16 ounce) package linguini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11685/lime-chicken-and-mushroom-pasta/"
 }

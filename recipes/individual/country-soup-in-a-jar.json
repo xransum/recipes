@@ -18,7 +18,11 @@
     "1 cup uncooked twist macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14989/country-soup-in-a-jar/"
 }

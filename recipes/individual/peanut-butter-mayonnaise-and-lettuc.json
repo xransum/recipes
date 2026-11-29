@@ -10,7 +10,11 @@
     "2 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136568/peanut-butter-mayonnaise-and-lettuc/"
 }

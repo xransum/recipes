@@ -9,7 +9,12 @@
     "2 fluid ounces hazelnut liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239028/wennys-white-cake-shots/"
 }

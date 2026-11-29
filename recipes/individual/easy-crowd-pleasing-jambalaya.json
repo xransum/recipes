@@ -19,7 +19,12 @@
     "1 cup converted long-grain white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229058/easy-crowd-pleasing-jambalaya/"
 }

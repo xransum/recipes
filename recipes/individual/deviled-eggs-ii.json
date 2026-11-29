@@ -15,7 +15,10 @@
     "2 leaves of lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16698/deviled-eggs-ii/"
 }

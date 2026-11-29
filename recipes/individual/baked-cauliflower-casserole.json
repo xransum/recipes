@@ -28,7 +28,11 @@
     "1 cup fresh bread crumbs (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221112/baked-cauliflower-casserole/"
 }

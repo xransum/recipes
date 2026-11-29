@@ -18,7 +18,13 @@
     "1 (12 ounce) package frozen peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pumpkin",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245026/tortellini-with-pumpkin-sauce-and-pea/"
 }

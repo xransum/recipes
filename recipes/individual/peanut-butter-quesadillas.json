@@ -10,7 +10,10 @@
     "2 tablespoons grape jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75679/peanut-butter-quesadillas/"
 }

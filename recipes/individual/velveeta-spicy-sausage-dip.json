@@ -10,7 +10,11 @@
     "1 (10 ounce) can RO*TEL Diced Tomatoes and Green Chilies, undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241318/velveeta-spicy-sausage-dip/"
 }

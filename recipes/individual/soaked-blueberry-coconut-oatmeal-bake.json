@@ -22,7 +22,13 @@
     "1 cup blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246870/soaked-blueberry-coconut-oatmeal-bake/"
 }

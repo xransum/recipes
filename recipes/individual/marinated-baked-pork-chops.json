@@ -16,7 +16,10 @@
     "6 pork chops, trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44742/marinated-baked-pork-chops/"
 }

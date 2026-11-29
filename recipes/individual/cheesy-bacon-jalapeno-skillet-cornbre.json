@@ -23,7 +23,13 @@
     "5 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "gluten-free",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240888/cheesy-bacon-jalapeno-skillet-cornbre/"
 }

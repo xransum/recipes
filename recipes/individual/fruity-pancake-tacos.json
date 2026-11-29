@@ -9,7 +9,10 @@
     "1/2 cup fresh fruit (such as sliced strawberries, blueberries and raspberries)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254468/fruity-pancake-tacos/"
 }

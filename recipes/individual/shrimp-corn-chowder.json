@@ -22,7 +22,12 @@
     "1 pound fresh peeled and deveined shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254668/shrimp-corn-chowder/"
 }

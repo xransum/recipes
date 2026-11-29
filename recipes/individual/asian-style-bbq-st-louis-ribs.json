@@ -21,7 +21,12 @@
     "2 cups hoisin barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242383/asian-style-bbq-st-louis-ribs/"
 }

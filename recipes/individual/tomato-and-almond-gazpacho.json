@@ -21,7 +21,12 @@
     "Olive oil for toasting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "soup",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234435/tomato-and-almond-gazpacho/"
 }

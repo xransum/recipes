@@ -30,7 +30,11 @@
     "1/4 cup buttermilk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25979/caramel-spice-cake/"
 }

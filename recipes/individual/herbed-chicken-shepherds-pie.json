@@ -23,7 +23,11 @@
     "1 teaspoon dried basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237129/herbed-chicken-shepherds-pie/"
 }

@@ -18,7 +18,11 @@
     "4 thick center-cut pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220953/bourbon-apple-cider-and-honey-glazed/"
 }

@@ -19,7 +19,10 @@
     "fresh dill weed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26952/shrimp-and-dill-deviled-eggs/"
 }

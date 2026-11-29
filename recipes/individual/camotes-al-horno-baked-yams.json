@@ -13,7 +13,11 @@
     "3 teaspoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17362/camotes-al-horno-baked-yams/"
 }

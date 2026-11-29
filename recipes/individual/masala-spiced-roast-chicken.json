@@ -12,7 +12,12 @@
     "1 lime"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189679/masala-spiced-roast-chicken/"
 }

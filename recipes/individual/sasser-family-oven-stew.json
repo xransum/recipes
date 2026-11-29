@@ -12,7 +12,11 @@
     "1 (46 fluid ounce) bottle tomato-vegetable juice cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25673/sasser-family-oven-stew/"
 }

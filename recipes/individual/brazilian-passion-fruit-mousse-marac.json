@@ -11,7 +11,11 @@
     "2 cups cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47436/brazilian-passion-fruit-mousse-marac/"
 }

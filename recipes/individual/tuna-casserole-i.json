@@ -13,7 +13,10 @@
     "6 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19520/tuna-casserole-i/"
 }

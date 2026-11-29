@@ -21,7 +21,10 @@
     "2  slices of iceberg lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214553/aloha-chicken-burgers/"
 }

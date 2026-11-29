@@ -22,7 +22,10 @@
     "1 large onion, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219588/prime-rib-christmas-special/"
 }

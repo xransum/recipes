@@ -23,7 +23,12 @@
     "Greek yogurt and hot cooked couscous, optional"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256260/moroccan-turkey-tagine-stew/"
 }

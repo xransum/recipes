@@ -21,7 +21,10 @@
     "2-inch square food-grade paraffin wax"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245560/liquor-infused-chocolate-covered-cher/"
 }

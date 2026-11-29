@@ -16,7 +16,10 @@
     "1 tablespoon creamy salad dressing, e.g. Miracle Whip ™"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24625/southern-made-cheese-ball/"
 }

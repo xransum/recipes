@@ -17,7 +17,11 @@
     "20 wontons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223144/wonton-soup-with-a-kick/"
 }

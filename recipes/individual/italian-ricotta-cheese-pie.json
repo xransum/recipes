@@ -21,7 +21,13 @@
     "1 tablespoon shelled pumpkin seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "italian",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12574/italian-ricotta-cheese-pie/"
 }

@@ -23,7 +23,11 @@
     "2 (9 inch) deep dish pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220096/mahi-mahi-pot-pie/"
 }

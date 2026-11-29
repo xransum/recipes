@@ -23,7 +23,11 @@
     "1/2 cup fresh bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "casserole",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/baked-leeks-with-bread-crumbs.html"
 }

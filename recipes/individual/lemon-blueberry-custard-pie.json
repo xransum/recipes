@@ -19,7 +19,12 @@
     "1 3/4 cups fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26331/lemon-blueberry-custard-pie/"
 }

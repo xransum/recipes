@@ -12,7 +12,11 @@
     "1 tablespoon ketchup (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222802/easy-frankfurters/"
 }

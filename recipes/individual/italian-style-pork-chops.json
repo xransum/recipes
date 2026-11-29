@@ -15,7 +15,10 @@
     "6 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17732/italian-style-pork-chops/"
 }

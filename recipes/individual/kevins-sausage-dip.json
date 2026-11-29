@@ -11,7 +11,10 @@
     "1 (14.5 ounce) can diced tomatoes with green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16865/kevins-sausage-dip/"
 }

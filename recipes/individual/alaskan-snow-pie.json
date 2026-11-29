@@ -19,7 +19,10 @@
     "1/4 cup raspberry syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15421/alaskan-snow-pie/"
 }

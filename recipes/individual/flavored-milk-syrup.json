@@ -10,7 +10,9 @@
     "1 (0.13 ounce) package unsweetened, fruit-flavored soft drink mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48936/flavored-milk-syrup/"
 }

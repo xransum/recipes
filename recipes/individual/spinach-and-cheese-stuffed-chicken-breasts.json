@@ -19,7 +19,11 @@
     "Kosher salt and freshly ground pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spinach-and-cheese-stuffed-chicken-breasts.html"
 }

@@ -20,7 +20,10 @@
     "2 cups fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222086/healthier-to-die-for-blueberry-muffin/"
 }

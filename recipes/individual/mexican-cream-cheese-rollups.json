@@ -15,7 +15,11 @@
     "1/2 cup salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14922/mexican-cream-cheese-rollups/"
 }

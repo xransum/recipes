@@ -15,7 +15,11 @@
     "1/2 cup ReaLemon lemon juice from concentrate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241053/lemon-crumb-bars/"
 }

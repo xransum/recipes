@@ -15,7 +15,11 @@
     "4 cups prepared mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54507/turkey-potato-casserole/"
 }

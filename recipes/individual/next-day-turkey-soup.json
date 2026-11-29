@@ -18,7 +18,13 @@
     "3 cups diced cooked dark turkey meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215601/next-day-turkey-soup/"
 }

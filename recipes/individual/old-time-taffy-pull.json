@@ -19,7 +19,9 @@
     "10 drops green food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15670/old-time-taffy-pull/"
 }

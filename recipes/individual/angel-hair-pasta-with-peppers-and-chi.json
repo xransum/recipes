@@ -19,7 +19,11 @@
     "2 (8 ounce) packages angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8753/angel-hair-pasta-with-peppers-and-chi/"
 }

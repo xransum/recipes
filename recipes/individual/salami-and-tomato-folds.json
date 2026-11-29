@@ -10,7 +10,10 @@
     "22  toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231014/salami-and-tomato-folds/"
 }

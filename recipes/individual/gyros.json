@@ -18,7 +18,10 @@
     "1 pound ground lamb"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233230/gyros/"
 }

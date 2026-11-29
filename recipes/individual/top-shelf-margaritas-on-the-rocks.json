@@ -21,7 +21,9 @@
     "coarse kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/157534/top-shelf-margaritas-on-the-rocks/"
 }

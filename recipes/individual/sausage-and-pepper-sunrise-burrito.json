@@ -15,7 +15,11 @@
     "1 cup KRAFT Shredded Triple Cheddar Cheese with a TOUCH OF PHILADELPHIA"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231147/sausage-and-pepper-sunrise-burrito/"
 }

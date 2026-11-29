@@ -14,7 +14,13 @@
     "1 cup fresh cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256691/chocolate-cranberry-nut-yogurt-dip/"
 }

@@ -17,7 +17,11 @@
     "1 pint fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7727/fresh-orange-refrigerator-cake/"
 }

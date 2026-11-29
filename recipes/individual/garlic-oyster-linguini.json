@@ -23,7 +23,12 @@
     "4 ounces crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11860/garlic-oyster-linguini/"
 }

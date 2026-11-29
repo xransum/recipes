@@ -28,7 +28,13 @@
     "1 bunch green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "seafood",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255485/lemon-and-tomato-fish-stew/"
 }

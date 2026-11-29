@@ -17,7 +17,11 @@
     "1/4 cup fresh raspberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150321/easy-raspberry-chicken/"
 }

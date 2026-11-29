@@ -12,7 +12,11 @@
     "1 cup shredded low-fat Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/106630/magnificent-cheesy-brown-rice/"
 }

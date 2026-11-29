@@ -14,7 +14,9 @@
     "1 (10 ounce) package frozen peas, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244703/chicken-with-peas-quinoa/"
 }

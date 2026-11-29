@@ -34,7 +34,13 @@
     "2 teaspoons smoked paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "dessert",
+    "lamb",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235985/a-scotsmans-shepherd-pie/"
 }

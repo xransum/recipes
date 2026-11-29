@@ -10,7 +10,10 @@
     "1/2 white onion, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214835/ketchup-dip/"
 }

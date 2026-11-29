@@ -24,7 +24,11 @@
     "all-purpose flour, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231450/vegan-caribbean-stew/"
 }

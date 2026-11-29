@@ -36,7 +36,11 @@
     "1 tablespoon freshly shredded Parmesan cheese, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219757/hunter-style-chicken-cacciatore/"
 }

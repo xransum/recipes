@@ -33,7 +33,13 @@
     "1 bunch green onions, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "pasta",
+    "roasted",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/189017/lime-chicken-with-cilantro-cream-sauc/"
 }

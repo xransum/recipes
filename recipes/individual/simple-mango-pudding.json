@@ -14,7 +14,11 @@
     "1 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255086/simple-mango-pudding/"
 }

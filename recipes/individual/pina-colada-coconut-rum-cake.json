@@ -20,7 +20,12 @@
     "1 (8 ounce) container whipped topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256371/pina-colada-coconut-rum-cake/"
 }

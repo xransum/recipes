@@ -19,7 +19,11 @@
     "8 ounces crabmeat, flaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140135/crab-alfredo/"
 }

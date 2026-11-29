@@ -14,7 +14,10 @@
     "1 1/4 cups ranch dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244297/quinoa-spinach-salad/"
 }

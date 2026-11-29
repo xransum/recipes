@@ -21,7 +21,10 @@
     "1/4 teaspoon red pepper flakes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256951/sausage-and-scallion-egg-muffins/"
 }

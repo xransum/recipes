@@ -23,7 +23,12 @@
     "1 (15 ounce) container ricotta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26304/the-very-best-spaghetti-sauce/"
 }

@@ -12,7 +12,10 @@
     "2 cups beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233017/classic-beef-stew-from-birds-eye/"
 }

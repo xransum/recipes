@@ -13,7 +13,12 @@
     "1 (9 inch) prepared chocolate cookie crumb crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12643/rich-chocolate-truffle-pie/"
 }

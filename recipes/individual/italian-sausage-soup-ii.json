@@ -21,7 +21,12 @@
     "1 cup uncooked pasta shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76902/italian-sausage-soup-ii/"
 }

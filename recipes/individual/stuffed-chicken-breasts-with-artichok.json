@@ -16,7 +16,10 @@
     "1 (4 ounce) container crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214489/stuffed-chicken-breasts-with-artichok/"
 }

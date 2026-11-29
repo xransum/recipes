@@ -15,7 +15,10 @@
     "1 1/2 gallons cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75431/citrus-turkey-brine/"
 }

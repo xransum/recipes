@@ -14,7 +14,11 @@
     "1 teaspoon coarse ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75710/sandys-summer-sausage/"
 }

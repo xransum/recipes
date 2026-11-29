@@ -12,7 +12,11 @@
     "2 tablespoons pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214857/creamy-philly-pesto-chicken/"
 }

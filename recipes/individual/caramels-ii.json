@@ -11,7 +11,9 @@
     "1 1/2 cups corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24957/caramels-ii/"
 }

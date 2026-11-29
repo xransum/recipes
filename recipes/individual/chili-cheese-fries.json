@@ -15,7 +15,11 @@
     "1 (15 ounce) can chili without beans (such as Hormel)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188823/chili-cheese-fries/"
 }

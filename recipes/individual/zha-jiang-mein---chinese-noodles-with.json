@@ -24,7 +24,11 @@
     "2 carrots, cut into matchstick-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245057/zha-jiang-mein---chinese-noodles-with/"
 }

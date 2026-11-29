@@ -24,7 +24,11 @@
     "olive oil, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256529/stuffed-chicken-thighs-with-roasted-p/"
 }

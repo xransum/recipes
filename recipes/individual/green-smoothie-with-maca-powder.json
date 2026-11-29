@@ -13,7 +13,11 @@
     "3 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244915/green-smoothie-with-maca-powder/"
 }

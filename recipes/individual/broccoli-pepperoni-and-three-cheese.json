@@ -31,7 +31,9 @@
     "2 tablespoons cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7198/broccoli-pepperoni-and-three-cheese/"
 }

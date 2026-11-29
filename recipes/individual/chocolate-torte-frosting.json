@@ -12,7 +12,11 @@
     "3/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7440/chocolate-torte-frosting/"
 }

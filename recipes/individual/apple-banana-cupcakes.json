@@ -20,7 +20,10 @@
     "2 apples - peeled, cored and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25552/apple-banana-cupcakes/"
 }

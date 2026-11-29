@@ -22,7 +22,12 @@
     "Steamed rice for serving (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sauce",
+    "stir-fry"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-stir-fry-with-black-bean-sauce.html"
 }

@@ -24,7 +24,12 @@
     "1 (8 ounce) round loaf sourdough bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20368/best-hot-crab-dip/"
 }

@@ -17,7 +17,13 @@
     "1 (1 pound) loaf French bread, halved lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "garlic",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25529/parmesan-garlic-bread/"
 }

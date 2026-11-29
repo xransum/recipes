@@ -19,7 +19,10 @@
     "1/4 teaspoon ground cloves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255928/white-bean-chili/"
 }

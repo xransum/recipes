@@ -11,7 +11,10 @@
     "1 tablespoon OSCAR MAYER Real Bacon Bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239585/chive-and-onion-sweet-potato-mash/"
 }

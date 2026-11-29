@@ -17,7 +17,11 @@
     "3 tablespoons peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25013/chocolate-brownies/"
 }

@@ -27,7 +27,14 @@
     "1 (14.5 ounce) can diced tomatoes with green peppers and onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate",
+    "pork",
+    "soup",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223342/turkey-and-pork-chili/"
 }

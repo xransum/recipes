@@ -13,7 +13,11 @@
     "1/2 cup matzo cake meal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8060/passover-sponge-cake-plava/"
 }

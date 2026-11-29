@@ -33,7 +33,9 @@
     "1 clove clove garlic, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244346/canadian-pork-loin-chops/"
 }

@@ -13,7 +13,12 @@
     "1 1/2 cups uncooked instant brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "rice",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13999/quick-black-beans-and-rice/"
 }

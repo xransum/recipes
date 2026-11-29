@@ -39,7 +39,11 @@
     "1/8 teaspoon ground coriander"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246253/mals-samosa-quesadillas-with-curried/"
 }

@@ -11,7 +11,11 @@
     "1/2 cup Gruyere cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231899/scalloped-potatoes-gruyere/"
 }

@@ -14,7 +14,13 @@
     "1 cup fat free caramel dip"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12699/quick-caramel-apple-pie/"
 }

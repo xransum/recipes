@@ -19,7 +19,11 @@
     "3 teaspoons cornstarch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11050/berry-crumb-bars/"
 }

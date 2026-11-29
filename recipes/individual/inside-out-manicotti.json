@@ -23,7 +23,10 @@
     "8 ounces dry ziti pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11709/inside-out-manicotti/"
 }

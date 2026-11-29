@@ -21,7 +21,10 @@
     "1 (12 ounce) package egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232491/cowgirl-beef-stroganoff/"
 }

@@ -12,7 +12,11 @@
     "1 leaf lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153642/school-lunch-bagel-sandwich/"
 }

@@ -15,7 +15,10 @@
     "2 (10 ounce) packages frozen chopped spinach, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21094/easy-spinach-souffle/"
 }

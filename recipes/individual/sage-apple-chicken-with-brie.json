@@ -16,7 +16,11 @@
     "4 slices Brie cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111934/sage-apple-chicken-with-brie/"
 }

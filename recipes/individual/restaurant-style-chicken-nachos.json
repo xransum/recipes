@@ -17,7 +17,9 @@
     "1/2 large tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26924/restaurant-style-chicken-nachos/"
 }

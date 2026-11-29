@@ -12,7 +12,12 @@
     "3 tablespoons Kikkoman Soy Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216965/classic-fried-rice/"
 }

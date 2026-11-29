@@ -10,7 +10,11 @@
     "10 chopped fresh mint leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/112132/frozen-greek-yogurt/"
 }

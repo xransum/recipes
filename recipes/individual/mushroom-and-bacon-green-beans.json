@@ -15,7 +15,10 @@
     "1 cup frozen green beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235077/mushroom-and-bacon-green-beans/"
 }

@@ -11,7 +11,11 @@
     "1 (16 ounce) container instant chocolate drink mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15548/hot-chocolate-mix-ii/"
 }

@@ -16,7 +16,10 @@
     "3 (8.5 ounce) packages corn bread mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83823/barbeque-beef-casserole/"
 }

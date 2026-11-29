@@ -10,7 +10,9 @@
     "1 gallon water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/fish-stock-368029"
 }

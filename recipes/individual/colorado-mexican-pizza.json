@@ -29,7 +29,13 @@
     "1 (16 ounce) jar picante sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "italian",
+    "mexican",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35985/colorado-mexican-pizza/"
 }

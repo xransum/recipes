@@ -21,7 +21,12 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "gluten-free"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28179/japanese-style-deep-fried-chicken/"
 }

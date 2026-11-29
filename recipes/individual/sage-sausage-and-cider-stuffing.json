@@ -20,7 +20,11 @@
     "1/2 loaf Italian bread, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "drinks",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212065/sage-sausage-and-cider-stuffing/"
 }

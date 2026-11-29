@@ -30,7 +30,11 @@
     "1 (16 ounce) package confectioners' sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255431/dr-pepper-bacon-brownies/"
 }

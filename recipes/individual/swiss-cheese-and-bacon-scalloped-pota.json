@@ -16,7 +16,11 @@
     "2 cups half-and-half, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239128/swiss-cheese-and-bacon-scalloped-pota/"
 }

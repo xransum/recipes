@@ -20,7 +20,10 @@
     "1 1/2 teaspoons dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25686/miners-chili/"
 }

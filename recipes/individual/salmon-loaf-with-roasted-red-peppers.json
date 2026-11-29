@@ -19,7 +19,12 @@
     "black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "roasted",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237794/salmon-loaf-with-roasted-red-peppers/"
 }

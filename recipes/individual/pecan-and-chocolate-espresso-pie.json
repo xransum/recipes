@@ -26,7 +26,12 @@
     "1 cup light corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12568/pecan-and-chocolate-espresso-pie/"
 }

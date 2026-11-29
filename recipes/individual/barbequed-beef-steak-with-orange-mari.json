@@ -13,7 +13,11 @@
     "2 oranges, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14566/barbequed-beef-steak-with-orange-mari/"
 }

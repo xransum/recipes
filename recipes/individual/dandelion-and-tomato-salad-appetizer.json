@@ -19,7 +19,12 @@
     "1/2 cup Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "salad",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246825/dandelion-and-tomato-salad-appetizer/"
 }

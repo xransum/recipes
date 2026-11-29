@@ -10,7 +10,10 @@
     "1 (18 ounce) bottle barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19659/kielbasa-made-easy/"
 }

@@ -9,7 +9,10 @@
     "1/2 cup crispy chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240644/quick-and-easy-butterscotch-haystacks/"
 }

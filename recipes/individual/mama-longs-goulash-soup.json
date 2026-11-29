@@ -24,7 +24,11 @@
     "1 (8 ounce) package wide egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232582/mama-longs-goulash-soup/"
 }

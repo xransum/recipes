@@ -11,7 +11,13 @@
     "3 cups cubed seeded watermelon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233892/simple-watermelon-sorbet/"
 }

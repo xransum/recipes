@@ -29,7 +29,11 @@
     "Fleur de sel for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/chocolate-caramel-tart.html"
 }

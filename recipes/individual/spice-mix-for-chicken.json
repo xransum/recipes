@@ -19,7 +19,9 @@
     "1/2 teaspoon dried oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28262/spice-mix-for-chicken/"
 }

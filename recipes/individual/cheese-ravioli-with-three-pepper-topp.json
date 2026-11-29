@@ -15,7 +15,12 @@
     "1/4 teaspoon crushed red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22631/cheese-ravioli-with-three-pepper-topp/"
 }

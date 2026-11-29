@@ -16,7 +16,10 @@
     "1 (14 ounce) can beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13116/cabbage-fat-burning-soup/"
 }

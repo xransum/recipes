@@ -19,7 +19,11 @@
     "2 tablespoons brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/125647/panna-cotta-with-berry-sauce/"
 }

@@ -12,7 +12,10 @@
     "8 small white onions, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8530/quick-sherry-chicken/"
 }

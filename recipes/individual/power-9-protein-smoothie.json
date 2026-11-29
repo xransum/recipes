@@ -15,7 +15,11 @@
     "1 scoop protein powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245552/power-9-protein-smoothie/"
 }

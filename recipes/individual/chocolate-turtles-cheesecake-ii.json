@@ -17,7 +17,13 @@
     "1/2 cup chocolate fudge topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17889/chocolate-turtles-cheesecake-ii/"
 }

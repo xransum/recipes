@@ -16,7 +16,10 @@
     "1 (5.5 ounce) package Knorr Rice Sides™ - Rice Pilaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246387/western-style-chili/"
 }

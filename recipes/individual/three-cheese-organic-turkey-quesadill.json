@@ -18,7 +18,12 @@
     "1/2 cup Dietz & Watson Cranberry Honey Mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mexican",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255447/three-cheese-organic-turkey-quesadill/"
 }

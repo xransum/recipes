@@ -34,7 +34,11 @@
     "1/4 cup cilantro leaves (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236321/chicken-and-mushroom-chimichangas/"
 }

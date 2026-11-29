@@ -21,7 +21,11 @@
     "fresh lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77012/chicken-soup-with-black-beans-and-cor/"
 }

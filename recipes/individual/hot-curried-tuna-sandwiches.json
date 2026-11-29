@@ -16,7 +16,10 @@
     "4 thin slices Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76289/hot-curried-tuna-sandwiches/"
 }

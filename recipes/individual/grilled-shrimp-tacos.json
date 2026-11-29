@@ -14,7 +14,11 @@
     "1 (12 ounce) package DOLE All Natural Southwest Salad Kit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217863/grilled-shrimp-tacos/"
 }

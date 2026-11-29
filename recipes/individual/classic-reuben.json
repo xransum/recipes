@@ -25,7 +25,9 @@
     "4 to 8 slices Gruyère cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/classic-reuben.html"
 }

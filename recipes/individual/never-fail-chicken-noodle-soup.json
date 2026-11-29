@@ -18,7 +18,11 @@
     "1 (10 ounce) bag fresh spinach, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239374/never-fail-chicken-noodle-soup/"
 }

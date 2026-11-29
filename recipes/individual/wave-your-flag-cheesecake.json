@@ -18,7 +18,11 @@
     "1 (8 ounce) tub COOL WHIP Whipped Topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136205/wave-your-flag-cheesecake/"
 }

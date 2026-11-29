@@ -12,7 +12,11 @@
     "1 (16 ounce) bottle zesty Italian dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14344/greek-veggie-salad/"
 }

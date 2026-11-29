@@ -11,7 +11,10 @@
     "1 tablespoon whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17566/mexican-coffee/"
 }

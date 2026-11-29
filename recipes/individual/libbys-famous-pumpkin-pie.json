@@ -17,7 +17,11 @@
     "1 (12 fluid ounce) can NESTLE CARNATION Evaporated Milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22755/libbys-famous-pumpkin-pie/"
 }

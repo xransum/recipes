@@ -19,7 +19,11 @@
     "1 (1 pound) package Mexican-style processed cheese food (such as Mexican Velveeta), cut into 1-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216906/squash-dressing/"
 }

@@ -23,7 +23,11 @@
     "4 burrito-size tortillas, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241098/vegetarian-black-bean-burritos/"
 }

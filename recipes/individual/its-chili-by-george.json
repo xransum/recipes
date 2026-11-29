@@ -21,7 +21,10 @@
     "1/4 cup chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14985/its-chili-by-george/"
 }

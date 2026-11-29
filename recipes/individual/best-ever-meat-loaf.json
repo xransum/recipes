@@ -20,7 +20,11 @@
     "1 tablespoon prepared yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229559/best-ever-meat-loaf/"
 }

@@ -16,7 +16,11 @@
     "McCormick Paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255979/country-breakfast-casserole-from-mcco/"
 }

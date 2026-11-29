@@ -19,7 +19,11 @@
     "2 (1 ounce) squares bittersweet chocolate, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77956/tarred-roof-cake/"
 }

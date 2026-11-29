@@ -17,7 +17,10 @@
     "2 fresh live lobsters"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99234/boiled-lobster/"
 }

@@ -13,7 +13,13 @@
     "2 dashes garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "rice",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241258/mexican-tomato-flavored-rice/"
 }

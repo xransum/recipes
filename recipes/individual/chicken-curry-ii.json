@@ -19,7 +19,12 @@
     "2 ounces golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8706/chicken-curry-ii/"
 }

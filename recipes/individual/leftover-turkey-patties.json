@@ -17,7 +17,10 @@
     "1 (10.75 ounce) can condensed cream of chicken soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20507/leftover-turkey-patties/"
 }

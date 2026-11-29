@@ -24,7 +24,9 @@
     "2 limes, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68837/menudo-rojo-red-menudo/"
 }

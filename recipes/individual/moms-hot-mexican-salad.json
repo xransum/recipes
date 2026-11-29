@@ -19,7 +19,12 @@
     "1 (16 ounce) package corn chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14300/moms-hot-mexican-salad/"
 }

@@ -11,7 +11,10 @@
     "2 cups sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16870/meatballs-and-sauce/"
 }

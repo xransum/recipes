@@ -16,7 +16,11 @@
     "2 (9 inch) unbaked 9 inch pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22522/sweet-potato-pie-ix/"
 }

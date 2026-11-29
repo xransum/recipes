@@ -11,7 +11,12 @@
     "1 (1.5 fluid ounce) jigger rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171463/strawberry-daiquiri-ii/"
 }

@@ -21,7 +21,11 @@
     "2 (10 ounce) packages frozen strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24893/strawberry-cream-salad/"
 }

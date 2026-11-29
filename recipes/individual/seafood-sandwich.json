@@ -14,7 +14,10 @@
     "2 hot dog buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58071/seafood-sandwich/"
 }

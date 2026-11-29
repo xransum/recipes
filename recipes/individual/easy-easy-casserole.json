@@ -15,7 +15,12 @@
     "1 (10.75 ounce) can  condensed tomato soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "quick",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18815/easy-easy-casserole/"
 }

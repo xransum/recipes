@@ -20,7 +20,10 @@
     "1/4 cup chopped flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246636/chopped-vegetable-salad-with-beans/"
 }

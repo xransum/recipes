@@ -17,7 +17,11 @@
     "1 (1.75 ounce) package chocolate sprinkles (jimmies) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12252/chocolate-mocha-pie/"
 }

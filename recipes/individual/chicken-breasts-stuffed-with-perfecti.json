@@ -27,7 +27,11 @@
     "1 (8 ounce) jar oil-packed sun-dried tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83556/chicken-breasts-stuffed-with-perfecti/"
 }

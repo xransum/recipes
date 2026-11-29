@@ -16,7 +16,10 @@
     "1 medium carrot, cut into 2 inch julienne strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133856/chicken-matzo-ball-soup/"
 }

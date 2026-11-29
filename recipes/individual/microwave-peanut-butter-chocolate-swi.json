@@ -13,7 +13,12 @@
     "3 (1.5 ounce) bars milk chocolate candy bars (such as Hershey's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240762/microwave-peanut-butter-chocolate-swi/"
 }

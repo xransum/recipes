@@ -17,7 +17,10 @@
     "2  pandan leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247234/homemade-hainanese-chicken-rice/"
 }

@@ -17,7 +17,10 @@
     "6 cloves garlic, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241486/pork-or-poultry-brine/"
 }

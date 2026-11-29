@@ -20,7 +20,12 @@
     "1 (6 ounce) package sliced mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23919/sicilian-meat-roll/"
 }

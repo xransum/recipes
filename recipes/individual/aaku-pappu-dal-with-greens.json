@@ -22,7 +22,11 @@
     "1 sprig fresh curry leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/210523/aaku-pappu-dal-with-greens/"
 }

@@ -22,7 +22,11 @@
     "1/2 cup thinly sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68996/pork-chops-with-garden-rice/"
 }

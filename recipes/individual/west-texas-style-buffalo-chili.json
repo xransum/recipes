@@ -24,7 +24,12 @@
     "2 pounds ground buffalo"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31773/west-texas-style-buffalo-chili/"
 }

@@ -22,7 +22,11 @@
     "1/2 (14 ounce) package little smoked sausages, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223219/zucchini-casserole-with-mint-and-pars/"
 }

@@ -20,7 +20,14 @@
     "salt and freshly ground black pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fruit",
+    "italian",
+    "nuts",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220988/goat-cheese-apple-walnut-pasta/"
 }

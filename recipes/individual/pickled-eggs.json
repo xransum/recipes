@@ -16,7 +16,10 @@
     "6 hard-cooked eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17735/pickled-eggs/"
 }

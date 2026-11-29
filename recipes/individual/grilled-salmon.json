@@ -18,7 +18,11 @@
     "3 pounds salmon fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228227/grilled-salmon/"
 }

@@ -18,7 +18,11 @@
     "2 cups chopped pecans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221221/chocolate-pralines-mexican-style/"
 }

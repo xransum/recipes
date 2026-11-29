@@ -26,7 +26,10 @@
     "3 tablespoons chopped fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105045/moroccan-couscous/"
 }

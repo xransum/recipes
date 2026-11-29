@@ -18,7 +18,12 @@
     "1/4 cup sweet vermouth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23877/wild-rice-soup-v/"
 }

@@ -22,7 +22,11 @@
     "7 walnut halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33645/pear-and-chocolate-sponge/"
 }

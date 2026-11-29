@@ -19,7 +19,12 @@
     "1 tablespoon soy-based liquid seasoning (such as Maggi)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "mexican",
+    "seafood",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257062/camarones-a-la-diabla-mexican-devile/"
 }

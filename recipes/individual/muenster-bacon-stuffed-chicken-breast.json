@@ -24,7 +24,10 @@
     "3 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163590/muenster-bacon-stuffed-chicken-breast/"
 }

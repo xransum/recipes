@@ -19,7 +19,12 @@
     "1 (1.5 ounce) bar milk chocolate candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12423/chocolate-covered-banana-pie/"
 }

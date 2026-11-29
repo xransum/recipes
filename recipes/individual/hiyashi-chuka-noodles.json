@@ -21,7 +21,10 @@
     "1 tablespoon hot Chinese mustard (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150427/hiyashi-chuka-noodles/"
 }

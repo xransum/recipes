@@ -19,7 +19,10 @@
     "1 cup shredded provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233869/bison-sausage-apple-and-sage-strata/"
 }

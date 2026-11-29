@@ -8,7 +8,9 @@
     "1 (12 fluid ounce) can or bottle lemon-lime flavored carbonated beverage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20151/divine-milk/"
 }

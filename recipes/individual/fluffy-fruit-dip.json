@@ -11,7 +11,10 @@
     "1 fluid ounce orange liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13766/fluffy-fruit-dip/"
 }

@@ -20,7 +20,10 @@
     "1 (7 ounce) bag chopped dried mixed fruit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64649/jo-anns-power-bars/"
 }

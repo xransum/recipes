@@ -10,7 +10,11 @@
     "2 fluid ounces bourbon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25442/franks-famous-barbeque-sauce/"
 }

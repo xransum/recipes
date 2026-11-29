@@ -15,7 +15,12 @@
     "1 (14.5 ounce) package gingerbread cake mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79312/gingerbread-pear-cake/"
 }

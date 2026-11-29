@@ -12,7 +12,11 @@
     "1 teaspoon sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25757/angelas-oriental-chicken-noodle-soup/"
 }

@@ -19,7 +19,10 @@
     "1/2 teaspoon white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216796/cheaters-apple-strudel/"
 }

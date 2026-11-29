@@ -18,7 +18,12 @@
     "Soy sauce for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255901/baked-jalapeno-chicken-and-cheese-won/"
 }

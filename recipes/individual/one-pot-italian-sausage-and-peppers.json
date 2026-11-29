@@ -21,7 +21,12 @@
     "Italian parsley, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256203/one-pot-italian-sausage-and-peppers/"
 }

@@ -15,7 +15,11 @@
     "1 1/2 pounds chicken tenders"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213199/potato-crunchy-tenders/"
 }

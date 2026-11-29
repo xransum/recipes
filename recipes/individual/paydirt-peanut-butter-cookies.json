@@ -22,7 +22,12 @@
     "1 (17.5 ounce) package peanut butter cookie mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11383/paydirt-peanut-butter-cookies/"
 }

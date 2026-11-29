@@ -24,7 +24,12 @@
     "2 unbaked 9-inch pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245149/love-that-leftover-turkey-pot-pie/"
 }

@@ -19,7 +19,11 @@
     "1 head lettuce leaves, for lining salad bowls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36523/chicken-orzo-salad/"
 }

@@ -25,7 +25,11 @@
     "Fresh cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239253/mojito-shrimp-lettuce-wraps/"
 }

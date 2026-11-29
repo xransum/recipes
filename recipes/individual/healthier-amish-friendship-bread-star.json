@@ -20,7 +20,10 @@
     "1 cup low-fat milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219434/healthier-amish-friendship-bread-star/"
 }

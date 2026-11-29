@@ -18,7 +18,11 @@
     "1/2 cup Parmesan cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231605/mushroom-pesto/"
 }

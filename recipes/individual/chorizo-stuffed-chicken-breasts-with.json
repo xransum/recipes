@@ -27,7 +27,13 @@
     "1/4 pound chorizo sausage, casing removed and meat finely diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "chocolate",
+    "fruit",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/188012/chorizo-stuffed-chicken-breasts-with/"
 }

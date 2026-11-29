@@ -16,7 +16,12 @@
     "1 (14.5 ounce) package nacho-flavor tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17188/easy-mexican-chicken-bake/"
 }

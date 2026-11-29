@@ -19,7 +19,10 @@
     "1 bunch fresh asparagus, trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220715/deep-fried-asparagus/"
 }

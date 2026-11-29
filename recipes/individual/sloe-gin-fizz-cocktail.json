@@ -14,7 +14,11 @@
     "1 slice lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222898/sloe-gin-fizz-cocktail/"
 }

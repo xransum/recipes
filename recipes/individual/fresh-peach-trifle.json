@@ -12,7 +12,10 @@
     "1 (10 inch) prepared angel food cake"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143868/fresh-peach-trifle/"
 }

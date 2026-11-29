@@ -33,7 +33,12 @@
     "1 (4 pound) roasting chicken, rinsed and patted dry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162918/harveys-moroccan-roast-chicken/"
 }

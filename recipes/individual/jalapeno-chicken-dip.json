@@ -12,7 +12,11 @@
     "3 tablespoons chopped jalapeno"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158880/jalapeno-chicken-dip/"
 }

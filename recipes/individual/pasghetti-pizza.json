@@ -19,7 +19,13 @@
     "1 (8 ounce) package sliced pepperoni sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23614/pasghetti-pizza/"
 }

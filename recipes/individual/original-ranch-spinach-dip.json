@@ -13,7 +13,10 @@
     "Assorted, fresh vegetable sticks cut up for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220257/original-ranch-spinach-dip/"
 }

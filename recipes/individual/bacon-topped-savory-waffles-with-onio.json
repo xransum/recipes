@@ -28,7 +28,10 @@
     "1 tablespoon minced onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/198197/bacon-topped-savory-waffles-with-onio/"
 }

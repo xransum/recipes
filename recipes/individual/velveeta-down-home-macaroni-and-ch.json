@@ -16,7 +16,11 @@
     "6 RITZ Crackers, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232331/velveeta-down-home-macaroni-and-ch/"
 }

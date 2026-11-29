@@ -14,7 +14,12 @@
     "1 (9 ounce) pouch Progresso™ Recipe Starters™ creamy portabella mushroom cooking sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228691/beef-tenderloins-with-mushroom-garlic/"
 }

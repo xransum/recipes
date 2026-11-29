@@ -21,7 +21,12 @@
     "1/8 cup chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "spicy",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70585/sweet-and-spicy-stir-fry-with-chicken/"
 }

@@ -19,7 +19,10 @@
     "1 (8 ounce) can tomato sauce, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "tomato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255453/quinoa-and-turkey-stuffed-tomatoes/"
 }

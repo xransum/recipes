@@ -15,7 +15,11 @@
     "1 small garlic clove, pressed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236138/healthy-tartar-sauce/"
 }

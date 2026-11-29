@@ -36,7 +36,13 @@
     "1 tablespoon chopped fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "sauce",
+    "spicy",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221228/little-lamb-meatballs-in-a-spicy-eggp/"
 }

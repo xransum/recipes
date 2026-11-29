@@ -18,7 +18,10 @@
     "2 (4 pound) whole chickens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45954/roast-sticky-chicken-rotisserie-style/"
 }

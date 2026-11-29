@@ -30,7 +30,12 @@
     "2 cups flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8113/japanese-fruit-cake-ii/"
 }

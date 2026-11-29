@@ -15,7 +15,11 @@
     "2 large lemons, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58478/portobello-lemon-chicken/"
 }

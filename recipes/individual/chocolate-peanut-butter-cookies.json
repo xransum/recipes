@@ -24,7 +24,13 @@
     "1 (10 ounce) package peanut butter chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231369/chocolate-peanut-butter-cookies/"
 }

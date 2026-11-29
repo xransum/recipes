@@ -16,7 +16,10 @@
     "Salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242295/citrus-marinated-beef-fruit-kabobs/"
 }

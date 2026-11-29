@@ -10,7 +10,9 @@
     "1 (1.5 fluid ounce) jigger coffee flavored liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70014/blonde-bobbie/"
 }

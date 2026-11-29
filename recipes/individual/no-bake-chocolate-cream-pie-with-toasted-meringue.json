@@ -27,7 +27,12 @@
     "A kitchen torch (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/no-bake-chocolate-cream-pie-with-toasted-meringue"
 }

@@ -13,7 +13,10 @@
     "45 pitted green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38734/cheddar-and-olive-balls/"
 }

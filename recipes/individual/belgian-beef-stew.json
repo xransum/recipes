@@ -21,7 +21,11 @@
     "1 tablespoon grated lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14596/belgian-beef-stew/"
 }

@@ -23,7 +23,11 @@
     "4 green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "coconut"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240387/sweet-thai-style-chicken-bowl/"
 }

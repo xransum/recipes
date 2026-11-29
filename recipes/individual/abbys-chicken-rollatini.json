@@ -18,7 +18,11 @@
     "1 pinch black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57532/abbys-chicken-rollatini/"
 }

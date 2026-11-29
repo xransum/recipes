@@ -25,7 +25,9 @@
     "1 3/4 cups brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8020/fruitcake/"
 }

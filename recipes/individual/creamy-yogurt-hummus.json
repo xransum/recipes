@@ -11,7 +11,10 @@
     "2/3 cup plain non-fat yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19678/creamy-yogurt-hummus/"
 }

@@ -25,7 +25,10 @@
     "1/2 cup peanut sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149687/thai-chicken-spring-rolls/"
 }

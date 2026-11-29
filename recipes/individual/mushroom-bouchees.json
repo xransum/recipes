@@ -19,7 +19,10 @@
     "10 slices sandwich bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234046/mushroom-bouchees/"
 }

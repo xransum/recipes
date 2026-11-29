@@ -8,7 +8,11 @@
     "1 (12 fluid ounce) can or bottle hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20891/buffalo-chicken-sauce/"
 }

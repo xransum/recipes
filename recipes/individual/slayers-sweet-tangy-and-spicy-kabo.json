@@ -29,7 +29,11 @@
     "16 maraschino cherries, stemmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176239/slayers-sweet-tangy-and-spicy-kabo/"
 }

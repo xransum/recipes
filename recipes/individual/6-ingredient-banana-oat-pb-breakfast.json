@@ -15,7 +15,13 @@
     "1 dash ground cinnamon (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255347/6-ingredient-banana-oat-pb-breakfast/"
 }

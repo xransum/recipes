@@ -17,7 +17,11 @@
     "3 slices fat-free American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233136/hamburger-and-macaroni-hot-dish/"
 }

@@ -13,7 +13,9 @@
     "3 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42688/fluffy-canadian-pancakes/"
 }

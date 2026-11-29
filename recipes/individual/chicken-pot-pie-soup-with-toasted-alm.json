@@ -23,7 +23,11 @@
     "1/4 cup toasted sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148803/chicken-pot-pie-soup-with-toasted-alm/"
 }

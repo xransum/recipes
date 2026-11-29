@@ -14,7 +14,10 @@
     "1/2 slice American cheese, sliced into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175544/football-cheese-ball/"
 }

@@ -23,7 +23,10 @@
     "Turbinado sugar, for sprinkling (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241273/fresh-raspberry-turnovers/"
 }

@@ -26,7 +26,11 @@
     "1/3 teaspoon freshly grated nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228615/perfect-polenta-dressing/"
 }

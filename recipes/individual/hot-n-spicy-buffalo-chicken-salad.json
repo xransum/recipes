@@ -17,7 +17,11 @@
     "2 heads romaine lettuce, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165964/hot-n-spicy-buffalo-chicken-salad/"
 }

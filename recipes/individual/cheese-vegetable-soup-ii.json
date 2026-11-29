@@ -15,7 +15,11 @@
     "4 pounds processed cheese food, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15119/cheese-vegetable-soup-ii/"
 }

@@ -22,7 +22,12 @@
     "4 skinless chicken drumsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171461/chipotle-marinated-grilled-chicken/"
 }

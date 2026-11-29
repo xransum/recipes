@@ -13,7 +13,11 @@
     "Cut-up fresh fruit of choice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239553/make-it-your-way-cookie-cups/"
 }

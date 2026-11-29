@@ -8,7 +8,10 @@
     "6 large cold eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255010/soft-hard-boiled-eggs/"
 }

@@ -21,7 +21,12 @@
     "1 1/4 cups old-fashioned oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254797/fresh-fig-oatmeal-muffins/"
 }

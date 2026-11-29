@@ -16,7 +16,11 @@
     "grated Parmesan cheese for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84109/garlic-chicken-with-orzo-noodles/"
 }

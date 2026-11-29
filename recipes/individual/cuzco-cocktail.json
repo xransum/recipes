@@ -15,7 +15,11 @@
     "1 twist grapefruit peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222880/cuzco-cocktail/"
 }

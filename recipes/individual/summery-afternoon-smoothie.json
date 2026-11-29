@@ -11,7 +11,10 @@
     "3 teaspoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238069/summery-afternoon-smoothie/"
 }

@@ -16,7 +16,9 @@
     "1 (7 ounce) jar marshmallow creme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17736/sunshine-smore-cupcakes/"
 }

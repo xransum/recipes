@@ -15,7 +15,11 @@
     "1 (14.5 ounce) can chopped tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240813/north-african-beef-stew/"
 }

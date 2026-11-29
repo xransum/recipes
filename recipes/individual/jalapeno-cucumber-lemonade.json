@@ -11,7 +11,13 @@
     "1 small spear of cucumber"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "spicy",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223489/jalapeno-cucumber-lemonade/"
 }

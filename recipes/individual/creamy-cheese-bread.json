@@ -14,7 +14,11 @@
     "1 (1 pound) loaf French bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26756/creamy-cheese-bread/"
 }

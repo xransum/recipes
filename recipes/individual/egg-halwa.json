@@ -13,7 +13,10 @@
     "1/2 cup dry milk powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54799/egg-halwa/"
 }

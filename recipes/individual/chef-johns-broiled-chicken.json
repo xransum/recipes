@@ -11,7 +11,9 @@
     "salt as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238923/chef-johns-broiled-chicken/"
 }

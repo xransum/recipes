@@ -10,7 +10,9 @@
     "1/2 (12 fluid ounce) can beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21333/lobster-tails-steamed-in-beer/"
 }

@@ -24,7 +24,13 @@
     "2 tablespoons whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9603/chocolate-and-almond-biscotti/"
 }

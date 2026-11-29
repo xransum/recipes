@@ -22,7 +22,12 @@
     "Maple syrup for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "citrus",
+    "french",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/meyer-lemon-french-toast.html"
 }

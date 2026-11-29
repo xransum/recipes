@@ -14,7 +14,11 @@
     "Fresh red raspberries (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230094/raspberry-chocolate-tassies/"
 }

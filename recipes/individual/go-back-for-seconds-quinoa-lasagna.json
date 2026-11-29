@@ -24,7 +24,12 @@
     "1 ball fresh mozzarella, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246775/go-back-for-seconds-quinoa-lasagna/"
 }

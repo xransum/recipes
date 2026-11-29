@@ -17,7 +17,11 @@
     "2 pieces hard caramel or toffee candy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239034/caramel-apple-cider-with-salty-sweet/"
 }

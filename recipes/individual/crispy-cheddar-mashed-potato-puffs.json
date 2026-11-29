@@ -25,7 +25,12 @@
     "Oil, as needed for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255686/crispy-cheddar-mashed-potato-puffs/"
 }

@@ -16,7 +16,11 @@
     "1/2 avocado, mashed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18003/cucumber-sandwich/"
 }

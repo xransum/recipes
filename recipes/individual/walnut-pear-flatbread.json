@@ -19,7 +19,13 @@
     "1 firm but ripe pear, cored and cut into thin bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "nuts",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256703/walnut-pear-flatbread/"
 }

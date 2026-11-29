@@ -11,7 +11,12 @@
     "1 1/2 cups uncooked jasmine rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "coconut",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56059/asian-coconut-rice/"
 }

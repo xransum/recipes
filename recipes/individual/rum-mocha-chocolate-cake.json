@@ -27,7 +27,12 @@
     "1/2 teaspoon rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48992/rum-mocha-chocolate-cake/"
 }

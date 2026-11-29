@@ -18,7 +18,11 @@
     "Hot pepper sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244482/dixie-pork-stir-fry/"
 }

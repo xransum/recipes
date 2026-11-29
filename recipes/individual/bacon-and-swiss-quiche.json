@@ -17,7 +17,11 @@
     "1 1/2 cups shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/63410/bacon-and-swiss-quiche/"
 }

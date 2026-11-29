@@ -22,7 +22,10 @@
     "1 cup crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79566/tofu-red-onions-walnuts-and-blue-c/"
 }

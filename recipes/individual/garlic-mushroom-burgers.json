@@ -13,7 +13,11 @@
     "1 pound ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223337/garlic-mushroom-burgers/"
 }

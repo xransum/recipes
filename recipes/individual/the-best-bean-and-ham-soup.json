@@ -25,7 +25,11 @@
     "1 teaspoon kosher salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105518/the-best-bean-and-ham-soup/"
 }

@@ -22,7 +22,11 @@
     "3/4 cup sunflower seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246495/gluten-free-quinoa-bread/"
 }

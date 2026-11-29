@@ -22,7 +22,10 @@
     "1/2 cup apricot jam, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93779/rustic-autumn-fruit-tart/"
 }

@@ -22,7 +22,10 @@
     "12 orange slices for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153650/cranberry-wassail/"
 }

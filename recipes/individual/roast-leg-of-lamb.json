@@ -13,7 +13,10 @@
     "5 pounds leg of lamb"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9380/roast-leg-of-lamb/"
 }

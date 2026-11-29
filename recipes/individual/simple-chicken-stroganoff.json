@@ -15,7 +15,10 @@
     "1 (16 ounce) package egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232703/simple-chicken-stroganoff/"
 }

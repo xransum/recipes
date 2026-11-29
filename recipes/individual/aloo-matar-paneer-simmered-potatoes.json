@@ -32,7 +32,11 @@
     "2 teaspoons honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232201/aloo-matar-paneer-simmered-potatoes/"
 }

@@ -16,7 +16,10 @@
     "1 (1 pound) loaf French or Italian bread, cut into 1 inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15200/cheese-fondue/"
 }

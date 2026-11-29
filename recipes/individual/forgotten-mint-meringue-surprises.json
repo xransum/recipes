@@ -18,7 +18,9 @@
     "30 milk chocolate candy kisses (such as Hershey's Kisses)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56100/forgotten-mint-meringue-surprises/"
 }

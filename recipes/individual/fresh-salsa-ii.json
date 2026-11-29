@@ -12,7 +12,13 @@
     "1 jalapeno chile pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26788/fresh-salsa-ii/"
 }

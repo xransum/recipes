@@ -15,7 +15,11 @@
     "3/4 cup Italian salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237806/italian-quinoa-salad/"
 }

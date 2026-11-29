@@ -22,7 +22,10 @@
     "1/4 orange, juiced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247283/turkey-chorizo-loose-not-encased/"
 }

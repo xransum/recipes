@@ -16,7 +16,9 @@
     "4 (3/4 pound) venison steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233612/beer-marinated-deerelkmoose-steak/"
 }

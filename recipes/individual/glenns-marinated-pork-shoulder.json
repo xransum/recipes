@@ -27,7 +27,9 @@
     "8 pounds pork shoulder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20725/glenns-marinated-pork-shoulder/"
 }

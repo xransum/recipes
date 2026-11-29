@@ -19,7 +19,13 @@
     "1 (1 pound) package shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mexican",
+    "pasta",
+    "pumpkin",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246840/enchilada-spaghetti-squash-casserole/"
 }

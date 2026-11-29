@@ -18,7 +18,11 @@
     "4 ounces goat cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231879/eggplant-with-tomatoes-and-mint-brusc/"
 }

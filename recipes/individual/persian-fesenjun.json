@@ -13,7 +13,10 @@
     "1 (10 fluid ounce) bottle pomegranate paste or syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69299/persian-fesenjun/"
 }

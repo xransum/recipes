@@ -22,7 +22,11 @@
     "1 (16 ounce) container prepared vanilla frosting"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220797/rainbow-cupcake-cones/"
 }

@@ -23,7 +23,10 @@
     "7 cups peeled, seeded, and sliced zucchini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255009/zucchini-pie-bars/"
 }

@@ -12,7 +12,10 @@
     "1 (12 ounce) box honey graham cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92878/no-bake-peanutty-graham-treats/"
 }

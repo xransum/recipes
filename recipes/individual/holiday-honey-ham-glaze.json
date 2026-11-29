@@ -15,7 +15,11 @@
     "1 (7 pound) fully-cooked, bone-in ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214003/holiday-honey-ham-glaze/"
 }

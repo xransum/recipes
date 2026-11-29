@@ -23,7 +23,12 @@
     "3 tablespoons barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230589/bbq-bacon-wrapped-meatloaf/"
 }

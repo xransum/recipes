@@ -16,7 +16,10 @@
     "1 cup chopped fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84892/strawberry-vanilla-pancakes/"
 }

@@ -27,7 +27,12 @@
     "1/2 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/mustard-peppercorn-steak-and-arugula-salad.html"
 }

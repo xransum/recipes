@@ -14,7 +14,10 @@
     "1 cup KRAFT Shredded Three Cheese with a Touch of PHILADELPHIA"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217197/easy-chicken-and-broccoli/"
 }

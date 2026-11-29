@@ -25,7 +25,10 @@
     "8 slices provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238306/justins-honey-buffalo-chicken-wraps/"
 }

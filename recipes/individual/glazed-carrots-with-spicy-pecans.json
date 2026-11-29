@@ -19,7 +19,10 @@
     "4 (4 ounce) Libby's Sliced Carrots Vegetable Cups"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254907/glazed-carrots-with-spicy-pecans/"
 }

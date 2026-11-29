@@ -13,7 +13,10 @@
     "3 tablespoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25357/blueberry-spread/"
 }

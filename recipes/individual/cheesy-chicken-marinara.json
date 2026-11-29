@@ -15,7 +15,11 @@
     "1 (28 ounce) jar marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255902/cheesy-chicken-marinara/"
 }

@@ -13,7 +13,11 @@
     "2 cups Swanson Chicken Broth or Swanson Chicken Stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244708/rice-with-pan-roasted-corn-and-onions/"
 }

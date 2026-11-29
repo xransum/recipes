@@ -28,7 +28,10 @@
     "4 teaspoons grainy Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240695/savory-turkey-meatballs-with-tangy-mu/"
 }

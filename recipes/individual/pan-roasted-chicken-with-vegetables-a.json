@@ -22,7 +22,11 @@
     "1 teaspoon chopped fresh thyme leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244573/pan-roasted-chicken-with-vegetables-a/"
 }

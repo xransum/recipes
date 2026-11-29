@@ -15,7 +15,11 @@
     "Shoestring Onions for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "summer"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/barbecue-sloppy-joes-with-shoestring-onions.html"
 }

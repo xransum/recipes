@@ -9,7 +9,11 @@
     "1 tablespoon creamy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58820/peanut-butter-glaze/"
 }

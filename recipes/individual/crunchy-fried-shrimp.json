@@ -14,7 +14,10 @@
     "Vegetable oil (for deep frying)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216969/crunchy-fried-shrimp/"
 }

@@ -20,7 +20,9 @@
     "2 sprigs fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8999/vals-hungarian-jewish-chopped-liver/"
 }

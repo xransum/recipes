@@ -12,7 +12,13 @@
     "1 (9 inch) pie shell, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12129/easy-cheesecake-pie/"
 }

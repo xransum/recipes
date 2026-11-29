@@ -22,7 +22,11 @@
     "1 bay leaf, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246233/remoulade-sauce-with-horseradish/"
 }

@@ -12,7 +12,11 @@
     "freshly ground mixed peppercorns to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158144/spicy-red-beans-with-fennel-seed/"
 }

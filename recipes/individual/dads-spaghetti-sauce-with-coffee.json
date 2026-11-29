@@ -20,7 +20,12 @@
     "1 cup hot water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218227/dads-spaghetti-sauce-with-coffee/"
 }

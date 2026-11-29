@@ -20,7 +20,11 @@
     "8 slices whole wheat bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223090/maggies-spicy-tuna-sandwich/"
 }

@@ -26,7 +26,12 @@
     "3 hard-cooked eggs, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "salad",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13169/potato-salad-soup/"
 }

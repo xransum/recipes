@@ -25,7 +25,12 @@
     "1 Tbs. honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/olive-oil-almond-cake.html"
 }

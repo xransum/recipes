@@ -17,7 +17,10 @@
     "1 (9 inch) unbaked pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18528/shoofly-pie-iv/"
 }

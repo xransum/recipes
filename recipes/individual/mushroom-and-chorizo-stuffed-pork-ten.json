@@ -17,7 +17,11 @@
     "1 small chorizo sausage, thinly sliced, slices cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236663/mushroom-and-chorizo-stuffed-pork-ten/"
 }

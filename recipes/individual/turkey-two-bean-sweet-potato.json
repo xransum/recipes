@@ -32,7 +32,13 @@
     "Grated Monterey jack cheese and diced avocado for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/turkey-two-bean-sweet-potato.html"
 }

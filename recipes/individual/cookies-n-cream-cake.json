@@ -19,7 +19,12 @@
     "12 chocolate sandwich cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7749/cookies-n-cream-cake/"
 }

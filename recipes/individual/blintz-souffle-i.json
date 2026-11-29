@@ -34,7 +34,9 @@
     "1 pound strawberries, hulled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212821/blintz-souffle-i/"
 }

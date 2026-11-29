@@ -18,7 +18,12 @@
     "3/4 pound sliced roast beef, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mushroom",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234082/philly-cheese-steak-soup/"
 }

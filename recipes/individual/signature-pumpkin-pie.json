@@ -14,7 +14,11 @@
     "Vanilla Whipped Cream (recipe follows) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229767/signature-pumpkin-pie/"
 }

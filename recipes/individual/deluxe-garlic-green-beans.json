@@ -12,7 +12,10 @@
     "1 tablespoon chicken bouillon granules"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244169/deluxe-garlic-green-beans/"
 }

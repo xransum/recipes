@@ -23,7 +23,10 @@
     "3 teaspoons chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19505/shrimp-creole-ii/"
 }

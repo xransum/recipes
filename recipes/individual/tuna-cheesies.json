@@ -22,7 +22,9 @@
     "6 slices fresh tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85364/tuna-cheesies/"
 }

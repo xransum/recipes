@@ -21,7 +21,12 @@
     "2 cups fresh blackberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214216/pork-chops-with-blackberry-port-sauce/"
 }

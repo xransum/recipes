@@ -12,7 +12,10 @@
     "1/2 cup shredded provolone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58431/buffalo-chicken-rolls/"
 }

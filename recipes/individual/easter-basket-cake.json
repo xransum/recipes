@@ -15,7 +15,13 @@
     "1 (14 ounce) package candy-coated chocolate pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22704/easter-basket-cake/"
 }

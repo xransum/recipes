@@ -25,7 +25,10 @@
     "1 (6 ounce) package rye croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220511/creamy-reuben-soup/"
 }

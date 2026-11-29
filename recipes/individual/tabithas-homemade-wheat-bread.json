@@ -19,7 +19,11 @@
     "1 teaspoon cocoa powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42834/tabithas-homemade-wheat-bread/"
 }

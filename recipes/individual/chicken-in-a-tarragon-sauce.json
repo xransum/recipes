@@ -21,7 +21,10 @@
     "1 tablespoon sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8507/chicken-in-a-tarragon-sauce/"
 }

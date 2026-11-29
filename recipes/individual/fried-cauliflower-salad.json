@@ -20,7 +20,11 @@
     "1 cup torn lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149596/fried-cauliflower-salad/"
 }

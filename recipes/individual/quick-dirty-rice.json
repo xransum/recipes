@@ -14,7 +14,12 @@
     "1/2 cup yellow rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241489/quick-dirty-rice/"
 }

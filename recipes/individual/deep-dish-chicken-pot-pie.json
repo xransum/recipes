@@ -16,7 +16,10 @@
     "1/2 (15 ounce) package ready-to-use refrigerated pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230937/deep-dish-chicken-pot-pie/"
 }

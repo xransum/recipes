@@ -25,7 +25,11 @@
     "Additional chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141115/cajun-corn-and-crab-bisque/"
 }

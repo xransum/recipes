@@ -10,7 +10,11 @@
     "1 (21 ounce) can light blueberry pie filling, refrigerated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17985/bundt-cake-fruit-celebration/"
 }

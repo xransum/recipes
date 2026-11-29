@@ -11,7 +11,11 @@
     "1 (12 ounce) package vanilla almond bark"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237467/dirty-snowball-cookies/"
 }

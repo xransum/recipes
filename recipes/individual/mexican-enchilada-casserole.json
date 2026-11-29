@@ -23,7 +23,11 @@
     "2 cups chopped fresh tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mexican",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222010/mexican-enchilada-casserole/"
 }

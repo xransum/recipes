@@ -27,7 +27,10 @@
     "1 (8 ounce) package shredded Monterey Jack cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216706/queen-ranch-chicken/"
 }

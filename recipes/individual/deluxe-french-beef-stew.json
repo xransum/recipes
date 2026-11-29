@@ -23,7 +23,13 @@
     "1 (10 ounce) package frozen green peas, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57304/deluxe-french-beef-stew/"
 }

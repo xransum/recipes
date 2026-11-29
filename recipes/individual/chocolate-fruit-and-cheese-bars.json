@@ -19,7 +19,12 @@
     "1 (21 ounce) can apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11473/chocolate-fruit-and-cheese-bars/"
 }

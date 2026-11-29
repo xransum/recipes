@@ -20,7 +20,12 @@
     "1 pinch red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62884/white-bean-spinach-and-barley-stew/"
 }

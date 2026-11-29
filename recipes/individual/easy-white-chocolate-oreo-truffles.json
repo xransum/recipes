@@ -14,7 +14,11 @@
     "2 (6 ounce) packages white chocolate baking squares"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256078/easy-white-chocolate-oreo-truffles/"
 }

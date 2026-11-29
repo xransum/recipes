@@ -15,7 +15,10 @@
     "3/4 cup diced onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22314/fat-free-refried-beans/"
 }

@@ -17,7 +17,9 @@
     "Store-bought or Classic Barbecue Sauce, warmed, for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-brisket-sandwiches.html"
 }

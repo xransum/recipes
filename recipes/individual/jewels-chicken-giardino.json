@@ -41,7 +41,10 @@
     "1 (16 ounce) package farfalle (bow tie) pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241675/jewels-chicken-giardino/"
 }

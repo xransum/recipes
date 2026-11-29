@@ -22,7 +22,10 @@
     "1 tablespoon chopped fresh dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/48815/ukrainian-meat-filled-cabbage-rolls/"
 }

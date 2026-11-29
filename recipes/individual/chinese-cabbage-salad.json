@@ -18,7 +18,12 @@
     "1 (3 ounce) package ramen noodles, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80526/chinese-cabbage-salad/"
 }

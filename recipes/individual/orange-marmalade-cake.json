@@ -21,7 +21,12 @@
     "1/2 cup orange marmalade"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17455/orange-marmalade-cake/"
 }

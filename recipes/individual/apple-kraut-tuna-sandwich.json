@@ -12,7 +12,11 @@
     "4 slices whole wheat bread, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sandwich",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223086/apple-kraut-tuna-sandwich/"
 }

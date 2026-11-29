@@ -17,7 +17,9 @@
     "1 (16 ounce) package corn chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24846/southwestern-style-chalupas/"
 }

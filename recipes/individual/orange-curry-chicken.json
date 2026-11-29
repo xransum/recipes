@@ -19,7 +19,12 @@
     "1 tablespoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "citrus",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31995/orange-curry-chicken/"
 }

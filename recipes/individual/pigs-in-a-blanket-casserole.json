@@ -11,7 +11,10 @@
     "1 (16 ounce) package hot dogs, cut into slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240788/pigs-in-a-blanket-casserole/"
 }

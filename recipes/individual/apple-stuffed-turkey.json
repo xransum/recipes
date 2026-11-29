@@ -12,7 +12,10 @@
     "5 pounds whole unpeeled apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219477/apple-stuffed-turkey/"
 }

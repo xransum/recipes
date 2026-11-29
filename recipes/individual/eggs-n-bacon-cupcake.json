@@ -15,7 +15,14 @@
     "1 avocado - peeled, pitted and sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "cake",
+    "dessert",
+    "eggs",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134182/eggs-n-bacon-cupcake/"
 }

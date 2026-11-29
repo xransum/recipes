@@ -9,7 +9,11 @@
     "2 teaspoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215579/watermelon-milkshake/"
 }

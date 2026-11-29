@@ -16,7 +16,11 @@
     "1 1/2 teaspoons seasoning salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23997/potato-soup-mix/"
 }

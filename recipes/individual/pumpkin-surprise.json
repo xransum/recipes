@@ -16,7 +16,11 @@
     "1 (15.25 ounce) can whole kernel corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32100/pumpkin-surprise/"
 }

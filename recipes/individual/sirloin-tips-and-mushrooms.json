@@ -15,7 +15,10 @@
     "3/4 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23167/sirloin-tips-and-mushrooms/"
 }

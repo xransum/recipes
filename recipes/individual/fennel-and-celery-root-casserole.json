@@ -16,7 +16,10 @@
     "shredded aged Colby or Cheddar Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/62595/fennel-and-celery-root-casserole/"
 }

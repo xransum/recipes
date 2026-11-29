@@ -16,7 +16,11 @@
     "4 slices bacon, cooked crisp and crumbled, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241798/hash-brown-potato-pie/"
 }

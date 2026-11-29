@@ -22,7 +22,11 @@
     "4 hard-boiled eggs, peeled, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246297/jang-jorim-with-hard-boiled-eggs-kor/"
 }

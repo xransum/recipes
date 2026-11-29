@@ -16,7 +16,13 @@
     "1 (12 ounce) package soft tofu, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25753/korean-bean-curd-miso-soup/"
 }

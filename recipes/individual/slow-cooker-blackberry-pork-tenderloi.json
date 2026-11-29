@@ -19,7 +19,11 @@
     "1 cup fresh blackberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214987/slow-cooker-blackberry-pork-tenderloi/"
 }

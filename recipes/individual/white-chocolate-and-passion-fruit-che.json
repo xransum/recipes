@@ -24,7 +24,14 @@
     "6 passion fruit, pulp removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34029/white-chocolate-and-passion-fruit-che/"
 }

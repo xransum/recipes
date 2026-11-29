@@ -22,7 +22,11 @@
     "4 ounces Gorgonzola cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71916/chicken-livers-with-gorgonzola-polent/"
 }

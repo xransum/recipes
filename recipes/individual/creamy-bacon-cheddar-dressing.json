@@ -14,7 +14,11 @@
     "1 ½ cups milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24547/creamy-bacon-cheddar-dressing/"
 }

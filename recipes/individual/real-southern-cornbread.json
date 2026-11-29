@@ -18,7 +18,10 @@
     "1/4 cup corn oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7192/real-southern-cornbread/"
 }

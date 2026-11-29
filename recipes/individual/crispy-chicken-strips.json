@@ -13,7 +13,10 @@
     "1 pound boneless, skinless chicken breast tenders"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84845/crispy-chicken-strips/"
 }

@@ -15,7 +15,11 @@
     "4 cups chopped fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "healthy",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231151/amazingly-good-and-healthy-tuna-salad/"
 }

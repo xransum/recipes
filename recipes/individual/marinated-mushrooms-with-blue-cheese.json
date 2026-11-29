@@ -16,7 +16,11 @@
     "2 cups fresh mushrooms, stems removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23959/marinated-mushrooms-with-blue-cheese/"
 }

@@ -23,7 +23,13 @@
     "1 cup chopped fresh tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "grilled",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19929/grilled-stuffed-swordfish/"
 }

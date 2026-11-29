@@ -32,7 +32,11 @@
     "1 (10 ounce) can refrigerated biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219163/chef-johns-chicken-and-biscuits/"
 }

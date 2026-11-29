@@ -16,7 +16,12 @@
     "1 (1.75 ounce) package chocolate sprinkles (jimmies)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16787/refrigerator-cookies-with-chocolate-s/"
 }

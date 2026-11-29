@@ -15,7 +15,11 @@
     "1/2 tablespoon dried minced onion (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11819/spaghetti-with-corned-beef/"
 }

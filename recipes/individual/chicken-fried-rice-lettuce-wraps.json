@@ -22,7 +22,12 @@
     "Chopped peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246396/chicken-fried-rice-lettuce-wraps/"
 }

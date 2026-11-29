@@ -18,7 +18,12 @@
     "1 cup mashed banana"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "healthy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230519/healthy-banana-chocolate-chip-oat-muf/"
 }

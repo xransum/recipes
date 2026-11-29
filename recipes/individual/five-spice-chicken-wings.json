@@ -19,7 +19,10 @@
     "2 limes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60617/five-spice-chicken-wings/"
 }

@@ -21,7 +21,12 @@
     "3 (6 ounce) cans tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233348/wedding-gift-spaghetti-sauce/"
 }

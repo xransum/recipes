@@ -19,7 +19,10 @@
     "1 (15 ounce) can crushed pineapple with juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7673/crushed-pineapple-fruitcake/"
 }

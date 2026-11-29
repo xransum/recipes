@@ -15,7 +15,11 @@
     "1 slice Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223097/ellies-fresh-vegetable-sandwich/"
 }

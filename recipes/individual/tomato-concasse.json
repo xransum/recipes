@@ -12,7 +12,11 @@
     "3 tomatoes, cored"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229446/tomato-concasse/"
 }

@@ -23,7 +23,11 @@
     "1/2 pound white fish, cut into small chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83270/russells-fish-stew/"
 }

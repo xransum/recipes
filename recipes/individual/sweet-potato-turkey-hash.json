@@ -15,7 +15,10 @@
     "2 cups chopped cooked turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34144/sweet-potato-turkey-hash/"
 }

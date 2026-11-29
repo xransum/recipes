@@ -17,7 +17,11 @@
     "2 roasted red peppers, sliced into strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/201117/turkey-avocado-panini/"
 }

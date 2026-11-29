@@ -15,7 +15,12 @@
     "1 pound lean ground lamb"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "lamb",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141546/pampered-pooch-rice-and-lamb-casserol/"
 }

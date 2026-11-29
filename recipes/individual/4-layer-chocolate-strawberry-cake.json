@@ -17,7 +17,13 @@
     "1 (16 ounce) package ripe strawberries, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256362/4-layer-chocolate-strawberry-cake/"
 }

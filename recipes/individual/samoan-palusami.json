@@ -11,7 +11,10 @@
     "2 (10 ounce) cans coconut milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "coconut"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149546/samoan-palusami/"
 }

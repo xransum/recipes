@@ -20,7 +20,12 @@
     "3 cups whipped heavy cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25001/old-fashioned-german-cheesecake/"
 }

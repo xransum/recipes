@@ -16,7 +16,13 @@
     "1 (5.5 ounce) package Knorr Rice Sides™ - Beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "quick",
+    "rice",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255581/quick-italian-rice-soup/"
 }

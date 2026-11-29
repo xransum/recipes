@@ -23,7 +23,11 @@
     "1 recipe Chinese Steamed Buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7031/chinese-steamed-buns-with-meat-fillin/"
 }

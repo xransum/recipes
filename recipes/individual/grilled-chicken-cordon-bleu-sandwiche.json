@@ -13,7 +13,12 @@
     "1 slice deli ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15266/grilled-chicken-cordon-bleu-sandwiche/"
 }

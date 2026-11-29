@@ -19,7 +19,11 @@
     "3/4 pound Taleggio cheese, cut into 1/4-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220774/bacon-wrapped-asparagus-spears-with-t/"
 }

@@ -19,7 +19,11 @@
     "1 (5 ounce) can tuna, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18297/tuna-cheese-whirl-casserole/"
 }

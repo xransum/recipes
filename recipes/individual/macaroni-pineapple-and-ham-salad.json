@@ -16,7 +16,13 @@
     "1/2 onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fruit",
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235106/macaroni-pineapple-and-ham-salad/"
 }

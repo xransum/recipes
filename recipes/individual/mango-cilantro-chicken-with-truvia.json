@@ -29,7 +29,11 @@
     "Non-stick cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "coconut",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229474/mango-cilantro-chicken-with-truvia/"
 }

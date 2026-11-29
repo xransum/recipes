@@ -14,7 +14,11 @@
     "Sea salt for finishing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247409/salted-caramel-pretzel-roll-bite/"
 }

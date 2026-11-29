@@ -28,7 +28,11 @@
     "2 pounds medium shrimp, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219991/cajun-shrimp-with-tangy-peach-sauce/"
 }

@@ -16,7 +16,11 @@
     "3/4 cup crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165525/pear-and-blue-cheese-pastry-triangles/"
 }

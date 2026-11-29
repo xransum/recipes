@@ -24,7 +24,11 @@
     "6 ounces Brie cheese, torn into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234910/roast-beef-subs-with-balsamic-onions/"
 }

@@ -20,7 +20,12 @@
     "4 slices bacon, cooked and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "sandwich",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240531/blt-salad-with-sweet-onion-vinaigrett/"
 }

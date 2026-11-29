@@ -25,7 +25,11 @@
     "1 tablespoon grated Parmigiano-Reggiano cheese, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244686/summer-vegetable-cavatelli-with-fresh/"
 }

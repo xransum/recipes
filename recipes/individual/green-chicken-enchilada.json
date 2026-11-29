@@ -13,7 +13,10 @@
     "1 (19 ounce) can green enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74188/green-chicken-enchilada/"
 }

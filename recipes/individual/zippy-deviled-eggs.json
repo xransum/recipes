@@ -11,7 +11,10 @@
     "1 tablespoon hot yellow pepper sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233256/zippy-deviled-eggs/"
 }

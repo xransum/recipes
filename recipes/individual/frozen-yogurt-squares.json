@@ -10,7 +10,10 @@
     "4 cups plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218572/frozen-yogurt-squares/"
 }

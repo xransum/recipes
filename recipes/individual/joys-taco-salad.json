@@ -25,7 +25,12 @@
     "1 (14.5 ounce) package corn tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14255/joys-taco-salad/"
 }

@@ -10,7 +10,13 @@
     "1 (21 ounce) can lemon pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143012/easy-lemon-bars-for-junior-chefs/"
 }

@@ -13,7 +13,9 @@
     "2 (3.5 ounce) packages microwave popcorn, popped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218331/caramel-popcorn-with-marshmallow/"
 }

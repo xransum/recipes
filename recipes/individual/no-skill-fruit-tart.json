@@ -18,7 +18,11 @@
     "1 cup fresh blackberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89417/no-skill-fruit-tart/"
 }

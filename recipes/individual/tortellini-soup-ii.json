@@ -15,7 +15,12 @@
     "3 cups shredded cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18206/tortellini-soup-ii/"
 }

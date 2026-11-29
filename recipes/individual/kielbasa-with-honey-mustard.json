@@ -12,7 +12,9 @@
     "8 ounces honey mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14928/kielbasa-with-honey-mustard/"
 }

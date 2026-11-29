@@ -19,7 +19,10 @@
     "24 small chocolate eggs, unwrapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42098/easter-surprise-cupcakes/"
 }

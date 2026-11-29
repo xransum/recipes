@@ -26,7 +26,13 @@
     "2 large DOLE Green Onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "pork",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217301/grilled-chicken-with-wilted-slaw/"
 }

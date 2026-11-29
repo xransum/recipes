@@ -16,7 +16,11 @@
     "1 tablespoon red bell pepper, cut into very fine matchsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216437/cream-of-brie-soup/"
 }

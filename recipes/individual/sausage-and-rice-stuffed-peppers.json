@@ -21,7 +21,10 @@
     "3 cups uncooked instant rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23517/sausage-and-rice-stuffed-peppers/"
 }

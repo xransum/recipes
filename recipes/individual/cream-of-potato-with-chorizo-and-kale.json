@@ -22,7 +22,13 @@
     "1/4 cup light cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234866/cream-of-potato-with-chorizo-and-kale/"
 }

@@ -22,7 +22,10 @@
     "Suggested condiments: fat-free sour cream, salsa, chopped green onions, chopped fresh cilantro and lime wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/ancho-chili-fajitas.html"
 }

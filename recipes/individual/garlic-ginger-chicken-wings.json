@@ -24,7 +24,11 @@
     "1 tablespoon soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "garlic"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219106/garlic-ginger-chicken-wings/"
 }

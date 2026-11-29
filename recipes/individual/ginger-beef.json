@@ -21,7 +21,9 @@
     "1 quart water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38113/ginger-beef/"
 }

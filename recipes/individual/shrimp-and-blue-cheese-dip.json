@@ -14,7 +14,11 @@
     "2 ounces crumbled blue cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/164066/shrimp-and-blue-cheese-dip/"
 }

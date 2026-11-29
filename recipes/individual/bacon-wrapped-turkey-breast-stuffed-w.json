@@ -16,7 +16,11 @@
     "12 slices reduced-sodium bacon, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245050/bacon-wrapped-turkey-breast-stuffed-w/"
 }

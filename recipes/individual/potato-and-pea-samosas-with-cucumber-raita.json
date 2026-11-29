@@ -41,7 +41,11 @@
     "Canola oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "potato",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/potato-and-pea-samosas-with-cucumber-raita.html"
 }

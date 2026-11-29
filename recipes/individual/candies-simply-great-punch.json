@@ -9,7 +9,10 @@
     "1/2 gallon French vanilla ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32684/candies-simply-great-punch/"
 }

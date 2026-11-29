@@ -19,7 +19,12 @@
     "1 cup vanilla nonfat yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239453/baked-apple-crisp/"
 }

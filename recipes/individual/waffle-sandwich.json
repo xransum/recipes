@@ -12,7 +12,12 @@
     "1/2 teaspoon cinnamon-sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "dessert",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239298/waffle-sandwich/"
 }

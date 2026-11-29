@@ -28,7 +28,11 @@
     "1 pound tilapia fillets, cut into chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69274/turkish-fish-stew/"
 }

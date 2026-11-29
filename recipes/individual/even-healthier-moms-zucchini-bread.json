@@ -19,7 +19,10 @@
     "2 cups shredded zucchini"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239726/even-healthier-moms-zucchini-bread/"
 }

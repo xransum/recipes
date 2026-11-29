@@ -18,7 +18,13 @@
     "Grated Parmesan cheese for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241975/one-pot-spinach-mushroom-lasagna/"
 }

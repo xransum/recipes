@@ -16,7 +16,11 @@
     "6 baking apples - cored, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219291/easy-upside-down-russian-biskvit-with/"
 }

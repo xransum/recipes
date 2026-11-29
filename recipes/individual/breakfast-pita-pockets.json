@@ -13,7 +13,11 @@
     "1 pita bread, cut in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/43374/breakfast-pita-pockets/"
 }

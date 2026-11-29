@@ -19,7 +19,11 @@
     "1/2 cup shredded Monterey Jack cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15840/chicken-tortilla-soup-v/"
 }

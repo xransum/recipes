@@ -17,7 +17,11 @@
     "1/2 cup evaporated skim milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15680/yukon-gold-mashed-potatoes-with-roast/"
 }

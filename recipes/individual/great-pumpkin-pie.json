@@ -20,7 +20,11 @@
     "1  frozen deep-dish prepared pie crust, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229588/great-pumpkin-pie/"
 }

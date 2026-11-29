@@ -19,7 +19,10 @@
     "3 tablespoons tomato paste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204159/taiwanese-style-oxtail-stew/"
 }

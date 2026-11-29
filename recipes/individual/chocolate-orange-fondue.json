@@ -11,7 +11,11 @@
     "1 teaspoon orange liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83146/chocolate-orange-fondue/"
 }

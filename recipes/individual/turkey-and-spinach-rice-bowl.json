@@ -19,7 +19,11 @@
     "1 tablespoon toasted sesame seeds (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242498/turkey-and-spinach-rice-bowl/"
 }

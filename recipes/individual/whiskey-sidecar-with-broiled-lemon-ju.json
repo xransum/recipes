@@ -15,7 +15,12 @@
     "ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254248/whiskey-sidecar-with-broiled-lemon-ju/"
 }

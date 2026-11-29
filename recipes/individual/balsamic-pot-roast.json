@@ -21,7 +21,10 @@
     "3 cups beef stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239994/balsamic-pot-roast/"
 }

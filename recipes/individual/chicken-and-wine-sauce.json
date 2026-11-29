@@ -16,7 +16,10 @@
     "1 1/4 pounds skinless, boneless chicken breast, cut into 1-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229251/chicken-and-wine-sauce/"
 }

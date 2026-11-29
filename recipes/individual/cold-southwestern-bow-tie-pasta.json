@@ -21,7 +21,13 @@
     "2 avocados - peeled, pitted, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "italian",
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231103/cold-southwestern-bow-tie-pasta/"
 }

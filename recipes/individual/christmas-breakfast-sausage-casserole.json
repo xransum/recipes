@@ -16,7 +16,12 @@
     "8 ounces mild Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9247/christmas-breakfast-sausage-casserole/"
 }

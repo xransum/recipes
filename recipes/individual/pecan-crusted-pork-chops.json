@@ -17,7 +17,10 @@
     "Italian flat leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61419/pecan-crusted-pork-chops/"
 }

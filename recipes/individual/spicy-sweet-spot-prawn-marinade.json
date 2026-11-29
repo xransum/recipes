@@ -16,7 +16,11 @@
     "24 spot prawns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236690/spicy-sweet-spot-prawn-marinade/"
 }

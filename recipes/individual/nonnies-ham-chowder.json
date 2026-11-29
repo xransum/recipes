@@ -18,7 +18,12 @@
     "2 cups cubed cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/110192/nonnies-ham-chowder/"
 }

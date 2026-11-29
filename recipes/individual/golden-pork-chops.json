@@ -14,7 +14,10 @@
     "2 (10.75 ounce) cans condensed golden mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17926/golden-pork-chops/"
 }

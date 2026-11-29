@@ -20,7 +20,9 @@
     "4 cups whole bran cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7164/honey-bran-muffins/"
 }

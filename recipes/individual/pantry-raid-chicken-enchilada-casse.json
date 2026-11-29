@@ -22,7 +22,11 @@
     "1/3 cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222014/pantry-raid-chicken-enchilada-casse/"
 }

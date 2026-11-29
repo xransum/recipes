@@ -33,7 +33,11 @@
     "8 slices Muenster cheese, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "indian",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236641/lamb-meatballs-over-tandoori-naan/"
 }

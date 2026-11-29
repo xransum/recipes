@@ -25,7 +25,11 @@
     "Salt and ground pepper to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232611/pineapple-spiced-chicken-and-rice/"
 }

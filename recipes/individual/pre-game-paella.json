@@ -15,7 +15,12 @@
     "1 (10 ounce) package refrigerated fully-cooked chicken breast strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "seafood",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177843/pre-game-paella/"
 }

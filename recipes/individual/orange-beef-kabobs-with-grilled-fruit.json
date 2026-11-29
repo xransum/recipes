@@ -22,7 +22,12 @@
     "1 tablespoon rum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214077/orange-beef-kabobs-with-grilled-fruit/"
 }

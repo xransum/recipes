@@ -9,7 +9,11 @@
     "2 (16 ounce) packages gingersnap cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234344/chocolate-covered-gingersnaps/"
 }

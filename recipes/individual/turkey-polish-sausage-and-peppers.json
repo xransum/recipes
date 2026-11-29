@@ -19,7 +19,12 @@
     "grated Parmesan cheese for topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72036/turkey-polish-sausage-and-peppers/"
 }

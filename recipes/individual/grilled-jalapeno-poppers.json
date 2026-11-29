@@ -15,7 +15,13 @@
     "8 slices bacon, cut in half crosswise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215701/grilled-jalapeno-poppers/"
 }

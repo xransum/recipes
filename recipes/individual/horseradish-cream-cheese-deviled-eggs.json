@@ -16,7 +16,11 @@
     "1 teaspoon chili powder, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236529/horseradish-cream-cheese-deviled-eggs/"
 }

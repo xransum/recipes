@@ -19,7 +19,11 @@
     "4 kalamata olives, pitted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74686/salmon-with-dijon-vinaigrette/"
 }

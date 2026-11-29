@@ -14,7 +14,11 @@
     "1 pint half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25729/cream-of-broccoli-cheese-soup-ii/"
 }

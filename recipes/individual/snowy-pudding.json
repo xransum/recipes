@@ -14,7 +14,9 @@
     "5 egg whites"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24959/snowy-pudding/"
 }

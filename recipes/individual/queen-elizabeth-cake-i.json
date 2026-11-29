@@ -25,7 +25,11 @@
     "¼ cup cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7666/queen-elizabeth-cake-i/"
 }

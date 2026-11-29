@@ -14,7 +14,13 @@
     "2 cups cold, cooked jasmine rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "eggs",
+    "fried",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237669/egg-and-vegetable-fried-rice/"
 }

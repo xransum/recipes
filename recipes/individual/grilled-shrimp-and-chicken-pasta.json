@@ -24,7 +24,14 @@
     "grated Romano cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "italian",
+    "pasta",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14585/grilled-shrimp-and-chicken-pasta/"
 }

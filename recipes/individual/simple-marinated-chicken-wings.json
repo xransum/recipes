@@ -14,7 +14,10 @@
     "24 chicken wings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218350/simple-marinated-chicken-wings/"
 }

@@ -10,7 +10,10 @@
     "2 cubes beef bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16180/low-fat-turkey-burgers/"
 }

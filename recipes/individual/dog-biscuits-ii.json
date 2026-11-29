@@ -18,7 +18,10 @@
     "1/2 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45118/dog-biscuits-ii/"
 }

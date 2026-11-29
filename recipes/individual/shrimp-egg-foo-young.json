@@ -18,7 +18,11 @@
     "2 tablespoons soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/163370/shrimp-egg-foo-young/"
 }

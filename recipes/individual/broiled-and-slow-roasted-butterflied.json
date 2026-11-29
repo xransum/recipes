@@ -19,7 +19,11 @@
     "Minced fresh parsley, cilantro or mint (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "lamb",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77005/broiled-and-slow-roasted-butterflied/"
 }

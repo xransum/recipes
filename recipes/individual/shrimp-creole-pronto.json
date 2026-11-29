@@ -20,7 +20,9 @@
     "1 (10 ounce) package egg noodles, cooked, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103307/shrimp-creole-pronto/"
 }

@@ -26,7 +26,11 @@
     "1 tablespoon barbeque sauce (such as KC Masterpiece Hot 'n Spicy)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235754/burien-bisquit-and-baked-bean-bowl/"
 }

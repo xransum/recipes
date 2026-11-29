@@ -17,7 +17,13 @@
     "1 (8 ounce) package yellow rice, cooked according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "rice",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214440/spicy-yellow-rice-and-smoked-sausage/"
 }

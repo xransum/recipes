@@ -21,7 +21,10 @@
     "6 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16333/guy-approved-meatloaf/"
 }

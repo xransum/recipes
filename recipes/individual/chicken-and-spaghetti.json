@@ -16,7 +16,11 @@
     "1 pound cubed processed cheese food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12057/chicken-and-spaghetti/"
 }

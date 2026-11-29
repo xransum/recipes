@@ -17,7 +17,10 @@
     "1 small whole potato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222936/smoked-beer-butt-chicken/"
 }

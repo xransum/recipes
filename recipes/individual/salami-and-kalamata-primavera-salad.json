@@ -15,7 +15,12 @@
     "1 cup Italian salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105081/salami-and-kalamata-primavera-salad/"
 }

@@ -15,7 +15,10 @@
     "3/4 teaspoon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222152/mozzarella-stuffed-leg-of-lamb/"
 }

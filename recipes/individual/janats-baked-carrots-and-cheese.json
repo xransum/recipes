@@ -24,7 +24,11 @@
     "1/2 cup dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234259/janats-baked-carrots-and-cheese/"
 }

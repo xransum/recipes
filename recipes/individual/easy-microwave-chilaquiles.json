@@ -11,7 +11,10 @@
     "12 ounces shredded queso asadero (white Mexican cheese)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67394/easy-microwave-chilaquiles/"
 }

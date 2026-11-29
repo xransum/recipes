@@ -21,7 +21,10 @@
     "1/2 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218040/slow-cooker-sloppy-swiss-steak/"
 }

@@ -16,7 +16,11 @@
     "1 1/2 ounces BAKER'S Semi-Sweet Chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235065/caramel-macchiato-tiramisu-parfaits/"
 }

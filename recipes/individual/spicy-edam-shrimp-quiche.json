@@ -21,7 +21,13 @@
     "1 (9 inch) unbaked pie shell"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "mushroom",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132578/spicy-edam-shrimp-quiche/"
 }

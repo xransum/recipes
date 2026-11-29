@@ -23,7 +23,13 @@
     "1 tablespoon black olives, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "italian",
+    "mexican",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17368/mexican-pizza-i/"
 }

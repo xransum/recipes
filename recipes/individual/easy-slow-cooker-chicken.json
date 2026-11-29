@@ -12,7 +12,11 @@
     "1 cup white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8631/easy-slow-cooker-chicken/"
 }

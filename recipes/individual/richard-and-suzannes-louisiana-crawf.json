@@ -18,7 +18,11 @@
     "1 bunch green onions, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159720/richard-and-suzannes-louisiana-crawf/"
 }

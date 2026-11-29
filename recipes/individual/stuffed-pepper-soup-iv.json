@@ -18,7 +18,11 @@
     "1 cup white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13378/stuffed-pepper-soup-iv/"
 }

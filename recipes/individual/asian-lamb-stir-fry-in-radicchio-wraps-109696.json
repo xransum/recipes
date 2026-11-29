@@ -3,7 +3,11 @@
   "directions": [],
   "ingredients": [],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "lamb",
+    "stir-fry"
+  ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/asian-lamb-stir-fry-in-radicchio-wraps-109696"
 }

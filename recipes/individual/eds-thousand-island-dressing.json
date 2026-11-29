@@ -17,7 +17,11 @@
     "2 hard-boiled eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237511/eds-thousand-island-dressing/"
 }

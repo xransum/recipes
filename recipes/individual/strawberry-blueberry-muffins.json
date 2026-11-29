@@ -18,7 +18,10 @@
     "2 tablespoons strawberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233223/strawberry-blueberry-muffins/"
 }

@@ -22,7 +22,11 @@
     "1 pinch herbes de Provence, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228592/spinach-quiche-with-chicken/"
 }

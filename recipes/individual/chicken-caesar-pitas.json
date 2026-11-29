@@ -25,7 +25,10 @@
     "1 (10 ounce) package (6-inch) pocket pita bread, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141208/chicken-caesar-pitas/"
 }

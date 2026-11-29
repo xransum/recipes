@@ -20,7 +20,10 @@
     "1 cup orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6977/cracklin-bread-i/"
 }

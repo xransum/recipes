@@ -16,7 +16,12 @@
     "1/2 cup apple brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75794/smoked-sausage-and-apple-bake/"
 }

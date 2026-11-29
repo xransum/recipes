@@ -23,7 +23,9 @@
     "2/3 cup white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142127/streamline-hungarian-torte/"
 }

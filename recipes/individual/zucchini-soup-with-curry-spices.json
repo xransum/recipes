@@ -27,7 +27,12 @@
     "4 cinnamon sticks (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232095/zucchini-soup-with-curry-spices/"
 }

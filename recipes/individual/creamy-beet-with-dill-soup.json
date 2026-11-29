@@ -25,7 +25,10 @@
     "Garnish: chopped hard-cooked egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77933/creamy-beet-with-dill-soup/"
 }

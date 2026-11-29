@@ -16,7 +16,9 @@
     "1 (14.5 ounce) can cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231336/amish-poor-mans-steak/"
 }

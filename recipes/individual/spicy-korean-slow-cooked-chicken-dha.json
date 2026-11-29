@@ -19,7 +19,12 @@
     "1/3 cup water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141714/spicy-korean-slow-cooked-chicken-dha/"
 }

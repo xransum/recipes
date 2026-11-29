@@ -13,7 +13,10 @@
     "2 (8 ounce) jars jumbo or extra large olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87072/cheese-stuffed-olives/"
 }

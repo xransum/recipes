@@ -25,7 +25,12 @@
     "1 pound spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17117/divine-spaghetti-sauce/"
 }

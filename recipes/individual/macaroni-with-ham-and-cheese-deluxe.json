@@ -24,7 +24,11 @@
     "6 ounces shredded sharp white Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220967/macaroni-with-ham-and-cheese-deluxe/"
 }

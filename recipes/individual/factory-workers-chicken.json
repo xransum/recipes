@@ -11,7 +11,9 @@
     "1 (16 ounce) jar salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18105/factory-workers-chicken/"
 }

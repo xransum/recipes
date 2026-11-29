@@ -22,7 +22,10 @@
     "1 (.7 ounce) package dry Italian salad dressing mix (such as Good Seasons)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220759/artichoke-and-black-eyed-pea-salad/"
 }

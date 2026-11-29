@@ -20,7 +20,13 @@
     "1 1/2 cups blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237252/coconut-blueberry-baked-oatmeal/"
 }

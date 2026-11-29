@@ -16,7 +16,11 @@
     "5 large potatoes, peeled and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8810/chicken-and-dumplings-ii/"
 }

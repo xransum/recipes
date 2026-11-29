@@ -19,7 +19,11 @@
     "2 ounces Cheddar cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64311/stuffed-acorn-squash-ii/"
 }

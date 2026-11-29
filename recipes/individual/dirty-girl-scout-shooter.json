@@ -9,7 +9,9 @@
     "1 fluid ounce creme de menthe liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241490/dirty-girl-scout-shooter/"
 }

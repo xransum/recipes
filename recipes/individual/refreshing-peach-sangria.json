@@ -15,7 +15,12 @@
     "3 seedless green grapes, frozen"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232632/refreshing-peach-sangria/"
 }

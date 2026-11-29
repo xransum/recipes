@@ -19,7 +19,11 @@
     "1 cup chopped cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240360/home-style-beef-stew/"
 }

@@ -13,7 +13,11 @@
     "4 wooden skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229533/ham-and-cheese-skewers-with-crunchy-m/"
 }

@@ -32,7 +32,14 @@
     "2 1/4 pounds pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "mushroom",
+    "pork",
+    "roasted",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168201/roasted-pork-chops-with-tomatoes-mus/"
 }

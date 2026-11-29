@@ -16,7 +16,10 @@
     "1 tablespoon ketchup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24006/deviled-chicken-ii/"
 }

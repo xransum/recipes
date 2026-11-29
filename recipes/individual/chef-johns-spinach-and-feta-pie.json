@@ -21,7 +21,11 @@
     "3 ounces crumbled feta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235718/chef-johns-spinach-and-feta-pie/"
 }

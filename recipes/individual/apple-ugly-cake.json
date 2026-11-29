@@ -18,7 +18,12 @@
     "4 cups chopped, peeled apple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76650/apple-ugly-cake/"
 }

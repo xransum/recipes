@@ -22,7 +22,11 @@
     "10 grinds cracked black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223241/creamy-curried-root-vegetable-soup/"
 }

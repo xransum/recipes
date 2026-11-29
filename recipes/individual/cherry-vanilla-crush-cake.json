@@ -16,7 +16,12 @@
     "1 (8 ounce) container frozen whipped dessert topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229714/cherry-vanilla-crush-cake/"
 }

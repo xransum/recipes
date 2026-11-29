@@ -16,7 +16,10 @@
     "1 1/2 cups uncooked jasmine rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255115/hatch-chile-dirty-rice/"
 }

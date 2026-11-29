@@ -25,7 +25,12 @@
     "1/4 teaspoon freshly grated nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232277/creamy-chicken-gnocchi-soup/"
 }

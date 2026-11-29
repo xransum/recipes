@@ -11,7 +11,10 @@
     "2 slices American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/138924/dorm-room-cheesy-tuna-and-noodles/"
 }

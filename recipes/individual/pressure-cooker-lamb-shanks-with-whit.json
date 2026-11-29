@@ -28,7 +28,11 @@
     "1/4 cup chopped Italian flat leaf parsley, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214168/pressure-cooker-lamb-shanks-with-whit/"
 }

@@ -27,7 +27,9 @@
     "1 clove crushed garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19856/barbequed-ribs/"
 }

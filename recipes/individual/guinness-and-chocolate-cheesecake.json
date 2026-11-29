@@ -25,7 +25,13 @@
     "1 (1 ounce) square semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61410/guinness-and-chocolate-cheesecake/"
 }

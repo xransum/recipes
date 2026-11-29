@@ -23,7 +23,10 @@
     "1 teaspoon sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176235/hunan-style-chicken/"
 }

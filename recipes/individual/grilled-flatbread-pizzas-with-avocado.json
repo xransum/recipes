@@ -31,7 +31,17 @@
     "Reynolds Wrap Aluminum Foil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "bread",
+    "cheese",
+    "grilled",
+    "italian",
+    "pizza",
+    "sauce",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247444/grilled-flatbread-pizzas-with-avocado/"
 }

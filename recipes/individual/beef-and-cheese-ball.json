@@ -12,7 +12,10 @@
     "1 teaspoon onion juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14910/beef-and-cheese-ball/"
 }

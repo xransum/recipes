@@ -13,7 +13,10 @@
     "6 cups Boston lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223264/shrimp-and-pea-salad/"
 }

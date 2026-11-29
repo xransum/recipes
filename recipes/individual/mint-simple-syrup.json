@@ -10,7 +10,11 @@
     "1 cup fresh mint leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247478/mint-simple-syrup/"
 }

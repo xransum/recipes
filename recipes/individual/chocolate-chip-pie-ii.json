@@ -14,7 +14,11 @@
     "2 (1 ounce) squares unsweetened chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9127/chocolate-chip-pie-ii/"
 }

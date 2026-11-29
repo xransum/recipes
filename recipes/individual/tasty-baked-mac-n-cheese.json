@@ -22,7 +22,12 @@
     "1 (8 ounce) package shredded mild Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230283/tasty-baked-mac-n-cheese/"
 }

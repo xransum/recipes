@@ -12,7 +12,10 @@
     "2 strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236204/ultimate-fruit-smoothie/"
 }

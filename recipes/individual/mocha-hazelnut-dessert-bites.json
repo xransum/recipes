@@ -20,7 +20,12 @@
     "1 (2.25 ounce) package chopped hazelnuts (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232937/mocha-hazelnut-dessert-bites/"
 }

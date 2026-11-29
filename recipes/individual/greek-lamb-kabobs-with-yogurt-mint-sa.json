@@ -29,7 +29,13 @@
     "1 anchovy filet"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "mediterranean",
+    "mexican",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109911/greek-lamb-kabobs-with-yogurt-mint-sa/"
 }

@@ -23,7 +23,11 @@
     "Lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255976/sausage-polenta-egg-breakfast-slid/"
 }

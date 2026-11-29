@@ -16,7 +16,11 @@
     "1/2 cup shredded cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246215/creamy-chicken-chili/"
 }

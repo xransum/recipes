@@ -19,7 +19,13 @@
     "1 1/2 cups shredded cooked chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239893/cheesy-chicken-and-potato-soup/"
 }

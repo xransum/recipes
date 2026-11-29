@@ -20,7 +20,12 @@
     "1 (16 ounce) package dried orzo pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86002/orzo-delicioso/"
 }

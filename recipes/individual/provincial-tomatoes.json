@@ -15,7 +15,11 @@
     "2 tablespoons dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61562/provincial-tomatoes/"
 }

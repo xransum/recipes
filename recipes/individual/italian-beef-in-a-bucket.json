@@ -12,7 +12,10 @@
     "1 (10.5 ounce) can beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38729/italian-beef-in-a-bucket/"
 }

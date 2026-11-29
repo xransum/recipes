@@ -11,7 +11,10 @@
     "1 onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162236/stovetop-beety-ginger-chicken/"
 }

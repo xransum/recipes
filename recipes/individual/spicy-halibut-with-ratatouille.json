@@ -17,7 +17,11 @@
     "4 cups Ratatouille"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "seafood",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spicy-halibut-with-ratatouille.html"
 }

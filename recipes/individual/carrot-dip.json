@@ -22,7 +22,10 @@
     "1/4 teaspoon chipotle pepper powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242515/carrot-dip/"
 }

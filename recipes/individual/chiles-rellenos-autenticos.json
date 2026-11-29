@@ -18,7 +18,10 @@
     "2 eggs, separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232422/chiles-rellenos-autenticos/"
 }

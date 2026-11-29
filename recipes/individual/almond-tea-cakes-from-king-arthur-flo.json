@@ -23,7 +23,11 @@
     "Fresh berries or jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242468/almond-tea-cakes-from-king-arthur-flo/"
 }

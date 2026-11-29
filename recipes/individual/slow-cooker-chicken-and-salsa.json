@@ -11,7 +11,12 @@
     "1 (20 ounce) jar salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sauce",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237682/slow-cooker-chicken-and-salsa/"
 }

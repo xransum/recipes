@@ -13,7 +13,10 @@
     "1/2 cup butter, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24320/harvest-yams/"
 }

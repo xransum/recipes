@@ -21,7 +21,12 @@
     "1/2 (8 ounce) package coarsely shredded mozzarella cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229491/creamy-butternut-squash-casserole/"
 }

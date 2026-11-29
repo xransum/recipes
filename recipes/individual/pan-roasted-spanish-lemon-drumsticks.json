@@ -17,7 +17,12 @@
     "2 lemons, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256917/pan-roasted-spanish-lemon-drumsticks/"
 }

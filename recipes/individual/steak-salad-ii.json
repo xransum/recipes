@@ -14,7 +14,10 @@
     "1/2 cup creamy Ranch salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85209/steak-salad-ii/"
 }

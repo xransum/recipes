@@ -11,7 +11,14 @@
     "4 cups chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chocolate",
+    "dessert",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22731/chinese-new-year-chocolate-candy/"
 }

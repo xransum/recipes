@@ -15,7 +15,11 @@
     "1 (10 ounce) package uncooked egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58960/creamy-swiss-chicken-casserole/"
 }

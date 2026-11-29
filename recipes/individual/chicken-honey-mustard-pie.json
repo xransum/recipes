@@ -23,7 +23,10 @@
     "3 tablespoons water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12499/chicken-honey-mustard-pie/"
 }

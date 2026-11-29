@@ -24,7 +24,11 @@
     "1 cup canned lobster meat, with juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236416/danielles-seafood-chowder/"
 }

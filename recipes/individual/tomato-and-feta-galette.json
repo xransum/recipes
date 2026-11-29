@@ -26,7 +26,11 @@
     "2 tablespoons thinly sliced fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255536/tomato-and-feta-galette/"
 }

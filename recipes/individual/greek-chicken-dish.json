@@ -16,7 +16,11 @@
     "2 (16 ounce) packages penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242053/greek-chicken-dish/"
 }

@@ -14,7 +14,10 @@
     "1 hard-cooked egg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155388/daffodil-vegetable-dip/"
 }

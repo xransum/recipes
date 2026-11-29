@@ -12,7 +12,12 @@
     "1 orange, sliced into wedges (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229010/frozen-peach-slushy/"
 }

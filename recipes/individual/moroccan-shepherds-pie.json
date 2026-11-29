@@ -32,7 +32,13 @@
     "1 large egg, lightly beaten"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "lamb",
+    "mediterranean",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233779/moroccan-shepherds-pie/"
 }

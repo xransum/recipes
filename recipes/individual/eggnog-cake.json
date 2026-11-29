@@ -29,7 +29,10 @@
     "1/2 teaspoon rum flavored extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80689/eggnog-cake/"
 }

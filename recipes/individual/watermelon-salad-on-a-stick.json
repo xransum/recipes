@@ -10,7 +10,11 @@
     "8 bamboo toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238917/watermelon-salad-on-a-stick/"
 }

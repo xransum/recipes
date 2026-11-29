@@ -23,7 +23,10 @@
     "1 (45 ounce) jar traditional-flavor pasta sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223023/not-so-traditional-spaghetti-and-meat/"
 }

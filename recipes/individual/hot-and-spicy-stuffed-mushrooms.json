@@ -16,7 +16,12 @@
     "30 mushrooms, stems removed, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235078/hot-and-spicy-stuffed-mushrooms/"
 }

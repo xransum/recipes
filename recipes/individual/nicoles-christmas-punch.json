@@ -13,7 +13,12 @@
     "1 1/3 liters ginger ale, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230517/nicoles-christmas-punch/"
 }

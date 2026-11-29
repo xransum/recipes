@@ -14,7 +14,10 @@
     "2 dashes cayenne pepper hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176707/sweet-and-oh-so-spicy-kielbasa/"
 }

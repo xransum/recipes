@@ -13,7 +13,9 @@
     "1 chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20865/santa-fe-veggie-quesadillas/"
 }

@@ -15,7 +15,11 @@
     "1/4 cup canned pumpkin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229379/pumpkin-spice-oatmeal/"
 }

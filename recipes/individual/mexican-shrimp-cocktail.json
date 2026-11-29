@@ -17,7 +17,12 @@
     "1 ripe avocado - peeled, pitted and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "mexican",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87778/mexican-shrimp-cocktail/"
 }

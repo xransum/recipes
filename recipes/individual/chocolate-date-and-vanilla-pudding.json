@@ -10,7 +10,11 @@
     "1 pinch ground cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254733/chocolate-date-and-vanilla-pudding/"
 }

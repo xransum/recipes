@@ -10,7 +10,12 @@
     "1 slice Buffalo sauce-flavored Monterey jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238894/apple-and-buffalo-monterey-jack-roll/"
 }

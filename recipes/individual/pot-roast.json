@@ -21,7 +21,11 @@
     "1/2 teaspoon browning sauce (such as Gravy Master) (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232756/pot-roast/"
 }

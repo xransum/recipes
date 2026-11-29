@@ -14,7 +14,10 @@
     "1 cup Greek yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23220/greek-mussels/"
 }

@@ -14,7 +14,11 @@
     "5 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25740/meat-bones-tomato-soup/"
 }

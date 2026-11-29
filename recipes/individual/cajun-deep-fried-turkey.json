@@ -19,7 +19,10 @@
     "1 (12 pound) whole turkey, neck and giblets removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130351/cajun-deep-fried-turkey/"
 }

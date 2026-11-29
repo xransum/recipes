@@ -20,7 +20,12 @@
     "2 dashes hot pepper sauce (such as Tabasco)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235059/creamy-parmesan-sauce-for-fish/"
 }

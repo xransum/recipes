@@ -12,7 +12,11 @@
     "16 slices pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234575/grands-pepperoni-pizza-bake/"
 }

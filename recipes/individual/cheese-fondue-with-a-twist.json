@@ -18,7 +18,10 @@
     "1 loaf French bread, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/171519/cheese-fondue-with-a-twist/"
 }

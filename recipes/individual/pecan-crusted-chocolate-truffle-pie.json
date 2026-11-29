@@ -23,7 +23,13 @@
     "1 tablespoon brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "mushroom",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/102266/pecan-crusted-chocolate-truffle-pie/"
 }

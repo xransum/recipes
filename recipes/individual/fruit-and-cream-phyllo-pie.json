@@ -18,7 +18,10 @@
     "1 (21 ounce) can apple pie filling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15160/fruit-and-cream-phyllo-pie/"
 }

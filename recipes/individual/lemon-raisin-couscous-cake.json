@@ -15,7 +15,13 @@
     "2 lemons, juiced and zested"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "citrus",
+    "dessert",
+    "mediterranean",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84119/lemon-raisin-couscous-cake/"
 }

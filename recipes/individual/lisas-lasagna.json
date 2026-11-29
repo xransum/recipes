@@ -21,7 +21,12 @@
     "8  lasagne noodles, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11799/lisas-lasagna/"
 }

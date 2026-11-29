@@ -19,7 +19,10 @@
     "1 1/2 pounds cod fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16580/classic-fish-and-chips/"
 }

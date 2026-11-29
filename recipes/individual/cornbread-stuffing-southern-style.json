@@ -27,7 +27,10 @@
     "3 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21240/cornbread-stuffing-southern-style/"
 }

@@ -13,7 +13,12 @@
     "1 (7 ounce) can diced green chiles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mexican",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19425/mexican-mac-and-cheese/"
 }

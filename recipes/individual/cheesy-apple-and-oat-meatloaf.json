@@ -19,7 +19,12 @@
     "1/2 cup quick cooking oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/169613/cheesy-apple-and-oat-meatloaf/"
 }

@@ -19,7 +19,12 @@
     "2 racks lamb"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "lamb",
+    "roasted",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217788/bbq-roasted-rack-of-lamb/"
 }

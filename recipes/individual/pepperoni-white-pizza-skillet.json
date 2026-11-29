@@ -21,7 +21,12 @@
     "1 medium tomato, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235598/pepperoni-white-pizza-skillet/"
 }

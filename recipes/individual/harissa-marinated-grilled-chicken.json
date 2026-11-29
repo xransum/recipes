@@ -26,7 +26,12 @@
     "Canola oil for grilling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "indian",
+    "summer"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/harissa-marinated-grilled-chicken.html"
 }

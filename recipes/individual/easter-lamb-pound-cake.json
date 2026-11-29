@@ -23,7 +23,12 @@
     "jelly beans or other small candies, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "holiday",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84282/easter-lamb-pound-cake/"
 }

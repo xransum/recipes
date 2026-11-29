@@ -18,7 +18,10 @@
     "2 1/4 teaspoons liquid smoke flavoring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228155/dales-pulled-pork/"
 }

@@ -19,7 +19,12 @@
     "1/2 pound chorizo sausage, casings removed and crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205513/chicken-with-red-chile-sauce-and-saus/"
 }

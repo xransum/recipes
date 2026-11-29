@@ -11,7 +11,12 @@
     "1 teaspoon minced garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241074/easy-garlic-kale/"
 }

@@ -21,7 +21,11 @@
     "Grated orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238946/teriyaki-beef-bean-rice-bowls-from/"
 }

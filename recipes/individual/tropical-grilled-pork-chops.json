@@ -30,7 +30,12 @@
     "6 pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87476/tropical-grilled-pork-chops/"
 }

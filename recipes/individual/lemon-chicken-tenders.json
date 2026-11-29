@@ -19,7 +19,10 @@
     "1 1/2 teaspoons curry powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89590/lemon-chicken-tenders/"
 }

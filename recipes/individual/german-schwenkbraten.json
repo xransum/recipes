@@ -22,7 +22,9 @@
     "8 (8 ounce) boneless pork loin chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142881/german-schwenkbraten/"
 }

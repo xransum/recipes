@@ -18,7 +18,12 @@
     "freshly grated Parmesan cheese to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88690/jackies-sausage-soup/"
 }

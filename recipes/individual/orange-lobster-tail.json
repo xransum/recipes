@@ -14,7 +14,10 @@
     "2 lobster tails with shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220351/orange-lobster-tail/"
 }

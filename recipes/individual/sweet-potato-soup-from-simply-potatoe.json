@@ -15,7 +15,11 @@
     "1/2 teaspoon ground cumin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173916/sweet-potato-soup-from-simply-potatoe/"
 }

@@ -22,7 +22,11 @@
     "1 (15 ounce) package prepared double-crust pie pastry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234974/moms-chicken-pot-pie/"
 }

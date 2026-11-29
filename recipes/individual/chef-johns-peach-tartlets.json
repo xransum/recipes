@@ -18,7 +18,10 @@
     "1 (15 ounce) package refrigerated pie pastry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237237/chef-johns-peach-tartlets/"
 }

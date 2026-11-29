@@ -23,7 +23,10 @@
     "Paprika for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/crostini-with-steak-and-horseradish-cream.html"
 }

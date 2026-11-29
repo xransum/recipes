@@ -18,7 +18,10 @@
     "12 sandwich buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219941/big-game-grape-jelly-barbeque-ham-san/"
 }

@@ -12,7 +12,11 @@
     "12 fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15647/giant-strawberries-with-raspberry-dip/"
 }

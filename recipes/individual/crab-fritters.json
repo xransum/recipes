@@ -18,7 +18,9 @@
     "1 pound cooked lump crabmeat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161841/crab-fritters/"
 }

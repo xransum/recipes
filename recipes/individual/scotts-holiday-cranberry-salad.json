@@ -28,7 +28,11 @@
     "1 sprig fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "holiday",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245830/scotts-holiday-cranberry-salad/"
 }

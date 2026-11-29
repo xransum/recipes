@@ -23,7 +23,11 @@
     "1 cup chopped sweet onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244140/creamy-coq-au-vin-blanc/"
 }

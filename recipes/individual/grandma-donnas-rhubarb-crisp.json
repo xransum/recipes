@@ -22,7 +22,10 @@
     "1/2 teaspoon ground allspice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242076/grandma-donnas-rhubarb-crisp/"
 }

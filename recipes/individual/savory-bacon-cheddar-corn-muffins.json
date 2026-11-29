@@ -16,7 +16,10 @@
     "1/2 cup cooked, crumbled bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221280/savory-bacon-cheddar-corn-muffins/"
 }

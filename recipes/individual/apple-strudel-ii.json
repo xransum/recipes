@@ -23,7 +23,9 @@
     "1 3/4 cups white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19568/apple-strudel-ii/"
 }

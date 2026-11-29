@@ -12,7 +12,11 @@
     "8 wooden craft sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223562/frozen-blueberry-yogurt-pops/"
 }

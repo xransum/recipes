@@ -30,7 +30,10 @@
     "Steamed rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-with-ginger-and-caramelized-onions.html"
 }

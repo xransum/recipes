@@ -20,7 +20,11 @@
     "2 cups frozen cut green beans, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239902/no-yolks-lamb-stew/"
 }

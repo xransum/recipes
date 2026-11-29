@@ -16,7 +16,11 @@
     "1 (28 ounce) jar marinara sauce, heated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254865/italian-sausage-penne/"
 }

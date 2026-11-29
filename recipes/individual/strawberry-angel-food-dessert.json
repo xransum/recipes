@@ -14,7 +14,11 @@
     "1 (18 ounce) jar strawberry glaze"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22137/strawberry-angel-food-dessert/"
 }

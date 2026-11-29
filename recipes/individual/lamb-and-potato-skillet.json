@@ -22,7 +22,12 @@
     "1/2 head cabbage, cored and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "mushroom",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176704/lamb-and-potato-skillet/"
 }

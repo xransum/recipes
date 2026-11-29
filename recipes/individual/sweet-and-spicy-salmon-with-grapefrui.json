@@ -28,7 +28,13 @@
     "1 jalapeno pepper, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "mexican",
+    "sauce",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236475/sweet-and-spicy-salmon-with-grapefrui/"
 }

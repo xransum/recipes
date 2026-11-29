@@ -13,7 +13,11 @@
     "1 (4 ounce) can chopped green chilies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221194/baked-ham-and-cheese-appetizer/"
 }

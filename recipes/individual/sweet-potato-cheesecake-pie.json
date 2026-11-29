@@ -34,7 +34,13 @@
     "1 vanilla bean"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256450/sweet-potato-cheesecake-pie/"
 }

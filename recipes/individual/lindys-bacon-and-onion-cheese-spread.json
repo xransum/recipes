@@ -12,7 +12,11 @@
     "1/2 bunch green onions, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218925/lindys-bacon-and-onion-cheese-spread/"
 }

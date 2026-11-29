@@ -19,7 +19,11 @@
     "1 (15 ounce) can white kidney beans (cannellini), undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220041/pasta-e-fagioli/"
 }

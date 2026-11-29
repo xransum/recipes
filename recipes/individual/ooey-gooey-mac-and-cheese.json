@@ -19,7 +19,11 @@
     "1 pound cooked elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245651/ooey-gooey-mac-and-cheese/"
 }

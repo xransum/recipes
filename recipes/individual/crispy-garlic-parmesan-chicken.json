@@ -15,7 +15,14 @@
     "Hot cooked pasta or mashed potatoes (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "fried",
+    "garlic",
+    "italian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228598/crispy-garlic-parmesan-chicken/"
 }

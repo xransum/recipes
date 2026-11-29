@@ -13,7 +13,11 @@
     "24 Bing cherries with stems"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100321/chocolate-dipped-bing-cherries/"
 }

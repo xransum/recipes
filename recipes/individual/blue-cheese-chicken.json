@@ -15,7 +15,10 @@
     "3 cups cooked white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236382/blue-cheese-chicken/"
 }

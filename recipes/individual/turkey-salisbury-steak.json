@@ -21,7 +21,10 @@
     "3 tablespoons brown gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235752/turkey-salisbury-steak/"
 }

@@ -19,7 +19,12 @@
     "1 lemon, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "french",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/257182/salmon-in-orange-dijon-cream-sauce/"
 }

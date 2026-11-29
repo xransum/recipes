@@ -33,23 +33,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Ice Cream Machine",
-    "Chocolate",
-    "Egg",
-    "Dessert",
-    "Freeze/Chill",
-    "Kid-Friendly",
-    "Frozen Dessert",
-    "Macadamia Nut",
-    "Kahlúa",
-    "Gourmet",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "chocolate",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/macadamia-nut-and-bittersweet-chocolate-ice-cream-bombe-with-macadamia-nut-praline-11092"

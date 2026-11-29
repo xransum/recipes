@@ -11,7 +11,10 @@
     "13 cubes ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215119/maxs-fresh-fruit-smoothie/"
 }

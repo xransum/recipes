@@ -18,7 +18,12 @@
     "4 cups fresh corn kernels"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "mexican",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213703/sweet-mexican-corn-cake/"
 }

@@ -24,7 +24,10 @@
     "1/2 cup pecans, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237078/zucchini-bread-with-truvia-baking/"
 }

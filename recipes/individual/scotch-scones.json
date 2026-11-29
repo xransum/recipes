@@ -16,7 +16,9 @@
     "¼ cup milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90053/scotch-scones/"
 }

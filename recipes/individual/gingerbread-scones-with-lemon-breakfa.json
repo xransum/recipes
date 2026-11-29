@@ -29,7 +29,11 @@
     "2 tablespoons frozen lemonade concentrate, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255884/gingerbread-scones-with-lemon-breakfa/"
 }

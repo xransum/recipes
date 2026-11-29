@@ -18,7 +18,11 @@
     "8 ounces sliced fresh mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38838/sassy-steak-marinade-and-sauce/"
 }

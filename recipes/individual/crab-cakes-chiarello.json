@@ -22,7 +22,9 @@
     "1 1/2 teaspoons seafood seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215950/crab-cakes-chiarello/"
 }

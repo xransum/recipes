@@ -11,7 +11,9 @@
     "2 pints fresh raspberries (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20322/zabaglione/"
 }

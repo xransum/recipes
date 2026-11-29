@@ -25,7 +25,13 @@
     "1 cup quartered cherry tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sandwich",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220180/chef-johns-ultimate-steak-sandwich/"
 }

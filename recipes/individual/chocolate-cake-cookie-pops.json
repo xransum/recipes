@@ -22,7 +22,13 @@
     "1 (1 ounce) square chocolate, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256161/chocolate-cake-cookie-pops/"
 }

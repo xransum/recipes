@@ -18,7 +18,12 @@
     "1 pound dried black-eyed peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237199/slow-cooker-black-eyed-pea-and-sausag/"
 }

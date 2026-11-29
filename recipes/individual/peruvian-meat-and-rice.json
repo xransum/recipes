@@ -21,7 +21,11 @@
     "2 cups hot cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236444/peruvian-meat-and-rice/"
 }

@@ -17,7 +17,11 @@
     "1 (8 ounce) package Cheddar cheese, cut into small cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221133/bacon-ranch-macaroni-salad/"
 }

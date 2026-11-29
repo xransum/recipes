@@ -23,7 +23,10 @@
     "3/4 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51464/apple-rosemary-pork-tenderloin/"
 }

@@ -15,7 +15,11 @@
     "1 tablespoon garam masala"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87434/grilled-fusion-pork-chops/"
 }

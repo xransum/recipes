@@ -21,7 +21,12 @@
     "Sliced tomatoes, sliced red onion, pickles and lettuce for\n  serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "french",
+    "fried",
+    "potato"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/grass-fed-beef-sliders-with-air-fried-french-fries.html"
 }

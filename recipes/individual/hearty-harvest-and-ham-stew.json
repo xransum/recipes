@@ -21,7 +21,12 @@
     "3 cups firmly packed greens, such as spinach, chard or beet tops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54365/hearty-harvest-and-ham-stew/"
 }

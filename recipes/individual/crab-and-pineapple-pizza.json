@@ -13,7 +13,12 @@
     "1 (8 ounce) package light cream cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "italian",
+    "pizza",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60834/crab-and-pineapple-pizza/"
 }

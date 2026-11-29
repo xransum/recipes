@@ -15,7 +15,10 @@
     "4 (1/2 pound) venison steaks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/126236/ancho-chile-rubbed-venison-steaks-wit/"
 }

@@ -18,7 +18,10 @@
     "1 (20 ounce) can crushed pineapple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256084/fruity-holiday-ham/"
 }

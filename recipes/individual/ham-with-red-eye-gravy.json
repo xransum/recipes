@@ -15,7 +15,10 @@
     "2/3 cup brewed coffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229271/ham-with-red-eye-gravy/"
 }

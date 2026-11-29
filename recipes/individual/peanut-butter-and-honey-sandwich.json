@@ -10,7 +10,11 @@
     "2 slices bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/199631/peanut-butter-and-honey-sandwich/"
 }

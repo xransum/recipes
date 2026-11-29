@@ -19,7 +19,9 @@
     "1 cup cornflakes cereal crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21091/swiss-green-beans/"
 }

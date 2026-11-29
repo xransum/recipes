@@ -19,7 +19,12 @@
     "1 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17790/erics-best-new-york-style-cheesecake/"
 }

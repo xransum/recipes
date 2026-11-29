@@ -20,7 +20,11 @@
     "1 tablespoon Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42158/salmon-with-dijon-cream-sauce/"
 }

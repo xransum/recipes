@@ -13,7 +13,12 @@
     "1 (1 ounce) package herb and garlic soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256006/cheesy-white-pizza-dip/"
 }

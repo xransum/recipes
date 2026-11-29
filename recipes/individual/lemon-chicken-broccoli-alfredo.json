@@ -19,7 +19,11 @@
     "Parmesan cheese, for serving (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241971/lemon-chicken-broccoli-alfredo/"
 }

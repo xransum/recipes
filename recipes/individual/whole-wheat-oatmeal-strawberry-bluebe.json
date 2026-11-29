@@ -21,7 +21,11 @@
     "1 cup fresh blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254935/whole-wheat-oatmeal-strawberry-bluebe/"
 }

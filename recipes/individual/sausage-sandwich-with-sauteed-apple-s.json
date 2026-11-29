@@ -14,7 +14,11 @@
     "1/4 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24159/sausage-sandwich-with-sauteed-apple-s/"
 }

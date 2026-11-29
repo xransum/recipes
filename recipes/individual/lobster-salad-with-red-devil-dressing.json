@@ -23,7 +23,12 @@
     "4 cups mixed salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "salad",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12773/lobster-salad-with-red-devil-dressing/"
 }

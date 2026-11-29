@@ -19,7 +19,10 @@
     "1 (8 ounce) package shredded Mexican cheese blend, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244275/shiner-bock-shredded-chicken-tacos/"
 }

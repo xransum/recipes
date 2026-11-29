@@ -24,7 +24,10 @@
     "1/4 cup barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172967/sweet-smoked-pork-ribs/"
 }

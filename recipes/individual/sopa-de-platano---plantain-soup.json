@@ -16,7 +16,10 @@
     "2 large green plantains, peeled and grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256832/sopa-de-platano---plantain-soup/"
 }

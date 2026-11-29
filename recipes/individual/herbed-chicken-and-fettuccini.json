@@ -18,7 +18,10 @@
     "7 1/2 ounces chive and onion cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11730/herbed-chicken-and-fettuccini/"
 }

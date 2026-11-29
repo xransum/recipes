@@ -21,7 +21,10 @@
     "5 tablespoons lard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23317/restaurant-style-red-beans-and-rice/"
 }

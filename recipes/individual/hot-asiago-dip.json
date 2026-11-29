@@ -13,7 +13,12 @@
     "1 fresh jalapeno pepper, seeded and minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147534/hot-asiago-dip/"
 }

@@ -20,7 +20,11 @@
     "1/2 cup uncooked long grain rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132553/solas-new-years-soup/"
 }

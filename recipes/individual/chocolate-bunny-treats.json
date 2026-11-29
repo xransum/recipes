@@ -15,7 +15,10 @@
     "Assorted candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213550/chocolate-bunny-treats/"
 }

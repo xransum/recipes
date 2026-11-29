@@ -21,7 +21,10 @@
     "Pinch oregano leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238715/rancheros-scrambled-eggs/"
 }

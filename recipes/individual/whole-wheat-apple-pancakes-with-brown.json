@@ -20,7 +20,11 @@
     "1/2 cup dark molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/98438/whole-wheat-apple-pancakes-with-brown/"
 }

@@ -28,7 +28,10 @@
     "Fresh cilantro leaves for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/ancho-short-rib-tacos-with-pickled-red-onions.html"
 }

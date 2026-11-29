@@ -15,7 +15,9 @@
     "4 pounds pork spareribs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218728/dry-rub-ribs/"
 }

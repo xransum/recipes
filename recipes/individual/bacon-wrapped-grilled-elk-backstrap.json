@@ -15,7 +15,11 @@
     "16 slices thick cut bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148060/bacon-wrapped-grilled-elk-backstrap/"
 }

@@ -21,7 +21,10 @@
     "butter flavored cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54616/giovannas-yummy-cheese-onions/"
 }

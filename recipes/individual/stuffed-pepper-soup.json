@@ -18,7 +18,11 @@
     "2 cups frozen corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241374/stuffed-pepper-soup/"
 }

@@ -23,7 +23,11 @@
     "60 bamboo skewers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245825/malaysian-chicken-satay/"
 }

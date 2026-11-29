@@ -16,7 +16,9 @@
     "1 medium head radicchio"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25166/spring-pea-medley-with-edible-bowl/"
 }

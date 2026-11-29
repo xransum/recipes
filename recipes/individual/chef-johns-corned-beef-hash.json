@@ -15,7 +15,10 @@
     "1/4 cup roasted tomato salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236602/chef-johns-corned-beef-hash/"
 }

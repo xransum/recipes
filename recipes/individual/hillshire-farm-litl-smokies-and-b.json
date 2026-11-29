@@ -21,7 +21,10 @@
     "Honey for drizzling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245928/hillshire-farm-litl-smokies-and-b/"
 }

@@ -15,7 +15,10 @@
     "1 lemon, halved (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247026/spicy-chile-oil-squid/"
 }

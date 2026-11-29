@@ -21,7 +21,10 @@
     "1 tablespoon vegetable oil (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231004/chicken-lo-mein-with-broccoli/"
 }

@@ -24,7 +24,12 @@
     "1 (16 ounce) package ditalini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13370/pasta-e-fagioli-ii/"
 }

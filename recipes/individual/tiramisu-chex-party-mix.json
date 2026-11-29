@@ -15,7 +15,12 @@
     "1 cup mascarpone cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235199/tiramisu-chex-party-mix/"
 }

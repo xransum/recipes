@@ -16,7 +16,10 @@
     "1/2 cup chopped red bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256536/easy-chicken-and-bell-pepper-fajitas/"
 }

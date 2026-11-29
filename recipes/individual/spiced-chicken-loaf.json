@@ -18,7 +18,11 @@
     "2 teaspoons barbeque sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24796/spiced-chicken-loaf/"
 }

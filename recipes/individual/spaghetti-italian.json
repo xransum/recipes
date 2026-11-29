@@ -20,7 +20,11 @@
     "1 (8 ounce) package spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19356/spaghetti-italian/"
 }

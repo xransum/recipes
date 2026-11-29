@@ -19,7 +19,11 @@
     "1 (3 ounce) package prosciutto, cut into 5 strips per piece"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255618/prosciutto-wrapped-stuffed-potato-bit/"
 }

@@ -32,7 +32,11 @@
     "hot pepper sauce (such as Cholula)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218442/red-rice-purloo/"
 }

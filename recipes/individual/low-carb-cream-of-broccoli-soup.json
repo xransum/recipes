@@ -17,7 +17,12 @@
     "3 heads broccoli, broken into florets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "low-carb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254788/low-carb-cream-of-broccoli-soup/"
 }

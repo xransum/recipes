@@ -17,7 +17,11 @@
     "2 avocados, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241238/clamato-shrimp-cocktail/"
 }

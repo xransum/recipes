@@ -20,7 +20,12 @@
     "1 (16 ounce) package gemelli pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173980/pumpkin-seed-pasta/"
 }

@@ -20,7 +20,11 @@
     "1 teaspoon mustard powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/92536/yucatan-potato-salad/"
 }

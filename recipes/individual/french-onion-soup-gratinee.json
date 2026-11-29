@@ -27,7 +27,13 @@
     "4 pinches paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "chicken",
+    "french",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/91192/french-onion-soup-gratinee/"
 }

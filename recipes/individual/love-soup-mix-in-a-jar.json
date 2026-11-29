@@ -16,7 +16,11 @@
     "1 cup uncooked tri-color spiral pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12944/love-soup-mix-in-a-jar/"
 }

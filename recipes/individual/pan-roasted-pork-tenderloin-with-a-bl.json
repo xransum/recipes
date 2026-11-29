@@ -26,7 +26,11 @@
     "2 tablespoons minced parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132197/pan-roasted-pork-tenderloin-with-a-bl/"
 }

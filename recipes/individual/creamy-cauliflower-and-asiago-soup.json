@@ -20,7 +20,11 @@
     "2 teaspoons fresh thyme leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221176/creamy-cauliflower-and-asiago-soup/"
 }

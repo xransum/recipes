@@ -12,7 +12,11 @@
     "1 (5 ounce) can tuna, drained and flaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23377/smoked-tuna-dip/"
 }

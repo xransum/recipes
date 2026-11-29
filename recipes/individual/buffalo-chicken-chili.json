@@ -23,7 +23,11 @@
     "1 (19 ounce) can red kidney beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186699/buffalo-chicken-chili/"
 }

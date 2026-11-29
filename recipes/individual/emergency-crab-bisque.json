@@ -17,7 +17,10 @@
     "1 pinch seafood seasoning (such as Old Bay)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222310/emergency-crab-bisque/"
 }

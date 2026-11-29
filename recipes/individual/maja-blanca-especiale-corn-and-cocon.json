@@ -16,7 +16,11 @@
     "1 cup frozen corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/175172/maja-blanca-especiale-corn-and-cocon/"
 }

@@ -15,7 +15,12 @@
     "1 (16 ounce) package dry pasta of your choice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/59457/no-cook-spaghetti-sauce/"
 }

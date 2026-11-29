@@ -27,7 +27,11 @@
     "1/2 pint whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "dessert",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21372/pumpkin-cream-cheese-dessert/"
 }

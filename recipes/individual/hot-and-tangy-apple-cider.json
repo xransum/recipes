@@ -11,7 +11,13 @@
     "6 cinnamon sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215977/hot-and-tangy-apple-cider/"
 }

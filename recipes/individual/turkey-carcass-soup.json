@@ -25,7 +25,11 @@
     "1 pinch dried thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218804/turkey-carcass-soup/"
 }

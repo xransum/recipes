@@ -13,7 +13,11 @@
     "1 (8 ounce) package shredded Mexican cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232970/big-game-sunday-chili-dip/"
 }

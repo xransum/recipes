@@ -30,7 +30,12 @@
     "1 tablespoon taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pasta",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/157674/mexican-style-spaghetti-and-meatballs/"
 }

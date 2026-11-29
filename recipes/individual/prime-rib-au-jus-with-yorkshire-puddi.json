@@ -23,7 +23,10 @@
     "2 cups beef stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160399/prime-rib-au-jus-with-yorkshire-puddi/"
 }

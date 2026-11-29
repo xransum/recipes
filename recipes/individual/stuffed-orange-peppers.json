@@ -19,7 +19,10 @@
     "1 cup shredded Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235320/stuffed-orange-peppers/"
 }

@@ -18,7 +18,11 @@
     "1 cup maraschino cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/184500/cherry-bread/"
 }

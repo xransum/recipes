@@ -25,7 +25,11 @@
     "1 (8 ounce) bag frozen sliced carrots (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236731/tender-pork-stew-with-beans/"
 }

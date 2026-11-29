@@ -12,7 +12,13 @@
     "1 teaspoon vanilla"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "holiday",
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212689/festive-fresh-blueberry-and-cranberry/"
 }

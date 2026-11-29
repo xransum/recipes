@@ -24,7 +24,12 @@
     "1 tablespoon crumbled Gorgonzola cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222396/savory-gorgonzola-bread-pudding/"
 }

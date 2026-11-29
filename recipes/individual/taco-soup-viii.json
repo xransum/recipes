@@ -16,7 +16,12 @@
     "1/2 cup chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "sandwich",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23856/taco-soup-viii/"
 }

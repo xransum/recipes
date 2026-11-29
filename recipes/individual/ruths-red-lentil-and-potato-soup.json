@@ -24,7 +24,11 @@
     "1 teaspoon file powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58444/ruths-red-lentil-and-potato-soup/"
 }

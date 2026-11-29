@@ -10,7 +10,12 @@
     "1 1/2 fluid ounces reduced calorie lemonade"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159647/trim-raspberry-martini/"
 }

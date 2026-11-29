@@ -22,7 +22,11 @@
     "2  fresh jalapeno peppers, chopped with seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239859/andys-jalapeno-zucchini-bread/"
 }

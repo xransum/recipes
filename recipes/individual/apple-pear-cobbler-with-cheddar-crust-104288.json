@@ -25,20 +25,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cheese",
-    "Fruit",
-    "Dessert",
-    "Bake",
-    "Thanksgiving",
-    "Apple",
-    "Pear",
-    "Fall",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/apple-pear-cobbler-with-cheddar-crust-104288"

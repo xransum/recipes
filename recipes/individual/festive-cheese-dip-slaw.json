@@ -13,7 +13,14 @@
     "1 head red cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "holiday",
+    "salad",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216558/festive-cheese-dip-slaw/"
 }

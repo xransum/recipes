@@ -32,7 +32,12 @@
     "1/4 cup cold water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "vegan"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213236/seitan-makhani-vegan-style-indian-bu/"
 }

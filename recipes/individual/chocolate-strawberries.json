@@ -8,7 +8,11 @@
     "1 pint fresh strawberries with leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21601/chocolate-strawberries/"
 }

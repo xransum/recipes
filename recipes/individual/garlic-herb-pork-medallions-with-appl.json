@@ -14,7 +14,10 @@
     "1/2 cup apple juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244332/garlic-herb-pork-medallions-with-appl/"
 }

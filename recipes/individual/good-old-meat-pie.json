@@ -20,7 +20,10 @@
     "2 cups cubed cooked or leftover beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41690/good-old-meat-pie/"
 }

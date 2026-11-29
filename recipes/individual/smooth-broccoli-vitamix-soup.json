@@ -18,7 +18,11 @@
     "1/8 teaspoon ground thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236000/smooth-broccoli-vitamix-soup/"
 }

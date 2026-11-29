@@ -23,7 +23,11 @@
     "2 tablespoons whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143369/slimmed-down-potato-salad/"
 }

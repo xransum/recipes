@@ -18,7 +18,13 @@
     "1 avocado - peeled, pitted, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "chicken",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247310/sunshine-chicken-and-rice/"
 }

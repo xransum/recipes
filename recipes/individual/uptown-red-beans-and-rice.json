@@ -13,7 +13,11 @@
     "Chopped green onions (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "rice",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216612/uptown-red-beans-and-rice/"
 }

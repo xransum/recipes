@@ -18,7 +18,11 @@
     "1 1/2 cups orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45558/gingered-pork-chops-in-orange-juice/"
 }

@@ -27,7 +27,12 @@
     "1/2 cup chopped fresh cilantro, for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72577/mexican-style-meatballs/"
 }

@@ -22,7 +22,11 @@
     "1 (12 ounce) package uncooked linguine pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23850/chicken-danielle/"
 }

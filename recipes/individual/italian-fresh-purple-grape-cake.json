@@ -24,7 +24,13 @@
     "10 ounces small purple grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8385/italian-fresh-purple-grape-cake/"
 }

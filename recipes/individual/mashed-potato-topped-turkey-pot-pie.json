@@ -16,7 +16,12 @@
     "4 cups mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215450/mashed-potato-topped-turkey-pot-pie/"
 }

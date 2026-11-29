@@ -23,7 +23,11 @@
     "1/2 lemon, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "garlic",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220894/lemon-garlic-shrimp-and-grits/"
 }

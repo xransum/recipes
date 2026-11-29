@@ -18,7 +18,10 @@
     "2 pinches red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231035/chef-scotts-kickin-mixed-greens/"
 }

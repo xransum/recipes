@@ -12,7 +12,10 @@
     "1 cup croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15811/cheesy-chicken/"
 }

@@ -20,7 +20,10 @@
     "1/2 pound salt pork, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246625/corned-hake-potatoes-and-pork-scrap/"
 }

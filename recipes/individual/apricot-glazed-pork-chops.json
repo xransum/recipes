@@ -13,7 +13,10 @@
     "4 boneless pork chops, 1/2 inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141975/apricot-glazed-pork-chops/"
 }

@@ -18,7 +18,12 @@
     "1 head green cabbage, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216055/potato-parsnip-and-cabbage-soup/"
 }

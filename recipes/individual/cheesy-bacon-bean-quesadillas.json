@@ -15,7 +15,10 @@
     "1 cup Old El Paso Thick 'n Chunky salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228814/cheesy-bacon-bean-quesadillas/"
 }

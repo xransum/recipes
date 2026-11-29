@@ -18,7 +18,11 @@
     "5 Granny Smith apples - peeled, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22793/apple-cranberry-crisp/"
 }

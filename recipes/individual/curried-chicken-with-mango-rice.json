@@ -19,7 +19,11 @@
     "1 cup diced mango"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/52755/curried-chicken-with-mango-rice/"
 }

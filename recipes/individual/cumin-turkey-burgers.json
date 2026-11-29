@@ -21,7 +21,10 @@
     "6 hamburger buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180791/cumin-turkey-burgers/"
 }

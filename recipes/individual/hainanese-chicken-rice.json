@@ -34,7 +34,11 @@
     "1 teaspoon sesame oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247232/hainanese-chicken-rice/"
 }

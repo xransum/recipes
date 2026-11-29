@@ -20,7 +20,12 @@
     "1 (15 ounce) can garbanzo beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228717/beks-minestrone-soup/"
 }

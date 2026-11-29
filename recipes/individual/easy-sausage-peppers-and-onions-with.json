@@ -15,7 +15,11 @@
     "1 (16 ounce) package elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219058/easy-sausage-peppers-and-onions-with/"
 }

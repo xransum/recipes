@@ -10,7 +10,10 @@
     "2 cucumbers, cut lengthwise in half, seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230933/cream-cheese-n-herb-cucumber-bites/"
 }

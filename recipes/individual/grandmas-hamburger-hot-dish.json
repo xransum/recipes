@@ -17,7 +17,12 @@
     "1/2 cup salted cashews"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mushroom",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237614/grandmas-hamburger-hot-dish/"
 }

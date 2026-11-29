@@ -16,7 +16,10 @@
     "8 slices pancetta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233723/pancetta-wrapped-stuffed-chicken-brea/"
 }

@@ -18,7 +18,10 @@
     "1 beef bouillon cube"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222748/holiday-buffet-meatballs/"
 }

@@ -17,7 +17,9 @@
     "4 (12 fluid ounce) cans or bottles cream soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219136/butterbeer-iii/"
 }

@@ -21,7 +21,10 @@
     "3/4 cup chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56999/pepperoni-stuffed-mushrooms/"
 }

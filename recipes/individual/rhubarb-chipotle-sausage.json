@@ -21,7 +21,10 @@
     "kitchen twine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222840/rhubarb-chipotle-sausage/"
 }

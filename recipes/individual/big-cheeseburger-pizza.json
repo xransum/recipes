@@ -17,7 +17,11 @@
     "dill pickle slices (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/61704/big-cheeseburger-pizza/"
 }

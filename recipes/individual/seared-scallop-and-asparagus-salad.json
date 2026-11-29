@@ -19,7 +19,10 @@
     "1 (10 ounce) bag fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238517/seared-scallop-and-asparagus-salad/"
 }

@@ -22,7 +22,11 @@
     "5 pounds tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133895/spanish-moroccan-fish/"
 }

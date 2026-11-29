@@ -15,7 +15,11 @@
     "Multi-colored sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241341/easter-egg-dipper-treat/"
 }

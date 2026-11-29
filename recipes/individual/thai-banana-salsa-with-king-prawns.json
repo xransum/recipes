@@ -18,7 +18,13 @@
     "1 1/2 pounds tiger prawns, peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fruit",
+    "mexican",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42982/thai-banana-salsa-with-king-prawns/"
 }

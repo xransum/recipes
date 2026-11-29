@@ -27,7 +27,10 @@
     "1 (9 inch) deep dish pie crust, baked and cooled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36786/maple-crunch-cream-pie/"
 }

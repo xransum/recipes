@@ -15,7 +15,11 @@
     "1 lemon, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236540/lemon-pepper-mahi-mahi/"
 }

@@ -11,7 +11,12 @@
     "2 large English cucumbers, peeled and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140670/easy-lemony-dilly-cucumber-salad/"
 }

@@ -20,7 +20,10 @@
     "1 pound beef, sliced 1/4-inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246595/mooses-close-enough-bulgogi/"
 }

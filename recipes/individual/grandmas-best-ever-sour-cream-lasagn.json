@@ -28,7 +28,13 @@
     "2 (12 ounce) packages shredded mozzarella cheese, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/154183/grandmas-best-ever-sour-cream-lasagn/"
 }

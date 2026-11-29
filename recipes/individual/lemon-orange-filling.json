@@ -14,7 +14,10 @@
     "2 tablespoons orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7582/lemon-orange-filling/"
 }

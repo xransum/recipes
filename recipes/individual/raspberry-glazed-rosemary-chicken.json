@@ -19,7 +19,10 @@
     "1 teaspoon chopped fresh rosemary leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87097/raspberry-glazed-rosemary-chicken/"
 }

@@ -20,7 +20,11 @@
     "1 (3 ounce) can sliced black olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255629/lettuce-wrap-tacos/"
 }

@@ -25,7 +25,12 @@
     "12 green onions, trimmed but left whole"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "sauce",
+    "summer"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pork-loin-chops-romesco-sauce.html"
 }

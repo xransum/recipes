@@ -19,7 +19,11 @@
     "1 (15 ounce) can butter beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25137/three-bean-potluck-casserole/"
 }

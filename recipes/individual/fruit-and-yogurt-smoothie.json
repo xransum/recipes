@@ -13,7 +13,10 @@
     "1 teaspoon milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215189/fruit-and-yogurt-smoothie/"
 }

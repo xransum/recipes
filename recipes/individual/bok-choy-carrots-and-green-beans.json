@@ -13,7 +13,11 @@
     "1 tablespoon light soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15773/bok-choy-carrots-and-green-beans/"
 }

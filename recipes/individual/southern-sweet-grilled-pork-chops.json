@@ -15,7 +15,11 @@
     "3 (4 ounce) pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242417/southern-sweet-grilled-pork-chops/"
 }

@@ -18,7 +18,11 @@
     "1/2 cup shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215939/chorizo-and-broccoli-rabe-pasta/"
 }

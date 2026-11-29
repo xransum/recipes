@@ -17,7 +17,10 @@
     "4 chicken leg quarters, cut into thighs and drumsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219072/cindyds-somewhat-southern-fried-chic/"
 }

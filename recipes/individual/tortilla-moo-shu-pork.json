@@ -24,7 +24,11 @@
     "½ (10 ounce) package carrots, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232839/tortilla-moo-shu-pork/"
 }

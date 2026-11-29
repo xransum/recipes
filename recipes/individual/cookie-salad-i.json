@@ -12,7 +12,13 @@
     "1/2 (11.5 ounce) package fudge stripe cookies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18486/cookie-salad-i/"
 }

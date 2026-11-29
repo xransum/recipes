@@ -17,7 +17,10 @@
     "2 recipes pastry for a 9 inch single crust pie"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24674/german-zwiebelkuchen-onion-pie/"
 }

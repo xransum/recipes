@@ -15,7 +15,11 @@
     "20 wonton wrappers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230859/crispy-buffalo-chicken-wontons/"
 }

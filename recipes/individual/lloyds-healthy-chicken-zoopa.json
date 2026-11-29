@@ -22,7 +22,10 @@
     "1/2 pound skinless, boneless chicken breast halves, cut into bite size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "healthy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9048/lloyds-healthy-chicken-zoopa/"
 }

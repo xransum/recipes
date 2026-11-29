@@ -22,7 +22,10 @@
     "Spicy Texas BBQ Sauce, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/8-hour-smoked-brisket.html"
 }

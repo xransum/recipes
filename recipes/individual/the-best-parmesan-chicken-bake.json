@@ -18,7 +18,12 @@
     "1 (5 ounce) package garlic croutons"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219164/the-best-parmesan-chicken-bake/"
 }

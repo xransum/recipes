@@ -28,7 +28,13 @@
     "1/2 cup Ghirardelli 60% Cacao Bittersweet Chocolate Baking Chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245380/no-bake-dark-chocolate-cherry-tart/"
 }

@@ -13,7 +13,10 @@
     "2 teaspoons yellow mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26618/martys-loosemeat-sandwich/"
 }

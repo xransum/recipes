@@ -22,7 +22,11 @@
     "2 ounces cooked salad shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16859/moms-shrimp-macaroni-salad/"
 }

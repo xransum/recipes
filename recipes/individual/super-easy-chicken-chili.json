@@ -18,7 +18,11 @@
     "1 (8 ounce) package shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133734/super-easy-chicken-chili/"
 }

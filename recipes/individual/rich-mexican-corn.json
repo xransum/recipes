@@ -15,7 +15,11 @@
     "8 fresh jalapeno peppers, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66657/rich-mexican-corn/"
 }

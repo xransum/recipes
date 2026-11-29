@@ -22,7 +22,11 @@
     "1 teaspoon liquid smoke flavoring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215042/habanero-sauce/"
 }

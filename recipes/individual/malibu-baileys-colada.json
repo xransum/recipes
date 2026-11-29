@@ -11,7 +11,9 @@
     "6 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/135736/malibu-baileys-colada/"
 }

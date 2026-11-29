@@ -30,7 +30,13 @@
     "4 sprigs fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "italian",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109845/sicilian-lemon-chicken-with-raisin-to/"
 }

@@ -15,7 +15,11 @@
     "1 (8 ounce) package Neufchatel cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12833/chili-tuna-roll-ups/"
 }

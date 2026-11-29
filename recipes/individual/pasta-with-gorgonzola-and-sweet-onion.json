@@ -14,7 +14,12 @@
     "4 ounces Gorgonzola cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34459/pasta-with-gorgonzola-and-sweet-onion/"
 }

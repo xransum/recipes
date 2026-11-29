@@ -12,7 +12,10 @@
     "1 (12 fluid ounce) can beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25701/italian-beer-marinated-chicken/"
 }

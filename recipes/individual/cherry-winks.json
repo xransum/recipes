@@ -24,7 +24,10 @@
     "10 maraschino cherries, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11223/cherry-winks/"
 }

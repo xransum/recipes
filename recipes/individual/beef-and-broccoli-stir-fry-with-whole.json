@@ -15,7 +15,12 @@
     "1 cup UNCLE BEN'S Fast & Natural™ Whole Grain Instant Brown Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "rice",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218945/beef-and-broccoli-stir-fry-with-whole/"
 }

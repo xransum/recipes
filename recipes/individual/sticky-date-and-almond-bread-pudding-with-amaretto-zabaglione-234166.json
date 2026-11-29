@@ -22,24 +22,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Egg",
-    "Fruit",
-    "Nut",
-    "Dessert",
-    "Bake",
-    "Christmas",
-    "Thanksgiving",
-    "Quick & Easy",
-    "Date",
-    "Almond",
-    "Vanilla",
-    "Amaretto",
-    "Nutmeg",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "bread",
+    "dessert",
+    "nuts",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/sticky-date-and-almond-bread-pudding-with-amaretto-zabaglione-234166"

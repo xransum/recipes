@@ -19,7 +19,10 @@
     "1 cup strawberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72742/jelly-roll/"
 }

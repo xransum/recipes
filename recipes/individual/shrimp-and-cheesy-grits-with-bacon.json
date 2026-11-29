@@ -19,7 +19,12 @@
     "1 tablespoon shredded Cheddar cheese, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220903/shrimp-and-cheesy-grits-with-bacon/"
 }

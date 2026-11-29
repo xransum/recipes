@@ -26,7 +26,10 @@
     "1/2 teaspoon Spice Islands Pure Vanilla Extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228886/cranberry-wreaths/"
 }

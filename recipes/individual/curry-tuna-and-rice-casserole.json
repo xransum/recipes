@@ -20,7 +20,13 @@
     "3 hard-boiled eggs, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "casserole",
+    "indian",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229457/curry-tuna-and-rice-casserole/"
 }

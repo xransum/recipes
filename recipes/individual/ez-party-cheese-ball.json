@@ -9,7 +9,10 @@
     "2 (8 ounce) packages cream cheese, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19655/ez-party-cheese-ball/"
 }

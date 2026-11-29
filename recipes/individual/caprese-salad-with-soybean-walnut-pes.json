@@ -23,7 +23,15 @@
     "Salt and ground black pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "nuts",
+    "salad",
+    "sauce",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230339/caprese-salad-with-soybean-walnut-pes/"
 }

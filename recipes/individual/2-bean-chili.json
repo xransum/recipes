@@ -19,7 +19,10 @@
     "chopped tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151628/2-bean-chili/"
 }

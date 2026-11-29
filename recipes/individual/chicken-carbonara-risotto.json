@@ -16,7 +16,12 @@
     "1/4 cup grated Parmesan cheese*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237521/chicken-carbonara-risotto/"
 }

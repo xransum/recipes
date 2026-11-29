@@ -23,7 +23,10 @@
     "1 cup cooked long-grain white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237518/rhubarb-wild-rice-pilaf/"
 }

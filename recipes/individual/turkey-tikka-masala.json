@@ -25,7 +25,12 @@
     "1 (16 ounce) package P. F. Chang's Steamed White Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256258/turkey-tikka-masala/"
 }

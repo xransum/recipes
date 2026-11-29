@@ -20,7 +20,10 @@
     "2 bananas, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41556/mustardy-deep-sea-perch-casserole/"
 }

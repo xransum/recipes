@@ -13,7 +13,11 @@
     "1 teaspoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "nuts",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230391/delicious-almond-rice-pilaf/"
 }

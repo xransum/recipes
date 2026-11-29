@@ -27,7 +27,11 @@
     "1 tablespoon oregano"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234386/fig-and-brie-crostini/"
 }

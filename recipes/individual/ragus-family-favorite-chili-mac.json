@@ -12,7 +12,11 @@
     "8 ounces elbow macaroni, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236363/ragus-family-favorite-chili-mac/"
 }

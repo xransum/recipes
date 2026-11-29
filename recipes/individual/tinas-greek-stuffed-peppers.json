@@ -24,7 +24,11 @@
     "olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "mediterranean",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/195942/tinas-greek-stuffed-peppers/"
 }

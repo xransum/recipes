@@ -31,7 +31,13 @@
     "Powdered sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "pumpkin",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247005/pumpkin-sandwich-cookies/"
 }

@@ -15,7 +15,10 @@
     "1/2 cup chocolate sprinkles (jimmies)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24456/chocolate-rum-balls-ii/"
 }

@@ -18,7 +18,12 @@
     "2/3 cup wheat germ"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71289/chewy-chocolate-chip-granola-bars/"
 }

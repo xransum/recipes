@@ -23,7 +23,11 @@
     "1 link Johnsonville Smoked or Three-Cheese Italian Style Premium Cooking Sausage (from 13.5 oz. pkg.), quartered and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255271/grown-up-mac-cheese/"
 }

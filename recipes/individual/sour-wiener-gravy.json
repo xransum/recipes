@@ -12,7 +12,11 @@
     "2 pounds frankfurters, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49709/sour-wiener-gravy/"
 }

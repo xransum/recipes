@@ -15,7 +15,10 @@
     "2 teaspoons black tea leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74643/hot-chai-latte/"
 }

@@ -21,7 +21,11 @@
     "1 tablespoon truffle oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239287/four-cheese-truffled-macaroni-and-che/"
 }

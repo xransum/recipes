@@ -16,7 +16,10 @@
     "1 (16 ounce) container pico de gallo (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109288/one-pot-pinto-beans/"
 }

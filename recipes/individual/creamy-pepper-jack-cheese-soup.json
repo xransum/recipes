@@ -19,7 +19,11 @@
     "1/4 cup chopped cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143398/creamy-pepper-jack-cheese-soup/"
 }

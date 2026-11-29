@@ -14,7 +14,11 @@
     "2 fluid ounces soda water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216450/captains-mojito/"
 }

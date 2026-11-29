@@ -21,7 +21,10 @@
     "1 (14.5 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216696/cabbage-polish-sausage-and-pierogie/"
 }

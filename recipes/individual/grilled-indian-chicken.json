@@ -13,7 +13,13 @@
     "1 (3 pound) whole chicken, cut into pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "grilled",
+    "indian",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20388/grilled-indian-chicken/"
 }

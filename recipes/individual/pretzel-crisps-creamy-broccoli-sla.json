@@ -13,7 +13,11 @@
     "1 (7.2 ounce) package Snack Factory Original Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256720/pretzel-crisps-creamy-broccoli-sla/"
 }

@@ -28,7 +28,12 @@
     "1 ounce dark chocolate, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "citrus",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234715/chocolate-orange-cupcakes-with-pistac/"
 }

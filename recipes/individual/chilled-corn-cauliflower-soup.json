@@ -15,7 +15,10 @@
     "3 cups Swanson Chicken Broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245112/chilled-corn-cauliflower-soup/"
 }

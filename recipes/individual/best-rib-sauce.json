@@ -15,7 +15,10 @@
     "1/2 cup tomato sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17400/best-rib-sauce/"
 }

@@ -21,7 +21,13 @@
     "8 maraschino cherries, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7752/cherry-nut-snow-cake/"
 }

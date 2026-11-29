@@ -14,7 +14,11 @@
     "1 green onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218994/nuoc-cham-vietnamese-dipping-sauce/"
 }

@@ -22,7 +22,10 @@
     "1 tablespoon balsamic vinegar (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72621/strawberry-balsamic-chicken/"
 }

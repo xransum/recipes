@@ -11,7 +11,10 @@
     "1 (16 ounce) package chocolate sandwich cookies, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241441/quick-and-easy-dirt-cups/"
 }

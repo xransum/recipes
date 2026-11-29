@@ -13,7 +13,10 @@
     "1 (8 ounce) loaf round pumpernickel loaf"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24171/pumpernickel-spinach-dip-i/"
 }

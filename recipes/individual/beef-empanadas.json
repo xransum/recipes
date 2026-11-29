@@ -31,7 +31,10 @@
     "1 egg, lightly beaten with 1 tsp. water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-empanadas.html"
 }

@@ -23,7 +23,11 @@
     "1 (8 ounce) can sliced water chestnuts, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16106/hot-and-sour-soup-with-tofu/"
 }

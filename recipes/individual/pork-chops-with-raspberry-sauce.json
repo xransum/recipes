@@ -19,7 +19,11 @@
     "4 sprigs fresh thyme (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53733/pork-chops-with-raspberry-sauce/"
 }

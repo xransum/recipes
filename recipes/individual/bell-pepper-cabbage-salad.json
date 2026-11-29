@@ -12,7 +12,12 @@
     "6 packets artificial sweetener"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146323/bell-pepper-cabbage-salad/"
 }

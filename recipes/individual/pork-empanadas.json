@@ -28,7 +28,9 @@
     "1 cup chipotle salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21690/pork-empanadas/"
 }

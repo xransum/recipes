@@ -10,7 +10,9 @@
     "1 teaspoon apple cider vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242082/tofu-sour-cream/"
 }

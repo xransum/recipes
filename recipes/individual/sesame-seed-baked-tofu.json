@@ -22,7 +22,12 @@
     "1 green onion, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "casserole",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241803/sesame-seed-baked-tofu/"
 }

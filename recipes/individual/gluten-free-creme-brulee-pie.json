@@ -14,7 +14,11 @@
     "1/2 vanilla bean, scraped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246606/gluten-free-creme-brulee-pie/"
 }

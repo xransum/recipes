@@ -13,7 +13,9 @@
     "4 bone-in chicken breast halves, with skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218199/papas-vinegar-chicken/"
 }

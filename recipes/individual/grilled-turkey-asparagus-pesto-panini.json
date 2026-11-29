@@ -23,7 +23,14 @@
     "1/4 pound sliced deli turkey meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "italian",
+    "sauce",
+    "summer",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236736/grilled-turkey-asparagus-pesto-panini/"
 }

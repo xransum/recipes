@@ -16,7 +16,11 @@
     "4 whole wheat buns, toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256525/ez-fried-chicken-sandwich/"
 }

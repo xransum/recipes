@@ -15,7 +15,10 @@
     "8 ounces boneless chicken breast halves, cooked and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8522/oh-so-good-chicken/"
 }

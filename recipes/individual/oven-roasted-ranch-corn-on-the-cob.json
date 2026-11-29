@@ -13,7 +13,10 @@
     "1 (1 ounce) packet Hidden Valley Original Ranch Salad Dressing & Seasoning Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244732/oven-roasted-ranch-corn-on-the-cob/"
 }

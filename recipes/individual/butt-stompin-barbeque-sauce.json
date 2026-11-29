@@ -22,7 +22,10 @@
     "1/2 cup bourbon whiskey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37075/butt-stompin-barbeque-sauce/"
 }

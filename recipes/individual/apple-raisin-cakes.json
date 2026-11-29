@@ -16,7 +16,10 @@
     "1/2 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19575/apple-raisin-cakes/"
 }

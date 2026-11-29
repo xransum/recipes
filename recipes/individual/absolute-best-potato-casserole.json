@@ -22,7 +22,11 @@
     "1/4 cup crushed cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41670/absolute-best-potato-casserole/"
 }

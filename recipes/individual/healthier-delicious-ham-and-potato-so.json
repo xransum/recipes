@@ -20,7 +20,12 @@
     "2 cups nonfat milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222085/healthier-delicious-ham-and-potato-so/"
 }

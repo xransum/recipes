@@ -22,7 +22,11 @@
     "1 (6 ounce) skinless, boneless chicken breast, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223589/la-pa-congee-porridge/"
 }

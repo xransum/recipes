@@ -32,7 +32,12 @@
     "1 whole turkey, neck and giblets removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chicken",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219611/turkey-with-cornbread-stuffing/"
 }

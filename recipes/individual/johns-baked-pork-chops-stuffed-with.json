@@ -23,7 +23,12 @@
     "2 pieces red grapes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233916/johns-baked-pork-chops-stuffed-with/"
 }

@@ -15,7 +15,10 @@
     "2 pounds medium raw shrimp, shelled, deveined, with tails attached"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25874/shrimp-scampi-bake/"
 }

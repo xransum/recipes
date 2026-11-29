@@ -12,7 +12,10 @@
     "4 cubes chicken bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67862/armenian-rice-pilaf/"
 }

@@ -21,7 +21,13 @@
     "1 bunch fresh spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41490/tortellini-pesto-salad/"
 }

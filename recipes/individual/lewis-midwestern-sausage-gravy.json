@@ -13,7 +13,10 @@
     "5 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235655/lewis-midwestern-sausage-gravy/"
 }

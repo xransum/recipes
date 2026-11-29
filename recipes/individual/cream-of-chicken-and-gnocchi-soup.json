@@ -23,7 +23,12 @@
     "1/4 teaspoon nutmeg"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237996/cream-of-chicken-and-gnocchi-soup/"
 }

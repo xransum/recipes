@@ -23,7 +23,14 @@
     "Frozen whipped dessert topping, thawed (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245206/cherry-chocolate-brownie-cheesecake/"
 }

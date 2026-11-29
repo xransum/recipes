@@ -26,7 +26,11 @@
     "2 sprigs fresh parsley, for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9005/saucy-chicken-cordon-bleu/"
 }

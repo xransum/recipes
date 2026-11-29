@@ -16,7 +16,11 @@
     "1/2 cup fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254232/authentic-thai-basil-chicken-very-ea/"
 }

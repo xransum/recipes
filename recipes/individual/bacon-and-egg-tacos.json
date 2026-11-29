@@ -17,7 +17,10 @@
     "1 cup salsa (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245713/bacon-and-egg-tacos/"
 }

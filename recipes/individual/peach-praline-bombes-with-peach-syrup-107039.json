@@ -35,25 +35,8 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Blender",
-    "Ice Cream Machine",
-    "Egg",
-    "Fruit",
-    "Nut",
-    "Dessert",
-    "Frozen Dessert",
-    "Peach",
-    "Almond",
-    "Summer",
-    "Chill",
-    "Gourmet",
-    "Vegetarian",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/peach-praline-bombes-with-peach-syrup-107039"

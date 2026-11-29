@@ -20,7 +20,12 @@
     "4 anchovy filets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "potato",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14239/salad-nicoise/"
 }

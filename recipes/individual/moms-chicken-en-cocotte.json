@@ -18,7 +18,10 @@
     "2 1/2 cups water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218970/moms-chicken-en-cocotte/"
 }

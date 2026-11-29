@@ -12,7 +12,9 @@
     "Broth Simmered Rice (see note)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/179031/15-minute-herbed-chicken/"
 }

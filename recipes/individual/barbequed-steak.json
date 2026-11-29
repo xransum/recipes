@@ -11,7 +11,9 @@
     "1 ounce steak spice seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20403/barbequed-steak/"
 }

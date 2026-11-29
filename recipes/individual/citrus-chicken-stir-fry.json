@@ -27,7 +27,12 @@
     "1 (16 ounce) bag frozen stir-fry vegetables, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "citrus",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220151/citrus-chicken-stir-fry/"
 }

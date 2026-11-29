@@ -23,7 +23,15 @@
     "1 green onion, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "grilled",
+    "potato",
+    "roasted",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/170176/roasted-garlic-potato-soup-with-smoke/"
 }

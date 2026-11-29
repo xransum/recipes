@@ -26,7 +26,11 @@
     "1 (20 pound) whole turkey, neck and giblets removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234005/thanksgiving-turkey-brine/"
 }

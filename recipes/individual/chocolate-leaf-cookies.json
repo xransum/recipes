@@ -19,7 +19,12 @@
     "2/3 cup multi-colored nonpareils (orange, red and yellow)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239592/chocolate-leaf-cookies/"
 }

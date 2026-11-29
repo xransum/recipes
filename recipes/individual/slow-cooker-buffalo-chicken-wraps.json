@@ -20,7 +20,11 @@
     "Blue cheese crumbles (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "slow-cooker",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256148/slow-cooker-buffalo-chicken-wraps/"
 }

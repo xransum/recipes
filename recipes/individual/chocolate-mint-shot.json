@@ -9,7 +9,10 @@
     "1/4 fluid ounce creme de menthe liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20399/chocolate-mint-shot/"
 }

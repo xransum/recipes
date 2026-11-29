@@ -16,7 +16,12 @@
     "1 medium tomato, seeded, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "mexican",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173926/mexican-potato-sausage-casserole/"
 }

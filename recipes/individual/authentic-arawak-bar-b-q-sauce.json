@@ -23,7 +23,11 @@
     "1 tablespoon molasses"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15150/authentic-arawak-bar-b-q-sauce/"
 }

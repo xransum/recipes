@@ -12,7 +12,11 @@
     "1 small bunch Thai basil, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246689/thai-basil-mussels/"
 }

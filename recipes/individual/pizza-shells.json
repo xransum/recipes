@@ -21,7 +21,11 @@
     "1 (6 ounce) package of sliced mini pepperoni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219128/pizza-shells/"
 }

@@ -12,7 +12,11 @@
     "1 (8 ounce) package Cheddar cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20061/chili-dog-casserole-ii/"
 }

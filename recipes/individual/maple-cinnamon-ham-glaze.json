@@ -9,7 +9,10 @@
     "1 cup maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220955/maple-cinnamon-ham-glaze/"
 }

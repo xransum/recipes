@@ -18,7 +18,12 @@
     "8 slider buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244338/pork-tenderloin-sliders-with-spicy-ma/"
 }

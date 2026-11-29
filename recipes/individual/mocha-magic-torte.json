@@ -27,7 +27,10 @@
     "3 cups confectioners' sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7693/mocha-magic-torte/"
 }

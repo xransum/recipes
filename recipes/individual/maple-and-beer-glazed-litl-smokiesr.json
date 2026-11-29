@@ -16,7 +16,10 @@
     "Crackers for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245929/maple-and-beer-glazed-litl-smokiesr/"
 }

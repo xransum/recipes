@@ -14,7 +14,10 @@
     "2 green chile peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71872/posse-stew/"
 }

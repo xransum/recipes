@@ -25,7 +25,11 @@
     "1/2 cup finely chopped carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222214/creamy-macaroni-salad/"
 }

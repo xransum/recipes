@@ -24,7 +24,11 @@
     "3 eggs at room temperature, separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245181/roasted-butternut-squash-souffle/"
 }

@@ -14,7 +14,10 @@
     "1/2 cup vegetable oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15634/stuffed-chicken-with-scalloped-potato/"
 }

@@ -15,7 +15,10 @@
     "4 cups bread cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21102/scalloped-pineapple/"
 }

@@ -18,7 +18,10 @@
     "1/2 teaspoon fish sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238477/cucumber-kimchi-oi-sobaegi/"
 }

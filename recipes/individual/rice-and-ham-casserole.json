@@ -18,7 +18,11 @@
     "1 (10.75 ounce) can  condensed cream of celery soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220848/rice-and-ham-casserole/"
 }

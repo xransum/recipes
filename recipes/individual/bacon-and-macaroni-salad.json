@@ -21,7 +21,11 @@
     "1/2 cup sliced green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/166880/bacon-and-macaroni-salad/"
 }

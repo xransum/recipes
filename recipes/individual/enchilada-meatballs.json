@@ -15,7 +15,10 @@
     "1 cup shredded Mexican cheese blend, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82954/enchilada-meatballs/"
 }

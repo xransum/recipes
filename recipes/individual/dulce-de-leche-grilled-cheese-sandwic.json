@@ -12,7 +12,13 @@
     "1 small apple - peeled, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217778/dulce-de-leche-grilled-cheese-sandwic/"
 }

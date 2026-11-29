@@ -17,7 +17,12 @@
     "Hot cooked rice, egg noodles or mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212632/chicken-in-creamy-sun-dried-tomato-sa/"
 }

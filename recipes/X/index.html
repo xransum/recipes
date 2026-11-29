@@ -20,17 +20,22 @@
   <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-3">
     <h1 class="m-0">Browse: X</h1>
     <div class="flex-grow-1" style="max-width: 520px;">
-      <label class="form-label" for="q">Filter within “X”</label>
+      <label class="form-label" for="q">Filter within "X"</label>
       <input id="q" class="form-control" placeholder="Type to filter..." autocomplete="off">
       <div id="status" class="form-text"></div>
     </div>
   </div>
 
+  <div class="mb-3">
+    <div class="small text-muted mb-1">Filter by tag:</div>
+    <div class="d-flex flex-wrap gap-1" id="tag-bar"><button class="btn btn-sm btn-outline-secondary" data-tag="chocolate">chocolate</button> <button class="btn btn-sm btn-outline-secondary" data-tag="citrus">citrus</button> <button class="btn btn-sm btn-outline-secondary" data-tag="cookies">cookies</button> <button class="btn btn-sm btn-outline-secondary" data-tag="dessert">dessert</button> <button class="btn btn-sm btn-outline-secondary" data-tag="seafood">seafood</button> <button class="btn btn-sm btn-outline-secondary" data-tag="spicy">spicy</button> <button class="btn btn-sm btn-outline-secondary" data-tag="vegan">vegan</button> <button class="btn btn-sm btn-outline-secondary" data-tag="vegetarian">vegetarian</button></div>
+  </div>
+
   <div class="list-group" id="list">
-    <a class="list-group-item list-group-item-action" href="/recipes/X/x-cookies.html" data-title="X Cookies">X Cookies</a>
-<a class="list-group-item list-group-item-action" href="/recipes/X/xanthia.html" data-title="Xanthia">Xanthia</a>
-<a class="list-group-item list-group-item-action" href="/recipes/X/xocolatl-aztec-chocolate.html" data-title="Xocolatl (Aztec Chocolate)">Xocolatl (Aztec Chocolate)</a>
-<a class="list-group-item list-group-item-action" href="/recipes/X/xuxu-and-shrimp-with-chile-and-lemon.html" data-title="Xuxu and Shrimp with Chile and Lemon">Xuxu and Shrimp with Chile and Lemon</a>
+    <a class="list-group-item list-group-item-action" href="/recipes/X/x-cookies.html" data-title="X Cookies" data-tags="cookies,dessert,vegetarian">X Cookies</a>
+<a class="list-group-item list-group-item-action" href="/recipes/X/xanthia.html" data-title="Xanthia" data-tags="vegan,vegetarian">Xanthia</a>
+<a class="list-group-item list-group-item-action" href="/recipes/X/xocolatl-aztec-chocolate.html" data-title="Xocolatl (Aztec Chocolate)" data-tags="chocolate,vegan,vegetarian">Xocolatl (Aztec Chocolate)</a>
+<a class="list-group-item list-group-item-action" href="/recipes/X/xuxu-and-shrimp-with-chile-and-lemon.html" data-title="Xuxu and Shrimp with Chile and Lemon" data-tags="citrus,seafood,spicy">Xuxu and Shrimp with Chile and Lemon</a>
   </div>
 </main>
 
@@ -39,6 +44,9 @@
   const statusEl = document.getElementById('status');
   const list = document.getElementById('list');
   const items = Array.from(list.querySelectorAll('a[data-title]'));
+  const tagBar = document.getElementById('tag-bar');
+
+  let activeTags = new Set();
 
   function norm(s) {
     return (s || "").toLowerCase().normalize("NFKD");
@@ -49,15 +57,32 @@
     let shown = 0;
 
     for (const a of items) {
-      const hit = !term || norm(a.dataset.title).includes(term);
+      const titleMatch = !term || norm(a.dataset.title).includes(term);
+      const itemTags = a.dataset.tags ? a.dataset.tags.split(',') : [];
+      const tagMatch = activeTags.size === 0 || itemTags.some(t => activeTags.has(t));
+      const hit = titleMatch && tagMatch;
       a.classList.toggle('d-none', !hit);
       if (hit) shown++;
     }
 
-    statusEl.textContent = term
-      ? `${shown.toLocaleString()} match(es).`
-      : `${items.length.toLocaleString()} recipe(s).`;
+    statusEl.textContent = `${shown.toLocaleString()} recipe(s)${activeTags.size ? ' (filtered)' : ''}.`;
   }
+
+  tagBar.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-tag]');
+    if (!btn) return;
+    const tag = btn.dataset.tag;
+    if (activeTags.has(tag)) {
+      activeTags.delete(tag);
+      btn.classList.remove('btn-secondary');
+      btn.classList.add('btn-outline-secondary');
+    } else {
+      activeTags.add(tag);
+      btn.classList.remove('btn-outline-secondary');
+      btn.classList.add('btn-secondary');
+    }
+    update();
+  });
 
   q.addEventListener('input', update);
   update();

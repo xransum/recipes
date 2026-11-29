@@ -19,7 +19,11 @@
     "1/2 cup shredded mozzarella cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246932/tarte-flambee/"
 }

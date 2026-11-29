@@ -40,7 +40,12 @@
     "1 1/2 cups (6 oz./185 g) shredded fontina cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mushroom",
+    "pizza"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/wild-mushroom--kale-and-fontina-pizza.html"
 }

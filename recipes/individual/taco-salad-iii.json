@@ -20,7 +20,13 @@
     "1 (16 ounce) bottle Catalina salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16848/taco-salad-iii/"
 }

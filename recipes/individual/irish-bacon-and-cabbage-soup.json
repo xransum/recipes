@@ -14,7 +14,12 @@
     "2 cups thinly sliced dark green Savoy cabbage leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100378/irish-bacon-and-cabbage-soup/"
 }

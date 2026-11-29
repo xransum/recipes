@@ -29,7 +29,11 @@
     "1 fluid ounce whiskey (such as Jack Daniel's), divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "gluten-free",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241405/gluten-free-chocolate-whiskey-bacon-c/"
 }

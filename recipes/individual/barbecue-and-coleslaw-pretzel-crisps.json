@@ -11,7 +11,13 @@
     "Favorite barbecue sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "grilled",
+    "pork",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247404/barbecue-and-coleslaw-pretzel-crisps/"
 }

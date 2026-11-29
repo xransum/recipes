@@ -22,7 +22,12 @@
     "1 cup sweetened whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146881/ginger-and-cream-cake-roll/"
 }

@@ -17,7 +17,12 @@
     "1/2 pound Cheddar cheese, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24410/revas-potato-cheese-soup/"
 }

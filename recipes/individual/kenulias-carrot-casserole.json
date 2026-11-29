@@ -15,7 +15,11 @@
     "1 tablespoon dried parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56842/kenulias-carrot-casserole/"
 }

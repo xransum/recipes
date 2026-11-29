@@ -18,7 +18,10 @@
     "vegetable oil for deep-frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/159066/shrimp-nicholas/"
 }

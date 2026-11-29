@@ -25,7 +25,12 @@
     "1/2 cup uncooked ditalini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/58915/tomato-soup-iii/"
 }

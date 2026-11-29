@@ -12,7 +12,11 @@
     "1 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "garlic",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12727/lemon-garlic-salmon/"
 }

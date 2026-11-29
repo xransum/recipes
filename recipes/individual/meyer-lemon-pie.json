@@ -15,7 +15,11 @@
     "1 (9 inch) pastry shell, unbaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221034/meyer-lemon-pie/"
 }

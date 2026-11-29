@@ -21,7 +21,13 @@
     "1/2 (8 ounce) package rice noodles, broken into 3 inch pieces and soaked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/42674/singapore-noodle-curry-shrimp/"
 }

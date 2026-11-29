@@ -12,7 +12,12 @@
     "1/2 cup candied lemon peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7683/cassata-cake-ricotta-cheese-filling/"
 }

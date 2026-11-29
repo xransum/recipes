@@ -19,7 +19,13 @@
     "Chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried",
+    "mushroom",
+    "potato",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255104/pan-fried-fingerling-potatoes-with-wi/"
 }

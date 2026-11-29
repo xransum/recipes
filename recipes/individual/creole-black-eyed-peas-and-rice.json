@@ -16,7 +16,10 @@
     "2 (15.5 ounce) cans black-eyed peas, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76791/creole-black-eyed-peas-and-rice/"
 }

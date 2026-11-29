@@ -17,7 +17,11 @@
     "1 sprig cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/207346/pixies-indian-style-halibut/"
 }

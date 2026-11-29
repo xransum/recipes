@@ -18,7 +18,10 @@
     "hot pepper sauce to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173505/big-bs-collard-greens/"
 }

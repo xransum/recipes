@@ -21,7 +21,9 @@
     "1 tablespoon paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234187/savory-saffron-chicken-polow/"
 }

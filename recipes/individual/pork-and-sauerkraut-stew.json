@@ -16,7 +16,11 @@
     "22 ounces sauerkraut with juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14716/pork-and-sauerkraut-stew/"
 }

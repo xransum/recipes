@@ -41,7 +41,13 @@
     "Sliced chili peppers for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/korean-style-barbecue-short-ribs.html"
 }

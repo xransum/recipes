@@ -15,7 +15,11 @@
     "Tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239329/fiesta-au-gratin/"
 }

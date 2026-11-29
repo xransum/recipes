@@ -19,7 +19,13 @@
     "1/2 cup low-fat (1%) milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239322/quick-and-easy-chicken-and-ham-corn-c/"
 }

@@ -17,7 +17,10 @@
     "1 tomato, cut into wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14316/chicken-fiesta-salad/"
 }

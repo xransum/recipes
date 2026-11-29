@@ -14,7 +14,12 @@
     "2 (10 ounce) packages cremini mushrooms, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234705/andouille-mushroom-and-lentil-soup/"
 }

@@ -11,7 +11,11 @@
     "1 (16 ounce) package large marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13781/candied-baked-beans/"
 }

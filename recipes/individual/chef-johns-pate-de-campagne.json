@@ -42,7 +42,10 @@
     "8 strips bacon, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256888/chef-johns-pate-de-campagne/"
 }

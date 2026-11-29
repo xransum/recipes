@@ -15,7 +15,9 @@
     "1 dash lemon pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8544/alices-sour-cream-chicken-breasts/"
 }

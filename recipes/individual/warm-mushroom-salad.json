@@ -14,7 +14,12 @@
     "1 (10 ounce) package baby greens mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60420/warm-mushroom-salad/"
 }

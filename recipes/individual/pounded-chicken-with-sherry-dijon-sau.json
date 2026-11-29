@@ -21,7 +21,11 @@
     "3/4 pound skinless, boneless chicken breast halves, pounded to 1/8-inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234651/pounded-chicken-with-sherry-dijon-sau/"
 }

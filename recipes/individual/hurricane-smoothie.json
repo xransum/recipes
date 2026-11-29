@@ -16,7 +16,10 @@
     "2 fluid ounces cherry vodka (such as UV Red™)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162999/hurricane-smoothie/"
 }

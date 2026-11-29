@@ -24,7 +24,10 @@
     "6 slices  lemon (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13418/classic-she-crab-soup/"
 }

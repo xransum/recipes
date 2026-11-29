@@ -17,7 +17,10 @@
     "6 slices Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232295/lemon-dill-tuna-melt-sandwiches/"
 }

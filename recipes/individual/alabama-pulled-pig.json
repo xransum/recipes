@@ -19,7 +19,9 @@
     "5 pounds Boston butt roast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36890/alabama-pulled-pig/"
 }

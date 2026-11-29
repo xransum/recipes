@@ -27,7 +27,13 @@
     "1 1/2 cups crushed potato chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "rice",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229603/hot-chicken-rice-casserole/"
 }

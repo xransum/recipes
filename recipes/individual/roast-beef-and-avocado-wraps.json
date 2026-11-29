@@ -17,7 +17,11 @@
     "1 cup shredded Colby-Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/75045/roast-beef-and-avocado-wraps/"
 }

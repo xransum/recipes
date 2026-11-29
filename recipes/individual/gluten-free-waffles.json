@@ -22,7 +22,10 @@
     "cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223242/gluten-free-waffles/"
 }

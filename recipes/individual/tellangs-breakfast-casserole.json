@@ -19,7 +19,12 @@
     "1 cup shredded Gouda cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237405/tellangs-breakfast-casserole/"
 }

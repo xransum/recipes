@@ -20,7 +20,13 @@
     "10 chocolate covered peanut butter cups, cut into eighths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9986/chocolate-peanut-butter-cup-cookies/"
 }

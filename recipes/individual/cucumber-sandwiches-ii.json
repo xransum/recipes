@@ -12,7 +12,9 @@
     "2 cucumbers, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26760/cucumber-sandwiches-ii/"
 }

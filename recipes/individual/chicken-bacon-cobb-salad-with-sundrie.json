@@ -15,7 +15,13 @@
     "1 avocado - peeled, pitted and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "pork",
+    "salad",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246354/chicken-bacon-cobb-salad-with-sundrie/"
 }

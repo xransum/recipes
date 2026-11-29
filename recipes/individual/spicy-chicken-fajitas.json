@@ -31,7 +31,11 @@
     "1 cup shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241099/spicy-chicken-fajitas/"
 }

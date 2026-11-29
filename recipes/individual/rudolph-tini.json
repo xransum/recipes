@@ -12,7 +12,9 @@
     "1 maraschino cherry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76809/rudolph-tini/"
 }

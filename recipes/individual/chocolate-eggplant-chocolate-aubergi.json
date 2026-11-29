@@ -11,7 +11,11 @@
     "8 ounces semisweet chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/99837/chocolate-eggplant-chocolate-aubergi/"
 }

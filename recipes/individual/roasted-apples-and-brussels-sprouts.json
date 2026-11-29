@@ -16,7 +16,11 @@
     "juice from 1 lemon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216806/roasted-apples-and-brussels-sprouts/"
 }

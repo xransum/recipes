@@ -21,7 +21,10 @@
     "1 1/2 cups soft bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233266/broccoli-onion-deluxe/"
 }

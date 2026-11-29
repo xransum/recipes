@@ -19,7 +19,10 @@
     "3 tablespoons balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256280/balsamic-chicken-with-red-onions-and/"
 }

@@ -14,7 +14,11 @@
     "1 cup ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223376/savory-slow-cooker-beef-tips/"
 }

@@ -12,7 +12,12 @@
     "1/2 (16 ounce) bottle reduced-fat raspberry vinaigrette salad dressing (such as Kraft Raspberry Vinaigrette Lite)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231409/strawberry-spinach-salad-with-feta-an/"
 }

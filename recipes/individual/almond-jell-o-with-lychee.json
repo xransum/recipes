@@ -13,7 +13,10 @@
     "8 lychees, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233409/almond-jell-o-with-lychee/"
 }

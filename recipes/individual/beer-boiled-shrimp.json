@@ -11,7 +11,9 @@
     "3 (12 fluid ounce) bottles beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148498/beer-boiled-shrimp/"
 }

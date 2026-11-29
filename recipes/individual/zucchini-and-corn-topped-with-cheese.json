@@ -16,7 +16,10 @@
     "1/2 pound shredded sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41632/zucchini-and-corn-topped-with-cheese/"
 }

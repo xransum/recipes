@@ -33,7 +33,11 @@
     "1/2 bunch cilantro for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228446/authentic-chicken-tikka-masala/"
 }

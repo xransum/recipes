@@ -19,7 +19,11 @@
     "7 ounces spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239312/easy-skillet-spaghetti/"
 }

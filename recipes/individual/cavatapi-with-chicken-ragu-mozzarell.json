@@ -16,7 +16,11 @@
     "1/2 cup chopped fresh basil or Italian parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213919/cavatapi-with-chicken-ragu-mozzarell/"
 }

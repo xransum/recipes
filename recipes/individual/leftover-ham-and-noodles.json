@@ -15,7 +15,9 @@
     "1 (16 ounce) package wide egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14696/leftover-ham-and-noodles/"
 }

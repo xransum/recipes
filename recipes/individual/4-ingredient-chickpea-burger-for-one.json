@@ -12,7 +12,12 @@
     "1 dash sriracha sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254337/4-ingredient-chickpea-burger-for-one/"
 }

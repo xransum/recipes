@@ -23,7 +23,11 @@
     "2 (10.5 ounce) packages orange slice candies, cut in half lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55859/date-and-orange-slice-bars/"
 }

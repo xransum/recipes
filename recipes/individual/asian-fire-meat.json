@@ -18,7 +18,10 @@
     "1 pound beef round steak, sliced paper thin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37965/asian-fire-meat/"
 }

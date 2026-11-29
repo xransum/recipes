@@ -35,7 +35,11 @@
     "2 tablespoons margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pumpkin",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220278/pumpkin-lobster-mac-and-cheese/"
 }

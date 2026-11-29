@@ -18,7 +18,12 @@
     "grated Romano cheese to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/102051/pasta-with-tofu-and-walnuts/"
 }

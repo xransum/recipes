@@ -21,25 +21,9 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Milk/Cream",
-    "Mixer",
-    "Chocolate",
-    "Dairy",
-    "Egg",
-    "Fruit",
-    "Dessert",
-    "Freeze/Chill",
-    "Banana",
-    "Vanilla",
-    "Healthy",
-    "Self",
-    "Kidney Friendly",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "chocolate",
+    "fruit",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/chocolate-banana-tarts-238650"

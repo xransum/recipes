@@ -20,7 +20,12 @@
     "1 teaspoon shortening"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234820/cinnamon-chocolate-chip-cookies-from/"
 }

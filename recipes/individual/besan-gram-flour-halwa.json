@@ -13,7 +13,10 @@
     "1 cup sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/210476/besan-gram-flour-halwa/"
 }

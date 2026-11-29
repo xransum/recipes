@@ -19,7 +19,11 @@
     "6 cups whole wheat flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7009/whole-wheat-bread-ii/"
 }

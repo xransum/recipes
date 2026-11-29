@@ -13,7 +13,12 @@
     "2 (8 ounce) packages cream cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12424/easy-peach-pie/"
 }

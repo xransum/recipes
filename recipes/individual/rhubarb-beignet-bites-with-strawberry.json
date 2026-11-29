@@ -24,7 +24,11 @@
     "1 cup frozen strawberries, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246904/rhubarb-beignet-bites-with-strawberry/"
 }

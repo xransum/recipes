@@ -18,7 +18,12 @@
     "1 red chili pepper, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13964/baked-beet-root-with-yogurt-walnut-dr/"
 }

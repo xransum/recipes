@@ -24,7 +24,12 @@
     "2 cups cubed paneer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256164/easy-palak-paneer/"
 }

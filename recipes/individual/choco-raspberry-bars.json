@@ -21,7 +21,11 @@
     "8 ounces raspberry preserves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11417/choco-raspberry-bars/"
 }

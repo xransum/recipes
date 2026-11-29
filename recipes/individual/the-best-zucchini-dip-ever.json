@@ -13,7 +13,11 @@
     "2 cups mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74186/the-best-zucchini-dip-ever/"
 }

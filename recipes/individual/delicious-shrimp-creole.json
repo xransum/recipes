@@ -23,7 +23,9 @@
     "1/2 cup tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238226/delicious-shrimp-creole/"
 }

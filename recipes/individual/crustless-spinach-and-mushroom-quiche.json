@@ -20,7 +20,13 @@
     "1 pound jalapeno yogurt cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "mushroom",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221200/crustless-spinach-and-mushroom-quiche/"
 }

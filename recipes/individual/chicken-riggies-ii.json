@@ -18,7 +18,10 @@
     "1 (8 ounce) package uncooked rigatoni pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16966/chicken-riggies-ii/"
 }

@@ -23,7 +23,12 @@
     "1  sugar pumpkin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22925/pumpkin-stew/"
 }

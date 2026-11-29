@@ -22,7 +22,12 @@
     "6 ounces cooked ham, cut into thin strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/41550/dutch-leek-casserole/"
 }

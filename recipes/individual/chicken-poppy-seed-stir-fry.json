@@ -18,7 +18,11 @@
     "1 (16 ounce) bag fresh stir-fry vegetables"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/185977/chicken-poppy-seed-stir-fry/"
 }

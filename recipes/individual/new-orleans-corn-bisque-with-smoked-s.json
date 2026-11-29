@@ -21,7 +21,12 @@
     "Shredded Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204343/new-orleans-corn-bisque-with-smoked-s/"
 }

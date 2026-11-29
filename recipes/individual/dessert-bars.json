@@ -13,7 +13,10 @@
     "1 1/2 cups raspberry jam"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25054/dessert-bars/"
 }

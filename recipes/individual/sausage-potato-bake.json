@@ -14,7 +14,12 @@
     "1 (10.75 ounce) can condensed vegetable beef soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16439/sausage-potato-bake/"
 }

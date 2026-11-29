@@ -15,7 +15,11 @@
     "2 heads Bibb lettuce, leaves separated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238490/basil-avocado-chicken-salad-wraps/"
 }

@@ -19,7 +19,10 @@
     "3 pounds salmon fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236107/amazing-salmon-marinade/"
 }

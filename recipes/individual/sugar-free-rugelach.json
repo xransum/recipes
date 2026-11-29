@@ -19,7 +19,9 @@
     "1 cup apricot spreadable fruit"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9814/sugar-free-rugelach/"
 }

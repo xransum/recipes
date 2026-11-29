@@ -19,7 +19,11 @@
     "4 corn tortillas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/153606/pork-carnitas-with-cilantro-tomatillo/"
 }

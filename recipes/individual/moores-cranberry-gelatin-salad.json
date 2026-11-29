@@ -17,7 +17,10 @@
     "1 1/2 cups diced apples"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13501/moores-cranberry-gelatin-salad/"
 }

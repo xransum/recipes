@@ -15,7 +15,13 @@
     "1/2 cup bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "pasta",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254555/easy-cheesy-mac-and-cheese-with-opti/"
 }

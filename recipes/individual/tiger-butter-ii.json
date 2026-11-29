@@ -11,7 +11,9 @@
     "1 1/3 cups crunchy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9538/tiger-butter-ii/"
 }

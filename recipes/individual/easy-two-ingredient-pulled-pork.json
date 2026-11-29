@@ -12,7 +12,10 @@
     "8 large sandwich buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236095/easy-two-ingredient-pulled-pork/"
 }

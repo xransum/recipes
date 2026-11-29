@@ -20,7 +20,10 @@
     "2/3 cup yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51773/musaka/"
 }

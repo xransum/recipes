@@ -17,7 +17,12 @@
     "2 pints strawberries, cleaned and stemmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228551/monas-fresh-strawberry-pie/"
 }

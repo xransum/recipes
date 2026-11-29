@@ -15,7 +15,12 @@
     "1 teaspoon active dry yeast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17842/pizza-crust-for-the-bread-machine-ii/"
 }

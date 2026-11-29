@@ -21,7 +21,10 @@
     "1 pound trimmed beef tenderloin, slightly pounded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/148850/less-butter-steak-diane/"
 }

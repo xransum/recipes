@@ -13,7 +13,12 @@
     "1 pound linguine, prepared according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236055/stir-fry-chicken-lo-mein/"
 }

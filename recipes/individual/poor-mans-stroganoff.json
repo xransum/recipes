@@ -16,7 +16,10 @@
     "1 pint sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234799/poor-mans-stroganoff/"
 }

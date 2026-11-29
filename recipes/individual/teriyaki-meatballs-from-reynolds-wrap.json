@@ -29,7 +29,11 @@
     "Chopped green onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246794/teriyaki-meatballs-from-reynolds-wrap/"
 }

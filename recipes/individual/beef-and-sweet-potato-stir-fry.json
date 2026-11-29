@@ -24,7 +24,12 @@
     "Cooked white rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "potato",
+    "stir-fry"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-and-sweet-potato-stir-fry.html"
 }

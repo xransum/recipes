@@ -20,7 +20,13 @@
     "Prepared pesto (found in grocer's refrigerated section)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "potato",
+    "sauce",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95046/italian-vegetable-soup-with-beans-sp/"
 }

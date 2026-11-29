@@ -24,7 +24,13 @@
     "2 green onions, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "rice",
+    "seafood",
+    "stir-fry",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256302/shrimp-stir-fry-with-bok-choy-diced/"
 }

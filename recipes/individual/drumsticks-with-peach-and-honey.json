@@ -23,7 +23,10 @@
     "1 peach, peeled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162895/drumsticks-with-peach-and-honey/"
 }

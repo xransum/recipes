@@ -19,7 +19,12 @@
     "10 chicken legs, rinsed and patted dry"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215154/grilled-teriyaki-beer-chicken/"
 }

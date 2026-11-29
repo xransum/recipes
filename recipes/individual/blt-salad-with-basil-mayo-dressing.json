@@ -19,7 +19,11 @@
     "1 pint cherry tomatoes, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24544/blt-salad-with-basil-mayo-dressing/"
 }

@@ -16,7 +16,11 @@
     "1 stalk celery, finely sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221010/zippy-egg-salad/"
 }

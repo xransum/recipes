@@ -15,7 +15,10 @@
     "1 1/2 cups TACO BELL Thick 'N Chunky Salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241333/velveeta-potato-bites/"
 }

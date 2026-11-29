@@ -26,7 +26,11 @@
     "2 teaspoons toasted sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "lamb",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233272/root-beer-and-sesame-glazed-ribs/"
 }

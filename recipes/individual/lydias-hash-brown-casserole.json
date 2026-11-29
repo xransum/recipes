@@ -18,7 +18,12 @@
     "1/2 cup crushed corn flakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231163/lydias-hash-brown-casserole/"
 }

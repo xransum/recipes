@@ -27,7 +27,11 @@
     "1/2 lemon, sliced into rounds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24680/oven-bbq-ribs/"
 }

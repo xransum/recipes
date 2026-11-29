@@ -15,7 +15,10 @@
     "1 (19 ounce) package Johnsonville Ground Mild Italian Sausage or Links, casings removed*"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218826/johnsonville-italian-meatballs/"
 }

@@ -24,7 +24,10 @@
     "Hot cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244150/asian-pork-tenderloin-packets/"
 }

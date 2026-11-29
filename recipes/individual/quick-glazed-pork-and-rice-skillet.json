@@ -12,7 +12,12 @@
     "2 cups uncooked instant white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177574/quick-glazed-pork-and-rice-skillet/"
 }

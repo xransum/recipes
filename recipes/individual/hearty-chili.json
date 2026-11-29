@@ -18,7 +18,10 @@
     "2 (15.5 ounce) cans kidney beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/103305/hearty-chili/"
 }

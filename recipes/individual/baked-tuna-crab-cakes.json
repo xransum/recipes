@@ -27,7 +27,11 @@
     "1 cup yellow cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202804/baked-tuna-crab-cakes/"
 }

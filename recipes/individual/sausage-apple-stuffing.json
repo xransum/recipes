@@ -15,7 +15,11 @@
     "2 cups Pepperidge Farm Corn Bread Stuffing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244583/sausage-apple-stuffing/"
 }

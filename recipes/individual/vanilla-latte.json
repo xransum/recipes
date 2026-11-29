@@ -9,7 +9,9 @@
     "1 (1.5 fluid ounce) jigger brewed espresso"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146963/vanilla-latte/"
 }

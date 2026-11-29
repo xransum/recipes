@@ -14,7 +14,11 @@
     "1 (8 ounce) package shredded Italian cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219766/cheater-baked-ziti/"
 }

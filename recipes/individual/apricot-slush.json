@@ -15,7 +15,11 @@
     "1 (2 liter) bottle lemon-lime soda (such as 7-Up), or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229759/apricot-slush/"
 }

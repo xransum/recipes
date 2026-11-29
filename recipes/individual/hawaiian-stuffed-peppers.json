@@ -24,7 +24,10 @@
     "6 slices pepper jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231434/hawaiian-stuffed-peppers/"
 }

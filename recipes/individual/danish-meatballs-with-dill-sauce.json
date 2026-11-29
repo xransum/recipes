@@ -24,7 +24,12 @@
     "1/4 cup chopped fresh dill"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33676/danish-meatballs-with-dill-sauce/"
 }

@@ -19,7 +19,11 @@
     "1 tablespoon dried rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/141099/duck-and-fontina-pizza-with-rosemary/"
 }

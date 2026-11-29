@@ -15,7 +15,10 @@
     "4 submarine rolls, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80937/griddle-style-philly-steak-sandwiches/"
 }

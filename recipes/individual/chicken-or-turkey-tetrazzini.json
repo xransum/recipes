@@ -23,7 +23,11 @@
     "2 tablespoons diced red bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11870/chicken-or-turkey-tetrazzini/"
 }

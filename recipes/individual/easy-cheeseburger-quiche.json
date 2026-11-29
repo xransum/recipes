@@ -22,7 +22,12 @@
     "1  pastry for a 9-inch deep dish pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "eggs",
+    "french",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254405/easy-cheeseburger-quiche/"
 }

@@ -22,7 +22,11 @@
     "1 (15 ounce) can European soldier beans, drained, liquid reserved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69473/belas-potato-and-white-bean-chowder/"
 }

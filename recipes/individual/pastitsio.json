@@ -35,7 +35,10 @@
     "ground nutmeg to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109841/pastitsio/"
 }

@@ -14,7 +14,10 @@
     "1 (8 ounce) container frozen whipped topping, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16307/valentines-day-dessert/"
 }

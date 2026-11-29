@@ -19,7 +19,12 @@
     "1 teaspoon chopped Italian flat leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235470/gorgonzola-cream-sauce/"
 }

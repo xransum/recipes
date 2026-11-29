@@ -22,7 +22,12 @@
     "3 cups uncooked brown rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "coconut",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76409/authentic-bahamian-peas-and-rice/"
 }

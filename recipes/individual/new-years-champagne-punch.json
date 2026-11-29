@@ -11,7 +11,12 @@
     "2 (750 milliliter) bottles champagne, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "holiday",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25853/new-years-champagne-punch/"
 }

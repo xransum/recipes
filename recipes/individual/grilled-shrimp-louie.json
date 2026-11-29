@@ -34,7 +34,12 @@
     "4 hard-boiled eggs, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255012/grilled-shrimp-louie/"
 }

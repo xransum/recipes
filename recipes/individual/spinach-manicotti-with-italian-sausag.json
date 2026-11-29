@@ -16,7 +16,11 @@
     "2 (24 ounce) jars spaghetti sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230100/spinach-manicotti-with-italian-sausag/"
 }

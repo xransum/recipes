@@ -13,7 +13,12 @@
     "1 (14.5 ounce) package nacho cheese-flavored tortilla chips (such as Doritos), crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "salad",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237864/cauliflower-nacho-taco-salad/"
 }

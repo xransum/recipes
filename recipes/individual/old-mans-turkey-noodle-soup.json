@@ -20,7 +20,11 @@
     "2 cups uncooked egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216109/old-mans-turkey-noodle-soup/"
 }

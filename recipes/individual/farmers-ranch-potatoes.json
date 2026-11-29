@@ -18,7 +18,10 @@
     "3 cups crushed cornflakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83722/farmers-ranch-potatoes/"
 }

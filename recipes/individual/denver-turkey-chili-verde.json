@@ -21,7 +21,12 @@
     "1 cup chopped fresh cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247315/denver-turkey-chili-verde/"
 }

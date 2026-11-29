@@ -22,7 +22,11 @@
     "1 tablespoon shredded Cheddar cheese, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212684/sour-cream-turkey-enchiladas/"
 }

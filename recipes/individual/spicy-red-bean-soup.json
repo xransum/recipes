@@ -20,7 +20,13 @@
     "½ pound spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "potato",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15061/spicy-red-bean-soup/"
 }

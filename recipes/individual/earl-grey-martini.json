@@ -14,7 +14,11 @@
     "2 fluid ounces simple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162319/earl-grey-martini/"
 }

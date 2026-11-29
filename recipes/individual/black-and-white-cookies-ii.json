@@ -25,7 +25,11 @@
     "1 teaspoon light corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10886/black-and-white-cookies-ii/"
 }

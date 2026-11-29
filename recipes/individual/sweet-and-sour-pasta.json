@@ -22,7 +22,11 @@
     "1 (16 ounce) package penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11766/sweet-and-sour-pasta/"
 }

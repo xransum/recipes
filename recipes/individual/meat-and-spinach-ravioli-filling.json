@@ -17,7 +17,11 @@
     "1 pinch black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213128/meat-and-spinach-ravioli-filling/"
 }

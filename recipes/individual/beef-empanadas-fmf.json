@@ -28,7 +28,10 @@
     "1 egg, whisked with 1 Tbs. water"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/beef-empanadas-fmf.html"
 }

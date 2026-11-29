@@ -15,7 +15,10 @@
     "olive oil-flavored cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69567/lemon-thyme-chicken-tenders/"
 }

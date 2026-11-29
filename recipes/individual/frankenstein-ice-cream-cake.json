@@ -22,7 +22,12 @@
     "2 chocolate sandwich cookies (such as Oreo)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244801/frankenstein-ice-cream-cake/"
 }

@@ -21,7 +21,12 @@
     "1 (16 ounce) package medium-firm tofu, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228011/aarsis-tofu-curry/"
 }

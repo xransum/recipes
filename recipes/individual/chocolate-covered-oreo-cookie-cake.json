@@ -16,7 +16,13 @@
     "12 OREO Cookies, coarsely crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/136264/chocolate-covered-oreo-cookie-cake/"
 }

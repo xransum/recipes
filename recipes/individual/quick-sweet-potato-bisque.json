@@ -18,7 +18,12 @@
     "8 black peppercorns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "quick",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232736/quick-sweet-potato-bisque/"
 }

@@ -28,7 +28,13 @@
     "1 teaspoon grated orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255209/carrot-cake-with-bourbon-cheesecake-s/"
 }

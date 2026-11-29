@@ -28,7 +28,10 @@
     "2 fresh tomatoes, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70667/singapore-chicken-rice/"
 }

@@ -12,7 +12,12 @@
     "1 cup golden raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79159/indian-spiced-rice-treats/"
 }

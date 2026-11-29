@@ -10,7 +10,9 @@
     "22 ounces sauerkraut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8781/german-chicken/"
 }

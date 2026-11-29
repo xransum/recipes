@@ -30,7 +30,11 @@
     "1 apple - peeled, cored, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244987/apple-cinnamon-oatmeal-muffins/"
 }

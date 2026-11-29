@@ -21,7 +21,12 @@
     "1/2 pint strawberries, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/205638/strawberry-salad-with-shallot-honey-v/"
 }

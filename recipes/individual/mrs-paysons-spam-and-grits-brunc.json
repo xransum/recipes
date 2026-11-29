@@ -15,7 +15,11 @@
     "1 (16 ounce) package shredded Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/107233/mrs-paysons-spam-and-grits-brunc/"
 }

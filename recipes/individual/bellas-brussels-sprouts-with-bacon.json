@@ -16,7 +16,10 @@
     "2 cups chicken stock"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/168877/bellas-brussels-sprouts-with-bacon/"
 }

@@ -10,7 +10,11 @@
     "1 (8 ounce) container frozen whipped topping (Cool Whip), thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254197/chocolate-rumchata-dip/"
 }

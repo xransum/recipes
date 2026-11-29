@@ -13,7 +13,12 @@
     "1 (5.3 ounce) container banana cream yogurt (such as Oikos)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255381/strawberry-banana-avocado-smoothie/"
 }

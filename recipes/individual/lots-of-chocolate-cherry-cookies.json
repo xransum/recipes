@@ -28,7 +28,13 @@
     "1 cup dried cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220024/lots-of-chocolate-cherry-cookies/"
 }

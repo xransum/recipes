@@ -19,7 +19,13 @@
     "1/3 cup milk, room temperature"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162426/moist-potato-chocolate-cake/"
 }

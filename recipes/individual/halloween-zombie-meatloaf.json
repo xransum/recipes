@@ -24,7 +24,10 @@
     "5 cloves garlic, cut into small pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "holiday"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244234/halloween-zombie-meatloaf/"
 }

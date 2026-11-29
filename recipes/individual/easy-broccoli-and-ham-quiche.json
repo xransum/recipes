@@ -23,7 +23,12 @@
     "1 teaspoon smoked paprika"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236274/easy-broccoli-and-ham-quiche/"
 }

@@ -20,7 +20,12 @@
     "4 ounces semisweet chocolate chips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242034/clean-breakfast-cookies/"
 }

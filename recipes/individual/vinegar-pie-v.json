@@ -19,7 +19,10 @@
     "1 (9 inch) pie crust, baked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12399/vinegar-pie-v/"
 }

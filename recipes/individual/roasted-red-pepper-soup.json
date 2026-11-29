@@ -16,7 +16,13 @@
     "2 (9 ounce) packages fresh cheese tortellini, uncooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pasta",
+    "roasted",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/37673/roasted-red-pepper-soup/"
 }

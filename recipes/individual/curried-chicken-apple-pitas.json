@@ -23,7 +23,10 @@
     "4 butter lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/curried-chicken-apple-pitas.html"
 }

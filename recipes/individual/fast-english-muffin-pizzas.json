@@ -12,7 +12,11 @@
     "16 slices pepperoni sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86649/fast-english-muffin-pizzas/"
 }

@@ -17,7 +17,9 @@
     "1 (.75 ounce) packet dry brown gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14634/johnny-appleseed-meatballs/"
 }

@@ -24,7 +24,10 @@
     "1/2 cup tomato juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/182923/merritt-family-two-hour-turkey/"
 }

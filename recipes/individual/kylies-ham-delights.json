@@ -10,7 +10,9 @@
     "5 large plain croissants"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23091/kylies-ham-delights/"
 }

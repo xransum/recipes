@@ -13,7 +13,10 @@
     "1 pound shell-on medium shrimp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237024/spicy-drunken-shrimp/"
 }

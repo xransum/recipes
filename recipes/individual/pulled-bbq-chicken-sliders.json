@@ -25,7 +25,11 @@
     "Reynolds Slow Cooker Liner"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247451/pulled-bbq-chicken-sliders/"
 }

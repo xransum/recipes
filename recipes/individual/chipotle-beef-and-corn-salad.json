@@ -30,7 +30,11 @@
     "2 heads romaine lettuce, pale inner leaves only, torn into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad",
+    "spicy"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/chipotle-beef-and-corn-salad.html"
 }

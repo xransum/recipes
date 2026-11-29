@@ -12,7 +12,13 @@
     "3 ounces chopped hazelnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "nuts",
+    "sandwich",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235905/ritz-hazelnut-gelato-sandwich/"
 }

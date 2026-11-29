@@ -32,7 +32,11 @@
     "1/2 bunch cilantro, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17239/chiles-en-nogada-stuffed-poblano-chi/"
 }

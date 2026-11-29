@@ -10,7 +10,11 @@
     "1 sprig fresh mint"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218889/watermelon-and-bell-pepper-slush/"
 }

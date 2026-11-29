@@ -15,7 +15,10 @@
     "3 green bell peppers, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242281/super-easy-sausage-and-peppers/"
 }

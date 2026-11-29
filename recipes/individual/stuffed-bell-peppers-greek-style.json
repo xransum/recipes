@@ -20,7 +20,11 @@
     "6 green bell pepper, top removed, seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "lamb",
+    "mediterranean"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158016/stuffed-bell-peppers-greek-style/"
 }

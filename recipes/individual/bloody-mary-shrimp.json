@@ -14,7 +14,11 @@
     "1 avocado, peeled and chopped, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215791/bloody-mary-shrimp/"
 }

@@ -12,7 +12,11 @@
     "1 (12 ounce) package fresh cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230193/homemade-cranberry-ginger-sauce/"
 }

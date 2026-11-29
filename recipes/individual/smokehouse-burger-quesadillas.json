@@ -15,7 +15,10 @@
     "1 cup French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234478/smokehouse-burger-quesadillas/"
 }

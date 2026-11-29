@@ -21,7 +21,11 @@
     "1/4 cup freshly grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245075/roasted-brussels-sprouts-with-thyme-a/"
 }

@@ -13,7 +13,11 @@
     "4 boneless pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214544/grilled-rosemary-pork-chops/"
 }

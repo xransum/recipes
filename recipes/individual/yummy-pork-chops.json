@@ -11,7 +11,9 @@
     "4 boneless pork chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74698/yummy-pork-chops/"
 }

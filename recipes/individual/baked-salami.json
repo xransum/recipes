@@ -11,7 +11,10 @@
     "1 (16 ounce) bottle prepared barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213203/baked-salami/"
 }

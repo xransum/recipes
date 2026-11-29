@@ -16,7 +16,10 @@
     "1 Granny Smith apple - peeled, cored, and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176233/dutch-musterdsoep-or-zaanse-mosterdso/"
 }

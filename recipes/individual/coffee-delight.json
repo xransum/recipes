@@ -10,7 +10,9 @@
     "5 cubes  ice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32489/coffee-delight/"
 }

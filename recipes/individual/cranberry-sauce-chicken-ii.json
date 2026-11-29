@@ -12,7 +12,11 @@
     "1 packet dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17136/cranberry-sauce-chicken-ii/"
 }

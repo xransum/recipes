@@ -19,7 +19,12 @@
     "6 large marshmallows"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9544/baked-apples-with-sweet-potato-stuffi/"
 }

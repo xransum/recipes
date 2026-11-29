@@ -17,7 +17,11 @@
     "1/2 cup pepperoni, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mexican",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86011/mini-pizza-dillas/"
 }

@@ -16,7 +16,11 @@
     "1/2 cup toasted walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222390/peach-and-escarole-salad/"
 }

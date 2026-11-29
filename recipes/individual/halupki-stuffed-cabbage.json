@@ -35,7 +35,10 @@
     "2 2/3 tablespoons white sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220002/halupki-stuffed-cabbage/"
 }

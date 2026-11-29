@@ -16,7 +16,11 @@
     "Black pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80044/grits-with-parmesan-and-prosciutto/"
 }

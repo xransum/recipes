@@ -18,7 +18,12 @@
     "1 (9 inch) unbaked deep-dish pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244890/chocolate-pecan-pie-from-karo/"
 }

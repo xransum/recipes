@@ -20,7 +20,10 @@
     "3 zucchini squash, cut into 'noodles' using a spiral slicer or vegetable peeler"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236979/chicken-zoodle-soup/"
 }

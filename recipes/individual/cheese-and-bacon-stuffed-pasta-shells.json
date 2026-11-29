@@ -23,7 +23,12 @@
     "5 ounces fresh Buffalo mozzarella"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/142002/cheese-and-bacon-stuffed-pasta-shells/"
 }

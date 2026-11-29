@@ -18,7 +18,10 @@
     "1 cup frozen corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222130/healthier-grandmothers-buttermilk-co/"
 }

@@ -19,7 +19,10 @@
     "1 cup shredded lettuce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228915/black-bean-tacos/"
 }

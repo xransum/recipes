@@ -14,7 +14,11 @@
     "1 (12 ounce) package mini candy-coated chocolate pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9511/white-chocolate-party-mix/"
 }

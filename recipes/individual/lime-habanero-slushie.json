@@ -12,7 +12,12 @@
     "1 drop yellow food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237923/lime-habanero-slushie/"
 }

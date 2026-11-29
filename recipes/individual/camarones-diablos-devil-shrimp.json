@@ -21,7 +21,11 @@
     "1 1/2 pounds large shrimp (16 to 20 per lb.), peeled and deveined"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231414/camarones-diablos-devil-shrimp/"
 }

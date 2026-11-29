@@ -12,7 +12,10 @@
     "4 cups chocolate puff cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15086/chocolate-cereal-puffs/"
 }

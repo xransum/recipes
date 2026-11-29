@@ -19,7 +19,11 @@
     "1 (7 ounce) can mild chopped green chile peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256012/corn-chowder-with-crab/"
 }

@@ -12,7 +12,11 @@
     "6 thick slices bacon, cooked and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15813/bean-and-bacon-soup/"
 }

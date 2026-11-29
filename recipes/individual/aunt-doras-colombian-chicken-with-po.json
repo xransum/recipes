@@ -24,7 +24,11 @@
     "4 potatoes, peeled and quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254853/aunt-doras-colombian-chicken-with-po/"
 }

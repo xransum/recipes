@@ -29,7 +29,11 @@
     "Cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236339/sweet-apple-chicken-sausage-kabobs/"
 }

@@ -11,7 +11,11 @@
     "12 leaves fresh mint, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254448/red-white-and-blueberry-and-brie/"
 }

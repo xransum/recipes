@@ -18,7 +18,11 @@
     "16 slices  1/8-inch thick green tomato slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233898/crispy-thin-fried-green-tomatoes/"
 }

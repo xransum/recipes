@@ -30,7 +30,11 @@
     "1/2 teaspoon Chinese five-spice powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220280/boiled-baked-ribs/"
 }

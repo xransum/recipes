@@ -13,7 +13,11 @@
     "1 (10.5 ounce) can condensed French onion soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239897/french-onion-chicken-with-provolone-c/"
 }

@@ -22,7 +22,11 @@
     "1 cup cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222536/quick-lobster-bisque/"
 }

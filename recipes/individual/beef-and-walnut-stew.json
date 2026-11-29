@@ -19,7 +19,12 @@
     "1 1/2 pounds fresh mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "nuts",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45254/beef-and-walnut-stew/"
 }

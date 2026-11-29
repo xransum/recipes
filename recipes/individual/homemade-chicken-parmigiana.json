@@ -25,7 +25,11 @@
     "1 tablespoon freshly grated Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132511/homemade-chicken-parmigiana/"
 }

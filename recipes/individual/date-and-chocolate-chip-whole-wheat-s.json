@@ -21,7 +21,10 @@
     "extra sugar and cinnamon to sprinkle"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/140090/date-and-chocolate-chip-whole-wheat-s/"
 }

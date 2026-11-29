@@ -26,7 +26,11 @@
     "1 cup prepared marinara sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "rice",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242487/jans-brown-rice-and-quinoa-cheesy-ri/"
 }

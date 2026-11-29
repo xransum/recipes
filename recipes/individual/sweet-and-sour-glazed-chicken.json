@@ -12,7 +12,9 @@
     "2 (1 ounce) packages dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8642/sweet-and-sour-glazed-chicken/"
 }

@@ -10,7 +10,9 @@
     "1 (10.5 ounce) can condensed vegetable soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26605/goulash-ii/"
 }

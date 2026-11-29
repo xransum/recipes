@@ -23,7 +23,11 @@
     "1/2 (14.5 ounce) can red enchilada sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217897/kellys-enchiladas/"
 }

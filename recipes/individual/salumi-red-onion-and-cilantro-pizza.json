@@ -24,7 +24,11 @@
     "1 Tbs. fresh cilantro leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/salumi-red-onion-and-cilantro-pizza.html"
 }

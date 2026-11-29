@@ -16,7 +16,12 @@
     "1 (12 ounce) package ladyfingers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7661/chocolate-icebox-cake/"
 }

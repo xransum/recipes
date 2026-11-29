@@ -18,7 +18,11 @@
     "2 lemon wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/132703/chicken-with-lemon-caper-sauce/"
 }

@@ -18,7 +18,10 @@
     "1 dash ground nutmeg (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255841/autumn-waldorf-salad/"
 }

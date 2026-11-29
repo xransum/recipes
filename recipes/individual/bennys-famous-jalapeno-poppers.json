@@ -17,7 +17,11 @@
     "16 toothpicks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219933/bennys-famous-jalapeno-poppers/"
 }

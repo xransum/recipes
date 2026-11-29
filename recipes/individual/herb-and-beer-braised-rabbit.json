@@ -26,7 +26,10 @@
     "1 tablespoon minced fresh parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111578/herb-and-beer-braised-rabbit/"
 }

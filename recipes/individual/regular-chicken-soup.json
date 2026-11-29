@@ -14,7 +14,10 @@
     "1 (12 ounce) package uncooked egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22670/regular-chicken-soup/"
 }

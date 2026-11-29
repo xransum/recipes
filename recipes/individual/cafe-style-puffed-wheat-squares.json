@@ -16,7 +16,10 @@
     "8 cups puffed wheat cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241574/cafe-style-puffed-wheat-squares/"
 }

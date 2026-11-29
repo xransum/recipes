@@ -19,7 +19,11 @@
     "1 squeeze lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242153/best-hot-sauce/"
 }

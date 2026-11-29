@@ -20,7 +20,12 @@
     "1/2 cup shredded Italian 3-cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "gluten-free",
+    "italian",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237026/gluten-free-upside-down-pizza/"
 }

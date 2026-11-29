@@ -12,7 +12,13 @@
     "Drizzle of Jen's Zen vegan chocolate sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "coconut",
+    "dessert",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247061/coconut-minis-vanilla-sandwich-cake/"
 }

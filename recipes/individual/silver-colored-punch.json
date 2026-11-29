@@ -16,7 +16,9 @@
     "2 (2 liter) bottles ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237879/silver-colored-punch/"
 }

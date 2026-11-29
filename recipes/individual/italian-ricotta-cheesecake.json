@@ -15,7 +15,13 @@
     "1 (1.5 fluid ounce) jigger whiskey, optional"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104518/italian-ricotta-cheesecake/"
 }

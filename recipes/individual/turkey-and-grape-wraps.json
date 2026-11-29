@@ -13,7 +13,10 @@
     "4 large fresh spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212680/turkey-and-grape-wraps/"
 }

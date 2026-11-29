@@ -20,7 +20,12 @@
     "12 cups mixed salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "salad",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86191/grilled-mojo-chicken-salad-with-aspar/"
 }

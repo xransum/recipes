@@ -15,7 +15,10 @@
     "1 cup cornflakes cereal crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24355/scalloped-potatoes/"
 }

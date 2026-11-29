@@ -16,7 +16,11 @@
     "1/2 cup Clamato Tomato Cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241239/clamato-shrimp-ceviche-style/"
 }

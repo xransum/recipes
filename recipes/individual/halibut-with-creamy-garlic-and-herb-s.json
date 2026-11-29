@@ -27,7 +27,12 @@
     "toasted slivered almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/165505/halibut-with-creamy-garlic-and-herb-s/"
 }

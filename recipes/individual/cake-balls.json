@@ -11,7 +11,12 @@
     "1 (3 ounce) bar chocolate flavored confectioners coating"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67656/cake-balls/"
 }

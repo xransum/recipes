@@ -22,7 +22,11 @@
     "4 dashes browning sauce (such as Gravy Master)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216099/its-way-better-than-thanksgiving-tur/"
 }

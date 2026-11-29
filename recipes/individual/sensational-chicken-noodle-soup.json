@@ -13,7 +13,12 @@
     "1 cup shredded cooked chicken or turkey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/151672/sensational-chicken-noodle-soup/"
 }

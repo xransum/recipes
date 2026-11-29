@@ -20,7 +20,12 @@
     "3 (14 ounce) cans chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/77232/luscious-lima-bean-soup-ii/"
 }

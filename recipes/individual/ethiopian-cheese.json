@@ -10,7 +10,10 @@
     "1 gallon whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246339/ethiopian-cheese/"
 }

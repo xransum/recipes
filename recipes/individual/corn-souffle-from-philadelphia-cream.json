@@ -16,7 +16,10 @@
     "1 cup KRAFT Shredded Cheddar Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230947/corn-souffle-from-philadelphia-cream/"
 }

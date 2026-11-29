@@ -14,7 +14,11 @@
     "10 wooden craft sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254292/mango-pineapple-ice-pops/"
 }

@@ -18,7 +18,10 @@
     "1 (32 ounce) jar sauerkraut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24684/cabbage-rolls-iii/"
 }

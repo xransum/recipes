@@ -25,7 +25,12 @@
     "1/4 cup mashed fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221173/aunt-kates-strawberry-cake/"
 }

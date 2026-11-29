@@ -18,7 +18,10 @@
     "oil for frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8741/mochiko-chicken/"
 }

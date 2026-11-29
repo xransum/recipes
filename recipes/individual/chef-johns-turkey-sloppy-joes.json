@@ -23,7 +23,10 @@
     "1/2 cup shredded white Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223050/chef-johns-turkey-sloppy-joes/"
 }

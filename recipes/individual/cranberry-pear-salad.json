@@ -18,7 +18,12 @@
     "1/2 cup toasted sliced almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229399/cranberry-pear-salad/"
 }

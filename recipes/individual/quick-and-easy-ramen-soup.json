@@ -16,7 +16,12 @@
     "1 cup kimchi"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "quick",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246174/quick-and-easy-ramen-soup/"
 }

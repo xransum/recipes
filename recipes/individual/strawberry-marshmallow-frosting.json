@@ -12,7 +12,11 @@
     "1 (3 ounce) package strawberry flavored Jell-O"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139952/strawberry-marshmallow-frosting/"
 }

@@ -14,7 +14,13 @@
     "6 ounces sliced Havarti cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "sandwich",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/29982/grilled-cheese-and-veggie-sandwich/"
 }

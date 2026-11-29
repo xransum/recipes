@@ -13,7 +13,11 @@
     "1 (7.2 ounce) package Snack Factory Everything Pretzel Crisps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256709/mexican-style-layered-dip/"
 }

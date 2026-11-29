@@ -15,7 +15,11 @@
     "1 (14.5 ounce) can petite diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "roasted",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242326/oven-baked-swai/"
 }

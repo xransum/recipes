@@ -22,7 +22,11 @@
     "1 cup unsweetened applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7419/sugar-free-cake/"
 }

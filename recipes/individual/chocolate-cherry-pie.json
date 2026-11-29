@@ -19,7 +19,12 @@
     "8 maraschino cherries, garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26319/chocolate-cherry-pie/"
 }

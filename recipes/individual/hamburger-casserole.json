@@ -18,7 +18,10 @@
     "1 (1 ounce) package taco seasoning mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16258/hamburger-casserole/"
 }

@@ -15,7 +15,10 @@
     "⅔ cup ricotta cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246874/cheesy-kale-muffins/"
 }

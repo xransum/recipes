@@ -23,7 +23,13 @@
     "croutons for garnish, if desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76416/leek-potato-mushroom-cheddar-soup/"
 }

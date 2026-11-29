@@ -17,7 +17,11 @@
     "1 tablespoon Chinese rice wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "stir-fry"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/31059/stir-fry-pork-with-ginger/"
 }

@@ -12,7 +12,10 @@
     "1 tablespoon chopped green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242462/creamy-chicken-salad-with-peaches/"
 }

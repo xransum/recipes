@@ -19,7 +19,10 @@
     "12 small pieces of peeled peach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244812/peach-financiers/"
 }

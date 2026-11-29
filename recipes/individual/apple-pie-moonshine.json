@@ -15,7 +15,12 @@
     "1 (750 milliliter) bottle vodka"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235346/apple-pie-moonshine/"
 }

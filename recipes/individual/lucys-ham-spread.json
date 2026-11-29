@@ -17,7 +17,10 @@
     "1 pound processed cheese food (such as Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221040/lucys-ham-spread/"
 }

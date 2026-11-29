@@ -26,7 +26,11 @@
     "Sea salt and freshly ground pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "indian",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/indian-style-spiced-greens-with-paneer.html"
 }

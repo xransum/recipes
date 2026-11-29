@@ -19,7 +19,12 @@
     "1 pound processed cheese food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25490/broccoli-rice-cheese-and-chicken-c/"
 }

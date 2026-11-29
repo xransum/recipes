@@ -21,7 +21,11 @@
     "1 (12 ounce) loaf crusty bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230232/cabbage-apple-soup/"
 }

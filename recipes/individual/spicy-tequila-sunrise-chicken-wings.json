@@ -17,7 +17,10 @@
     "1/4 cup Thai-style chili sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234589/spicy-tequila-sunrise-chicken-wings/"
 }

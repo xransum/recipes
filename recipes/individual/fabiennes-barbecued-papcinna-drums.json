@@ -19,7 +19,9 @@
     "8 chicken drumsticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234355/fabiennes-barbecued-papcinna-drums/"
 }

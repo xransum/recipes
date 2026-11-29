@@ -25,7 +25,11 @@
     "36 ounces white chocolate, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216732/strawberry-chocolate-mini-cupcakes-wi/"
 }

@@ -20,7 +20,12 @@
     "1 tomato, cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "indian",
+    "soup",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241458/chickpea-stew/"
 }

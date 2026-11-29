@@ -18,7 +18,10 @@
     "6 milk chocolate candy kisses (such as Hershey's Kisses)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231057/the-best-chocolate-cupcakes-ever/"
 }

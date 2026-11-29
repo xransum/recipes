@@ -51,7 +51,11 @@
     "1/8 teaspoon purple food coloring"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220017/slim-fit-king-cake/"
 }

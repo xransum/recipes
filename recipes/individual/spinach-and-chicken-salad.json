@@ -13,7 +13,10 @@
     "1/2 cup fat-free roasted garlic salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34588/spinach-and-chicken-salad/"
 }

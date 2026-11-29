@@ -22,7 +22,11 @@
     "2 (15 ounce) cans mixed vegetables (such as Veg-All), drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215441/kaes-turkey-pot-pie/"
 }

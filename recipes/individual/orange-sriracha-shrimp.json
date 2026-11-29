@@ -17,7 +17,12 @@
     "1 (8.8 ounce) pouch cooked basmati rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "citrus",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247135/orange-sriracha-shrimp/"
 }

@@ -11,7 +11,10 @@
     "5 pounds pork tenderloin tips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231712/easy-pork-tenderloin-tips/"
 }

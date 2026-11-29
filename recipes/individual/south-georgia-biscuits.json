@@ -15,7 +15,9 @@
     "1 cup whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84515/south-georgia-biscuits/"
 }

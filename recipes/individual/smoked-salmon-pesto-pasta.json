@@ -18,7 +18,14 @@
     "8 ounces spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "mushroom",
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11745/smoked-salmon-pesto-pasta/"
 }

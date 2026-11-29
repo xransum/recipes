@@ -30,7 +30,11 @@
     "3 ounces shredded Italian cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231621/my-chicken-parmesan/"
 }

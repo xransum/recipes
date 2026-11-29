@@ -13,7 +13,12 @@
     "1 teaspoon dried Italian seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40548/chicken-pasta-ii/"
 }

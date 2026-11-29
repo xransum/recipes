@@ -19,7 +19,9 @@
     "6 hamburger buns, split and toasted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214610/sloppied-flank-steak-sandwiches/"
 }

@@ -24,7 +24,10 @@
     "1 pinch paprika, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219937/big-game-deviled-eggs/"
 }

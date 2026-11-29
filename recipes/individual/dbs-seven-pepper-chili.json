@@ -26,7 +26,11 @@
     "1 (15 ounce) can pinto beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24652/dbs-seven-pepper-chili/"
 }

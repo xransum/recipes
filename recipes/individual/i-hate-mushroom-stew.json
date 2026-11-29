@@ -21,7 +21,12 @@
     "1 tablespoon minced fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238088/i-hate-mushroom-stew/"
 }

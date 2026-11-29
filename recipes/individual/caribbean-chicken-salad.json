@@ -26,7 +26,11 @@
     "4 cups corn tortilla chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14533/caribbean-chicken-salad/"
 }

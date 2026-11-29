@@ -27,7 +27,11 @@
     "1 quart oil for deep frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "eggs",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25502/southwestern-egg-rolls/"
 }

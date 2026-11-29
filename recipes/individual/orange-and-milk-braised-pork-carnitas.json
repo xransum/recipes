@@ -22,7 +22,11 @@
     "2 cups whole milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "mexican",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242405/orange-and-milk-braised-pork-carnitas/"
 }

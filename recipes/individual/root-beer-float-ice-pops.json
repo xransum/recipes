@@ -9,7 +9,9 @@
     "4 cups root beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233422/root-beer-float-ice-pops/"
 }

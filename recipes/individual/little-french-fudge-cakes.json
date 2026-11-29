@@ -20,7 +20,12 @@
     "1/2 (4 ounce) bittersweet chocolate bar, broken into 1/2-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "french",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218460/little-french-fudge-cakes/"
 }

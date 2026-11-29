@@ -12,7 +12,11 @@
     "4 teaspoons xanthan gum"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242067/best-all-purpose-gluten-free-flour-bl/"
 }

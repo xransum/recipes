@@ -18,7 +18,9 @@
     "1 pint fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15532/the-best-pavlova/"
 }

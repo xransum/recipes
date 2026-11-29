@@ -16,7 +16,10 @@
     "6 English muffins, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/55095/aunt-kathys-cheese-wedges/"
 }

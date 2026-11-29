@@ -18,7 +18,11 @@
     "1 ounce pine nuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "roasted",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239173/roasted-eggplant-tahini-and-yogurt/"
 }

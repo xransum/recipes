@@ -16,7 +16,10 @@
     "6 ounces processed cheese food, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26630/nacho-chip-casserole/"
 }

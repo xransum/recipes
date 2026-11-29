@@ -23,7 +23,11 @@
     "8 ounces sliced process cheese food"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16185/cheeseburger-pie/"
 }

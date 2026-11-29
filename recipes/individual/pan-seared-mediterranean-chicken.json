@@ -24,7 +24,11 @@
     "2 cups hot cooked couscous or orzo"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mediterranean",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235632/pan-seared-mediterranean-chicken/"
 }

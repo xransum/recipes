@@ -14,7 +14,13 @@
     "1 (4 ounce) can canned diced jalapeno peppers, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/155496/game-day-jalapeno-cheese-dip/"
 }

@@ -20,7 +20,11 @@
     "1 tablespoon toasted sesame seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244399/hoisin-honey-chicken-wings-from-reyno/"
 }

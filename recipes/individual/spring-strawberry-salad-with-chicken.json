@@ -16,7 +16,11 @@
     "2 tablespoons balsamic vinaigrette salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214229/spring-strawberry-salad-with-chicken/"
 }

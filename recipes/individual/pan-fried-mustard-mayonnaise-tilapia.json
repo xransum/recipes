@@ -17,7 +17,10 @@
     "6 tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214733/pan-fried-mustard-mayonnaise-tilapia/"
 }

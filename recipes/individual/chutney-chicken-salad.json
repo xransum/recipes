@@ -13,7 +13,12 @@
     "4 cups diced, cooked chicken breast meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "salad",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23782/chutney-chicken-salad/"
 }

@@ -15,7 +15,10 @@
     "1/2 pound shrimp, with shell and deveined, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244460/cajun-shrimp-boil/"
 }

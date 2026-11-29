@@ -19,7 +19,11 @@
     "1 1/2 cups pearl barley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234293/alberta-beef-barley-stew/"
 }

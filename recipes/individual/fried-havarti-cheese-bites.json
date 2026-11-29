@@ -22,7 +22,11 @@
     "1/2 pound Havarti cheese, cut into 1-inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fried",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242041/fried-havarti-cheese-bites/"
 }

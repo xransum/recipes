@@ -15,7 +15,10 @@
     "1 tablespoon fresh chives, finely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20557/smoked-herb-chicken/"
 }

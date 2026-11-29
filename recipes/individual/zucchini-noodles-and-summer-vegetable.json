@@ -20,7 +20,11 @@
     "1/4 cup shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244786/zucchini-noodles-and-summer-vegetable/"
 }

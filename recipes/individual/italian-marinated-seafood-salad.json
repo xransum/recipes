@@ -24,7 +24,11 @@
     "salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/38225/italian-marinated-seafood-salad/"
 }

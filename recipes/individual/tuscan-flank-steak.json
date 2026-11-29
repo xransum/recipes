@@ -27,7 +27,12 @@
     "1 sprig fresh rosemary"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229452/tuscan-flank-steak/"
 }

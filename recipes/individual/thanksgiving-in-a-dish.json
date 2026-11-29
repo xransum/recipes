@@ -21,7 +21,12 @@
     "3 cups prepared mashed potatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "holiday",
+    "potato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150371/thanksgiving-in-a-dish/"
 }

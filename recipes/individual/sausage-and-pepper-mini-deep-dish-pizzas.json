@@ -27,7 +27,10 @@
     "2 cups tomato pizza sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/sausage-and-pepper-mini-deep-dish-pizzas.html"
 }

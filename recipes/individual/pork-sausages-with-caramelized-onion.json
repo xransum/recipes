@@ -15,7 +15,11 @@
     "4 links pork sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89948/pork-sausages-with-caramelized-onion/"
 }

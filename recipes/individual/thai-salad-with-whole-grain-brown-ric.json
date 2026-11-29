@@ -24,7 +24,12 @@
     "1 1/2 cups UNCLE BEN'S Natural Whole Grain Brown Rice (uncooked)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218942/thai-salad-with-whole-grain-brown-ric/"
 }

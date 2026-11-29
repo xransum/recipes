@@ -14,7 +14,11 @@
     "1 (15.25 ounce) can whole kernel corn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15625/happy-soup/"
 }

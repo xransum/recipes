@@ -19,7 +19,11 @@
     "5 pitted green olives, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "dessert",
+    "mexican"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254334/chicken-tamale-pie/"
 }

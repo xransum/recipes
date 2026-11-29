@@ -13,7 +13,12 @@
     "1/2 cup fresh basil leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "sandwich",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49769/basil-pesto-sunshine-sandwich/"
 }

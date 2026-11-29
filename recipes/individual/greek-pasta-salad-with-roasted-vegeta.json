@@ -24,7 +24,15 @@
     "1 (12 ounce) package farfalle pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "mediterranean",
+    "pasta",
+    "roasted",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14343/greek-pasta-salad-with-roasted-vegeta/"
 }

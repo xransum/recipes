@@ -23,7 +23,9 @@
     "2 green bell peppers, seeded and cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14840/sizzling-chicken-skewers/"
 }

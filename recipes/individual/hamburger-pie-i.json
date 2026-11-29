@@ -16,7 +16,10 @@
     "1 (10 ounce) package refrigerated biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15100/hamburger-pie-i/"
 }

@@ -21,7 +21,11 @@
     "2 pounds frozen sliced okra"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215725/bamieh-middle-eastern-okra-stew/"
 }

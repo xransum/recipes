@@ -20,7 +20,11 @@
     "3 tablespoons cornmeal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17490/texas-new-mexico-chili/"
 }

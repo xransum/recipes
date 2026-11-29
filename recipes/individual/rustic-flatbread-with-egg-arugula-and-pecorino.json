@@ -29,7 +29,13 @@
     "1 cup frisée lettuce leaves, torn into bite-size pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "eggs",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/rustic-flatbread-with-egg-arugula-and-pecorino.html"
 }

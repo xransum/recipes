@@ -30,7 +30,11 @@
     "Cooked couscous for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "lamb"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/pomegranate-merlot-lamb-shanks.html"
 }

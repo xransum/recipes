@@ -10,7 +10,11 @@
     "1 (3 pound) roasted chicken (drippings from chicken)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8804/simple-chicken-gravy/"
 }

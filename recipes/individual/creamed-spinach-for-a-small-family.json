@@ -13,7 +13,9 @@
     "1 (10 ounce) package frozen chopped spinach, thawed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238222/creamed-spinach-for-a-small-family/"
 }

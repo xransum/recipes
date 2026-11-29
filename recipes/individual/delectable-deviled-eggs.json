@@ -15,7 +15,10 @@
     "1 (2.25 ounce) can sliced green olives, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25541/delectable-deviled-eggs/"
 }

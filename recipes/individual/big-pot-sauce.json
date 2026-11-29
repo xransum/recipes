@@ -18,7 +18,10 @@
     "1 cup red wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19859/big-pot-sauce/"
 }

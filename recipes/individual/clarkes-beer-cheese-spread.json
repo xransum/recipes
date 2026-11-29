@@ -14,7 +14,11 @@
     "1 cup flat beer, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222987/clarkes-beer-cheese-spread/"
 }

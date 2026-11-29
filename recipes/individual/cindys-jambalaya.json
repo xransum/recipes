@@ -21,7 +21,11 @@
     "1 pound peeled and deveined medium shrimp (30-40 per pound)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214381/cindys-jambalaya/"
 }

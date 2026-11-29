@@ -23,7 +23,10 @@
     "1 (16 ounce) can canned onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16905/beef-bourguignon-ii/"
 }

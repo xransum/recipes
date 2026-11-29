@@ -15,7 +15,10 @@
     "1 Granny Smith apple - peeled, cored and diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83724/bacon-baked-beans/"
 }

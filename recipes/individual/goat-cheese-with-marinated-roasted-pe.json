@@ -16,7 +16,11 @@
     "10 1/2 ounces goat cheese log"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "roasted",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234954/goat-cheese-with-marinated-roasted-pe/"
 }

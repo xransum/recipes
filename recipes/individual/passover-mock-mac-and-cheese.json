@@ -16,7 +16,10 @@
     "3 cups matzo farfel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231329/passover-mock-mac-and-cheese/"
 }

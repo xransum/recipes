@@ -21,7 +21,11 @@
     "3 tablespoons chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9147/ibbys-pumpkin-mushroom-stuffing/"
 }

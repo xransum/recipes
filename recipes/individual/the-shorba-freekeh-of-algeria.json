@@ -34,7 +34,10 @@
     "1 lemon, cut into wedges, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237695/the-shorba-freekeh-of-algeria/"
 }

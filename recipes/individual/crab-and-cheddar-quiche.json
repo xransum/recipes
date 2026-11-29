@@ -19,7 +19,12 @@
     "1 pinch seafood seasoning (such as Old Bay), or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229201/crab-and-cheddar-quiche/"
 }

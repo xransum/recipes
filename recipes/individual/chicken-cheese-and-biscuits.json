@@ -22,7 +22,11 @@
     "1 (10 ounce) can refrigerated biscuit dough"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8599/chicken-cheese-and-biscuits/"
 }

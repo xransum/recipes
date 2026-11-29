@@ -15,7 +15,10 @@
     "2 (15 ounce) cans kidney beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25754/three-bean-soup/"
 }

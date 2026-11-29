@@ -14,7 +14,10 @@
     "1 (20 ounce) can crushed pineapple"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245216/pineapple-brown-sugar-glazed-ham/"
 }

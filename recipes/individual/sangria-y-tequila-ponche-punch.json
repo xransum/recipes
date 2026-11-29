@@ -13,7 +13,11 @@
     "1 liter ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232683/sangria-y-tequila-ponche-punch/"
 }

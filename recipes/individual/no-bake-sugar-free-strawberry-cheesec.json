@@ -21,7 +21,14 @@
     "2 pints fresh strawberries, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "casserole",
+    "cheese",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215589/no-bake-sugar-free-strawberry-cheesec/"
 }

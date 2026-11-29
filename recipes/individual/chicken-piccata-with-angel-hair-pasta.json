@@ -23,7 +23,11 @@
     "1 (8 ounce) package angel hair pasta, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/100690/chicken-piccata-with-angel-hair-pasta/"
 }

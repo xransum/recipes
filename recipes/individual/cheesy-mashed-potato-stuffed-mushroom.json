@@ -19,7 +19,12 @@
     "24 large mushrooms, or more depending on size"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231887/cheesy-mashed-potato-stuffed-mushroom/"
 }

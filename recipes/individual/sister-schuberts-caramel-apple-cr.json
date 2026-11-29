@@ -25,7 +25,12 @@
     "Vanilla, cinnamon or salted caramel ice cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215334/sister-schuberts-caramel-apple-cr/"
 }

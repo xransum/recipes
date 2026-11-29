@@ -26,7 +26,11 @@
     "1 cup uncooked orzo pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/180516/turkey-soup-with-root-vegetables/"
 }

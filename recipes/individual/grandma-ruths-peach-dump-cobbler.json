@@ -16,7 +16,11 @@
     "2 cups sliced fresh peaches, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239212/grandma-ruths-peach-dump-cobbler/"
 }

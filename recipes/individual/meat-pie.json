@@ -22,7 +22,11 @@
     "1 (15 ounce) package refrigerated pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/76296/meat-pie/"
 }

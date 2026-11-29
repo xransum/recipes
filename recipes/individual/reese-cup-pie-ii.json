@@ -11,7 +11,10 @@
     "10 peanut butter cups, cut into 1/2 inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16793/reese-cup-pie-ii/"
 }

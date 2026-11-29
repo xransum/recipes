@@ -18,7 +18,10 @@
     "96 ounces chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17110/omas-fabulous-matzo-ball-soup/"
 }

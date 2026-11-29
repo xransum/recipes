@@ -14,7 +14,9 @@
     "1 pound fresh spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33540/creamed-spinach-iii/"
 }

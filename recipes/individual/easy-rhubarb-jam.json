@@ -11,7 +11,11 @@
     "1 (6 ounce) package strawberry flavored Jell-O"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36356/easy-rhubarb-jam/"
 }

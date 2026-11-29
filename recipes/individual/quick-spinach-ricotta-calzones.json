@@ -23,7 +23,11 @@
     "Your favorite marinara-style pasta sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82064/quick-spinach-ricotta-calzones/"
 }

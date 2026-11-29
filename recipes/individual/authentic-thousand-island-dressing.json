@@ -16,7 +16,10 @@
     "1/2 cup diced red bell pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/26534/authentic-thousand-island-dressing/"
 }

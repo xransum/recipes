@@ -31,7 +31,14 @@
     "3 tablespoons all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "seafood",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256169/zesty-manhattan-clam-chowder/"
 }

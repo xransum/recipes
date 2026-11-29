@@ -19,7 +19,12 @@
     "3 large apples - peeled, cored and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22150/yam-and-apple-casserole/"
 }

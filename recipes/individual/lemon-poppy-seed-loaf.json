@@ -20,7 +20,12 @@
     "1/2 cup poppy seeds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "citrus",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/7424/lemon-poppy-seed-loaf/"
 }

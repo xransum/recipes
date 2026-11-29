@@ -19,7 +19,11 @@
     "24 slices bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214491/mushroom-melt-stuffed-chicken/"
 }

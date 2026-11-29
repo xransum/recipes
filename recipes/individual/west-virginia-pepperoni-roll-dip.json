@@ -14,7 +14,11 @@
     "3/4 cup chopped pepperoni, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "cheese",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256795/west-virginia-pepperoni-roll-dip/"
 }

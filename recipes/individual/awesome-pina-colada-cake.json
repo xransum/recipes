@@ -19,7 +19,11 @@
     "1 cup sweetened flaked coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236336/awesome-pina-colada-cake/"
 }

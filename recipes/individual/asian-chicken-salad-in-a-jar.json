@@ -20,7 +20,11 @@
     "1 teaspoon ground coriander"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256427/asian-chicken-salad-in-a-jar/"
 }

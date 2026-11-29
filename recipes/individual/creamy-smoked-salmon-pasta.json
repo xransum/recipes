@@ -19,7 +19,13 @@
     "1 (16 ounce) package penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "mushroom",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24961/creamy-smoked-salmon-pasta/"
 }

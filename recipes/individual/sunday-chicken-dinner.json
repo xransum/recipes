@@ -20,7 +20,10 @@
     "1 tablespoon Cajun seasoning"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214374/sunday-chicken-dinner/"
 }

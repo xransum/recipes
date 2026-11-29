@@ -22,7 +22,12 @@
     "1 (24 ounce) jar Ragu Old World Style Traditional Sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236784/chicken-parmesan-panini/"
 }

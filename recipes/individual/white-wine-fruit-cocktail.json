@@ -13,7 +13,11 @@
     "1 pint fresh strawberries, hulled and halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143641/white-wine-fruit-cocktail/"
 }

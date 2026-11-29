@@ -29,7 +29,13 @@
     "Toasted coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241598/the-ultimate-chocolate-coconut-banana/"
 }

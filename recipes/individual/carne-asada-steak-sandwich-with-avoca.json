@@ -31,7 +31,13 @@
     "1/2 pound thinly sliced Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "salad",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149972/carne-asada-steak-sandwich-with-avoca/"
 }

@@ -15,7 +15,10 @@
     "1 (1 pound) package smoked sausage, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234802/tropical-island-baked-beans/"
 }

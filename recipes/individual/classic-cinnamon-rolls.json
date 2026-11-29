@@ -32,7 +32,10 @@
     "5 tablespoons milk, or more as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215379/classic-cinnamon-rolls/"
 }

@@ -20,7 +20,11 @@
     "1 medium onion, cut in eighths"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232198/emilys-herb-roasted-chicken-and-vege/"
 }

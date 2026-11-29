@@ -18,7 +18,10 @@
     "1 (12 fluid ounce) can or bottle Guinness beer"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/109907/guinness-bread/"
 }

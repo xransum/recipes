@@ -14,7 +14,14 @@
     "12 cherries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "cookies",
+    "dessert",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/19005/chocolate-chip-cookie-ice-cream-cake/"
 }

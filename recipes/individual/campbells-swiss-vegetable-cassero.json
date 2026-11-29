@@ -14,7 +14,10 @@
     "1/2 cup shredded Swiss cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177531/campbells-swiss-vegetable-cassero/"
 }

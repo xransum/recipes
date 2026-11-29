@@ -26,7 +26,10 @@
     "3 cups chopped cooked chicken breast"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23036/chicken-dumpling-soup/"
 }

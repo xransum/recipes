@@ -10,7 +10,11 @@
     "10 slices bacon, cut into thirds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/158764/grilled-bacon-wrapped-olives/"
 }

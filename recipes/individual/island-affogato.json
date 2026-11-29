@@ -18,7 +18,9 @@
     "1 fluid ounce dark rum (such as Myers's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246983/island-affogato/"
 }

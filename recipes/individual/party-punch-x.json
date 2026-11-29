@@ -8,7 +8,11 @@
     "1 (2 liter) bottle ginger ale, chilled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47577/party-punch-x/"
 }

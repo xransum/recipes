@@ -15,7 +15,12 @@
     "1 (8 ounce) package uncooked spaghetti, broken in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241973/one-pot-chicken-parmesan-pasta/"
 }

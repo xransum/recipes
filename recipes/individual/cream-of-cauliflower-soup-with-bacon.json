@@ -25,7 +25,11 @@
     "2 tablespoons chopped Italian flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229456/cream-of-cauliflower-soup-with-bacon/"
 }

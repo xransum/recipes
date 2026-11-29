@@ -22,7 +22,13 @@
     "1 1/2 cups chocolate hazelnut spread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "nuts",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256153/white-chocolate-hazelnut-spread-bars/"
 }

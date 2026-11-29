@@ -20,7 +20,9 @@
     "12 lettuce leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86062/shrimp-remoulade-galatoires/"
 }

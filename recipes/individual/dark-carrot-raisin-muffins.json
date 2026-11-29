@@ -22,7 +22,9 @@
     "2/3 cup raisins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24214/dark-carrot-raisin-muffins/"
 }

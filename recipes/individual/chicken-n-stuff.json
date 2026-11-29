@@ -13,7 +13,9 @@
     "1 (6 ounce) package chicken-flavor stuffing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8843/chicken-n-stuff/"
 }

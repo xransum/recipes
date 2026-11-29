@@ -10,7 +10,11 @@
     "1 (15 ounce) can chili without beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16948/mexi-cheesy-chip-dip/"
 }

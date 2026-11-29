@@ -15,7 +15,13 @@
     "3 (8 ounce) packages sliced Swiss cheese (such as Sargento)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "cheese",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/105267/swiss-cheese-noodle-bake/"
 }

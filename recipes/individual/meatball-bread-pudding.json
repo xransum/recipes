@@ -23,7 +23,12 @@
     "1/4 cup grated Romano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "chicken",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83715/meatball-bread-pudding/"
 }

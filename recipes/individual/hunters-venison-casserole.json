@@ -24,7 +24,10 @@
     "1 cup shredded Colby Jack or Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/127898/hunters-venison-casserole/"
 }

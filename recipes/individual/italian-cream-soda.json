@@ -10,7 +10,10 @@
     "1 fluid ounce half-and-half cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18943/italian-cream-soda/"
 }

@@ -18,7 +18,11 @@
     "2 teaspoons canola oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "tomato",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/147438/turkey-and-tomato-panini/"
 }

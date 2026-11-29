@@ -19,7 +19,14 @@
     "1 (2 pound) skirt steak or flank steak"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "spicy",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231908/grilled-chipotle-skirt-steak/"
 }

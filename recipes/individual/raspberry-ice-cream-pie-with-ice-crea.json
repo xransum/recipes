@@ -24,7 +24,12 @@
     "Fresh raspberries for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245202/raspberry-ice-cream-pie-with-ice-crea/"
 }

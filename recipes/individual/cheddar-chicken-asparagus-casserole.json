@@ -23,7 +23,12 @@
     "1/2 cup chopped almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246541/cheddar-chicken-asparagus-casserole/"
 }

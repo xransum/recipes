@@ -9,7 +9,9 @@
     "1 cup ginger ale"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88020/fizzy-gelatin-salad/"
 }

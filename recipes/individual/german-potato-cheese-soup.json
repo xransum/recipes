@@ -23,7 +23,12 @@
     "1/4 cup dry potato flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13270/german-potato-cheese-soup/"
 }

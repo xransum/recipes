@@ -18,7 +18,11 @@
     "1 green onion, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177781/campbells-easy-chicken-and-cheese/"
 }

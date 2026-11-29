@@ -15,7 +15,11 @@
     "1 pound small fresh button mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24595/marinated-mushrooms-ii/"
 }

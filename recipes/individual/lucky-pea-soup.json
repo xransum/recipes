@@ -21,7 +21,10 @@
     "1/2 teaspoon sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68317/lucky-pea-soup/"
 }

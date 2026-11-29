@@ -14,7 +14,12 @@
     "1 pound bacon, cooked crisp and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86231/brunch-potato-casserole/"
 }

@@ -15,7 +15,11 @@
     "2 cups cooked Minute White Rice or Minute Brown Rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229441/yummy-orange-chicken-and-rice/"
 }

@@ -18,7 +18,10 @@
     "48 candied cherry halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238927/cherry-delight-by-pam/"
 }

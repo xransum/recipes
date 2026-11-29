@@ -12,7 +12,11 @@
     "12 cake-pop sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237628/mini-pie-pops/"
 }

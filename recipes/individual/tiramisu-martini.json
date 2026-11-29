@@ -9,7 +9,13 @@
     "1 (1.5 fluid ounce) jigger coffee flavored liqueur"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "drinks",
+    "italian",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/57730/tiramisu-martini/"
 }

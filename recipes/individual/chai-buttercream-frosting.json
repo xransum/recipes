@@ -13,7 +13,10 @@
     "1/2 cup cold milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/137953/chai-buttercream-frosting/"
 }

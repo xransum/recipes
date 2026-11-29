@@ -16,7 +16,9 @@
     "1 cup maple flavored pancake syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/56565/corn-fritters-with-maple-syrup/"
 }

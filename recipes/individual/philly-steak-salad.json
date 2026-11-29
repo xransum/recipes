@@ -19,7 +19,11 @@
     "1 (8 ounce) bottle Ranch-style salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24865/philly-steak-salad/"
 }

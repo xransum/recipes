@@ -18,7 +18,10 @@
     "Lettuce, sliced tomato, sliced pickles and sliced red onion for\n  serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/burgers-stuffed-pimento-cheese.html"
 }

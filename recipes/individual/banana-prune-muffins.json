@@ -19,7 +19,10 @@
     "1 cup chopped pitted prunes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/34004/banana-prune-muffins/"
 }

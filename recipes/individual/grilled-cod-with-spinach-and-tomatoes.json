@@ -17,7 +17,12 @@
     "1 slice mozzarella cheese, cut into cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242134/grilled-cod-with-spinach-and-tomatoes/"
 }

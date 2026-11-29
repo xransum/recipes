@@ -23,7 +23,12 @@
     "5 (6 inch) corn tortillas, cut into 1/2 inch strips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "mexican",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/15688/tortilla-soup-iii/"
 }

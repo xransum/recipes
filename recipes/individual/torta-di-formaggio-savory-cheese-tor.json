@@ -36,7 +36,11 @@
     "1/4 teaspoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237789/torta-di-formaggio-savory-cheese-tor/"
 }

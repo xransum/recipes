@@ -15,7 +15,11 @@
     "1 fresh jalapeno pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/68618/better-help-for-hamburger/"
 }

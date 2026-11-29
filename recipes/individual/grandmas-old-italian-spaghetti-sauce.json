@@ -31,7 +31,13 @@
     "6 hard-boiled eggs, peeled (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/191507/grandmas-old-italian-spaghetti-sauce/"
 }

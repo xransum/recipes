@@ -22,7 +22,12 @@
     "1/2 cup pureed fresh strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221100/byrons-delicious-strawberry-cake/"
 }

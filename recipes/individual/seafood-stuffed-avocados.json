@@ -16,7 +16,10 @@
     "1 avocado"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/70205/seafood-stuffed-avocados/"
 }

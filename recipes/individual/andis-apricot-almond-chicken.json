@@ -21,7 +21,11 @@
     "sliced almonds for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/73429/andis-apricot-almond-chicken/"
 }

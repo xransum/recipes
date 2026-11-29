@@ -25,7 +25,9 @@
     "16 chile peppers, sun-dried"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8890/general-tsaos-chicken/"
 }

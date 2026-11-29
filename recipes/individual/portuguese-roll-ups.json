@@ -10,7 +10,10 @@
     "30 dates"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16971/portuguese-roll-ups/"
 }

@@ -13,7 +13,11 @@
     "1 packet curry sauce mix (such as S&B Golden Curry)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246747/japanese-curry-with-kimchi/"
 }

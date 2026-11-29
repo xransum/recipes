@@ -24,7 +24,12 @@
     "1 pastry for a 9-inch pie crust"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234306/butter-biscuit-peach-cobbler/"
 }

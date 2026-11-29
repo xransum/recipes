@@ -20,7 +20,11 @@
     "1/2 teaspoon orange zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12618/fruit-pizza-ii/"
 }

@@ -11,7 +11,10 @@
     "10 links smoked beef sausage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32217/pickled-sausage/"
 }

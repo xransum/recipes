@@ -22,7 +22,12 @@
     "1 clove garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "gluten-free",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235989/creamy-ham-and-bean-soup-gluten-free/"
 }

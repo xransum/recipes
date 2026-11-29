@@ -17,7 +17,11 @@
     "1 (8 ounce) package shredded Colby-Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "slow-cooker",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215308/slow-cooker-turkey-cheeseburger-chili/"
 }

@@ -16,7 +16,10 @@
     "1 cup beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/21685/stuffed-pork-chops-iii/"
 }

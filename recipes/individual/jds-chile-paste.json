@@ -15,7 +15,10 @@
     "2 long hot chile peppers, stemmed and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228368/jds-chile-paste/"
 }

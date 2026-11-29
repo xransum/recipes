@@ -16,7 +16,11 @@
     "7 cups Hellmann’s or Best Foods Canola Cholesterol Free Mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "potato",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222910/lelas-fourth-of-july-potato-salad/"
 }

@@ -25,7 +25,11 @@
     "3/4 cup butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215610/chiarellos-herb-roasted-turkey/"
 }

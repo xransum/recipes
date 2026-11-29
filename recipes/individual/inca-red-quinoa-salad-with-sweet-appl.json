@@ -26,7 +26,12 @@
     "Cooking spray, extra virgin olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216651/inca-red-quinoa-salad-with-sweet-appl/"
 }

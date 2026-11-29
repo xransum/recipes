@@ -18,7 +18,11 @@
     "4 English muffins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244343/the-pork-sirloin-benedict/"
 }

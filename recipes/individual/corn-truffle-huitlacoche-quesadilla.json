@@ -17,7 +17,13 @@
     "1 pound Oaxaca cheese, separated into strings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "mexican",
+    "mushroom",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246673/corn-truffle-huitlacoche-quesadilla/"
 }

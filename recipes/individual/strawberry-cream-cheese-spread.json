@@ -9,7 +9,12 @@
     "1 cup fresh strawberries, hulled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86374/strawberry-cream-cheese-spread/"
 }

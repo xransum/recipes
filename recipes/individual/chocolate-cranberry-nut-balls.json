@@ -20,7 +20,14 @@
     "6 ounces honey"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "fruit",
+    "nuts",
+    "pumpkin",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245570/chocolate-cranberry-nut-balls/"
 }

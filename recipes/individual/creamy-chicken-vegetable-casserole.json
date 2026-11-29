@@ -21,7 +21,11 @@
     "1/2 cup finely shredded Parmesan cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236049/creamy-chicken-vegetable-casserole/"
 }

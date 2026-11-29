@@ -30,7 +30,11 @@
     "6 cups bottled marinara sauce, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234184/meatballs-divine/"
 }

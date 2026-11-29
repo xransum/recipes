@@ -16,7 +16,12 @@
     "1/2 cup diced red onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49921/strawberry-blue-cheese-salad/"
 }

@@ -13,7 +13,10 @@
     "1/2 cup strawberry ice cream topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214234/strawberry-cream-freeze/"
 }

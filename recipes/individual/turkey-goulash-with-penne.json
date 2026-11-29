@@ -17,7 +17,11 @@
     "8 ounces multi-grain penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mushroom",
+    "pasta",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237391/turkey-goulash-with-penne/"
 }

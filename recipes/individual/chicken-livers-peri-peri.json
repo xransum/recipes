@@ -25,7 +25,9 @@
     "1 tablespoon brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78502/chicken-livers-peri-peri/"
 }

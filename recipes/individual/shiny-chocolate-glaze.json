@@ -9,7 +9,11 @@
     "1 tablespoon light corn syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "frosting",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8436/shiny-chocolate-glaze/"
 }

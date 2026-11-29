@@ -21,7 +21,13 @@
     "1 teaspoon sriracha sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "italian",
+    "nuts",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230972/peanut-tofu-pasta/"
 }

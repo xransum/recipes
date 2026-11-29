@@ -14,7 +14,11 @@
     "1 (1.25 ounce) package McCormick Tex-Mex Chili Seasoning Mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256799/boston-baked-bean-dip/"
 }

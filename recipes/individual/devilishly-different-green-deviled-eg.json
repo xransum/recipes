@@ -21,7 +21,12 @@
     "8 pickled jalapeno pepper slices, minced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236514/devilishly-different-green-deviled-eg/"
 }

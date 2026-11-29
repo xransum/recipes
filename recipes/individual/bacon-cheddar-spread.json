@@ -11,7 +11,11 @@
     "1 cup creamy salad dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24190/bacon-cheddar-spread/"
 }

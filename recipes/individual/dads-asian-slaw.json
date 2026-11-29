@@ -14,7 +14,11 @@
     "1 (16 ounce) package coleslaw mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "beef",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/206503/dads-asian-slaw/"
 }

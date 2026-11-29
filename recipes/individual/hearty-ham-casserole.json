@@ -19,7 +19,11 @@
     "4 ounces processed cheese food, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22273/hearty-ham-casserole/"
 }

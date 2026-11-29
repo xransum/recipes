@@ -23,7 +23,11 @@
     "1 lemon, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244396/grilled-mussels-with-smoked-paprika-c/"
 }

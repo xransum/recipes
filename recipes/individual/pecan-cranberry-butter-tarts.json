@@ -19,7 +19,11 @@
     "15 fresh cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234673/pecan-cranberry-butter-tarts/"
 }

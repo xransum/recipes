@@ -31,7 +31,13 @@
     "German or deli-style mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "quick",
+    "summer",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256907/grilled-brats-with-quick-cooked-cabba/"
 }

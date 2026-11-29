@@ -20,7 +20,11 @@
     "1 egg yolk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246578/uszka-do-barszczu-mushroom-dumplings/"
 }

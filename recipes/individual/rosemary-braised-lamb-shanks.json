@@ -20,7 +20,11 @@
     "2 teaspoons chopped fresh thyme"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "lamb"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/36927/rosemary-braised-lamb-shanks/"
 }

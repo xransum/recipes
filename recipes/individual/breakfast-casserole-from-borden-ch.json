@@ -14,7 +14,12 @@
     "8 slices bacon, cooked crisp and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255682/breakfast-casserole-from-borden-ch/"
 }

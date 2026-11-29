@@ -17,7 +17,11 @@
     "2 pounds tilapia fillets"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222134/healthier-broiled-tilapia-parmesan/"
 }

@@ -11,7 +11,10 @@
     "1 fresh jalapeno pepper, seeded and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25480/traviss-turkey-burgers-with-a-bite/"
 }

@@ -30,7 +30,12 @@
     "1 teaspoon Worcestershire sauce (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "seafood",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/146289/tuna-and-goat-cheese-stuffed-tomatoes/"
 }

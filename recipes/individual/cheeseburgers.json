@@ -18,7 +18,10 @@
     "Ripe tomato slices, crisp lettuce leaves, red onion slices, bread-and-butter or dill pickle slices, mayonnaise, mustard and ketchup for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/cheeseburgers.html"
 }

@@ -15,7 +15,10 @@
     "1 tablespoon adobo sauce from chipotle peppers"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215302/creamy-chipotle-chicken/"
 }

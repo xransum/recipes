@@ -11,7 +11,10 @@
     "1 (1.69 ounce) package candy-coated milk chocolate pieces (such as M&M's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216594/mountain-trail-mix/"
 }

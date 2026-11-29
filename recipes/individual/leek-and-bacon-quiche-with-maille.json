@@ -16,7 +16,11 @@
     "2/3 cup Swiss cheese, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "french",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229534/leek-and-bacon-quiche-with-maille/"
 }

@@ -17,7 +17,11 @@
     "1/2 cup corn flake crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87156/bacon-mushroom-swiss-meatloaf/"
 }

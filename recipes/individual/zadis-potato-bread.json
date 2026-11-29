@@ -19,7 +19,11 @@
     "10 cups bread flour, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178038/zadis-potato-bread/"
 }

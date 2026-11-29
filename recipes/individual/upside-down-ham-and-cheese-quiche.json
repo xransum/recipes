@@ -16,7 +16,13 @@
     "1 cup shredded Monterey Jack and Cheddar cheese blend"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "eggs",
+    "french",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230997/upside-down-ham-and-cheese-quiche/"
 }

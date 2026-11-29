@@ -11,7 +11,10 @@
     "8 thin slices prosciutto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/172810/scottish-chicken-with-haggis/"
 }

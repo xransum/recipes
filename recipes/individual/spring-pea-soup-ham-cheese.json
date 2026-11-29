@@ -22,7 +22,13 @@
     "Crème fraîche for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "grilled",
+    "pork",
+    "soup",
+    "summer"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/spring-pea-soup-ham-cheese.html"
 }

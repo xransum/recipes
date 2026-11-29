@@ -9,7 +9,11 @@
     "2 cups iced green tea"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/176941/green-tea-berry-delight/"
 }

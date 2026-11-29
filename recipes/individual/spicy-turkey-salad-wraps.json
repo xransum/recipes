@@ -18,7 +18,11 @@
     "4 ounces shredded lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233913/spicy-turkey-salad-wraps/"
 }

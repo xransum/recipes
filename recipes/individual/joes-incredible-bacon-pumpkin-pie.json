@@ -22,7 +22,11 @@
     "16 slices maple-cured bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "pork",
+    "pumpkin"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/129546/joes-incredible-bacon-pumpkin-pie/"
 }

@@ -19,7 +19,12 @@
     "1 cup chopped cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72180/olive-oil-cranberry-bundt-cake/"
 }

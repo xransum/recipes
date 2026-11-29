@@ -19,7 +19,10 @@
     "1 chile pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/74713/chinese-microwaved-tofu-with-minced-p/"
 }

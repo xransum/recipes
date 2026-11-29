@@ -15,7 +15,14 @@
     "1 teaspoon prepared pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "eggs",
+    "italian",
+    "mushroom",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215752/portobello-pesto-egg-omelette/"
 }

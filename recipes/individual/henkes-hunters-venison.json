@@ -16,7 +16,10 @@
     "1 tablespoon garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131755/henkes-hunters-venison/"
 }

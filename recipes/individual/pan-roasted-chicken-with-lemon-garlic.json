@@ -28,7 +28,14 @@
     "4 bone-in, skin-on chicken breast halves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "garlic",
+    "pork",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221160/pan-roasted-chicken-with-lemon-garlic/"
 }

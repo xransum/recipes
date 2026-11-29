@@ -14,7 +14,9 @@
     "3 cups cranberry juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/178630/grandmas-farmhouse-turkey-brine/"
 }

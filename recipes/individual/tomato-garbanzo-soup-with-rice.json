@@ -17,7 +17,13 @@
     "1 (15 ounce) can garbanzo beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "rice",
+    "soup",
+    "tomato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/64820/tomato-garbanzo-soup-with-rice/"
 }

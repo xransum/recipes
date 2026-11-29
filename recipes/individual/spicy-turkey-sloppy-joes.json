@@ -25,7 +25,10 @@
     "hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228301/spicy-turkey-sloppy-joes/"
 }

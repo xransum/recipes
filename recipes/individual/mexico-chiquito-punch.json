@@ -12,7 +12,11 @@
     "5 quarts water, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232965/mexico-chiquito-punch/"
 }

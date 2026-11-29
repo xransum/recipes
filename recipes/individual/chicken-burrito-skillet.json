@@ -17,7 +17,11 @@
     "Chopped cilantro (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245517/chicken-burrito-skillet/"
 }

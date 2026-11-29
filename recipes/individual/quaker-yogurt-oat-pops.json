@@ -15,7 +15,9 @@
     "10 ice pop moulds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255472/quaker-yogurt-oat-pops/"
 }

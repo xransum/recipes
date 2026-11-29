@@ -15,7 +15,13 @@
     "1 pound fresh asparagus, trimmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/49152/pasta-shells-with-portobello-mushroom/"
 }

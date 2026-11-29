@@ -17,7 +17,13 @@
     "1 cup red onion, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "salad",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217969/buffalo-chicken-pasta-salad/"
 }

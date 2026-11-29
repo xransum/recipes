@@ -14,7 +14,10 @@
     "8 flour tortillas, warmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233034/weeknight-skillet-fajitas/"
 }

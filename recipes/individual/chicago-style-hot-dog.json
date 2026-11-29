@@ -16,7 +16,10 @@
     "1 dash celery salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/134483/chicago-style-hot-dog/"
 }

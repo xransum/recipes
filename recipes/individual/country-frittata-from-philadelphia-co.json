@@ -18,7 +18,12 @@
     "1/2 cup KRAFT Double Cheddar Shredded Cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220680/country-frittata-from-philadelphia-co/"
 }

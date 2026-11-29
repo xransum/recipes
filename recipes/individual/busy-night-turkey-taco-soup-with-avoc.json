@@ -17,7 +17,14 @@
     "2 tablespoons guacamole"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "chicken",
+    "mexican",
+    "sandwich",
+    "soup",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25698/busy-night-turkey-taco-soup-with-avoc/"
 }

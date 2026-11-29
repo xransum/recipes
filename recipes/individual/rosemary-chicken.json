@@ -13,7 +13,9 @@
     "1 onion, finely diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9034/rosemary-chicken/"
 }

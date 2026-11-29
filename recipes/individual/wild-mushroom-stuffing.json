@@ -28,7 +28,10 @@
     "1 cup dried porcini mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9236/wild-mushroom-stuffing/"
 }

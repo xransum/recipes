@@ -26,7 +26,10 @@
     "1 jalapeno, seeded and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "lamb",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254988/pulled-lamb-sizzlin-sliders/"
 }

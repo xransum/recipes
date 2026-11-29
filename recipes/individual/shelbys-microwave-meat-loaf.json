@@ -19,7 +19,11 @@
     "2 pounds extra lean ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "dessert"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216907/shelbys-microwave-meat-loaf/"
 }

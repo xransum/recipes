@@ -19,7 +19,10 @@
     "4 leaves lettuce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/78212/bacon-and-roquefort-stuffed-burgers/"
 }

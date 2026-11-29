@@ -16,7 +16,13 @@
     "6 cups mixed salad greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "grilled",
+    "sauce",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233801/grilled-mahi-mahi-with-lemon-caper-sa/"
 }

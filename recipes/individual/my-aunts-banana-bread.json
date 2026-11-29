@@ -19,7 +19,11 @@
     "1/2 cup chocolate chips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214582/my-aunts-banana-bread/"
 }

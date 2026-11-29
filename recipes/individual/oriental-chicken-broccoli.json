@@ -16,7 +16,11 @@
     "1 (10 ounce) package frozen broccoli, drained and cooked"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24089/oriental-chicken-broccoli/"
 }

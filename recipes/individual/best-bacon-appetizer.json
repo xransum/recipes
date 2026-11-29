@@ -11,7 +11,9 @@
     "1 slice applewood-smoked bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256419/best-bacon-appetizer/"
 }

@@ -15,7 +15,10 @@
     "1 cup 1% buttermilk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214936/razzy-blue-smoothie/"
 }

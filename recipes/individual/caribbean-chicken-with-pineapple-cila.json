@@ -26,7 +26,11 @@
     "1 pinch ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218711/caribbean-chicken-with-pineapple-cila/"
 }

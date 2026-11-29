@@ -25,7 +25,12 @@
     "1 1/2 pounds green beans, blanched, cooled and cut into 2\" pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219212/sister-schuberts-green-bean-casse/"
 }

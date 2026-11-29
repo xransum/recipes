@@ -8,7 +8,12 @@
     "1/2 fluid ounce butterscotch schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/33283/chocolate-martini-ii/"
 }

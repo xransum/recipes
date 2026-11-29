@@ -17,7 +17,12 @@
     "Tortilla chips or strips (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mexican",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235626/spicy-mexican-tortilla-soup/"
 }

@@ -10,7 +10,11 @@
     "1 quart cold milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20162/orange-cream-milk-punch/"
 }

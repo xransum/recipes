@@ -16,7 +16,11 @@
     "1 1/2 pounds slice of cooked ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22272/sparkling-grilled-ham/"
 }

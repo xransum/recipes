@@ -14,7 +14,12 @@
     "1 cup strawberries, hulled and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23655/cool-n-easy-pie/"
 }

@@ -17,7 +17,12 @@
     "1/2 cup prepared salsa"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14253/taco-salad-i/"
 }

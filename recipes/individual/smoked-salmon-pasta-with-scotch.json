@@ -20,7 +20,12 @@
     "1 bunch Italian flat leaf parsley, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "italian",
+    "pasta",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72896/smoked-salmon-pasta-with-scotch/"
 }

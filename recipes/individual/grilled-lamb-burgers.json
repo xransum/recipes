@@ -22,7 +22,11 @@
     "5 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "lamb",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214625/grilled-lamb-burgers/"
 }

@@ -11,7 +11,11 @@
     "1 (10 ounce) jar prepared jalapeno pepper jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/67390/kielbasa-appetizer/"
 }

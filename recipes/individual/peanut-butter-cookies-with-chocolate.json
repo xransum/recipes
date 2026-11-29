@@ -22,7 +22,13 @@
     "5 (1 ounce) squares semisweet chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11014/peanut-butter-cookies-with-chocolate/"
 }

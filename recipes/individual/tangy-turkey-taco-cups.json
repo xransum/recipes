@@ -19,7 +19,11 @@
     "3 slices Borden American Singles, cut into 4 small squares"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255897/tangy-turkey-taco-cups/"
 }

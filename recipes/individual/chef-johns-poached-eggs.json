@@ -12,7 +12,10 @@
     "2 eggs, as fresh as possible"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222204/chef-johns-poached-eggs/"
 }

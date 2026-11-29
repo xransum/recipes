@@ -42,7 +42,13 @@
     "1 roma (plum) tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pizza",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218905/blackened-chicken-alfredo-pizza/"
 }

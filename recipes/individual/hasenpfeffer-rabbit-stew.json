@@ -26,7 +26,11 @@
     "1/8 teaspoon dried thyme, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25843/hasenpfeffer-rabbit-stew/"
 }

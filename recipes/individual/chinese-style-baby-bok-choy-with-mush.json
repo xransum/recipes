@@ -20,7 +20,11 @@
     "1 (8 ounce) package sliced portobello mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215795/chinese-style-baby-bok-choy-with-mush/"
 }

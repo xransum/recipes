@@ -22,7 +22,11 @@
     "1/2 teaspoon lemon extract"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16932/lemon-poppy-seed-bread/"
 }

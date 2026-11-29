@@ -16,7 +16,11 @@
     "1 splash grenadine syrup (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254736/fuzzy-beach-balls-cocktail/"
 }

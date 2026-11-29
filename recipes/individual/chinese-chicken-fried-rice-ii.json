@@ -16,7 +16,12 @@
     "1 cup cooked, chopped chicken meat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16954/chinese-chicken-fried-rice-ii/"
 }

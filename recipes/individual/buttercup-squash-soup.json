@@ -19,7 +19,11 @@
     "1 (8 ounce) package cream cheese, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256024/buttercup-squash-soup/"
 }

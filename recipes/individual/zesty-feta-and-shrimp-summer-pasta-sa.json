@@ -19,7 +19,15 @@
     "salt-free seasoning blend to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pasta",
+    "salad",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71557/zesty-feta-and-shrimp-summer-pasta-sa/"
 }

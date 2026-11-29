@@ -12,7 +12,10 @@
     "3 pounds pork chops, cut into 1-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231596/pork-chops-and-chile/"
 }

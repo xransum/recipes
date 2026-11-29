@@ -18,7 +18,12 @@
     "1 (16 ounce) package macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "pork",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25734/portuguese-bean-soup-ii/"
 }

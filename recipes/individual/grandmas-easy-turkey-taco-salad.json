@@ -14,7 +14,13 @@
     "1 (8 fluid ounce) bottle thousand island dressing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mexican",
+    "quick",
+    "salad",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/60015/grandmas-easy-turkey-taco-salad/"
 }

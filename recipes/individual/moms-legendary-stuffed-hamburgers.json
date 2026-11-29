@@ -15,7 +15,10 @@
     "4 hamburger buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/53779/moms-legendary-stuffed-hamburgers/"
 }

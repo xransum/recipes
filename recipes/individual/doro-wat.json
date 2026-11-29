@@ -20,7 +20,9 @@
     "8 hard-boiled eggs, peeled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218102/doro-wat/"
 }

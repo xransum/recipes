@@ -19,7 +19,11 @@
     "6 whole black peppercorns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69995/pickled-asparagus-ii/"
 }

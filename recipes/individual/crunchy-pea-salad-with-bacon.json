@@ -13,7 +13,11 @@
     "5 slices cooked bacon, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "pork",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228365/crunchy-pea-salad-with-bacon/"
 }

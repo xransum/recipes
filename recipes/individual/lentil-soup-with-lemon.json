@@ -24,7 +24,11 @@
     "1 pinch chili powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/160051/lentil-soup-with-lemon/"
 }

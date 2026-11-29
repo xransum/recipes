@@ -20,7 +20,11 @@
     "1/2 cup Asian sweet chili sauce, for dipping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215087/beef-and-sausage-fried-wontons/"
 }

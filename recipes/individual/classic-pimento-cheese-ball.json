@@ -23,7 +23,10 @@
     "Vegetables such as radishes, celery, or carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245238/classic-pimento-cheese-ball/"
 }

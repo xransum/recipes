@@ -13,7 +13,11 @@
     "4 bone-in chicken breast halves, with skin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "citrus",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16792/lemon-pepper-chicken-and-rice/"
 }

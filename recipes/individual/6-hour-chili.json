@@ -19,7 +19,10 @@
     "Sour cream, chopped red onion, grated,  cheddar cheese and/or chopped fresh cilantro  for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/6-hour-chili.html"
 }

@@ -15,7 +15,10 @@
     "4 teaspoons melted light margarine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213914/chicken-cordon-bleu/"
 }

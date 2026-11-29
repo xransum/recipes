@@ -10,7 +10,11 @@
     "8 ounces diet lemon lime soda"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215003/merry-mango-sauza-rita/"
 }

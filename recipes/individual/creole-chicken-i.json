@@ -19,7 +19,10 @@
     "1/2 pound Polish sausage, sliced diagonally"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8716/creole-chicken-i/"
 }

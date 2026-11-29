@@ -16,7 +16,12 @@
     "2 cups bite sized watermelon chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "fruit",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218557/watermelon-and-feta-salad-with-arugul/"
 }

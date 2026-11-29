@@ -21,7 +21,9 @@
     "1/2 red bell pepper, roasted and sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20239/arroz-con-pollo-ii/"
 }

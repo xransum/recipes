@@ -15,7 +15,10 @@
     "1/2 cup margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215785/sweet-onion-broccoli-cornbread/"
 }

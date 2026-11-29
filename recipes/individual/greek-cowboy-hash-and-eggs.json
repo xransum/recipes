@@ -20,7 +20,13 @@
     "1/2 avocado, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "eggs",
+    "mediterranean",
+    "potato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/211137/greek-cowboy-hash-and-eggs/"
 }

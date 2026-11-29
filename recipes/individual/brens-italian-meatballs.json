@@ -16,7 +16,10 @@
     "1 pound lean ground beef"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/247370/brens-italian-meatballs/"
 }

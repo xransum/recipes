@@ -31,7 +31,10 @@
     "4 cups chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238133/chef-johns-chicken-and-rice/"
 }

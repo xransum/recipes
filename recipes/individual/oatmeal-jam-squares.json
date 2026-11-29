@@ -16,7 +16,10 @@
     "3/4 cup fruit preserves, any flavor"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23670/oatmeal-jam-squares/"
 }

@@ -16,7 +16,9 @@
     "1 dash salt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28505/randys-wedding-gelatin-salad/"
 }

@@ -32,7 +32,11 @@
     "Olive oil, preferably extra-virgin, for deep-frying"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "rice"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/rice-croquettes.html"
 }

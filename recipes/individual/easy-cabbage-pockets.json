@@ -15,7 +15,10 @@
     "1 (2 pound) package frozen dinner rolls, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245483/easy-cabbage-pockets/"
 }

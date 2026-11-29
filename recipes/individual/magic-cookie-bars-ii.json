@@ -15,7 +15,11 @@
     "1 1/3 cups sweetened condensed milk"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10555/magic-cookie-bars-ii/"
 }

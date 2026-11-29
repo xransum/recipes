@@ -28,7 +28,12 @@
     "1 (15 ounce) package double-crust pie pastry, thawed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "dessert",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220515/steak-and-irish-stout-pie/"
 }

@@ -16,24 +16,10 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Food Processor",
-    "Fruit",
-    "Potato",
-    "Vegetable",
-    "Side",
-    "Roast",
-    "Thanksgiving",
-    "Vegetarian",
-    "Pear",
-    "Turnip",
-    "Fall",
-    "Boil",
-    "Pescatarian",
-    "Wheat/Gluten-Free",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "fruit",
+    "potato",
+    "roasted",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/mashed-potatoes-and-turnips-with-roasted-pear-puree-231102"

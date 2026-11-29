@@ -22,7 +22,11 @@
     "1 (14 ounce) package round dumpling skins"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/84858/hawaiian-pork-hash/"
 }

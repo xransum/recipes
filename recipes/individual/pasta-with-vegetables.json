@@ -20,7 +20,12 @@
     "4 cups uncooked rotini pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "pasta",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16847/pasta-with-vegetables/"
 }

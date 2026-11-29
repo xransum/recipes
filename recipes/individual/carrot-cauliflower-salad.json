@@ -12,7 +12,10 @@
     "1 large carrot, peeled and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/150138/carrot-cauliflower-salad/"
 }

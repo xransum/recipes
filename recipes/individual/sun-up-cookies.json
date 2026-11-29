@@ -20,7 +20,11 @@
     "1 cup whole wheat flake cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10099/sun-up-cookies/"
 }

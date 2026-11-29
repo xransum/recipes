@@ -25,7 +25,13 @@
     "1/2 cup chow mein noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "grilled",
+    "salad",
+    "seafood",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220703/grilled-salmon-snap-peas-and-spring/"
 }

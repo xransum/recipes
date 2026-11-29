@@ -26,7 +26,11 @@
     "chopped green onions for garnish"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214043/mamas-asian-chicken-and-rice/"
 }

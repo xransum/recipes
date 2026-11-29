@@ -48,7 +48,12 @@
     "1 cup shredded red cabbage"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "lamb",
+    "mediterranean",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215594/lahmacun-turkish-pizza/"
 }

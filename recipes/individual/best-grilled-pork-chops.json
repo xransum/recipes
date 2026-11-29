@@ -15,7 +15,11 @@
     "6 boneless pork loin chops, trimmed of fat"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223405/best-grilled-pork-chops/"
 }

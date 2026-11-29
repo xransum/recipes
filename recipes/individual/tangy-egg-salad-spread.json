@@ -17,7 +17,12 @@
     "1/2 cup finely chopped celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25496/tangy-egg-salad-spread/"
 }

@@ -14,7 +14,10 @@
     "3 egg yolks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219782/meadowwood-tapioca-pudding/"
 }

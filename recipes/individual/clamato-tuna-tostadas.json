@@ -20,7 +20,10 @@
     "10 tostada shells"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241241/clamato-tuna-tostadas/"
 }

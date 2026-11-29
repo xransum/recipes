@@ -13,7 +13,9 @@
     "1/4 cup Yoplait Original French Vanilla yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254726/waffles-with-caramelized-apples-and-y/"
 }

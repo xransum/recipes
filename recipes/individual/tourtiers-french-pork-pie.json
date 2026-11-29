@@ -19,7 +19,12 @@
     "2 (15 ounce) packages refrigerated pie crusts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "french",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/93330/tourtiers-french-pork-pie/"
 }

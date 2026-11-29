@@ -16,7 +16,13 @@
     "1 cup chicken or beef broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "eggs",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51542/egg-foo-yung-with-mushroom-sauce/"
 }

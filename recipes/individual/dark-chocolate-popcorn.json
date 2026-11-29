@@ -15,7 +15,10 @@
     "8 cups popped popcorn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245690/dark-chocolate-popcorn/"
 }

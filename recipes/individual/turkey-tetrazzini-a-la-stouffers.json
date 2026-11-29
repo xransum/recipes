@@ -24,7 +24,11 @@
     "1/2 cup panko bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232097/turkey-tetrazzini-a-la-stouffers/"
 }

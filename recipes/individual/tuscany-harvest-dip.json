@@ -13,7 +13,10 @@
     "1 loaf Italian bread, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229637/tuscany-harvest-dip/"
 }

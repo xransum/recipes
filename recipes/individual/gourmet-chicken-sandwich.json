@@ -15,7 +15,10 @@
     "8 slices garlic and rosemary focaccia bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24795/gourmet-chicken-sandwich/"
 }

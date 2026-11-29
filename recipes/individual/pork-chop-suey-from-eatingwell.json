@@ -19,7 +19,10 @@
     "1 tablespoon minced fresh ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238773/pork-chop-suey-from-eatingwell/"
 }

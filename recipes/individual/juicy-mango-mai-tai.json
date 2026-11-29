@@ -12,7 +12,11 @@
     "1 fluid ounce orange juice, chilled (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238344/juicy-mango-mai-tai/"
 }

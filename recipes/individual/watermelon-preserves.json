@@ -12,7 +12,11 @@
     "3 lemons - rinsed, sliced and seeded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/35899/watermelon-preserves/"
 }

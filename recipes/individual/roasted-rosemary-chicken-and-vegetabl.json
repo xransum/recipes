@@ -20,7 +20,10 @@
     "1 eggplant, cut into 1/2 inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8552/roasted-rosemary-chicken-and-vegetabl/"
 }

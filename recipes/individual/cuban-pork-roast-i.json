@@ -21,7 +21,10 @@
     "4 pounds pork shoulder, trimmed and tied"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14694/cuban-pork-roast-i/"
 }

@@ -18,7 +18,9 @@
     "1 whole cooked chicken, boned and shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/79734/chicken-stuffed-shells/"
 }

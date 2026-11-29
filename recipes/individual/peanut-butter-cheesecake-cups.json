@@ -20,7 +20,13 @@
     "1 1/2 cups shaved dark chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239315/peanut-butter-cheesecake-cups/"
 }

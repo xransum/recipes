@@ -25,7 +25,11 @@
     "1/2 cup brown mustard (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/87111/sensational-steak-sandwich/"
 }

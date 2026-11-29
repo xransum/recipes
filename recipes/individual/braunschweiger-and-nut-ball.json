@@ -10,7 +10,10 @@
     "1 pound chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "nuts",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44920/braunschweiger-and-nut-ball/"
 }

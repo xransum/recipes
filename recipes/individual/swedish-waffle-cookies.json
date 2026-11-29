@@ -19,7 +19,12 @@
     "2 teaspoons Swedish arrack punsch"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218784/swedish-waffle-cookies/"
 }

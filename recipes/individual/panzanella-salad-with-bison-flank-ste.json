@@ -25,7 +25,10 @@
     "1/8 teaspoon black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233878/panzanella-salad-with-bison-flank-ste/"
 }

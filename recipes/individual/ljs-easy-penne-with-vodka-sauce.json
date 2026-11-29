@@ -18,7 +18,12 @@
     "1 pound penne pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "quick",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/45128/ljs-easy-penne-with-vodka-sauce/"
 }

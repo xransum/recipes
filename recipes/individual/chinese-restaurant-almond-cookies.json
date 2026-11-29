@@ -17,7 +17,12 @@
     "48 almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "cookies",
+    "dessert",
+    "nuts"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10723/chinese-restaurant-almond-cookies/"
 }

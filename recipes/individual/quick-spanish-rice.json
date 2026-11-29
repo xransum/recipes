@@ -16,7 +16,11 @@
     "3 cups cooked white rice (such as Uncle Ben's)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239479/quick-spanish-rice/"
 }

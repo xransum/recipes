@@ -23,7 +23,12 @@
     "1 dash soy sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "pork",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216238/quick-and-easy-sicilian-meatloaf/"
 }

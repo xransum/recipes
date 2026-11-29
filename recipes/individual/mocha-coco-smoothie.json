@@ -13,7 +13,13 @@
     "2 (1 gram) packets Stevia In The Raw"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "coconut",
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256461/mocha-coco-smoothie/"
 }

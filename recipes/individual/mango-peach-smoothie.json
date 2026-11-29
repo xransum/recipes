@@ -10,7 +10,11 @@
     "1/2 cup orange juice, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66224/mango-peach-smoothie/"
 }

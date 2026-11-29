@@ -17,7 +17,11 @@
     "5 fresh plums, pitted and coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215128/pork-with-plum-sauce/"
 }

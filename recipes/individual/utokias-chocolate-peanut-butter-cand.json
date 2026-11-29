@@ -20,7 +20,11 @@
     "multicolored candy sprinkles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233332/utokias-chocolate-peanut-butter-cand/"
 }

@@ -19,7 +19,11 @@
     "24 lollipop sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11042/fun-cookie-suckers/"
 }

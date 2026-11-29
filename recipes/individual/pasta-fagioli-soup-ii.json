@@ -21,7 +21,13 @@
     "1/2 pound seashell pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13334/pasta-fagioli-soup-ii/"
 }

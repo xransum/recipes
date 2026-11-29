@@ -20,7 +20,12 @@
     "2 pounds spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "pasta",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11716/ladonnas-spaghetti-with-sauce/"
 }

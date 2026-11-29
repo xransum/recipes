@@ -19,7 +19,12 @@
     "2 (14.5 ounce) cans Hunt's Petite Diced Tomatoes, undrained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "italian",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256043/hunts-beef-and-mushroom-bolognese/"
 }

@@ -22,7 +22,10 @@
     "2 (16 ounce) cans kidney beans, rinsed and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233479/big-ps-classic-chili/"
 }

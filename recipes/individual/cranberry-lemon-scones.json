@@ -20,7 +20,11 @@
     "Granulated sugar, for sprinkling"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241580/cranberry-lemon-scones/"
 }

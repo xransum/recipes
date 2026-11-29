@@ -23,7 +23,12 @@
     "2 carrots, peeled and cut into 1-inch chunks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/hungarian-beef-stew.html"
 }

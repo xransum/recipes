@@ -18,7 +18,11 @@
     "1 (16 ounce) package Green Giant™ Veggie Tots - any variety"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256223/veggie-tot-mac-cheese/"
 }

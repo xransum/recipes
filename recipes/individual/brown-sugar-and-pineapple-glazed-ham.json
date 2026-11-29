@@ -14,7 +14,10 @@
     "1 cup brown sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214002/brown-sugar-and-pineapple-glazed-ham/"
 }

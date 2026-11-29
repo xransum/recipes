@@ -14,7 +14,10 @@
     "1 (1 ounce) envelope ranch dressing mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/173766/pixley-on-a-stick/"
 }

@@ -13,7 +13,11 @@
     "1/4 cup brewed espresso"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pumpkin",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234849/quick-pumpkin-spice-latte/"
 }

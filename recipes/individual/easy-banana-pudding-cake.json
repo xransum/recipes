@@ -19,7 +19,13 @@
     "20 vanilla wafers, crushed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237357/easy-banana-pudding-cake/"
 }

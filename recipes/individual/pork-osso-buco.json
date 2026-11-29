@@ -27,7 +27,11 @@
     "Freshly grated lemon zest"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256102/pork-osso-buco/"
 }

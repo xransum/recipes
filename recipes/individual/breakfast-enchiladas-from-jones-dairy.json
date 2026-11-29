@@ -21,7 +21,10 @@
     "salsa (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255679/breakfast-enchiladas-from-jones-dairy/"
 }

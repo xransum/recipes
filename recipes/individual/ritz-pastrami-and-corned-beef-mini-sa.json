@@ -21,7 +21,10 @@
     "Dash freshly ground pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235561/ritz-pastrami-and-corned-beef-mini-sa/"
 }

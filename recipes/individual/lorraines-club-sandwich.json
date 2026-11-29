@@ -13,7 +13,11 @@
     "2 slices tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32150/lorraines-club-sandwich/"
 }

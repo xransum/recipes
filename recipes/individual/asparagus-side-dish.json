@@ -11,7 +11,9 @@
     "10 grape tomatoes, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/152030/asparagus-side-dish/"
 }

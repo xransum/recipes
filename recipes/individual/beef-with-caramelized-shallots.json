@@ -16,7 +16,9 @@
     "1/3 (12 ounce) package medium egg noodles, cooked and drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219541/beef-with-caramelized-shallots/"
 }

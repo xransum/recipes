@@ -21,7 +21,11 @@
     "1 cup cinnamon baking chips"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228676/chocolate-cinnamon-zucchini-bread/"
 }

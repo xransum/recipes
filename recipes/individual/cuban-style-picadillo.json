@@ -29,7 +29,10 @@
     "1 teaspoon olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220167/cuban-style-picadillo/"
 }

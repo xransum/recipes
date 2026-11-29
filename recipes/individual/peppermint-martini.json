@@ -9,7 +9,11 @@
     "1/2 fluid ounce peppermint schnapps"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230306/peppermint-martini/"
 }

@@ -14,7 +14,11 @@
     "1/3 cup finely chopped walnuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/72217/blue-cheese-and-walnut-wafers/"
 }

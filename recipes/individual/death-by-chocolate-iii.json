@@ -14,7 +14,11 @@
     "3 (1.4 ounce) bars chocolate covered English toffee"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8308/death-by-chocolate-iii/"
 }

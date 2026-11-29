@@ -34,7 +34,12 @@
     "2 teaspoons gumbo file powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork",
+    "seafood",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216888/good-new-orleans-creole-gumbo/"
 }

@@ -16,7 +16,10 @@
     "1 carrot, grated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/69617/teriyaki-tuna/"
 }

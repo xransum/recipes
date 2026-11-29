@@ -21,7 +21,11 @@
     "Chopped fresh basil leaves or parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254576/chef-johns-spaghetti-with-red-clam-s/"
 }

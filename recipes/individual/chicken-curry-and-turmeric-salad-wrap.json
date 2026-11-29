@@ -16,7 +16,13 @@
     "5 whole-wheat tortillas (such as Mission)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246490/chicken-curry-and-turmeric-salad-wrap/"
 }

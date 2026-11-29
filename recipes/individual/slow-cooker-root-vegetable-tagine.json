@@ -21,7 +21,12 @@
     "1 (14 ounce) can vegetable broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "mediterranean",
+    "slow-cooker",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/71141/slow-cooker-root-vegetable-tagine/"
 }

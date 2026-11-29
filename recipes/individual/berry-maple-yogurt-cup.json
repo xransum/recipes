@@ -12,7 +12,10 @@
     "1 teaspoon real maple syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254460/berry-maple-yogurt-cup/"
 }

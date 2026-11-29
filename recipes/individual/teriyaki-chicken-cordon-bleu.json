@@ -19,7 +19,11 @@
     "1 cup panko bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215008/teriyaki-chicken-cordon-bleu/"
 }

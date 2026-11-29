@@ -19,7 +19,11 @@
     "1/4 cup finely chopped celery"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221039/homemade-deviled-ham-spread/"
 }

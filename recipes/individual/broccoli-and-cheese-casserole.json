@@ -13,7 +13,11 @@
     "1 (16 ounce) jar process cheese sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16528/broccoli-and-cheese-casserole/"
 }

@@ -15,7 +15,9 @@
     "1 cup fat-free, reduced-sodium chicken broth"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/214021/mid-eastern-chicken-thighs/"
 }

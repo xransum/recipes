@@ -17,7 +17,12 @@
     "8 slices cheddar or monterey jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fruit",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232615/teriyaki-pineapple-turkey-burgers-fro/"
 }

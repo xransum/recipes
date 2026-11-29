@@ -18,7 +18,10 @@
     "1 dash garlic powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24087/restaurant-style-buffalo-chicken-wing/"
 }

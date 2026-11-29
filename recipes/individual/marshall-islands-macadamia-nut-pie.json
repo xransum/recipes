@@ -19,7 +19,12 @@
     "3 tablespoons cream of coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "coconut",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/12087/marshall-islands-macadamia-nut-pie/"
 }

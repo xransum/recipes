@@ -17,7 +17,11 @@
     "6 pounds beef ribs, cut into single rib pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/89650/fried-beef-ribs/"
 }

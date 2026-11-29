@@ -29,7 +29,11 @@
     "1 tablespoon orange-flavored liqueur, such as Cointreau  (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/116110/honey-syrup-date-cake/"
 }

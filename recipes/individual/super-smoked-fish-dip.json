@@ -10,7 +10,11 @@
     "1/2 pound smoked marlin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17972/super-smoked-fish-dip/"
 }

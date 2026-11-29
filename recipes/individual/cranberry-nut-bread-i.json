@@ -20,7 +20,12 @@
     "3/4 cup orange juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9105/cranberry-nut-bread-i/"
 }

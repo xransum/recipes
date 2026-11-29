@@ -14,7 +14,12 @@
     "1 pound confectioners' chocolate"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235916/chocolate-chip-cookie-dough-truffles/"
 }

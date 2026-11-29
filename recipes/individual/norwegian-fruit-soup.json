@@ -14,7 +14,10 @@
     "sweetened whipped cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/80356/norwegian-fruit-soup/"
 }

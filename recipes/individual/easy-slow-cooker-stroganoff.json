@@ -15,7 +15,12 @@
     "1 (8 ounce) package wide egg noodles"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "quick",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230299/easy-slow-cooker-stroganoff/"
 }

@@ -22,7 +22,9 @@
     "1 cup peanuts"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233047/soccer-chex-mix/"
 }

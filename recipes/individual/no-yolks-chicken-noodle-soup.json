@@ -18,7 +18,12 @@
     "Salt and pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pasta",
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239898/no-yolks-chicken-noodle-soup/"
 }

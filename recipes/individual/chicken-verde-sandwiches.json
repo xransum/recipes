@@ -15,7 +15,9 @@
     "12 dashes hot sauce, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219062/chicken-verde-sandwiches/"
 }

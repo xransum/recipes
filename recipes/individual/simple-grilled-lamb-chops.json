@@ -15,7 +15,12 @@
     "2 pounds lamb chops"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "lamb",
+    "quick",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/137917/simple-grilled-lamb-chops/"
 }

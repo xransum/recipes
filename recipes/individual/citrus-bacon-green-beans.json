@@ -12,7 +12,10 @@
     "3 ounces bacon bits"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234997/citrus-bacon-green-beans/"
 }

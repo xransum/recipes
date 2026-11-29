@@ -15,7 +15,12 @@
     "1/4 teaspoon pickled jalapeno pepper juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "sauce",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246531/nacho-cheese-sauce-with-jalapeno/"
 }

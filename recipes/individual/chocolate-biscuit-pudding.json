@@ -18,7 +18,12 @@
     "4 day old biscuits, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/139988/chocolate-biscuit-pudding/"
 }

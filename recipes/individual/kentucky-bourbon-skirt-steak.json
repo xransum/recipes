@@ -18,7 +18,11 @@
     "Baked Beans for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/kentucky-bourbon-skirt-steak.html"
 }

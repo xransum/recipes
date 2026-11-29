@@ -26,7 +26,12 @@
     "1/4 cup shredded Parmesan cheese, or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228968/mamas-hearty-minestrone/"
 }

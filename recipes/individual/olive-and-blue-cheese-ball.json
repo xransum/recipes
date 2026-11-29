@@ -11,7 +11,10 @@
     "1/2 cup chopped green olives"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/101955/olive-and-blue-cheese-ball/"
 }

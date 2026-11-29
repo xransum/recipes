@@ -21,7 +21,11 @@
     "3 tablespoons chocolate syrup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/8184/neapolitan-bundt-cake/"
 }

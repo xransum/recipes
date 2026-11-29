@@ -19,7 +19,11 @@
     "1 (15 ounce) can red or pinto beans, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234603/apple-butter-baked-beans/"
 }

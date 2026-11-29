@@ -21,7 +21,12 @@
     "1/2 cup chopped almonds"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "dessert",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/6938/fruit-and-nut-loaf/"
 }

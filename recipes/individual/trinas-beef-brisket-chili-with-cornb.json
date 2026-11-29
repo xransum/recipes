@@ -29,7 +29,12 @@
     "2/3 cup milk, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "chocolate",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/231338/trinas-beef-brisket-chili-with-cornb/"
 }

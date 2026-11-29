@@ -15,7 +15,13 @@
     "1 pound shredded Colby-Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "garlic",
+    "italian",
+    "pasta",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/50603/garlic-and-artichoke-pizza/"
 }

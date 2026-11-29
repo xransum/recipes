@@ -27,7 +27,11 @@
     "salt and ground black pepper to taste (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213549/papaya-stuffed-chicken-and-basmati-ri/"
 }

@@ -16,7 +16,11 @@
     "1 cup French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pasta",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236868/soupier-mac-and-cheese/"
 }

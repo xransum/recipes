@@ -20,7 +20,12 @@
     "1 cup unsweetened applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9841/applesauce-cocoa-cookies/"
 }

@@ -27,7 +27,10 @@
     "1 (15.5 ounce) can black-eyed peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/44822/black-eyed-peas-and-gumbo/"
 }

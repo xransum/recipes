@@ -23,7 +23,10 @@
     "2 (16 ounce) cans baked beans with pork"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255907/bourbon-and-dp-baked-beans/"
 }

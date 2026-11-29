@@ -15,7 +15,12 @@
     "Your favorite pizza toppings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pizza",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256208/cauliflower-pizza-crust-from-green-gi/"
 }

@@ -17,7 +17,11 @@
     "1 cup baby spinach"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "rice",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/204260/carrot-tomato-and-spinach-quinoa-pi/"
 }

@@ -16,7 +16,10 @@
     "1 (3.5 fluid ounce) wine glass white wine"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232462/pork-meatballs-in-white-wine-sauce/"
 }

@@ -24,7 +24,9 @@
     "1 1/2 cups creamy peanut butter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221025/everything-cupcakes/"
 }

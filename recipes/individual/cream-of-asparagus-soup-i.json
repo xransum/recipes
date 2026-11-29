@@ -21,7 +21,10 @@
     "1/4 teaspoon ground white pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13149/cream-of-asparagus-soup-i/"
 }

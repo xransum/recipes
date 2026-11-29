@@ -22,7 +22,10 @@
     "1 lemon, juice and pulp"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28071/chicken-with-mustard-sauce/"
 }

@@ -14,7 +14,9 @@
     "12 hamburger buns, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/133034/loose-meat-on-a-bun-restaurant-style/"
 }

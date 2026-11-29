@@ -9,7 +9,9 @@
     "5 green onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23943/ham-rolls/"
 }

@@ -18,7 +18,9 @@
     "1 pound pitted dates"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/9485/new-orleans-fruitcake/"
 }

@@ -14,7 +14,11 @@
     "1 teaspoon coarsely ground black pepper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/20759/beef-or-chicken-marinade/"
 }

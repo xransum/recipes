@@ -14,7 +14,11 @@
     "2 teaspoons lemon juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23779/balsamic-bleu-cheese-salad/"
 }

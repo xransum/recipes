@@ -13,7 +13,13 @@
     "3 fluid ounces Amaretto liqueur (or rum)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "quick",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/130236/rich-easy-old-fashioned-chocolate-p/"
 }

@@ -17,7 +17,11 @@
     "12 ounces gluten-free crispy rice cereal (such as Kellogg's Gluten Free Rice Krispies)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fried",
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234461/salted-caramel-marshmallow-crispy-tre/"
 }

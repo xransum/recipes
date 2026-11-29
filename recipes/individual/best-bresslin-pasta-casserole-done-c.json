@@ -24,7 +24,12 @@
     "1 (8 ounce) package thin spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "casserole",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/111469/best-bresslin-pasta-casserole-done-c/"
 }

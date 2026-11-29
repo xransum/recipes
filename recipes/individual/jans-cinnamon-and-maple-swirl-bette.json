@@ -39,7 +39,12 @@
     "3 teaspoons baking powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/253153/jans-cinnamon-and-maple-swirl-bette/"
 }

@@ -17,7 +17,11 @@
     "1 cup ketchup (such as Heinz)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242125/kris-barbeque-pit-sauce/"
 }

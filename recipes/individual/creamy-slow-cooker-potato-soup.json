@@ -19,7 +19,13 @@
     "1 cup chopped ham"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/221234/creamy-slow-cooker-potato-soup/"
 }

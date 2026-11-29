@@ -22,7 +22,10 @@
     "1/2 cup mushroom gravy, or to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241842/cottage-cheese-croquettes/"
 }

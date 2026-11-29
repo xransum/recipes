@@ -21,7 +21,11 @@
     "1 fresh jalapeno pepper, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229376/jalapeno-green-onion-ale-corn-bread/"
 }

@@ -26,7 +26,11 @@
     "1/4 teaspoon chicken bouillon powder"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/13352/best-cream-of-potato-soup/"
 }

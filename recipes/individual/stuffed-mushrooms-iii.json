@@ -15,7 +15,11 @@
     "4 tablespoons pesto"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "mushroom",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16909/stuffed-mushrooms-iii/"
 }

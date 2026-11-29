@@ -15,7 +15,10 @@
     "1 (6 ounce) can French-fried onions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14656/meatloaf-with-fried-onions-and-ranch/"
 }

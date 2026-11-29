@@ -24,7 +24,12 @@
     "1 1/2 cups KRAFT Shredded Mozzarella Cheese with a Touch of PHILADELPHIA, divided"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217201/creamy-zucchini-and-spinach-rigatoni/"
 }

@@ -14,7 +14,10 @@
     "4 drops hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24609/mustard-vinaigrette/"
 }

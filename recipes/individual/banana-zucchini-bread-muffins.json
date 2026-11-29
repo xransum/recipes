@@ -22,7 +22,11 @@
     "1/2 cup oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239725/banana-zucchini-bread-muffins/"
 }

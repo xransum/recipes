@@ -19,7 +19,13 @@
     "8 jumbo eggs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "cheese",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229231/sweet-potato-breakfast-casserole/"
 }

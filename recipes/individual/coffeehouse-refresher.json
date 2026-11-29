@@ -12,7 +12,10 @@
     "3 fluid ounces pomegranate-grape juice cocktail"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223239/coffeehouse-refresher/"
 }

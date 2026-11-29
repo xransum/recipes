@@ -15,7 +15,10 @@
     "2 medium carrots, chopped (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220345/kid-approved-sweet-and-sour-chicken-s/"
 }

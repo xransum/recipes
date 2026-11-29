@@ -12,7 +12,13 @@
     "1 teaspoon cinnamon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "drinks",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237693/banana-peanut-butter-smoothie/"
 }

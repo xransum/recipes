@@ -31,7 +31,10 @@
     "2 Tbs. chopped fresh flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/braised-maple-bourbon-pork-with-beans.html"
 }

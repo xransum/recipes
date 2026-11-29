@@ -13,7 +13,10 @@
     "2 cups creamy salad dressing, e.g. Miracle Whip ™"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/95987/nicoles-tailgate-party-chicken-salad/"
 }

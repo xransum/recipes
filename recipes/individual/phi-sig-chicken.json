@@ -19,7 +19,9 @@
     "1/2 large green bell pepper, coarsely chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90375/phi-sig-chicken/"
 }

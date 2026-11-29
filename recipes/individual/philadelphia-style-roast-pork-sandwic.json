@@ -31,7 +31,11 @@
     "4 crusty rolls"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223057/philadelphia-style-roast-pork-sandwic/"
 }

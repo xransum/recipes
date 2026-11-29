@@ -14,7 +14,12 @@
     "1/2 cup margarine, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86768/easy-peach-cobbler-ii/"
 }

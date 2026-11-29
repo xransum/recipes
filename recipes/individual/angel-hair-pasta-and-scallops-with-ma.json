@@ -24,7 +24,12 @@
     "4 ounces fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235140/angel-hair-pasta-and-scallops-with-ma/"
 }

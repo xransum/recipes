@@ -22,7 +22,10 @@
     "1 ½ teaspoons unsweetened applesauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228432/lighter-banana-crumb-muffins/"
 }

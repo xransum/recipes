@@ -15,7 +15,10 @@
     "5 ounces crumbled Roquefort cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234359/big-batch-roquefort-dressing/"
 }

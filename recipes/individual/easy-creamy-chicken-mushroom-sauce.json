@@ -22,7 +22,12 @@
     "2 cups chicken breasts, cooked and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "mushroom",
+    "quick",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17311/easy-creamy-chicken-mushroom-sauce/"
 }

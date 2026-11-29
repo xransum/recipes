@@ -17,7 +17,10 @@
     "1 (4 ounce) package cream cheese, softened"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234124/zucchini-soup-with-farina/"
 }

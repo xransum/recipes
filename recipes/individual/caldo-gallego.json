@@ -18,7 +18,11 @@
     "3 cups chopped turnip greens"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240111/caldo-gallego/"
 }

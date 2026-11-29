@@ -25,7 +25,12 @@
     "1 cup cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230154/albondigas-meatballs-en-chipotle/"
 }

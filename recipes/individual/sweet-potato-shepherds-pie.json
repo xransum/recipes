@@ -24,7 +24,12 @@
     "1 cup combined, Yves Veggie Cuisine sweet peas, Yves Veggie Cuisine whole kernel Golden Corn and carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "potato",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238720/sweet-potato-shepherds-pie/"
 }

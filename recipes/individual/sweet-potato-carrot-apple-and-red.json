@@ -23,7 +23,12 @@
     "plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "potato",
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/186378/sweet-potato-carrot-apple-and-red/"
 }

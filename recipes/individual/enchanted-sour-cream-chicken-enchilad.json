@@ -16,7 +16,9 @@
     "2 cups shredded Monterey Jack cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212451/enchanted-sour-cream-chicken-enchilad/"
 }

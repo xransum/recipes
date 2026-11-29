@@ -10,7 +10,9 @@
     "2 cups grape jelly"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/17605/party-kielbasa/"
 }

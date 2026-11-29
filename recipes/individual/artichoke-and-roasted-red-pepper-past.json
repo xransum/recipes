@@ -23,7 +23,13 @@
     "1/2 cup reduced-fat cottage cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "mushroom",
+    "pasta",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232390/artichoke-and-roasted-red-pepper-past/"
 }

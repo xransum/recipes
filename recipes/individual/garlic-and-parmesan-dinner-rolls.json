@@ -29,7 +29,12 @@
     "1/4 cup freshly grated Parmigiano-Reggiano cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "garlic",
+    "italian",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220598/garlic-and-parmesan-dinner-rolls/"
 }

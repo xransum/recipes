@@ -17,7 +17,11 @@
     "4 slices extra sharp Cheddar cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/83148/cheesy-pork-chops-with-spicy-apples/"
 }

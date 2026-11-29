@@ -18,7 +18,10 @@
     "1 tablespoon all-purpose flour"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "soup",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240804/cream-of-dill-pickle-soup/"
 }

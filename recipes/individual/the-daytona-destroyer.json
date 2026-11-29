@@ -15,7 +15,10 @@
     "4 cucumber slices for garnishes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246314/the-daytona-destroyer/"
 }

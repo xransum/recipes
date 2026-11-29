@@ -23,7 +23,12 @@
     "2 oranges, halved"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "garlic",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237726/garlic-fennel-flank-steak-with-orange/"
 }

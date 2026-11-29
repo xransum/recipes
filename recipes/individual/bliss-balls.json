@@ -28,7 +28,10 @@
     "1/2 cup shredded unsweetened coconut"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241217/bliss-balls/"
 }

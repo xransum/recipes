@@ -10,7 +10,10 @@
     "1 (16 ounce) package frozen baby lima beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/46990/easy-lima-beans/"
 }

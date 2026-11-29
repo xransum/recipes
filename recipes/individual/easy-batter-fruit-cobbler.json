@@ -17,7 +17,11 @@
     "1 tablespoon sugar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "quick",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/88354/easy-batter-fruit-cobbler/"
 }

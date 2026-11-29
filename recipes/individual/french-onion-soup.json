@@ -21,7 +21,11 @@
     "1/2 cup shredded Gruyère cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255518/french-onion-soup/"
 }

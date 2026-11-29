@@ -15,7 +15,10 @@
     "1 (1 pound) loaf round whole wheat bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/219452/healthier-best-spinach-dip-ever/"
 }

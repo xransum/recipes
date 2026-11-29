@@ -24,7 +24,11 @@
     "3/4 cup sliced mushrooms"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237953/jeffs-bordelaise-sauce/"
 }

@@ -20,7 +20,12 @@
     "6 French or Italian sandwich rolls, split"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "mushroom",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217185/slow-cooker-cheese-steaks/"
 }

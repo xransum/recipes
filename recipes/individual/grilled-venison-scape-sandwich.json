@@ -15,7 +15,11 @@
     "4 slices sharp Cheddar cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sandwich",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223084/grilled-venison-scape-sandwich/"
 }

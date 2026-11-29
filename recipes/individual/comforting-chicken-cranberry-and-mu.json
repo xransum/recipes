@@ -28,7 +28,13 @@
     "1/4 cup drippings from a roast chicken"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "italian",
+    "mushroom",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241424/comforting-chicken-cranberry-and-mu/"
 }

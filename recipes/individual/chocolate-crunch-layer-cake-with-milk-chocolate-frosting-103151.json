@@ -28,22 +28,11 @@
   ],
   "lang": "en-US",
   "tags": [
-    "Cake",
-    "Milk/Cream",
-    "Chocolate",
-    "Dairy",
-    "Egg",
-    "Dessert",
-    "Bake",
-    "Vanilla",
-    "Fall",
-    "Spring",
-    "Vegetarian",
-    "Pescatarian",
-    "Peanut Free",
-    "Tree Nut Free",
-    "Soy Free",
-    "Kosher"
+    "cake",
+    "chocolate",
+    "dessert",
+    "frosting",
+    "vegetarian"
   ],
   "source": "Epicurious",
   "sourceUrl": "http://www.epicurious.com/recipes/food/views/chocolate-crunch-layer-cake-with-milk-chocolate-frosting-103151"

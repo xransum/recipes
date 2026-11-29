@@ -14,7 +14,13 @@
     "1 pound fresh green beans, trimmed and snapped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "grilled",
+    "pork",
+    "sauce",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86717/smoked-sausage-in-tomato-sauce/"
 }

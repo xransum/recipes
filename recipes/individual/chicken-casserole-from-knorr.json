@@ -19,7 +19,10 @@
     "1 (5.6 ounce) package Knorr Rice Sides™ - Chicken flavor, prepared according to package directions"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245958/chicken-casserole-from-knorr/"
 }

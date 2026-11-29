@@ -21,7 +21,11 @@
     "1 (16 ounce) package spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202881/homemade-chicken-cacciatore-sicilian/"
 }

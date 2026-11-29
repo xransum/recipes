@@ -13,7 +13,11 @@
     "ground cinnamon to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/196892/quick-n-easy-carrot-slaw/"
 }

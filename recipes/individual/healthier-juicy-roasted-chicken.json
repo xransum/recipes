@@ -16,7 +16,11 @@
     "1 stalk celery, leaves removed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222081/healthier-juicy-roasted-chicken/"
 }

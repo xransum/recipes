@@ -21,7 +21,9 @@
     "4 rib-eye steaks, each about 1 inch thick"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/steaks-with-herb-butter.html"
 }

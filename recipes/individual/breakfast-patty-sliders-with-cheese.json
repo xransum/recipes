@@ -13,7 +13,12 @@
     "2 slices American cheese, quartered"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "cheese",
+    "pork",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/254864/breakfast-patty-sliders-with-cheese/"
 }

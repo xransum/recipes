@@ -24,7 +24,14 @@
     "4 ounces Brie cheese, cut into 1/4-inch slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "cheese",
+    "chicken",
+    "italian",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232319/baked-italian-chicken-breast-with-bri/"
 }

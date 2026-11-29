@@ -26,7 +26,12 @@
     "4 eggs, divided (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "fried",
+    "rice",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229293/korean-saewoo-bokkeumbap-shrimp-frie/"
 }

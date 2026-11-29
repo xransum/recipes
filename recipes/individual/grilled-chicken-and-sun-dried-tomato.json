@@ -18,7 +18,12 @@
     "6 hoagie rolls, split lengthwise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer",
+    "tomato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/32206/grilled-chicken-and-sun-dried-tomato/"
 }

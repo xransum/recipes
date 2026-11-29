@@ -13,7 +13,11 @@
     "3 cups cooked rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/239097/hawaiian-pineapple-sweet-sour-smoke/"
 }

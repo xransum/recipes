@@ -16,7 +16,10 @@
     "1 pound fresh collard greens, cut into 2-inch pieces"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/51803/kickin-collard-greens/"
 }

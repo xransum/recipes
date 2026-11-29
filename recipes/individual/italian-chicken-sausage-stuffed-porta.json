@@ -16,7 +16,12 @@
     "Fresh chives, minced for garnish (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213081/italian-chicken-sausage-stuffed-porta/"
 }

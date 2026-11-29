@@ -27,7 +27,14 @@
     "1/2 cup fresh basil leaves, torn"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "italian",
+    "mushroom",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236788/italian-cheesesteak-sandwich/"
 }

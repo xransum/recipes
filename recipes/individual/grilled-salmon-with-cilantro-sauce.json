@@ -13,7 +13,13 @@
     "Old Bay Seasoning TM to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "sauce",
+    "seafood",
+    "spicy",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/66066/grilled-salmon-with-cilantro-sauce/"
 }

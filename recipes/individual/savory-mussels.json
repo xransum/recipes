@@ -15,7 +15,10 @@
     "1 bunch fresh spinach, leaves torn in half"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213012/savory-mussels/"
 }

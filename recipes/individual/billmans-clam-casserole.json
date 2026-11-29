@@ -25,7 +25,11 @@
     "1 tablespoon fresh parsley leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215480/billmans-clam-casserole/"
 }

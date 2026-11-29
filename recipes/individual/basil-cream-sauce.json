@@ -14,7 +14,10 @@
     "1 pint light cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/40155/basil-cream-sauce/"
 }

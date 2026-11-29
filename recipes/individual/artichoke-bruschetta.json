@@ -13,7 +13,11 @@
     "1 French baguette, cut into 1/3 inch thick slices"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "tomato",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24634/artichoke-bruschetta/"
 }

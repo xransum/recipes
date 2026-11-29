@@ -14,7 +14,10 @@
     "2 (1 ounce) packages dry onion soup mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14499/game-day-hamburgers/"
 }

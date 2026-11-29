@@ -19,7 +19,10 @@
     "1 head cabbage, cored and cut into 8 wedges"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238220/corned-beef-and-cabbage-to-die-for/"
 }

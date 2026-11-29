@@ -10,7 +10,9 @@
     "2 pounds kielbasa sausage, sliced thin"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14809/candied-kielbasa/"
 }

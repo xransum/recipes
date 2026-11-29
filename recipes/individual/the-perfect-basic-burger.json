@@ -13,7 +13,10 @@
     "1/2 cup fine dry bread crumbs"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25473/the-perfect-basic-burger/"
 }

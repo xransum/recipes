@@ -19,7 +19,11 @@
     "1 tablespoon chopped fresh flat-leaf parsley"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222742/cauliflower-with-balsamic-vinegar/"
 }

@@ -20,7 +20,12 @@
     "4 cups hot cooked regular long-grain white rice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "garlic",
+    "mushroom",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/177752/garlic-pork-kabobs/"
 }

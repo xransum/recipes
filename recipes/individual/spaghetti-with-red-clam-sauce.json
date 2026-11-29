@@ -23,7 +23,11 @@
     "1 pound cooked and drained spaghetti"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pasta",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11810/spaghetti-with-red-clam-sauce/"
 }

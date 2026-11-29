@@ -23,7 +23,11 @@
     "8 slices cooked bacon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "cheese",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/149902/kerrys-asiago-cheese-hamburger/"
 }

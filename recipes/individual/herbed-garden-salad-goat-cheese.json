@@ -24,7 +24,11 @@
     "1/2 lb. fresh goat cheese, crumbled"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "salad",
+    "vegetarian"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/herbed-garden-salad-goat-cheese.html"
 }

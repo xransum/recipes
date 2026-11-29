@@ -18,7 +18,15 @@
     "1 (12 ounce) package garlic chicken sausage (such as al fresco All Natural Roasted Garlic Chicken Sausage), sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french",
+    "garlic",
+    "italian",
+    "pasta",
+    "pork",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229557/garlic-sausage-and-pasta-in-a-bechame/"
 }

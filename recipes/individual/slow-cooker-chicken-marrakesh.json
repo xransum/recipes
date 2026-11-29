@@ -20,7 +20,11 @@
     "1 (14.5 ounce) can diced tomatoes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "slow-cooker"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218769/slow-cooker-chicken-marrakesh/"
 }

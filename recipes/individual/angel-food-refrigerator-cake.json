@@ -10,7 +10,11 @@
     "1 (9 inch) angel food cake"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234384/angel-food-refrigerator-cake/"
 }

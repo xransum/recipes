@@ -21,7 +21,12 @@
     "1 (1 pound) loaf French bread, cut into 1 inch cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "coconut",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/47459/coconut-bread-pudding/"
 }

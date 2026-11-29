@@ -27,7 +27,11 @@
     "2 tablespoons chopped fresh basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "salad"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246313/tailgate-potato-salad/"
 }

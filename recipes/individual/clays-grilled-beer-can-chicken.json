@@ -21,7 +21,11 @@
     "1/2 (12 ounce) can beer (such as Budweiser)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "grilled",
+    "summer"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228068/clays-grilled-beer-can-chicken/"
 }

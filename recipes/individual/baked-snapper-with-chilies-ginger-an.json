@@ -22,7 +22,11 @@
     "5 leaves basil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "casserole",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/161985/baked-snapper-with-chilies-ginger-an/"
 }

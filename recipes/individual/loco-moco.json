@@ -13,7 +13,9 @@
     "1 (10.5 ounce) can brown gravy, heated"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/85787/loco-moco/"
 }

@@ -12,7 +12,10 @@
     "1/4 cup Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "french"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232006/honey-dijon-chicken-with-a-kick/"
 }

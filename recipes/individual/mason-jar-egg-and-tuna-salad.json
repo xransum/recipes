@@ -13,7 +13,11 @@
     "4 1-pint canning jars with lids and rings"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245046/mason-jar-egg-and-tuna-salad/"
 }

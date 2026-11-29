@@ -23,7 +23,9 @@
     "1 pint blueberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/82281/casino-night-mini-fruit-pizzas/"
 }

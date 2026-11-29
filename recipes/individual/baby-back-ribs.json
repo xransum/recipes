@@ -10,7 +10,9 @@
     "1 (18 ounce) bottle barbecue sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16091/baby-back-ribs/"
 }

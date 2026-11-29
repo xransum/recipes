@@ -20,7 +20,11 @@
     "1 (8 ounce) container plain yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/27738/curried-chicken-and-potatoes/"
 }

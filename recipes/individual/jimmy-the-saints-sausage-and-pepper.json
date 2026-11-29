@@ -34,7 +34,12 @@
     "2 tablespoons olive oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "sauce",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11988/jimmy-the-saints-sausage-and-pepper/"
 }

@@ -27,7 +27,13 @@
     "2 (10.75 ounce) cans cream of mushroom soup"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "pork",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/220641/ham-and-wild-rice-casserole/"
 }

@@ -16,7 +16,10 @@
     "1 pound smoked sausage, sliced (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "grilled",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/162661/bdukes-lima-beans-cabbage-and-smoked/"
 }

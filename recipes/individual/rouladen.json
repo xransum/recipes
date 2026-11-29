@@ -17,7 +17,10 @@
     "2 (.75 ounce) packets dry brown gravy mix"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/22487/rouladen/"
 }

@@ -15,7 +15,12 @@
     "1 slice fresh tomato"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "eggs",
+    "pork",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/104924/supa-dupa-egg-sandwich/"
 }

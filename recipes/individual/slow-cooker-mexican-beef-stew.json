@@ -25,7 +25,13 @@
     "Chopped avocado, cilantro, and/or crushed red pepper (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "beef",
+    "mexican",
+    "slow-cooker",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238412/slow-cooker-mexican-beef-stew/"
 }

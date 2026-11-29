@@ -21,7 +21,11 @@
     "2 (12 ounce) bottles beer (such as Heineken), or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218290/carols-vermont-chili/"
 }

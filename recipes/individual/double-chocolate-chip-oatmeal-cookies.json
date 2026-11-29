@@ -20,7 +20,13 @@
     "Reynolds Parchment Paper"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "chocolate",
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245835/double-chocolate-chip-oatmeal-cookies/"
 }

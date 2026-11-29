@@ -18,7 +18,11 @@
     "1 cube beef bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/217843/kris-amazing-shredded-mexican-beef/"
 }

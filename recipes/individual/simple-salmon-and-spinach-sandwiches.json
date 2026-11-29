@@ -12,7 +12,10 @@
     "20 whole fresh spinach leaves"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "quick",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/194186/simple-salmon-and-spinach-sandwiches/"
 }

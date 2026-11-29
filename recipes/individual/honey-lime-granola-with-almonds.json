@@ -20,7 +20,11 @@
     "1 small lime, zest and juice"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "citrus",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202254/honey-lime-granola-with-almonds/"
 }

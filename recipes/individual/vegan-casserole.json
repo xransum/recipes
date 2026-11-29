@@ -37,7 +37,13 @@
     "1 cube vegetable bouillon"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom",
+    "potato",
+    "vegan"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14013/vegan-casserole/"
 }

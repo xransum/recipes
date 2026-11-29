@@ -16,7 +16,11 @@
     "42 chocolate-covered caramel candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/10224/surprise-cookies/"
 }

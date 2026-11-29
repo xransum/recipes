@@ -19,7 +19,12 @@
     "1/2 cup fresh cilantro"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "indian",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/215055/bengali-chicken-curry-with-potatoes/"
 }

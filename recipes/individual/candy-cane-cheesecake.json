@@ -25,7 +25,12 @@
     "1/2 cup crushed peppermint candies"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "cheese",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/131459/candy-cane-cheesecake/"
 }

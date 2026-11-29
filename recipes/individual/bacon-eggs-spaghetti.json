@@ -12,7 +12,11 @@
     "4 ounces processed cheese food (eg. Velveeta), cubed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pasta",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/11879/bacon-eggs-spaghetti/"
 }

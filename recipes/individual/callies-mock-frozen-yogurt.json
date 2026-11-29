@@ -9,7 +9,10 @@
     "8 frozen strawberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "summer",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218571/callies-mock-frozen-yogurt/"
 }

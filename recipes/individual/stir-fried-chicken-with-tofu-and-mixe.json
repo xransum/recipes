@@ -21,7 +21,10 @@
     "1 1/2 tablespoons chili paste with garlic"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/54492/stir-fried-chicken-with-tofu-and-mixe/"
 }

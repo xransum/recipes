@@ -19,7 +19,10 @@
     "18 wooden craft sticks"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "holiday",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235741/christmas-tree-treats/"
 }

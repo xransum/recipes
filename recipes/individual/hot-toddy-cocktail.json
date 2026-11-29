@@ -12,7 +12,11 @@
     "1 twist lemon peel"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "spicy",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222888/hot-toddy-cocktail/"
 }

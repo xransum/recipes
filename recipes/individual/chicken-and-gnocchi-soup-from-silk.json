@@ -26,7 +26,12 @@
     "Freshly grated dairy-free Parmesan cheese (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "italian",
+    "pasta",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237589/chicken-and-gnocchi-soup-from-silk/"
 }

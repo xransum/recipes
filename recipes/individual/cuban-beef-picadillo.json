@@ -29,7 +29,9 @@
     "Steamed white rice for serving"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef"
+  ],
   "source": "Williams Sonoma",
   "sourceUrl": "http://www.williams-sonoma.com/recipe/cuban-beef-picadillo.html"
 }

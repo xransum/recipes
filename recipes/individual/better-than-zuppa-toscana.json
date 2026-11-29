@@ -19,7 +19,11 @@
     "1/2 cup grated Parmesan cheese, plus extra for garnishing"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "potato"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235047/better-than-zuppa-toscana/"
 }

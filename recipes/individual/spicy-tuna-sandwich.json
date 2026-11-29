@@ -15,7 +15,11 @@
     "2 thin slices red onion"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "sandwich",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/216541/spicy-tuna-sandwich/"
 }

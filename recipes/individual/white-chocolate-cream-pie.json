@@ -15,7 +15,11 @@
     "1 (1 ounce) square white chocolate, melted"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chocolate",
+    "dessert",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/23657/white-chocolate-cream-pie/"
 }

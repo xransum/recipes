@@ -19,7 +19,12 @@
     "1 1/2 cups frozen whipped topping"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "salad",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/18163/fresh-fruit-salad-pie/"
 }

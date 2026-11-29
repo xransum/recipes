@@ -12,7 +12,13 @@
     "1 cup shredded American cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "cheese",
+    "eggs",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14749/ham-and-cheese-omelet-casserole/"
 }

@@ -19,7 +19,11 @@
     "8 ounces Gruyere cheese, shredded"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/28078/chicken-gruyere-with-sauteed-mushroom/"
 }

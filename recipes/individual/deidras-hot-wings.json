@@ -11,7 +11,10 @@
     "1 (5 ounce) bottle hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25714/deidras-hot-wings/"
 }

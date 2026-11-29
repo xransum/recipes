@@ -18,7 +18,10 @@
     "1/2 pound American cheese, thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "pizza"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/256945/cheesesteak-stromboli/"
 }

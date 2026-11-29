@@ -30,7 +30,12 @@
     "1 (16 ounce) package angel hair pasta"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "italian",
+    "mushroom",
+    "seafood",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223109/spicy-shrimp-primavera/"
 }

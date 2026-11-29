@@ -10,7 +10,11 @@
     "1 (16 ounce) container plain low-fat yogurt"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/143095/strawberry-yogurt-shake/"
 }

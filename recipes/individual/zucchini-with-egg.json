@@ -12,7 +12,10 @@
     "1 teaspoon water, or as desired"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/242245/zucchini-with-egg/"
 }

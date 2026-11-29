@@ -16,7 +16,10 @@
     "1 tablespoon coarse-grained Dijon mustard"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213462/pan-seared-t-bone-for-two-with-rosema/"
 }

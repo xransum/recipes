@@ -19,7 +19,12 @@
     "Favorite hot sauce"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "breakfast",
+    "coconut",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240816/breakfast-grits-from-so-delicous/"
 }

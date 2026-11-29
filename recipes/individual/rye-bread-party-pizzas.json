@@ -17,7 +17,11 @@
     "1 (1 pound) loaf cocktail rye bread"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "bread",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25531/rye-bread-party-pizzas/"
 }

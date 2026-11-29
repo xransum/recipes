@@ -13,7 +13,11 @@
     "1 (16 ounce) package shredded coleslaw mix with red and green cabbage and carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/202454/original-blue-cheese-coleslaw/"
 }

@@ -10,7 +10,11 @@
     "1 cup Amish Friendship Bread Starter"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16749/amish-sourdough-pancakes/"
 }

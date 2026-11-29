@@ -16,7 +16,11 @@
     "1/2 cup potato flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "potato",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16965/lower-fat-potato-soup/"
 }

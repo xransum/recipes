@@ -11,7 +11,13 @@
     "1 avocado - peeled, pitted, and chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sauce",
+    "spicy",
+    "vegan",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/223006/jalapeno-ranch-dressing/"
 }

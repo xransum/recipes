@@ -19,7 +19,12 @@
     "salt and ground black pepper, to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "nuts",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/229437/cranberry-pecan-brown-rice-stuffing/"
 }

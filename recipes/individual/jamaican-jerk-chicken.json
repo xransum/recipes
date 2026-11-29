@@ -25,7 +25,9 @@
     "2 habanero peppers, chopped"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/25471/jamaican-jerk-chicken/"
 }

@@ -16,7 +16,12 @@
     "1 (8 ounce) package elbow macaroni"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "mexican",
+    "pasta",
+    "quick"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233300/easy-mexican-goulash/"
 }

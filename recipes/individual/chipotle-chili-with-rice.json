@@ -16,7 +16,12 @@
     "1 (11 ounce) can low-sodium corn, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "rice",
+    "soup",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/246367/chipotle-chili-with-rice/"
 }

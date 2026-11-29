@@ -25,7 +25,11 @@
     "oil, or as needed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "asian",
+    "chicken",
+    "fried"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/238844/korean-fried-chicken/"
 }

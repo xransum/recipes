@@ -11,7 +11,12 @@
     "3 ice cubes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "citrus",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/255067/orange-banana-smoothie-with-chia/"
 }

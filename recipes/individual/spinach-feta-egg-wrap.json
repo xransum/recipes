@@ -15,7 +15,13 @@
     "1 tomato, diced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "coconut",
+    "eggs",
+    "sandwich",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/240498/spinach-feta-egg-wrap/"
 }

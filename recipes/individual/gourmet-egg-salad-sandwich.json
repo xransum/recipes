@@ -18,7 +18,12 @@
     "4 slices Jarlsberg cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "pork",
+    "salad",
+    "sandwich"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/222758/gourmet-egg-salad-sandwich/"
 }

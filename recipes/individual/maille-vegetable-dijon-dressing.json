@@ -12,7 +12,11 @@
     "1 pound vegetables such as asparagus, sugar snap peas, green or yellow beans, broccoli, cauliflower or baby carrots"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "french",
+    "sauce",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/218678/maille-vegetable-dijon-dressing/"
 }

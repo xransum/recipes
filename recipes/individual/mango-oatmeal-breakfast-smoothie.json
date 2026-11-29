@@ -11,7 +11,12 @@
     "1/4 cup oats"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "drinks",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/241023/mango-oatmeal-breakfast-smoothie/"
 }

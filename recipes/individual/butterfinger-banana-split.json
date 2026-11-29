@@ -14,7 +14,10 @@
     "4 maraschino cherries, stemmed"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/232042/butterfinger-banana-split/"
 }

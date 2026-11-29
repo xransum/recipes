@@ -15,7 +15,11 @@
     "1 (8 ounce) package crimini mushrooms, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "casserole",
+    "chicken",
+    "mushroom"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/228451/artichoke-chicken-casserole/"
 }

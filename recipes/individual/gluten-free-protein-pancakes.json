@@ -12,7 +12,10 @@
     "1  serving cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "gluten-free",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235984/gluten-free-protein-pancakes/"
 }

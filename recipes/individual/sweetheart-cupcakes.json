@@ -17,7 +17,9 @@
     "2 drops raspberry candy oil"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/213469/sweetheart-cupcakes/"
 }

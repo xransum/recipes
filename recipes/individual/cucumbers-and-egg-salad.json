@@ -12,7 +12,11 @@
     "3 tablespoons mayonnaise"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "eggs",
+    "salad",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14206/cucumbers-and-egg-salad/"
 }

@@ -15,7 +15,10 @@
     "1/2 cup balsamic vinegar"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "roasted"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/234842/pot-roast-with-balsamic-onions/"
 }

@@ -20,7 +20,13 @@
     "5 slices cooked bacon, crumbled (optional)"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit",
+    "pork",
+    "pumpkin",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/235540/butternut-squash-and-apple-soup/"
 }

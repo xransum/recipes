@@ -37,7 +37,9 @@
     "1 tablespoon sour cream"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212667/adams-family-duck/"
 }

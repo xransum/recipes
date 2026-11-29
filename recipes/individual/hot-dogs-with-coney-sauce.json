@@ -16,7 +16,11 @@
     "8 hot dog buns"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "beef",
+    "sauce",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236876/hot-dogs-with-coney-sauce/"
 }

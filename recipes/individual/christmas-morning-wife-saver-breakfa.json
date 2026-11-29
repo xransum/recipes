@@ -25,7 +25,12 @@
     "1 cup crushed corn flakes cereal"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "breakfast",
+    "casserole",
+    "holiday",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230444/christmas-morning-wife-saver-breakfa/"
 }

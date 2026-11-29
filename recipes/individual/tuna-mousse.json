@@ -20,7 +20,10 @@
     "1 (12.5 ounce) can water-packed tuna, drained"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "seafood"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/14949/tuna-mousse/"
 }

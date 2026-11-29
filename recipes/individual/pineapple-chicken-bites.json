@@ -16,7 +16,10 @@
     "1 tablespoon ground ginger"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "fruit"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/24251/pineapple-chicken-bites/"
 }

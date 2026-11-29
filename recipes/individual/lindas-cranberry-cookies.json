@@ -18,7 +18,12 @@
     "1/2 (6 ounce) package dried cranberries"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cookies",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/212760/lindas-cranberry-cookies/"
 }

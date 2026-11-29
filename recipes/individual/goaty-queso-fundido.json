@@ -25,7 +25,9 @@
     "8 ounces goat cheese, sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236556/goaty-queso-fundido/"
 }

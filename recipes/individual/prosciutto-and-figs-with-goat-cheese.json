@@ -11,7 +11,11 @@
     "3 ounces goat cheese"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cheese",
+    "italian",
+    "pork"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/244147/prosciutto-and-figs-with-goat-cheese/"
 }

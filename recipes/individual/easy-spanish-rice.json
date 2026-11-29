@@ -14,7 +14,11 @@
     "1 tablespoon tomato bouillon with chicken flavoring (such as Knorr), or more to taste"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "quick",
+    "rice"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/233081/easy-spanish-rice/"
 }

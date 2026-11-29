@@ -19,7 +19,9 @@
     "1 cup green peas"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/236496/arroz-con-pollo-peruvian-style/"
 }

@@ -15,7 +15,11 @@
     "1 teaspoon crushed red pepper flakes"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/90457/spicy-stuffed-chicken-thighs/"
 }

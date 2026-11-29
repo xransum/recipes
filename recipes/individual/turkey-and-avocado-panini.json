@@ -17,7 +17,11 @@
     "Non-stick cooking spray"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "avocado",
+    "sandwich",
+    "turkey"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/237851/turkey-and-avocado-panini/"
 }

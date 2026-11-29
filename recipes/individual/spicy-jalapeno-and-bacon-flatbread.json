@@ -15,7 +15,12 @@
     "1 cup KRAFT Shredded Three Cheese with a Touch of PHILADELPHIA"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "bread",
+    "pizza",
+    "pork",
+    "spicy"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/230956/spicy-jalapeno-and-bacon-flatbread/"
 }

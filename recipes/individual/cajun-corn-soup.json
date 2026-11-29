@@ -19,7 +19,10 @@
     "1/2 (15 ounce) can black beans"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "chicken",
+    "soup"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/86605/cajun-corn-soup/"
 }

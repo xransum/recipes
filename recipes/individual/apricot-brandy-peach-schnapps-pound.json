@@ -25,7 +25,12 @@
     "1/2 cup apricot brandy"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "cake",
+    "dessert",
+    "fruit",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/16387/apricot-brandy-peach-schnapps-pound/"
 }

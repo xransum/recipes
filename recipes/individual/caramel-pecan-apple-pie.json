@@ -28,7 +28,12 @@
     "8  Granny Smith apples - peeled, cored and thinly sliced"
   ],
   "lang": "en-US",
-  "tags": [],
+  "tags": [
+    "dessert",
+    "fruit",
+    "nuts",
+    "vegetarian"
+  ],
   "source": "All Recipes",
   "sourceUrl": "http://allrecipes.com/recipe/245577/caramel-pecan-apple-pie/"
 }
