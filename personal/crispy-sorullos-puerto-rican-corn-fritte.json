@@ -1,0 +1,39 @@
+{
+  "handle": "crispy-sorullos-puerto-rican-corn-fritte",
+  "title": "Crispy Sorullos (Puerto Rican Corn Fritters)",
+  "description": null,
+  "source_url": "https://salimaskitchen.com/sorullos/",
+  "source": "salimaskitchen.com",
+  "servings": "24 sorullos",
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "ingredients": [
+    "2 cups milk or water",
+    "2 tbsp butter",
+    "1 tbsp white granulated sugar",
+    "1 tsp salt",
+    "2 cups cornmeal",
+    "8 oz cheese (mozzarella, cheddar, etc.), cut into 24 rectangles",
+    "2 cups canola or vegetable oil",
+    "Mayoketchup, for serving (optional)"
+  ],
+  "directions": [
+    "In a saucepan over medium-low heat, combine the milk or water, butter, sugar, and salt. Bring to a light simmer, then stir in the cornmeal and keep mixing until a thick dough forms.",
+    "Let the dough cool slightly while you cut the cheese into rectangles.",
+    "Take a few tablespoons of dough and flatten into an oval. Place a piece of cheese in the center, wrap the dough around it, and seal completely. Dampen fingers with water if needed.",
+    "Heat the oil to about 325F. Fry in small batches without crowding until golden brown, then drain on paper towels. Serve with mayoketchup."
+  ],
+  "tags": [
+    "puerto-rican",
+    "caribbean",
+    "corn",
+    "cheese",
+    "appetizer",
+    "snack",
+    "fried",
+    "vegetarian"
+  ],
+  "favorite": false,
+  "created_at": "2026-11-29T02:08:15.982649+00:00",
+  "updated_at": "2026-11-29T02:08:15.982649+00:00"
+}
