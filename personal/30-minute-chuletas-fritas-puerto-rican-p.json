@@ -1,0 +1,35 @@
+{
+  "handle": "30-minute-chuletas-fritas-puerto-rican-p",
+  "title": "30 Minute Chuletas Fritas (Puerto Rican Pork Chops)",
+  "description": null,
+  "source_url": "https://salimaskitchen.com/chuletas/",
+  "source": "salimaskitchen.com",
+  "servings": "2 servings",
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "ingredients": [
+    "2 bone-in pork chops (about 1 lb)",
+    "2 tbsp olive oil, divided",
+    "1 tbsp white vinegar",
+    "1 tsp adobo seasoning",
+    "1 tsp sazon seasoning"
+  ],
+  "directions": [
+    "Mix half the olive oil, the vinegar, adobo, and sazon. Rub over the pork chops, cover, and rest about 15 minutes.",
+    "Preheat oven to 350F. Add the remaining olive oil to an oven-safe skillet over medium-high heat.",
+    "Sear the chops 2-3 minutes per side until a crust forms and they release easily.",
+    "Transfer the skillet to the oven and bake about 10 minutes, until internal temp reaches 145F.",
+    "Serve with ensalada verde, arroz con gandules, or roasted vegetables."
+  ],
+  "tags": [
+    "puerto-rican",
+    "caribbean",
+    "pork",
+    "dinner",
+    "main",
+    "quick"
+  ],
+  "favorite": false,
+  "created_at": "2026-11-29T02:08:53.068492+00:00",
+  "updated_at": "2026-11-29T02:08:53.068492+00:00"
+}
