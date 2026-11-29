@@ -1,0 +1,367 @@
+# Tag taxonomy for recipes corpus
+#
+# Structure:
+#   Each top-level key is a canonical tag name.
+#   title_keywords: words matched against the recipe TITLE (stemmed, lowercase)
+#   ingredient_keywords: words matched against joined ingredient text
+#   require_all: if true, ALL listed keywords must match (default: false = any)
+#   blocklist_ingredients: if any of these appear in ingredients, skip this tag
+#   min_title_hits / min_ingredient_hits: how many keyword hits needed to assign tag
+#
+# A recipe earns a tag if:
+#   - at least min_title_hits title keywords match, OR
+#   - at least min_ingredient_hits ingredient keywords match
+#   (unless require_all: true, in which case all must match)
+
+# ─── PROTEINS ─────────────────────────────────────────────────────────────────
+
+chicken:
+  title_keywords: [chicken, poultry]
+  ingredient_keywords: [chicken]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+beef:
+  title_keywords: [beef, steak, brisket, chuck, ribeye, sirloin, meatball, meatloaf, burger, hamburger]
+  ingredient_keywords: [beef, ground beef, steak, brisket, chuck, ribeye, sirloin]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+pork:
+  title_keywords: [pork, ham, bacon, sausage, ribs, prosciutto, pancetta, salami, chorizo]
+  ingredient_keywords: [pork, ham, bacon, sausage, ribs, prosciutto, pancetta, salami, chorizo]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+turkey:
+  title_keywords: [turkey]
+  ingredient_keywords: [turkey]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+lamb:
+  title_keywords: [lamb, mutton]
+  ingredient_keywords: [lamb, mutton]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+seafood:
+  title_keywords: [shrimp, salmon, tuna, fish, crab, lobster, scallop, clam, oyster, mussels, tilapia, cod, halibut, trout, anchovy, sardine, squid, calamari, prawn, seafood]
+  ingredient_keywords: [shrimp, salmon, tuna, fish, crab, lobster, scallop, clams, oysters, mussels, tilapia, cod, halibut, trout, anchovy, sardine, squid, calamari, prawns]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+eggs:
+  title_keywords: [egg, eggs, frittata, omelette, omelet, quiche, deviled]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── MEAL TYPE ────────────────────────────────────────────────────────────────
+
+breakfast:
+  title_keywords: [breakfast, pancake, waffle, omelet, omelette, frittata, french toast, granola, oatmeal, muffin, scone, crepe, benedict, brunch]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+soup:
+  title_keywords: [soup, chowder, bisque, broth, stew, chili, minestrone, gazpacho, gumbo, bouillabaisse, pho, ramen]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+salad:
+  title_keywords: [salad, slaw, coleslaw, tabbouleh, ceviche]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+sandwich:
+  title_keywords: [sandwich, burger, wrap, panini, sub, hoagie, blt, grilled cheese, taco, burrito, quesadilla]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+pasta:
+  title_keywords: [pasta, spaghetti, lasagna, linguine, fettuccine, penne, rigatoni, gnocchi, ravioli, tortellini, noodle, macaroni, orzo, farfalle, fusilli, pappardelle, tagliatelle]
+  ingredient_keywords: [spaghetti, lasagna, linguine, fettuccine, penne, rigatoni, gnocchi, ravioli, tortellini, macaroni, orzo, farfalle, fusilli]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+pizza:
+  title_keywords: [pizza, flatbread, calzone, stromboli]
+  ingredient_keywords: [pizza dough]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+rice:
+  title_keywords: [rice, risotto, pilaf, fried rice, paella, biryani, congee]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+casserole:
+  title_keywords: [casserole, gratin, bake, baked]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+stir-fry:
+  title_keywords: [stir fry, stir-fry, stir fried]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+slow-cooker:
+  title_keywords: [slow cooker, slow-cooker, crockpot, crock pot, instant pot]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── BAKING & DESSERT ─────────────────────────────────────────────────────────
+
+dessert:
+  title_keywords: [cake, pie, cookie, cookies, brownie, brownies, pudding, tart, mousse, cheesecake, fudge, candy, truffle, cobbler, crisp, crumble, sundae, sorbet, gelato, parfait, panna cotta, creme brulee, eclair, macaron, profiterole, biscotti, tiramisu, baklava, cannoli, crepe, waffle, doughnut, donut, cupcake, loaf, bars, dessert]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+cake:
+  title_keywords: [cake, cupcake, cheesecake, bundt, layer cake, coffee cake, pound cake, upside down]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+cookies:
+  title_keywords: [cookie, cookies, biscotti, shortbread, snickerdoodle, macaroon, macaron]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+chocolate:
+  title_keywords: [chocolate, cocoa, brownie, mocha, fudge]
+  ingredient_keywords: [chocolate, cocoa powder, cocoa]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+bread:
+  title_keywords: [bread, baguette, biscuit, roll, focaccia, sourdough, brioche, challah, naan, pita, flatbread, loaf, cornbread, pretzel]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+frosting:
+  title_keywords: [frosting, icing, glaze]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── CUISINE ──────────────────────────────────────────────────────────────────
+
+italian:
+  title_keywords: [italian, pasta, pizza, risotto, lasagna, gnocchi, ravioli, tortellini, parmigiana, parmesan, pesto, bruschetta, tiramisu, cannoli, prosciutto, bolognese, arrabbiata, carbonara, primavera, alfredo, osso buco, saltimbocca, piccata, marsala, sicilian, roman, tuscan, florentine]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+asian:
+  title_keywords: [asian, chinese, japanese, korean, thai, vietnamese, indian, stir fry, fried rice, ramen, pho, sushi, dim sum, dumplings, teriyaki, tempura, pad thai, curry, biryani, tikka, masala, bulgogi, bibimbap, bao, satay, miso, udon, soba, wonton, spring roll, egg roll, bok choy]
+  ingredient_keywords: [soy sauce, fish sauce, sesame oil, miso, ginger, rice vinegar, hoisin, oyster sauce, coconut milk, lemongrass, galangal, kaffir, sriracha, gochujang, mirin, sake]
+  min_title_hits: 1
+  min_ingredient_hits: 3
+
+indian:
+  title_keywords: [indian, curry, tikka, masala, biryani, korma, vindaloo, dal, dhal, naan, roti, samosa, chutney, paneer, tandoori, saag, palak, aloo, chana, dosa, idli, raita]
+  ingredient_keywords: [garam masala, turmeric, cumin seeds, coriander seeds, cardamom, fenugreek, asafoetida, paneer, ghee]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+mexican:
+  title_keywords: [mexican, taco, burrito, enchilada, quesadilla, tamale, salsa, guacamole, fajita, carnitas, pozole, mole, chile relleno, chiles, tortilla]
+  ingredient_keywords: [tortilla, tortillas, tomatillo, epazote, masa]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+mediterranean:
+  title_keywords: [mediterranean, greek, hummus, falafel, kebab, gyro, tzatziki, tabouleh, tabbouleh, couscous, tagine, moroccan, turkish, persian, lebanese, israeli]
+  ingredient_keywords: [tahini, pita, feta, kalamata, harissa, za'atar, sumac, preserved lemon]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+french:
+  title_keywords: [french, croissant, crepe, quiche, ratatouille, coq au vin, bouillabaisse, boeuf, cassoulet, vichyssoise, nicoise, provencal, dijon, bearnaise, bechamel, veloute, hollandaise, gratin, dauphinois]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── DIET / DIETARY ───────────────────────────────────────────────────────────
+
+vegetarian:
+  title_keywords: [vegetarian, veggie, meatless]
+  ingredient_keywords: []
+  # Assigned by exclusion logic in the script — no meat/poultry/seafood ingredients
+  min_title_hits: 1
+  min_ingredient_hits: 999
+  # Note: also auto-detected when no meat ingredients are found
+
+vegan:
+  title_keywords: [vegan]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+  # Note: also auto-detected when no animal products found
+
+gluten-free:
+  title_keywords: [gluten free, gluten-free]
+  ingredient_keywords: [gluten free, gluten-free flour, almond flour, coconut flour, rice flour, tapioca flour, arrowroot]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+low-carb:
+  title_keywords: [low carb, low-carb, keto, ketogenic]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+healthy:
+  title_keywords: [healthy, light, skinny, lean, clean eating, wholesome, nutritious, superfood]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── TECHNIQUE / STYLE ────────────────────────────────────────────────────────
+
+grilled:
+  title_keywords: [grilled, bbq, barbecue, smoked, charbroiled]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+fried:
+  title_keywords: [fried, deep fried, pan fried, crispy, crunchy]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+roasted:
+  title_keywords: [roasted, roast, oven baked, oven-baked]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+quick:
+  title_keywords: [quick, easy, simple, fast, 15 minute, 20 minute, 30 minute, weeknight, one pan, one pot, sheet pan]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+make-ahead:
+  title_keywords: [make ahead, make-ahead, overnight, prep ahead, freezer]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── SEASON / OCCASION ────────────────────────────────────────────────────────
+
+holiday:
+  title_keywords: [christmas, thanksgiving, easter, halloween, holiday, festive, hanukkah, kwanzaa, new year]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+summer:
+  title_keywords: [summer, grilled, bbq, barbecue, picnic, lemonade, ice cream, popsicle, frozen]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── KEY INGREDIENTS ──────────────────────────────────────────────────────────
+
+cheese:
+  title_keywords: [cheese, cheesy, cheesecake, parmesan, cheddar, mozzarella, brie, gouda, gruyere, feta, ricotta, gorgonzola, goat cheese, camembert, fontina, manchego, havarti, pecorino, asiago, burrata, provolone]
+  ingredient_keywords: [parmesan, cheddar, mozzarella, brie, gouda, gruyere, feta, ricotta, gorgonzola, goat cheese, cream cheese, camembert, fontina, manchego, havarti, pecorino, asiago, burrata, provolone]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+mushroom:
+  title_keywords: [mushroom, portobello, shiitake, chanterelle, porcini, cremini, morel, truffle]
+  ingredient_keywords: [mushrooms, portobello, shiitake, chanterelle, porcini, cremini, morel]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+potato:
+  title_keywords: [potato, potatoes, sweet potato, yam]
+  ingredient_keywords: [potatoes, sweet potato, yams]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+tomato:
+  title_keywords: [tomato, tomatoes, marinara, bruschetta, caprese, pico de gallo]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+garlic:
+  title_keywords: [garlic]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+citrus:
+  title_keywords: [lemon, lime, orange, grapefruit, citrus, mandarin, tangerine, clementine, blood orange]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+spicy:
+  title_keywords: [spicy, hot, fiery, sriracha, jalapeño, jalapeno, habanero, chipotle, buffalo]
+  ingredient_keywords: [sriracha, jalapeño, jalapeno, habanero, chipotle, red pepper flakes, cayenne]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+fruit:
+  title_keywords: [apple, peach, pear, plum, mango, pineapple, berry, blueberry, raspberry, strawberry, blackberry, cherry, cranberry, pomegranate, apricot, nectarine, fig, grape, banana, watermelon, melon, papaya, kiwi, guava, passion fruit, lychee, persimmon, quince]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+nuts:
+  title_keywords: [walnut, pecan, almond, cashew, peanut, pistachio, hazelnut, macadamia, pine nut, chestnut, nut, nutty]
+  ingredient_keywords: [walnuts, pecans, almonds, cashews, peanuts, pistachios, hazelnuts, macadamia, pine nuts, chestnuts]
+  min_title_hits: 1
+  min_ingredient_hits: 2
+
+coconut:
+  title_keywords: [coconut]
+  ingredient_keywords: [coconut milk, coconut cream, coconut flakes, shredded coconut, coconut oil]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+avocado:
+  title_keywords: [avocado, guacamole]
+  ingredient_keywords: [avocado, avocados]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+pumpkin:
+  title_keywords: [pumpkin, squash, butternut]
+  ingredient_keywords: [pumpkin puree, pumpkin, butternut squash, acorn squash, kabocha]
+  min_title_hits: 1
+  min_ingredient_hits: 1
+
+# ─── DRINKS ───────────────────────────────────────────────────────────────────
+
+drinks:
+  title_keywords: [smoothie, cocktail, mocktail, juice, lemonade, cider, punch, sangria, margarita, mojito, daiquiri, martini, spritzer, shake, milkshake, drink, beverage]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999
+
+# ─── SAUCES / CONDIMENTS ──────────────────────────────────────────────────────
+
+sauce:
+  title_keywords: [sauce, gravy, dressing, marinade, dip, spread, condiment, aioli, pesto, salsa, chutney, relish, vinaigrette]
+  ingredient_keywords: []
+  min_title_hits: 1
+  min_ingredient_hits: 999

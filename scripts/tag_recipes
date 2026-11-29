@@ -1,0 +1,341 @@
+#!/usr/bin/env python3
+"""
+scripts/tag_recipes
+-------------------
+Analyses the recipes corpus and writes tags back into each individual JSON file.
+
+Algorithm:
+  1. Load tag_taxonomy.yaml from the same directory.
+  2. For each recipe:
+       a. Normalize title and joined ingredient text to lowercase ASCII.
+       b. For each tag definition in the taxonomy, check keyword matches against
+          title tokens and ingredient text.
+       c. Run special diet-inference rules (vegetarian, vegan) based on absence
+          of meat/animal-product keywords.
+  3. Write updated tags[] into each individual JSON in-place (no other fields touched).
+  4. Print a coverage report.
+
+Usage:
+    python scripts/tag_recipes [--dry-run] [--workers N]
+
+Options:
+    --dry-run    Analyse and print coverage stats but do not write any files.
+    --workers N  Number of parallel worker processes (default: CPU count).
+"""
+
+import os
+import sys
+import json
+import re
+import unicodedata
+import argparse
+import time
+from glob import glob
+from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from typing import Any
+
+# ---------------------------------------------------------------------------
+# Paths
+# ---------------------------------------------------------------------------
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(SCRIPT_DIR)
+INPUT_DIR = os.path.join(ROOT, "recipes", "individual")
+TAXONOMY_PATH = os.path.join(SCRIPT_DIR, "tag_taxonomy.yaml")
+
+# ---------------------------------------------------------------------------
+# YAML loader (stdlib only — no dependency on pyyaml)
+# Falls back to pyyaml if available; otherwise uses a minimal parser.
+# ---------------------------------------------------------------------------
+def load_taxonomy(path: str) -> dict:
+    try:
+        import yaml  # type: ignore
+        with open(path, encoding="utf-8") as fh:
+            return yaml.safe_load(fh)
+    except ImportError:
+        pass
+    # Minimal YAML parser for our specific schema
+    return _minimal_yaml_load(path)
+
+
+def _minimal_yaml_load(path: str) -> dict:
+    """
+    Parses the specific subset of YAML used in tag_taxonomy.yaml:
+      - top-level keys are tag names (no indent)
+      - second-level keys are field names (2-space indent)
+      - values are either scalars or inline lists [...] or block lists (- item)
+    """
+    result: dict[str, Any] = {}
+    current_tag: str | None = None
+    current_key: str | None = None
+    list_buf: list[str] | None = None
+
+    with open(path, encoding="utf-8") as fh:
+        lines = fh.readlines()
+
+    def flush_list():
+        nonlocal list_buf, current_key, current_tag
+        if list_buf is not None and current_tag and current_key:
+            result[current_tag][current_key] = list_buf
+            list_buf = None
+            current_key = None
+
+    for raw_line in lines:
+        line = raw_line.rstrip("\n")
+        stripped = line.strip()
+
+        # Skip blank lines and comments
+        if not stripped or stripped.startswith("#"):
+            flush_list()
+            continue
+
+        indent = len(line) - len(line.lstrip())
+
+        if indent == 0:
+            # Top-level tag name
+            flush_list()
+            if stripped.endswith(":"):
+                current_tag = stripped[:-1].strip()
+                result[current_tag] = {}
+                current_key = None
+        elif indent == 2:
+            # Second-level field
+            flush_list()
+            if ":" in stripped:
+                k, _, v = stripped.partition(":")
+                k = k.strip()
+                v = v.strip()
+                current_key = k
+                if v.startswith("[") and v.endswith("]"):
+                    # Inline list
+                    inner = v[1:-1]
+                    items = [x.strip().strip("'\"") for x in inner.split(",") if x.strip()]
+                    result[current_tag][k] = items
+                    current_key = None
+                elif v == "" or v is None:
+                    # Block list follows
+                    list_buf = []
+                else:
+                    # Scalar — try int/bool
+                    try:
+                        result[current_tag][k] = int(v)
+                    except ValueError:
+                        if v.lower() in ("true", "yes"):
+                            result[current_tag][k] = True
+                        elif v.lower() in ("false", "no"):
+                            result[current_tag][k] = False
+                        else:
+                            result[current_tag][k] = v
+                    current_key = None
+        elif indent == 4:
+            # Block list item
+            if stripped.startswith("- ") and list_buf is not None:
+                list_buf.append(stripped[2:].strip().strip("'\""))
+
+    flush_list()
+    return result
+
+
+# ---------------------------------------------------------------------------
+# Text normalisation helpers
+# ---------------------------------------------------------------------------
+def normalize(s: str) -> str:
+    """Lowercase, NFKD-normalise, ASCII-only."""
+    s = (s or "").lower()
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return s
+
+
+def tokenize(s: str) -> list[str]:
+    return re.findall(r"[a-z]{2,}", normalize(s))
+
+
+# ---------------------------------------------------------------------------
+# Meat / animal-product keyword sets for diet inference
+# ---------------------------------------------------------------------------
+MEAT_KEYWORDS = {
+    "chicken", "beef", "pork", "turkey", "lamb", "veal", "venison", "duck",
+    "goose", "bison", "rabbit", "ham", "bacon", "sausage", "salami",
+    "prosciutto", "pancetta", "chorizo", "pepperoni", "lard",
+    "shrimp", "salmon", "tuna", "fish", "crab", "lobster", "scallop",
+    "clam", "oyster", "mussel", "tilapia", "cod", "halibut", "trout",
+    "anchovy", "sardine", "squid", "calamari", "prawn", "gelatin",
+    "anchovies", "mussels", "clams", "oysters",
+}
+
+ANIMAL_PRODUCT_KEYWORDS = MEAT_KEYWORDS | {
+    "egg", "eggs", "milk", "cream", "butter", "cheese", "yogurt", "yoghurt",
+    "honey", "ghee", "whey", "casein", "lactose",
+}
+
+
+# ---------------------------------------------------------------------------
+# Core tagging logic (runs in worker processes)
+# ---------------------------------------------------------------------------
+def _build_tag_matchers(taxonomy: dict) -> list[tuple[str, dict]]:
+    """Pre-process taxonomy into a list of (tag_name, config) tuples."""
+    return list(taxonomy.items())
+
+
+def _kw_match(kw_norm: str, text_norm: str) -> bool:
+    """
+    True if kw appears in text as a whole-word (or whole-phrase) match.
+    Uses a word-boundary regex so 'ham' does not match inside 'graham'.
+    """
+    # Escape for regex, then wrap in word boundaries
+    pattern = r"(?<![a-z])" + re.escape(kw_norm) + r"(?![a-z])"
+    return bool(re.search(pattern, text_norm))
+
+
+def assign_tags(title: str, ingredients: list[str], taxonomy_items: list) -> list[str]:
+    """Return sorted list of tags for a recipe."""
+    title_norm = normalize(title)
+    ingr_text = normalize(" ".join(ingredients))
+
+    tags: set[str] = set()
+
+    for tag_name, cfg in taxonomy_items:
+        title_kws: list[str] = cfg.get("title_keywords", [])
+        ingr_kws: list[str] = cfg.get("ingredient_keywords", [])
+        min_title: int = cfg.get("min_title_hits", 1)
+        min_ingr: int = cfg.get("min_ingredient_hits", 1)
+
+        title_hits = sum(1 for kw in title_kws if _kw_match(normalize(kw), title_norm))
+        ingr_hits = sum(1 for kw in ingr_kws if _kw_match(normalize(kw), ingr_text))
+
+        if title_hits >= min_title or ingr_hits >= min_ingr:
+            tags.add(tag_name)
+
+    # ── Diet inference ──────────────────────────────────────────────────────
+    ingr_tokens = set(tokenize(ingr_text))
+    title_tokens = set(tokenize(title_norm))
+    all_tokens = ingr_tokens | title_tokens
+
+    has_meat = bool(MEAT_KEYWORDS & all_tokens)
+    has_animal = bool(ANIMAL_PRODUCT_KEYWORDS & all_tokens)
+
+    if not has_meat and "vegetarian" not in tags:
+        tags.add("vegetarian")
+
+    if not has_animal and "vegan" not in tags:
+        tags.add("vegan")
+
+    return sorted(tags)
+
+
+# ---------------------------------------------------------------------------
+# Worker: process a single recipe file
+# ---------------------------------------------------------------------------
+def _process_file(args: tuple) -> tuple[str, list[str], bool]:
+    """
+    Returns (file_path, new_tags, changed).
+    Runs in a subprocess — taxonomy_items is passed as argument.
+    """
+    file_path, taxonomy_items, dry_run = args
+    try:
+        with open(file_path, "r", encoding="utf-8") as fh:
+            recipe = json.load(fh)
+
+        title = recipe.get("title", "")
+        ingredients = recipe.get("ingredients", []) or []
+        old_tags = sorted(recipe.get("tags", []) or [])
+
+        new_tags = assign_tags(title, ingredients, taxonomy_items)
+        changed = new_tags != old_tags
+
+        if changed and not dry_run:
+            recipe["tags"] = new_tags
+            with open(file_path, "w", encoding="utf-8") as fh:
+                json.dump(recipe, fh, indent=2, ensure_ascii=False)
+
+        return file_path, new_tags, changed
+    except Exception as exc:
+        return file_path, [], False
+
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+def main():
+    parser = argparse.ArgumentParser(description="Tag recipes using tag_taxonomy.yaml")
+    parser.add_argument("--dry-run", action="store_true", help="Do not write files")
+    parser.add_argument(
+        "--workers", type=int, default=os.cpu_count() or 4,
+        help="Number of worker processes (default: CPU count)"
+    )
+    args = parser.parse_args()
+
+    print(f"Loading taxonomy from: {TAXONOMY_PATH}")
+    taxonomy = load_taxonomy(TAXONOMY_PATH)
+    taxonomy_items = _build_tag_matchers(taxonomy)
+    print(f"  {len(taxonomy_items)} tag definitions loaded.")
+
+    recipe_files = glob(os.path.join(INPUT_DIR, "*.json"))
+    total = len(recipe_files)
+    print(f"Found {total:,} recipe files in {INPUT_DIR}")
+    if args.dry_run:
+        print("DRY RUN — no files will be written.")
+    print()
+
+    tag_counter: Counter = Counter()
+    changed_count = 0
+    error_count = 0
+    start = time.time()
+
+    # Build work items — pass taxonomy_items to each worker
+    work = [(f, taxonomy_items, args.dry_run) for f in recipe_files]
+
+    done = 0
+    with ProcessPoolExecutor(max_workers=args.workers) as pool:
+        futures = {pool.submit(_process_file, item): item[0] for item in work}
+        for fut in as_completed(futures):
+            done += 1
+            file_path, new_tags, changed = fut.result()
+            if new_tags is None:
+                error_count += 1
+            else:
+                for t in new_tags:
+                    tag_counter[t] += 1
+                if changed:
+                    changed_count += 1
+
+            if done % 2000 == 0 or done == total:
+                elapsed = time.time() - start
+                rate = elapsed / done
+                remaining = rate * (total - done)
+                pct = done / total * 100
+                print(
+                    f"[{done:>6}/{total}] {pct:5.1f}% | "
+                    f"elapsed: {elapsed:5.1f}s | ETA: {remaining:5.1f}s | "
+                    f"changed: {changed_count:,}"
+                )
+
+    elapsed = time.time() - start
+    tagged = sum(1 for c in tag_counter.values() if c > 0)
+
+    print()
+    print("=" * 60)
+    print(f"DONE in {elapsed:.1f}s")
+    print(f"  Total recipes  : {total:,}")
+    print(f"  Files changed  : {changed_count:,}")
+    print(f"  Errors         : {error_count:,}")
+    print(f"  Dry run        : {args.dry_run}")
+    print()
+    print(f"TAG COVERAGE (top 40 tags by recipe count):")
+    print(f"  {'Tag':<20} {'Count':>8}  {'Coverage':>8}")
+    print(f"  {'-'*20} {'-'*8}  {'-'*8}")
+    for tag, count in tag_counter.most_common(40):
+        pct = count / total * 100
+        print(f"  {tag:<20} {count:>8,}  {pct:>7.1f}%")
+
+    untagged = sum(
+        1 for f in recipe_files
+        # We can't re-read in dry-run mode without opening files; approximate
+        # by checking if the file had zero new_tags — not perfect but OK
+    )
+    print()
+    print(f"Distinct tags assigned: {len(tag_counter)}")
+
+
+if __name__ == "__main__":
+    main()
