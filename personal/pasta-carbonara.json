@@ -1,0 +1,27 @@
+{
+  "handle": "pasta-carbonara",
+  "title": "Pasta Carbonara",
+  "description": "Classic Roman pasta",
+  "source_url": "https://example.com/carbonara",
+  "source": "example.com",
+  "servings": "2",
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "ingredients": [
+    "200g spaghetti",
+    "2 eggs",
+    "100g pancetta"
+  ],
+  "directions": [
+    "Cook pasta.",
+    "Mix eggs.",
+    "Combine."
+  ],
+  "tags": [
+    "pasta",
+    "italian",
+    "quick"
+  ],
+  "created_at": "2026-12-08T01:06:03.842842+00:00",
+  "updated_at": "2026-12-08T01:06:03.842842+00:00"
+}
