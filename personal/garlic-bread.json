@@ -1,0 +1,22 @@
+{
+  "handle": "garlic-bread",
+  "title": "Garlic Bread",
+  "description": null,
+  "source_url": null,
+  "source": null,
+  "servings": null,
+  "prep_time_min": null,
+  "cook_time_min": null,
+  "ingredients": [
+    "4 cloves garlic",
+    "1 baguette",
+    "butter"
+  ],
+  "directions": [
+    "Mix.",
+    "Bake."
+  ],
+  "tags": [],
+  "created_at": "2026-12-08T01:13:21.201326+00:00",
+  "updated_at": "2026-12-08T01:13:21.201326+00:00"
+}
