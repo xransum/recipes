@@ -1,0 +1,23 @@
+{
+  "handle": "chicken-tikka-masala",
+  "title": "Chicken Tikka Masala",
+  "description": null,
+  "source_url": null,
+  "source": null,
+  "servings": null,
+  "prep_time_min": null,
+  "cook_time_min": null,
+  "ingredients": [
+    "1 lb chicken",
+    "1 cup yogurt",
+    "2 tbsp garam masala"
+  ],
+  "directions": [
+    "Marinate chicken.",
+    "Cook in sauce.",
+    "Serve over rice."
+  ],
+  "tags": [],
+  "created_at": "2026-12-08T01:19:00.527382+00:00",
+  "updated_at": "2026-12-08T01:19:28.177409+00:00"
+}
